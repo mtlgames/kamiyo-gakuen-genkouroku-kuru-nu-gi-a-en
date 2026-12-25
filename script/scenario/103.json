@@ -631,7 +631,7 @@
  {
   "id": "103:00a978",
   "jp": "それぞれの感情は、\n対応する方向キーを入力することで、\n選択することができます。",
-  "en": "To choose an emotion, press the button that\ncorresponds to it.",
+  "en": "To choose an emotion, press the directional button\nthat corresponds to it.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1069,1811 +1069,1811 @@
  {
   "id": "103:010420",
   "jp": "「もう、からかわないで！\n　制服が変わっただけで誄は誄のままです」",
-  "en": "",
+  "en": "“Oh, stop teasing me! It’s just a new uniform. Rui’s\nstill the same old Rui!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0105dc",
   "jp": "「先輩方！　これからもご指導\n　よろしくお願いしま～す」",
-  "en": "",
+  "en": "“My dear senpais! I look forward\nto your continued guidance!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0106d4",
   "jp": "和やかにささやかな歓迎会は続く……",
-  "en": "",
+  "en": "And so our cozy little welcome party went on...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0108e4",
   "jp": "「ところで、誄ちゃんはどこの部活に入るか\n　決めてるの？」",
-  "en": "",
+  "en": "“So, Rui-chan, have you decided\nwhat club you’re gonna join?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0109e4",
   "jp": "「う～ん、どうしようかなって。お兄ちゃんも\n　航先輩も帰宅部なんだよね？」",
-  "en": "",
+  "en": "“Hmmm, I’m not sure yet. You and Wataru-senpai\nare both in the go-home club, right, Onii-chan?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:010bac",
   "jp": "「いや、俺と#Name[2]は”検証部”！」",
-  "en": "",
+  "en": "“Nope. Me and #Name[2]\nare the ‘Verification Club’!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:010c68",
   "jp": "「検証部？」",
-  "en": "",
+  "en": "“The Verification Club?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:010d0c",
   "jp": "「そう。俺と#Name[2]で\n　神代町の噂話を検証しているの」",
-  "en": "",
+  "en": "“Yep. Me and #Name[2] verify the rumors going\naround Kamiyo Town.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:010ebc",
   "jp": "「へぇ～。それって何をするんですか？」",
-  "en": "",
+  "en": "“Ooh. So what exactly do you do?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:011034",
   "jp": "「都市伝説とか噂になっている所に\n　出かけていって、その真偽を確かめること」",
-  "en": "",
+  "en": "“We go out to places with urban legends or rumors\nabout them, and find out if they’re true or not.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0111f8",
   "jp": "「ただの噂話を？」",
-  "en": "",
+  "en": "“Even though they’re just rumors?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:01135c",
   "jp": "「そう！　ただの噂ったって、\n　案外バカにならないんだぜ？」",
-  "en": "",
+  "en": "“Right! But don’t knock ’em just ’cause they’re\nrumors, y’know?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:011518",
   "jp": "「これが意外にも、\n　真実っつーものもあるんだ」",
-  "en": "",
+  "en": "“You’d be surprised. Some of ’em actually turn out\nto be the real deal.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:011710",
   "jp": "「へぇ～、\n　今までどんなものがあったんですか？」",
-  "en": "",
+  "en": "“Ooh. What kinds of things have you found so far?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0118c0",
   "jp": "「お！　興味ある？」",
-  "en": "",
+  "en": "“Oh! Interested?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01196c",
   "jp": "「あのね～、例えば\n　”神代學園七不思議”とか知ってる？」",
-  "en": "",
+  "en": "“Okay, so, for example, have you heard of the\n‘Seven Wonders of Kamiyo Academy’?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:011b1c",
   "jp": "「知らないです」",
-  "en": "",
+  "en": "“No, I haven’t.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:011c80",
   "jp": "「そうだよなぁ。お決まりだけど……」",
-  "en": "",
+  "en": "“Yeah, figures. It’s the usual stuff, but...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:011df8",
   "jp": "「”校庭の學園長像が夜光る”、”音楽室の\n　タンバリンが鳴り出す”、”体育館の\n　バレーボールがバスケットゴールに入る”」",
-  "en": "",
+  "en": "“‘The headmaster’s statue in the yard glows at\nnight’, ‘the music room tambourine plays itself’, ‘the\ngym volleyball goes in the hoop’...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:011f64",
   "jp": "「ふふ……何それ、変なの！」",
-  "en": "",
+  "en": "“Hee hee... What is that? That’s so weird!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0120d4",
   "jp": "「この内の”校庭の學園長像が夜光る”は\n　俺達が解明したんだぞ！　なぁ」",
-  "en": "",
+  "en": "“And we’re the ones who solved ‘the\nheadmaster’s statue in the yard glows\nat night’, I’ll have you know! Right?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0121c0",
   "jp": "「うん」",
-  "en": "",
+  "en": "“Yeah.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:012314",
   "jp": "「へぇ～」",
-  "en": "",
+  "en": "“Wooow.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0123b4",
   "jp": "「あんときは大変だったぜ……\n　一晩中張って蚊に刺されまくってよぉ～」",
-  "en": "",
+  "en": "“Man, that was a rough one... We staked it out all\nnight long and got eaten alive by mosquitoes...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:012574",
   "jp": "「お兄ちゃん……夜帰ってこないと思ったら\n　そんな危ない事をやっていたのね」",
-  "en": "",
+  "en": "“Onii-chan... So that’s what you were\nup to when you didn’t come home that\nnight. Something that dangerous.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:012740",
   "jp": "「えっ？　えっ？」",
-  "en": "",
+  "en": "“Huh? Huh?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0128a4",
   "jp": "「もう、そんなに危ないことしちゃ駄目だよ」",
-  "en": "",
+  "en": "“Honestly! You mustn’t do such dangerous things!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0129f8",
   "jp": "突然、誄の携帯が鳴った。",
-  "en": "",
+  "en": "Suddenly, Rui’s cell phone rang.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:012aa8",
   "jp": "「あ、いけない。中学校の時の友達と、\n　入学式が済んだら写真撮ろうって、\n　約束してるんだった」",
-  "en": "",
+  "en": "“Oh, no! I promised my friends from middle school\nwe’d take pictures together once the entrance\nceremony was over.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:012cb4",
   "jp": "「えぇ～、行っちゃうの？\n　こっからが面白いのに」",
-  "en": "",
+  "en": "“Awww, you’re leaving? We were\njust getting to the good part.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:012e60",
   "jp": "「ごめんなさい。じゃあ、お兄ちゃん、\n　誄もう行くね」",
-  "en": "",
+  "en": "“I’m sorry. Well, Onii-chan,\nRui’s gonna get going now.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:013018",
   "jp": "「誄ちゃん、新入部員は\n　いつでも大歓迎だから」",
-  "en": "",
+  "en": "“Rui-chan, new members are welcome anytime!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0131c0",
   "jp": "「はい！　でも、夜遅くなる時は遠慮します」",
-  "en": "",
+  "en": "“Okay! But I’ll pass on anything\nthat goes late into the night.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:01333c",
   "jp": "「モチロン！　女の子に無理はさせないから、\n　大丈夫だよ」",
-  "en": "",
+  "en": "“But of course! I’d never make a girl push herself,\nso don’t you worry.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:013438",
   "jp": "「はい」",
-  "en": "",
+  "en": "“Okay.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:01358c",
   "jp": "「航先輩、\n　お兄ちゃんをよろしくお願いします。\n　ちょっと抜けてるところがあるから……」",
-  "en": "",
+  "en": "“Wataru-senpai, please take good care of my\nbrother. He can be a bit of an airhead sometimes...”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0136b8",
   "jp": "「！！！」",
-  "en": "",
+  "en": "“!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:01380c",
   "jp": "「じゃあね、お兄ちゃん。\n　先輩方、今日はありがとうございました」",
-  "en": "",
+  "en": "“See you later, Onii-chan. Thank you both so much\nfor today, senpais.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:013948",
   "jp": "誄はそう言うと、申し訳なさそうに\n店内を後にした。",
-  "en": "",
+  "en": "With that, Rui left the shop, looking apologetic.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:013b70",
   "jp": "「なぁ、#Name[2]。これからどうするよ？」",
-  "en": "",
+  "en": "“Hey, #Name[2]. What do you wanna do now?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:013cec",
   "jp": "「俺さ、\n　付き合って欲しいトコロあるんだけど」",
-  "en": "",
+  "en": "“See, there’s this place I want\nyou to come check out with me.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:013dc0",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:013f40",
   "jp": "「この前仕入れたネタで、」",
-  "en": "",
+  "en": "“It’s from a tip I picked up the other day.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:013ff0",
   "jp": "「『真夜中に鳴る電話ボックス』ってのが\n　あるんだけど、聞いたことある？」",
-  "en": "",
+  "en": "“It’s called ‘The Phone Booth That Rings at\nMidnight’. Ever heard of it?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0140dc",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:01423c",
   "jp": "「おう、そうか。そうか」",
-  "en": "",
+  "en": "“Ohh, I see. I see.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0142ec",
   "jp": "「なんでも駅前に設置されている\n　電話ボックスが、夜中の２時ピッタリに\n　鳴るらしいぜ？」",
-  "en": "",
+  "en": "“Word is, the phone booth in front of the station\nrings at exactly 2 in the morning.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:014434",
   "jp": "「しかも、その音を聞いた奴は決まって\n　誰かに襲われてんだ」",
-  "en": "",
+  "en": "“And get this: everybody who hears it ends up\ngetting attacked by someone.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:014534",
   "jp": "「ゾクゾクするだろ！」",
-  "en": "",
+  "en": "“Gives you the chills, right!?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01469c",
   "jp": "「つーわけで、久しぶりに噂の検証！\n　行かない？」",
-  "en": "",
+  "en": "“So, how about it? Wanna go verify a rumor, for\nold times’ sake?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:014790",
   "jp": "#Name[2]と航は噂の検証に出かけるため、\n店内を後にした。",
-  "en": "",
+  "en": "#Name[2] and Wataru left the\nshop to go and verify the rumor.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:014834",
   "jp": "検証部の活動！？",
-  "en": "",
+  "en": "Verification Club in Action!?",
   "box": "title"
  },
  {
   "id": "103:014b74",
   "jp": "「電話が鳴るのは午前２時だからな」",
-  "en": "",
+  "en": "“The phone doesn’t ring till 2 a.m., remember.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:014c2c",
   "jp": "「とりあえず、ノイズネットで\n　暇でもつぶそうぜ」",
-  "en": "",
+  "en": "“Let’s just go kill some time at NoiseNet for now.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:015910",
   "jp": "科学通り－－。",
-  "en": "",
+  "en": "Science Street—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:015994",
   "jp": "（ここを通れば自宅だ）",
-  "en": "",
+  "en": "(If I go through here, I’ll be home.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:015af0",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:015b94",
   "jp": "「帰りたいのか？」",
-  "en": "",
+  "en": "“You wanna go home?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:015e64",
   "jp": "神代學園－－。",
-  "en": "",
+  "en": "Kamiyo Academy—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:016114",
   "jp": "「おーい、\n　学校なんかに何の用事があんだよ？」",
-  "en": "",
+  "en": "“Heyyy, what business have you\ngot at school, of all places?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:016208",
   "jp": "「他、遊びに行こう」",
-  "en": "",
+  "en": "“C’mon, let’s go have fun somewhere else.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:016458",
   "jp": "影縫坂－－。",
-  "en": "",
+  "en": "Shadowstitch Slope—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0165ac",
   "jp": "「ん？　そこに用はないぜ」",
-  "en": "",
+  "en": "“Huh? We’ve got no business over there.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:016800",
   "jp": "電話ボックス－－。",
-  "en": "",
+  "en": "The phone booth—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:016958",
   "jp": "「気が早すぎるんじゃないか？」",
-  "en": "",
+  "en": "“Aren’t you jumping the gun a little?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:016a0c",
   "jp": "「どっかで暇つぶそーぜ」",
-  "en": "",
+  "en": "“Let’s go kill some time somewhere.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:016d18",
   "jp": "サークル＆ワッフル－－。",
-  "en": "",
+  "en": "Circle & Waffle—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:016f94",
   "jp": "「えー……。またココ？」",
-  "en": "",
+  "en": "“Uhh... Here again?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:017044",
   "jp": "「さっき食ったろ？」",
-  "en": "",
+  "en": "“Didn’t we just eat?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0171ac",
   "jp": "「ん！？　あ、ちょっと待て！」",
-  "en": "",
+  "en": "“Hm!? Ah, hold on a sec!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0173ec",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:017714",
   "jp": "吃吃－－。",
-  "en": "",
+  "en": "Kitsukitsu—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:017a34",
   "jp": "「まだ腹減ってないよ」",
-  "en": "",
+  "en": "“I’m not hungry yet.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:017b9c",
   "jp": "「ウエッ……、それでも思い出しただけで\n　胸焼けがするぜ……\n　俺、しばらく飯いらねぇかも……」",
-  "en": "",
+  "en": "“Urgh... Even so, just thinking about it gives me\nheartburn... I might not need food for a while...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:017e90",
   "jp": "ノイズネット－－。",
-  "en": "",
+  "en": "NoiseNet—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:017fe8",
   "jp": "「しばらくココで暇でもつぶすか……」",
-  "en": "",
+  "en": "“Guess we’ll kill some time here for a while...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:018238",
   "jp": "トウキョウ塔最上階－－。",
-  "en": "",
+  "en": "The top floor of Tokyo Tower—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:018454",
   "jp": "「俺、高いところ苦手……。\n　他行こう、な？」",
-  "en": "",
+  "en": "“I’m no good with heights...\nLet’s go someplace else, okay?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0186e8",
   "jp": "赤池公園－－。",
-  "en": "",
+  "en": "Akaike Park—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01883c",
   "jp": "「男二人で公園……？」",
-  "en": "",
+  "en": "“Two guys, alone in the park...?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0189a4",
   "jp": "「やめようぜ、勘違いされる」",
-  "en": "",
+  "en": "“Let’s not. People’ll get the wrong idea.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:018f0c",
   "jp": "校門前－－。",
-  "en": "",
+  "en": "In front of the school gates—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:019060",
   "jp": "「ん？　ありゃあ……」",
-  "en": "",
+  "en": "“Hm? Hey, isn’t that...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:019368",
   "jp": "「タカシマじゃねーか。\n　こそこそ何やってんだ？　アイツ」",
-  "en": "",
+  "en": "“It’s Takashima. What’s that\nguy sneaking around for?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0196a8",
   "jp": "「お前仲良かったっけ？」",
-  "en": "",
+  "en": "“Were you two ever friends?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:019864",
   "jp": "「ウオッ！？\n　ビビったぁ……なんだよ急に？」",
-  "en": "",
+  "en": "“Whoa!? You scared me... What’s\nwith you all of a sudden?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:019b30",
   "jp": "「あ？　お前あいつに何かされたんかよ？」",
-  "en": "",
+  "en": "“Huh? Did that guy do something to you?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:019dc8",
   "jp": "「何？　お前タカシマの信者？」",
-  "en": "",
+  "en": "“What? Are you, like, a Takashima worshipper?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:019f40",
   "jp": "見たところタカシマ氏と航は仲がいいらしい。\n正反対の性格なのに……\n不思議に思って聞いてみる。",
-  "en": "",
+  "en": "From the look of it, Mr. Takashima and Wataru\nwere on good terms. Even though they were polar\nopposites... Curious, I asked him about it.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01a08c",
   "jp": "「あ？　なんでアイツのこと\n　知ってるのかって？」",
-  "en": "",
+  "en": "“Huh? How come I know him?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01a23c",
   "jp": "「そりゃあ、何だ……\n　何かと世話になってるからな……ニシシ」",
-  "en": "",
+  "en": "“Well, y’know, how do I put it... He helps me out\nwith this and that... Heh heh heh.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01a3fc",
   "jp": "「とにかく声掛けてみようぜ」",
-  "en": "",
+  "en": "“Anyway, let’s go say hi.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01a458",
   "jp": "どうしよう……？",
-  "en": "",
+  "en": "What should I do...?",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01a498",
   "jp": "声をかけない",
-  "en": "",
+  "en": "Don’t call out to him",
   "box": "choice"
  },
  {
   "id": "103:01a4e0",
   "jp": "声をかける",
-  "en": "",
+  "en": "Call out to him",
   "box": "choice"
  },
  {
   "id": "103:01a7b4",
   "jp": "「なんだよ、お前。好奇心を失うことは\n　“検証部”の一員として名折れだぜ」",
-  "en": "",
+  "en": "“What the heck, dude? Losing your curiosity is a\ndisgrace to the ‘Verification Club’!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01a948",
   "jp": "「そうだよな！\n　あの挙動……どう見ても怪しいもんな！」",
-  "en": "",
+  "en": "“I know, right!? The way he’s acting... He’s gotta\nbe up to something!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01af70",
   "jp": "「僕が何だって？」",
-  "en": "",
+  "en": "“What was that about me?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01b0d4",
   "jp": "「うおっ！　何だよ、声掛けるなら掛けるって\n　言えよ……」",
-  "en": "",
+  "en": "“Whoa! Dude, if you’re gonna\ntalk to us, say so first...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01b1d8",
   "jp": "「失敬だな。それは君達の方じゃないか。\n　僕の後ろでこそこそ話したりして」",
-  "en": "",
+  "en": "“How rude. Surely that is my line. You were the\nones whispering behind my back.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01b3a0",
   "jp": "「いやぁ……そりゃあ、\n　いっつも早めに帰る優等生様が學園で\n　何をしているのかって興味があるからな」",
-  "en": "",
+  "en": "“Well, y’know... Mr. Honor Student\nalways heads home early, so I got curious\nwhat you were up to at the academy.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01b500",
   "jp": "「何？　君もそうなのか」",
-  "en": "",
+  "en": "“What? Were you curious as well?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01b7fc",
   "jp": "「……そうか」",
-  "en": "",
+  "en": "“...I see.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01b9f4",
   "jp": "「悪かったな。\n　ふん、僕らしくない事をした」",
-  "en": "",
+  "en": "“My apologies. Hmph. That was unlike me.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01bbf8",
   "jp": "「興味はないということか？\n　だったらそんな顔をする必要はないだろう、\n　無駄だね」",
-  "en": "",
+  "en": "“You mean you have no interest? Then there is no\nneed to make such a face. What a waste of effort.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01bda4",
   "jp": "「人の秘密をかぎまわるのが好き？\n　ふん、余りいい趣味じゃないな」",
-  "en": "",
+  "en": "“You enjoy sniffing out other people’s secrets?\nHmph. Not a very tasteful hobby.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01bfb8",
   "jp": "「とにかく、お前何してるんだ？」",
-  "en": "",
+  "en": "“Anyway, what are you doing here?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01c134",
   "jp": "「今日は月末だろう」",
-  "en": "",
+  "en": "“Today is the end of the month, is it not?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01c1e0",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01c25c",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:01c3bc",
   "jp": "「#Name[1]はわかったらしいな。\n　そう、月末は図書室に本が追加される日だ」",
-  "en": "",
+  "en": "“#Name[1] seems to have worked it out.\nCorrect. The end of the month is when\nnew books are added to the library.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01c4d0",
   "jp": "「今月やっと申請していた本が入るんだよ」",
-  "en": "",
+  "en": "“This month, the book I\nrequested is finally coming in.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01c64c",
   "jp": "「本～！？　そんなもんの為に、\n　バラ色の放課後を費やしてるんかよ！？\n　理解できねぇ～」",
-  "en": "",
+  "en": "“Books!? You’re wasting the rosy after-school hours\nof your youth on that!? I do not get you, maaan.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01c858",
   "jp": "「……ふん。望月、貴様に理解できないのは、\n　端から判っている。ところで、\n　もう宿題を見せなくていいのか？」",
-  "en": "",
+  "en": "“...Hmph. I knew from the outset that you would\nnever understand, Mochizuki. By the way, do you\nno longer need to see my homework?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01ca70",
   "jp": "「えっ！　そ、それは困る！\n　って、こら、#Name[2]の前で言うなって！」",
-  "en": "",
+  "en": "“Huh!? N-No, I’m dead without it! I mean, hey,\ndon’t say that in front of #Name[2]!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01cb20",
   "jp": "航が最近宿題を忘れて、\n立たされる事がなかったのには、\nそんな理由があったのか……",
-  "en": "",
+  "en": "Wataru hadn’t been made to stand in the hall for\nforgetting his homework lately. So that was why...",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01cd24",
   "jp": "「だったら、余り人の秘密を\n　詮索しないことだ。それに検証部なんて、\n　馬鹿馬鹿しいものも止めるんだな」",
-  "en": "",
+  "en": "“Then refrain from prying too much into other\npeople’s secrets. And give up that ridiculous\nVerification Club while you are at it.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01cf38",
   "jp": "「そ、それは。\n　いくら宿題みせてもらってるからって、\n　口出ししてほしくないぜ」",
-  "en": "",
+  "en": "“Th-That’s different. You might let me\nsee your homework, but that doesn’t\nmean you get to butt in on that.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01d13c",
   "jp": "「フン。怪異は実在する。\n　あまりそんな話ばかりしてると\n　今に痛い目を見るぜ？」",
-  "en": "",
+  "en": "“Hmph. The supernatural is real.\nKeep on talking of nothing else, and\none of these days you will get hurt.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01d280",
   "jp": "「ちっ」",
-  "en": "",
+  "en": "“Tch.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01d328",
   "jp": "「それじゃあ」",
-  "en": "",
+  "en": "“Well then, goodbye.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01d488",
   "jp": "「なぁなぁ、今度あいつが申請した本っての\n　見に行こうぜ！」",
-  "en": "",
+  "en": "“Hey, hey, let’s go check out that\nbook he requested sometime!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01d530",
   "jp": "少し興味が有る……",
-  "en": "",
+  "en": "I was a little interested...",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01d964",
   "jp": "「そうそう」",
-  "en": "",
+  "en": "“Ah, yes.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01dac4",
   "jp": "「うおっ！」",
-  "en": "",
+  "en": "“Whoa!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01db70",
   "jp": "「一々驚くな……\n　#Name[1]、君にこれをあげよう」",
-  "en": "",
+  "en": "“Must you jump every single time...? #Name[1],\nallow me to give you this.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01dc70",
   "jp": "「今日入る本の前編だ。\n　僕にはもういらないからあげるよ」",
-  "en": "",
+  "en": "“It is the first volume of the book arriving today. I\nno longer need it, so it is yours.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01dd64",
   "jp": "『神代町忌憚誌』を手に入れた！",
-  "en": "",
+  "en": "Obtained ‘The Forbidden Annals of Kamiyo’!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01de3c",
   "jp": "「じゃあ」",
-  "en": "",
+  "en": "“Goodbye.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "103:01e064",
   "jp": "「おーどれどれ？」",
-  "en": "",
+  "en": "“Ooh, let’s see, let’s see.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01e144",
   "jp": "神代町：ｶﾐﾖﾁｮｳ",
-  "en": "",
+  "en": "Kamiyo Town: Kamiyo-cho",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e190",
   "jp": "遥か昔－－。",
-  "en": "",
+  "en": "Long, long ago—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e1dc",
   "jp": "この地には二柱の男女の神が居ました。\n二柱は夫婦となり、三柱の神を産みました。",
-  "en": "",
+  "en": "In this land there dwelt two deities, a god and a\ngoddess. The two became husband and wife, and to\nthem three gods were born.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e298",
   "jp": "一柱目の神は日の神となり、\n二柱目の神は月の神となりました。",
-  "en": "",
+  "en": "The first became the god of the Sun, and the second\nbecame the god of the Moon.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e340",
   "jp": "そして、三柱目の神を産んだ時、\n女神は、あまりの苦痛に神避り、\nその魂は門を越え”冥府”へ向かいました。",
-  "en": "",
+  "en": "But in bearing the third, the goddess suffered such\nagony that she passed away, and her soul crossed\nthe gate into the “Netherworld.”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e440",
   "jp": "女神を愛していた男神は、怒り狂い、三柱目の\n神の力を奪い、地へと追いやりました。\n三柱目の神は、人となりました。",
-  "en": "",
+  "en": "The god, who had loved her, went mad with rage.\nHe stripped the third god of its power and cast it\ndown to earth, where it became human.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e548",
   "jp": "女神を忘れられない男神は\n冥府へと続く”門”を開けるよう\n日の神と月の神に頼みます。",
-  "en": "",
+  "en": "Unable to forget the goddess, the god\nbegged the Sun and the Moon to open\nthe “gate” that led to the Netherworld.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e634",
   "jp": "二柱は男神の願いを聞き、\n力を合わせ、門を開きます。",
-  "en": "",
+  "en": "The two heard his plea, joined their powers, and\nopened the gate.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e6d4",
   "jp": "しかしその時、冥府の神が現れ、\n生者の世界を穢れた世界にしようとしました。",
-  "en": "",
+  "en": "But at that moment the god of the Netherworld\nappeared, and sought to turn the world of the living\ninto a world of defilement.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e788",
   "jp": "二柱は慌て、門を塞ぎました。\nしかしその穢れたる冥府には、女神もいる。\n女神は男神に会いたいと泣きに泣きました。",
-  "en": "",
+  "en": "In haste the two sealed the gate. Yet the goddess,\ntoo, was in that defiled Netherworld. She wept and\nwept, longing to see the god.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e894",
   "jp": "可哀相に思った息子神と娘神は相談して、\n百年に一度だけ、門の封印を解き、\n二柱を会わせてあげることにしました。",
-  "en": "",
+  "en": "Pitying them, the son and daughter took counsel,\nand chose to undo the seal on the gate once every\nhundred years, so the two could meet.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01e99c",
   "jp": "それから、百年に一度だけ、この町は\n女神と男神が会うため、生の世界と冥府が\n近づくようになりました。",
-  "en": "",
+  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw near this town,\nso that goddess and god may meet.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01ea98",
   "jp": "これを「カミヨリ」といい、この辺りは\nそれから「神代」と呼ばれています。",
-  "en": "",
+  "en": "This is called “Kamiyori,” and from it these parts\ncame to be known as “Kamiyo.”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01eb4c",
   "jp": "それが私達の住む「神代町」の起源です。",
-  "en": "",
+  "en": "Such is the origin of “Kamiyo Town,” where we live.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01ecb8",
   "jp": "「ゲェ～、\n　あいつこんなの読んでるのかよ……」",
-  "en": "",
+  "en": "“Ugh, he reads stuff like this...?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01edac",
   "jp": "神代町の起源についてだ。\n航の趣味ではないだろう－－。",
-  "en": "",
+  "en": "It was about the origins of Kamiyo Town. Hardly\nWataru’s cup of tea—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01ee50",
   "jp": "そう思いながら學園を後にした……",
-  "en": "",
+  "en": "With that thought, I left the academy behind...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01f588",
   "jp": "「ん？　なんか騒がしいな。何だ？\n　祭りでもやってんのか？」",
-  "en": "",
+  "en": "“Hm? Kinda noisy over there. What’s going on? Is\nthere a festival or something?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01f744",
   "jp": "「ウワッ、すげェ人だかり！　何やってんだ？\n　#Name[2]、ちょっと俺、見てくるな」",
-  "en": "",
+  "en": "“Whoa, look at that crowd! What are they doing?\n#Name[2], I’m gonna go take a quick look!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01f8b0",
   "jp": "「ちょっとスミマセン！\n　通してください……ウオオ！？\n　こいつはすげぇ！！」",
-  "en": "",
+  "en": "“‘Scuse me! Coming through...\nWhoaaa!? Now this is awesome!!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01f9ec",
   "jp": "「#Name[2]！　お前も来てみろよ！」",
-  "en": "",
+  "en": "“#Name[2]! Dude, you gotta come see this!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01fa4c",
   "jp": "どうしよう……？",
-  "en": "",
+  "en": "What should I do...?",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01fa9c",
   "jp": "行く",
-  "en": "",
+  "en": "Go",
   "box": "choice"
  },
  {
   "id": "103:01fadc",
   "jp": "やめておく",
-  "en": "",
+  "en": "Give it a miss",
   "box": "choice"
  },
  {
   "id": "103:01fcd4",
   "jp": "「スミマセン……」",
-  "en": "",
+  "en": "“Excuse me...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:01fe2c",
   "jp": "「スミマセンー！\n　コイツ、通してやってください！」",
-  "en": "",
+  "en": "“‘Scuse meee! Let this guy through, please!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:01ff24",
   "jp": "航に手伝われて人だかりを抜けた……",
-  "en": "",
+  "en": "With Wataru’s help, I made it through the crowd...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01ffc4",
   "jp": "さすがにこの人だかりを潜る気はしない……",
-  "en": "",
+  "en": "I really didn’t feel like squeezing\nthrough a crowd like that...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020134",
   "jp": "「ん？　何してんだよ」",
-  "en": "",
+  "en": "“Huh? What’re you doing?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0201e0",
   "jp": "こっそり、その場所を後にしようとしたところ\n航に無理やり引っ張られた。",
-  "en": "",
+  "en": "I tried to slip quietly away, but Wataru grabbed me\nand dragged me in.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0202e0",
   "jp": "そこには、同じクラスのサカモト君がいた。\n彼のテーブルの前には、大きなラーメンの\n空どんぶりが置かれている……。",
-  "en": "",
+  "en": "There sat our classmate\nSakamoto-kun. On the table in front of\nhim was a huge, empty ramen bowl...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0204f4",
   "jp": "「ご馳走様！」",
-  "en": "",
+  "en": "“Thanks for the meal!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:02067c",
   "jp": "「くっ……もってけ、ドロボー……」",
-  "en": "",
+  "en": "“Grr... Go on, take it, you thief...”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0208a4",
   "jp": "「うわ……スゲー……アイツ、\n　あのジャンボ餃子ラーメンのチャレンジに\n　成功したのかよ……」",
-  "en": "",
+  "en": "“Whoa... Dude... You mean he actually beat the\nJumbo Gyoza Ramen Challenge...?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0209f4",
   "jp": "ジャンボ餃子ラーメンとは、\n中華料理店”吃吃”で行っている\nチャレンジメニューで、",
-  "en": "",
+  "en": "The Jumbo Gyoza Ramen was a challenge dish\nserved at the Chinese restaurant Kitsukitsu.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020adc",
   "jp": "通常の倍の量のチャーシュー麺の上に、\nこれでもかというほど、餃子を並べた見た\nだけで胸焼けしそうなラーメンのことだ！",
-  "en": "",
+  "en": "Twice the usual helping of roast pork ramen, piled\nwith more gyoza than anyone could want. Just\nlooking at it gave you heartburn!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020be8",
   "jp": "吃吃ではこれを十分以内に完食すると肉まん\nが無料で食べられるクーポン（１０枚綴り）を\nゲットできる。",
-  "en": "",
+  "en": "Finish it at Kitsukitsu within ten minutes,\nand you got a book of ten coupons, each\ngood for a free meat bun.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020ce4",
   "jp": "まさに食通を唸らせるチャレンジメニューだ。",
-  "en": "",
+  "en": "Truly a challenge to make any gourmet groan.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020e58",
   "jp": "「困ったなぁ……」",
-  "en": "",
+  "en": "“Oh dear, what do I dooo...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:021014",
   "jp": "「すげーな、サカモト！\n　お前ならいつかやると思ってたよ！」",
-  "en": "",
+  "en": "“That’s awesome, Sakamoto! I always knew you’d\npull it off someday!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0211d4",
   "jp": "「あ、#Name[2]君、望月君」",
-  "en": "",
+  "en": "“Oh, #Name[2]-kun, Mochizuki-kun.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:021284",
   "jp": "「お前凄すぎるって！」",
-  "en": "",
+  "en": "“Dude, you’re unbelievable!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0213f0",
   "jp": "「いや、実は……あのね。お腹すいちゃって、\n　意識も朦朧としてきちゃってね」",
-  "en": "",
+  "en": "“Well, um, you see... I got so hungry that\neverything started going all fuzzy...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:0215c0",
   "jp": "「だから、吃吃で一番量の多いも\n　のくださいって言ったらこれが\n　運ばれてきてね」",
-  "en": "",
+  "en": "“So I asked Kitsukitsu for the biggest thing on the\nmenu, and this is what they brought me.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:021708",
   "jp": "「僕、断ったんだけど。\n　一度注文したものを下げるのはダメだって、\n　怒られたから挑戦してみたんだよ」",
-  "en": "",
+  "en": "“I did try to say no. But they got mad\nand said you can’t send back what\nyou’ve ordered, so I gave it a try...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:021864",
   "jp": "「そしたら成功しちゃったんだ」",
-  "en": "",
+  "en": "“And then I went and finished it.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:021ce8",
   "jp": "「ありがとう！　\n　自分のことみたいに喜んでくれるなんて、\n　#Name[2]君は優しいんだね」",
-  "en": "",
+  "en": "“Thank you! You’re as happy as if you’d done it\nyourself. You’re so kind, #Name[2]-kun.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022078",
   "jp": "「え？　え？　僕なんで怒られたの！？」",
-  "en": "",
+  "en": "“Huh? Huh? Why am I getting yelled at!?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022368",
   "jp": "「店主さんが可哀相？\n　確かに泣いてるね……」",
-  "en": "",
+  "en": "“You feel sorry for the owner? He is crying, now\nthat you mention it...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022690",
   "jp": "「うん、皆も喜んでくれて僕も嬉しいんだ！」",
-  "en": "",
+  "en": "“Yeah, everybody’s so happy for me, and that\nmakes me happy too!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:0228bc",
   "jp": "「そうだ、#Name[2]君にこれをあげるよ」",
-  "en": "",
+  "en": "“Oh, I know. I’ll give you this, #Name[2]-kun.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022920",
   "jp": "吃吃　肉まんクーポン（１０枚綴り）\nを手に入れた",
-  "en": "",
+  "en": "Obtained Kitsukitsu Meat\nBun Coupons (book of 10)!",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022b54",
   "jp": "「え！？　だって、これ大事なもんだろ！？\n　いいのか？」",
-  "en": "",
+  "en": "“What!? But aren’t these, like,\nprecious to you!? You sure?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:022c58",
   "jp": "「うん、いいんだ」",
-  "en": "",
+  "en": "“Yeah, it’s fine.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022dc0",
   "jp": "「たくさん食べたらたくさんもらったんだ」",
-  "en": "",
+  "en": "“I ate lots and lots, so I got lots and lots of them.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:022e28",
   "jp": "このラーメンを……たくさん！？\n……確かに積まれている丼は\n一桁ではきかないほどだ……",
-  "en": "",
+  "en": "Lots and lots... of this ramen!?\n...Sure enough, the bowls stacked up\nthere went well into double digits...",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:023028",
   "jp": "「ウゲッ」",
-  "en": "",
+  "en": "“Urp.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:023120",
   "jp": "想像したらしい航が吐きそうになっている……",
-  "en": "",
+  "en": "Wataru, who had apparently pictured it, looked\nabout ready to throw up...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:0232e4",
   "jp": "「うん！　ダイエットをしようと思って、\n　今日のお昼は抜いちゃったから。\n　だからお腹すいちゃってたんだね！」",
-  "en": "",
+  "en": "“Yeah! I thought I’d go on a diet, so I skipped\nlunch today. I guess that’s why I was so hungry!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:023568",
   "jp": "「おまえさ……\n　ダイエットとかしないほうがいいよ。\n　今のままのほうがいい」",
-  "en": "",
+  "en": "“Listen, man... You really shouldn’t go on diets.\nYou’re better off just the way you are.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:023768",
   "jp": "「そうかな？　エヘヘ……」",
-  "en": "",
+  "en": "“You think so? Eheheh...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:0238d4",
   "jp": "「だから、ちゃんと三度三度食べような。な？\n　ならまだ被害が少ないから！」",
-  "en": "",
+  "en": "“So make sure you eat three square meals a day.\nOkay? That way there’ll be less damage!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:023aa0",
   "jp": "「？　ウン！　わかった！」",
-  "en": "",
+  "en": "“? Okaaay! Got it!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "103:023ba8",
   "jp": "サカモト君と吃吃前で別れた……",
-  "en": "",
+  "en": "We said goodbye to Sakamoto-kun\nin front of Kitsukitsu...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:02425c",
   "jp": "どうしたんだろう？\nそんなに甘いものが好きだっただろうか？",
-  "en": "",
+  "en": "What was up with him? Had he\nalways liked sweets that much?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:024408",
   "jp": "「うお、あの子マジ可愛くない？」",
-  "en": "",
+  "en": "“Whoa, isn’t that girl seriously cute?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0244a0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:0244e8",
   "jp": "航は相変わらずだ……",
-  "en": "",
+  "en": "Same old Wataru...",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:024594",
   "jp": "「#Name[2]、声かけてみようぜ」",
-  "en": "",
+  "en": "“#Name[2], let’s go talk to her.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:024948",
   "jp": "「うんうん！　お前も好きだよなぁ。\n　俺に負けず劣らず！」",
-  "en": "",
+  "en": "“Yeah, yeah! You really do love the girls, huh?\nEvery bit as much as I do!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:024b50",
   "jp": "「なんだよ、相変わらず潔癖症だな！」",
-  "en": "",
+  "en": "“What the heck, dude? You’re\nas squeaky-clean as ever!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:024dd4",
   "jp": "「お前って女の子苦手だったっけ？\n　え、まさか……違うよな？　\n　男が好きとかってオチじゃないよな？」",
-  "en": "",
+  "en": "“Were you always shy around girls? Wait, don’t tell\nme... No way, right? The punchline’s not gonna be\nthat you’re into guys, right?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0250f4",
   "jp": "「よっしゃ、いこうぜ！」",
-  "en": "",
+  "en": "“All right, let’s go!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0251f4",
   "jp": "「ねぇねぇ、これから暇～？\n　俺達ちょっと時間余ってるんだけどさ……\n　って、うえっ」",
-  "en": "",
+  "en": "“Hey, hey, you free right nooow? We’ve got a little\ntime to kill, see... Wait, urk!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:02531c",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:0255a0",
   "jp": "「ごめんね～、レジ混んでて、\n　ってお兄ちゃん、航先輩！？」",
-  "en": "",
+  "en": "“Sorryyy! There was a line at the register, so...\nWait, Onii-chan, Wataru-senpai!?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:02575c",
   "jp": "「るるるる、誄ちゃん！　どうして？」",
-  "en": "",
+  "en": "“R-R-R-Rui-chan! What are you doing here?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0258cc",
   "jp": "「うん、中学の友達が甘いもの食べたいって\n　いうからね。二人の初の買い食いだよ！」",
-  "en": "",
+  "en": "“Well, my friend from middle school said she\nwanted something sweet. It’s our first time stopping\nfor a snack after school!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:025a98",
   "jp": "「あ！　先輩達、まさか誄の友達に\n　声をかけたんじゃないよね！？」",
-  "en": "",
+  "en": "“Oh! You two weren’t trying to\npick up Rui’s friend, were you!?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:025e9c",
   "jp": "「うん、皆で遊びたいね。\n　でも今日はもう遅いからやめておくよ」",
-  "en": "",
+  "en": "“Yeah, it’d be fun to all hang out together. But it’s\nlate, so not today.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0261b4",
   "jp": "「も、もしかして図星なの？」",
-  "en": "",
+  "en": "“D-Don’t tell me I hit the nail on the head?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:0262fc",
   "jp": "「#Name[2]！」",
-  "en": "",
+  "en": "“#Name[2]!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:026560",
   "jp": "「じょ、冗談だよ！　\n　誄、お兄ちゃんのこと信じてるから！」",
-  "en": "",
+  "en": "“I-I was only joking! Rui\nbelieves in you, Onii-chan!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:02671c",
   "jp": "「誄ちゃん、俺は？」",
-  "en": "",
+  "en": "“Rui-chan, what about me?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0268d0",
   "jp": "「皆で遊ぶ？　楽しそう！\n　でも今日は誄が食事当番だから、\n　今度誘ってね」",
-  "en": "",
+  "en": "“All hang out together? That sounds\nfun! But it’s Rui’s turn to cook today,\nso ask me again another time.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:026b70",
   "jp": "「違うんだ！　誄ちゃんの友達なのかなぁ～っ\n　て思って、こここ声をかけてたんだよ！！\n　良かったら學園案内しようか！？」",
-  "en": "",
+  "en": "“It’s not like that, Rui-chan! I just th-th-thought she\nmight be your friend, so I said hi!! I could show you\naround the academy if you like!?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:026d8c",
   "jp": "「……？　明日のオリエンテーリングで\n　やるからいいよ」",
-  "en": "",
+  "en": "“...? We’re doing that at orientation\ntomorrow, so no thanks.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:026e88",
   "jp": "「そそそうだよな！」",
-  "en": "",
+  "en": "“R-R-Right, of course!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:026fe8",
   "jp": "「変な航先輩。フフフッ」",
-  "en": "",
+  "en": "“You’re so weird, Wataru-senpai. Hee hee hee.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "103:027108",
   "jp": "航に無理やり引っ張られて店を出る……",
-  "en": "",
+  "en": "Wataru dragged me out of the shop by force...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:027280",
   "jp": "「ハァ～、\n　まさか誄ちゃんがいるとはなぁ……」",
-  "en": "",
+  "en": "“Haaah... I never dreamed\nRui-chan would be there...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:027374",
   "jp": "「失敗した……\n　いや！　違う。#Name[2]！\n　俺はこれから一途に生きるよ！」",
-  "en": "",
+  "en": "“I blew it... No! That’s not it, #Name[2]! From now\non, I’m gonna live as a one-woman man!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0274b0",
   "jp": "「きっと、そうしろっていう\n　神様からのお告げだ！！」",
-  "en": "",
+  "en": "“This has gotta be a sign from the gods, telling me\nto do just that!!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0275a8",
   "jp": "何だかわからないが、\nそういうことにしておこう……",
-  "en": "",
+  "en": "I had no idea what he was on about, but I decided\nto leave it at that...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:027c18",
   "jp": "僕と航は空いた時間を、ノイズネットで\n過ごす事にした。",
-  "en": "",
+  "en": "Wataru and I decided to spend\nour spare time at NoiseNet.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:027d14",
   "jp": "「俺さ、読みたいマンガがあったんだよな～」",
-  "en": "",
+  "en": "“Y’know, there’s this manga\nI’ve been wanting to read.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:027e30",
   "jp": "「いらっしゃいませー」",
-  "en": "",
+  "en": "“Welcomeee!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "103:027ecc",
   "jp": "僕たちは店員の案内で席に着くと、\n目をつけていたマンガを読みあさった。",
-  "en": "",
+  "en": "The clerk showed us to our seats, and we tore\nthrough all the manga we’d had our eyes on.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:028088",
   "jp": "「なぁ、#Name[2]。\n　ＩＱ２００の超天才児、\n　ムコウ島って知ってる？」",
-  "en": "",
+  "en": "“Hey, #Name[2]. You ever hear of Mukojima, the\nsuper boy genius with an IQ of 200?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0281a0",
   "jp": "（ムコウ島……？）",
-  "en": "",
+  "en": "(Mukojima...?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:0281f0",
   "jp": "たしか……",
-  "en": "",
+  "en": "If I remember right...",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:028238",
   "jp": "そんな話、聞いたこともない",
-  "en": "",
+  "en": "Never heard of anything like that",
   "box": "choice"
  },
  {
   "id": "103:02828c",
   "jp": "俺もＩＱ200だった",
-  "en": "",
+  "en": "I had an IQ of 200 too",
   "box": "choice"
  },
  {
   "id": "103:028578",
   "jp": "「結構有名な話なんだけどな……」",
-  "en": "",
+  "en": "“It’s a pretty famous story, though...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:02873c",
   "jp": "「#Name[2]って意外と負けず嫌いなんだな……」",
-  "en": "",
+  "en": "“You’re a sorer loser than I thought, #Name[2]...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:02890c",
   "jp": "「なんでも、飛級して大学に\n　通ってたらしいぜ」",
-  "en": "",
+  "en": "“Word is, he skipped a bunch of grades and was\nalready going to college.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0289e0",
   "jp": "「………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:028a80",
   "jp": "「その時にはもう国内だけじゃない、\n　海外の研究所なんかからお呼びが\n　かかってたっつーんだから凄ぇよな」",
-  "en": "",
+  "en": "“And by then he was getting offers from research\nlabs, not just here in Japan but overseas too. Pretty\nawesome, huh?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:028cb4",
   "jp": "「それがな、ある日。\n　交通事故で死んだらしい……」",
-  "en": "",
+  "en": "“But then, one day... they say\nhe died in a traffic accident...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:028e68",
   "jp": "「そして、そのムコウ島の幽霊は\n　このノイズネットに出るらしいんだ」",
-  "en": "",
+  "en": "“And supposedly, this Mukojima’s ghost haunts\nNoiseNet, right here.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:028f50",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:028ff4",
   "jp": "「なんでココに出るのかな？」",
-  "en": "",
+  "en": "“Wonder why he’d show up here?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029088",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:029134",
   "jp": "（！）",
-  "en": "",
+  "en": "(!)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:0291b0",
   "jp": "（誰かがこちらを窺がっている気配がする）",
-  "en": "",
+  "en": "(I can feel someone watching us.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:0292a4",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "103:029328",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:029478",
   "jp": "「どうした？　#Name[2]」",
-  "en": "",
+  "en": "“What’s wrong, #Name[2]?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0294d0",
   "jp": "あれは……",
-  "en": "",
+  "en": "That’s...",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029518",
   "jp": "ムコウ島君！",
-  "en": "",
+  "en": "Mukojima-kun!",
   "box": "choice"
  },
  {
   "id": "103:029560",
   "jp": "ストーカーだ！",
-  "en": "",
+  "en": "A stalker!",
   "box": "choice"
  },
  {
   "id": "103:02978c",
   "jp": "「え？　ドコ？　ドコ？」",
-  "en": "",
+  "en": "“Huh? Where? Where?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:0298f8",
   "jp": "「俺には見えないケド……。本当にいるの？」",
-  "en": "",
+  "en": "“I don’t see anybody, though... Is he really there?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029ac4",
   "jp": "「マジ？　ストーカーって女の子？」",
-  "en": "",
+  "en": "“For real? Is this stalker a girl?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029bac",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:029d28",
   "jp": "「まあ、ムコウ島の幽霊がでるのは\n　夜中だって言うし」",
-  "en": "",
+  "en": "“Well, they do say Mukojima’s ghost only comes out\nin the middle of the night.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029ee0",
   "jp": "「これも今度検証しないとな」",
-  "en": "",
+  "en": "“We’ll have to verify this one sometime, too.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:029f94",
   "jp": "「それでは、マンガも読んだし、\n　そろそろ出るか」",
-  "en": "",
+  "en": "“Welp, we’ve read our manga. Time to head out?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:02a088",
   "jp": "航と僕は読んでいたマンガを閉じると、\nネットカフェ「ノイズネット」を後にする。",
-  "en": "",
+  "en": "Wataru and I closed the manga we’d been reading\nand left the internet cafe “NoiseNet” behind.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:02a144",
   "jp": "恨めしそうな視線が僕らを見送っていた。",
-  "en": "",
+  "en": "A reproachful gaze saw us off.",
   "box": "dialogue",
   "speaker": ""
  }

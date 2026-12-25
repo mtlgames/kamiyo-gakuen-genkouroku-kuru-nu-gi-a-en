@@ -16,838 +16,838 @@
  {
   "id": "120:0047a4",
   "jp": "朝日、新たな世界の始まり",
-  "en": "",
+  "en": "Sunrise: A New World Begins",
   "box": "title"
  },
  {
   "id": "120:0048d4",
   "jp": "カミヨリを完全に封印して戻った世界は、\n以前と変わらない平和な神代町だった。",
-  "en": "",
+  "en": "Kamiyori had been sealed completely, and the\nworld they came back to was the same peaceful\nKamiyo Town as ever.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00498c",
   "jp": "あんなにいた妖魔もその存在を闇へと還し、\nその形（なり）を潜めている。",
-  "en": "",
+  "en": "The yoma that had been so many had\ngone back into the darkness, and not\na trace of them was to be seen.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:004a40",
   "jp": "そして、今まで止まっていた時間が、\nゆっくりとその流れを刻み始めた様に\n感じた。",
-  "en": "",
+  "en": "And it felt as if time, which had stood still until\nnow, had slowly begun to tick onward again.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:004cd8",
   "jp": "「終わったな……」",
-  "en": "",
+  "en": "“It’s over...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:004ed8",
   "jp": "「あぁ、これで全て終わったんだ」",
-  "en": "",
+  "en": "“Yeah. Now it’s all finally over.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:005044",
   "jp": "「随分と長い夢だった様に感じるわ……」",
-  "en": "",
+  "en": "“It feels as if it was all one very long dream...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:0051e8",
   "jp": "「誄！」",
-  "en": "",
+  "en": "“Rui!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:005340",
   "jp": "「心配はいりません。妹御もご友人も、\n　じきに目を覚ますでしょう」",
-  "en": "",
+  "en": "“There is no need to worry. Your sister and your\nfriend will both awaken before long.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:005428",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:00546c",
   "jp": "ファウストの言う通り、触れた誄の\n体からは温度を感じた。",
-  "en": "",
+  "en": "Just as Faust said, there was\nwarmth in Rui’s body to the touch.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:005548",
   "jp": "「生きてる！」",
-  "en": "",
+  "en": "“She’s alive!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:0055f4",
   "jp": "「えぇ、全ては元通りになったのです。\n　そして、もうすぐ朝日が昇る」",
-  "en": "",
+  "en": "“Yes. All is as it once was. And\nsoon, the morning sun will rise.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:005704",
   "jp": "「その前に#Name[2]。私から一言、\n　礼を述べさせてください」",
-  "en": "",
+  "en": "“Before it does, #Name[2], allow me to offer you a\nword of thanks.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:0057e4",
   "jp": "「ファウスト……」",
-  "en": "",
+  "en": "“Faust...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:005950",
   "jp": "「私は、貴方にどれ程過酷な試練を\n　強いた事か……」",
-  "en": "",
+  "en": "“How very harsh were the\ntrials I forced upon you...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:005b0c",
   "jp": "「しかし、貴方のおかげで、カミヨリは\n　永遠の終焉を迎える事が出来た」",
-  "en": "",
+  "en": "“But thanks to you, Kamiyori has been brought to\nan end for all eternity.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:005cdc",
   "jp": "「心から礼を言います。\n　#Name[2]、ありがとう」",
-  "en": "",
+  "en": "“You have my heartfelt gratitude.\nThank you, #Name[2].”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:005ee4",
   "jp": "「私からも礼を言うぞ、#Name[1]。\n　おかげで貴重な研究データがとれた」",
-  "en": "",
+  "en": "“I, too, shall offer you my thanks,\n#Name[1]. Because of you, I have\nobtained valuable research data.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "120:0060b4",
   "jp": "「研究データ……？」",
-  "en": "",
+  "en": "“Research data...?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:006164",
   "jp": "「……いや、素直にこの結末には\n　満足している。ありがとう」",
-  "en": "",
+  "en": "“...No. In all honesty, I am satisfied with this\nconclusion. Thank you.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "120:006680",
   "jp": "「伯爵がありがとうって？」",
-  "en": "",
+  "en": "“Did the Count just say thank you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:006734",
   "jp": "「き、気持ち悪い……」",
-  "en": "",
+  "en": "“Th-That’s creepy...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:0067e4",
   "jp": "「複雑ね……」",
-  "en": "",
+  "en": "“I don’t know how to feel about that...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:006b00",
   "jp": "「随分と失敬な奴らだ。\n　ふん、行くぞファウスト」",
-  "en": "",
+  "en": "“What exceedingly rude\npeople. Hmph. Come, Faust.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "120:006bfc",
   "jp": "「#Name[2]、私たちは闇の存在。\n　光のある所に存在しません」",
-  "en": "",
+  "en": "“#Name[2], we are beings of the dark. Where there\nis light, we do not exist.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:006d04",
   "jp": "「しかし、貴方は月の光の力と\n　闇の使者の力を得た貴重な存在。\n　また、いつかお会いするでしょう」",
-  "en": "",
+  "en": "“But you are a rare being, with the power of the\nmoon’s light and of the messengers of the dark. We\nshall meet again someday.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:006f14",
   "jp": "「では、深い夜の闇でまた……だな」",
-  "en": "",
+  "en": "“Until we meet again, then, in\nthe dark of the deepest night.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "120:007078",
   "jp": "そう言うと\n二人は闇の中へと消えていった。",
-  "en": "",
+  "en": "With those words, the two of\nthem vanished into the darkness.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00710c",
   "jp": "ファウストの言葉通り、\n伯爵とファウスト、二人が消えた後に\nゆっくりと朝日が昇り始める。",
-  "en": "",
+  "en": "And just as Faust had said, once he and the Count\nwere gone, the morning sun slowly began to rise.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:0071fc",
   "jp": "二人が闇を連れて行った。\nまるで闇そのものだったかの様に。",
-  "en": "",
+  "en": "The two had taken the darkness away with them. As\nif they had been the darkness itself.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:0074fc",
   "jp": "「う……ん……。お兄ちゃん？」",
-  "en": "",
+  "en": "“Mm... nn... Onii-chan?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "120:007590",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:00760c",
   "jp": "「誄！」",
-  "en": "",
+  "en": "“Rui!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:0077c4",
   "jp": "「良かった、本当に良かった。俺……」",
-  "en": "",
+  "en": "“Thank god. Man, thank god. I...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:007934",
   "jp": "「アツシ、何泣いてるのよ。\n　もう、泣き虫なんだから……」",
-  "en": "",
+  "en": "“Atsushi, what are you crying for?\nHonestly, you big crybaby...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:007af0",
   "jp": "「なんだよ。\n　そう言う鏡子だって泣いてる\n　じゃんか……」",
-  "en": "",
+  "en": "“What? Look who’s talkin’.\nYou’re cryin’ too, Kyoko...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:007d3c",
   "jp": "「……だな」",
-  "en": "",
+  "en": "“...That she is.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:007f50",
   "jp": "「#Name[2]、誄ちゃん？」",
-  "en": "",
+  "en": "“#Name[2]? Rui-chan?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "120:007fe0",
   "jp": "「航！」",
-  "en": "",
+  "en": "“Wataru!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:008128",
   "jp": "「お兄ちゃん、航先輩……。\n　私なんでこんな所にいるんだろう……」",
-  "en": "",
+  "en": "“Onii-chan, Wataru-senpai... What am I doing in a\nplace like this...?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "120:0082e8",
   "jp": "「そうだよ、\n　俺もなんでこんな所に寝てたんだ？」",
-  "en": "",
+  "en": "“Yeah, seriously! What was I doing sleeping in a\nplace like this?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "120:008550",
   "jp": "「どうやら、二人とも記憶が無いようね」",
-  "en": "",
+  "en": "“It looks like neither of them remembers a thing.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:0086c0",
   "jp": "「あぁ、\n　むしろ二人にはその方が良いだろう」",
-  "en": "",
+  "en": "“Yeah. If anything, that’s probably\nbetter for the two of them.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:00875c",
   "jp": "二人はどうやら記憶がすっぽりと抜け\n落ちている様子で、マドカの言う通り、\n誄も航もその方が幸せだろう。",
-  "en": "",
+  "en": "Their memories seemed to have dropped clean\naway, and just as Madoka said, Rui and Wataru\nwere surely happier that way.",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:008ab8",
   "jp": "「んー、朝日が気持ちいい。\n　おーい、俺は生きてるぞー」",
-  "en": "",
+  "en": "“Mmm, that mornin’ sun feels\ngreat. Heeey, I’m aliiive!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:008c68",
   "jp": "「はは、バカなヤツ……」",
-  "en": "",
+  "en": "“Haha, what an idiot...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:008e8c",
   "jp": "「お疲れ様～。#Name[2]君」",
-  "en": "",
+  "en": "“You did wonderfully, #Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:008f1c",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "120:0090a8",
   "jp": "「おわ、貴方は……」",
-  "en": "",
+  "en": "“Whoa! You’re that...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "120:009214",
   "jp": "「あら、私の記憶はあるみたいね」",
-  "en": "",
+  "en": "“Oh my, it seems you do remember me.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:0094e4",
   "jp": "「あの、貴方たちは？」",
-  "en": "",
+  "en": "“Um, who are all of you?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "120:009594",
   "jp": "「俺たち？　俺たちは……」",
-  "en": "",
+  "en": "“Us? We’re, uh...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:009760",
   "jp": "「俺は#Name[2]の友人で、日本円。\n　で、こっちは」",
-  "en": "",
+  "en": "“I’m a friend of #Name[2]’s,\nMadoka Hinomoto. And this is...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "120:009a08",
   "jp": "「三島鏡子よ、それでこのバカは」",
-  "en": "",
+  "en": "“Kyoko Mishima. And this idiot here is...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "120:009b74",
   "jp": "「バカは余計だよ」",
-  "en": "",
+  "en": "“You can skip the ‘idiot’ part.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:009cdc",
   "jp": "「えっと、俺は御堂篤。\n　#Name[2]の大親友！」",
-  "en": "",
+  "en": "“Uh, I’m Atsushi Mido.\n#Name[2]’s very best friend!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "120:009f74",
   "jp": "「そうなんですね。\n　お兄ちゃんにこんな素敵なお友達が\n　いるなんて、知りませんでした」",
-  "en": "",
+  "en": "“Oh, I see! I had no idea Onii-chan had such\nwonderful friends.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "120:00a1cc",
   "jp": "「え～、誄ちゃん俺は？」",
-  "en": "",
+  "en": "“Whaaat? Rui-chan, what about me?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "120:00a330",
   "jp": "「あ！　ごめんなさい」",
-  "en": "",
+  "en": "“Oh! I’m sorry!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "120:00a498",
   "jp": "「酷いなぁ」",
-  "en": "",
+  "en": "“Aw, that’s cold.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "120:00a50c",
   "jp": "明け方の空に皆の笑い声が響く……。",
-  "en": "",
+  "en": "Everyone’s laughter rang out\ninto the sky at daybreak...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00a828",
   "jp": "「この世に日の光あれ、」",
-  "en": "",
+  "en": "“May the light of the Sun be upon this world.”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
  {
   "id": "120:00a8e0",
   "jp": "「この世に月の輝きあれ」",
-  "en": "",
+  "en": "“May the radiance of the Moon be upon this world.”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
  {
   "id": "120:00a938",
   "jp": "また、神代町に普段と変わらない\n日常が戻ってくる。",
-  "en": "",
+  "en": "And so the same everyday life as\never came back to Kamiyo Town.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
  {
   "id": "120:00a9d4",
   "jp": "でも、元に戻った世界はどこか新鮮で、\n同じ景色なのにいつもと違う、\nまるで生まれ変わったように感じた。",
-  "en": "",
+  "en": "And yet the restored world felt somehow fresh. The\nscenery was the same, but it was different from\nalways, as if it had been reborn.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
  {
   "id": "120:00ac8c",
   "jp": "「神が人に肉を送り、\n　デヴィルが料理人を送り込む」",
-  "en": "",
+  "en": "“God sends men meat, and the Devil sends cooks.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:00ad8c",
   "jp": "「ならば、我らマサク・マヴディルは、\n　闇を喰らう更なる闇と成りましょう」",
-  "en": "",
+  "en": "“Then let us, Masak Mavdil, become a deeper\ndarkness, one that devours the dark.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:00aea4",
   "jp": "「闇が跋扈する時、我等は更なる暗黒、\n　深淵と成る」",
-  "en": "",
+  "en": "“When darkness runs rampant, we shall become a\nblacker darkness still: the Abyss.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "120:00b420",
   "jp": "夜明け前、日は昇ると信じて",
-  "en": "",
+  "en": "Before Dawn, Faith in the Sun",
   "box": "title"
  },
  {
   "id": "120:00b58c",
   "jp": "「では、皆さん。すぐに家に帰り、良妻\n　賢母となるべく母上の手伝いとおさらい\n　を行うように。では、御機嫌よう」",
-  "en": "",
+  "en": "“Now, everyone. Go straight home, help your\nmothers and review your lessons, to become good\nwives and wise mothers. Good day to you.”",
   "box": "dialogue",
   "speaker": "先生"
  },
  {
   "id": "120:00b694",
   "jp": "本日の課が全て終了する……。",
-  "en": "",
+  "en": "All the lessons of the day were at an end...",
   "box": "dialogue",
   "speaker": "先生"
  },
  {
   "id": "120:00b7fc",
   "jp": "「#Name[3]、\n　一緒に帰りませんこと？」",
-  "en": "",
+  "en": "“#Name[3], darling, won’t you walk home with us?”",
   "box": "dialogue",
   "speaker": "松子"
  },
  {
   "id": "120:00b99c",
   "jp": "「松子さん。またどこかに\n　寄り道するつもりなのね」",
-  "en": "",
+  "en": "“Matsuko-san. You mean to stop off somewhere\nagain on the way, don’t you?”",
   "box": "dialogue",
   "speaker": "梅子"
  },
  {
   "id": "120:00baec",
   "jp": "#Name[4]は二人に謝り、教室を飛び出す。\nそんな#Name[4]を眺めて二人は言葉を交わす。",
-  "en": "",
+  "en": "#Name[4] apologized to them both and dashed out\nof the classroom. Watching #Name[4] go, the two\nexchanged a few words.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00bdb8",
   "jp": "「梅子さん。\n　何か、#Name[3]変わりまして？」",
-  "en": "",
+  "en": "“Umeko-san. Hasn’t #Name[3] changed, somehow?”",
   "box": "dialogue",
   "speaker": "松子"
  },
  {
   "id": "120:00beb0",
   "jp": "「エエ。何かうまく言えないけど、\n　変わった気がしますね。\n　この数ヶ月の間で」",
-  "en": "",
+  "en": "“Yes. I cannot quite put it into words, but I do feel\nthat she has changed. In these past few months.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
  {
   "id": "120:00bff8",
   "jp": "「何だかとっても大人っぽく\n　なったみたい……」",
-  "en": "",
+  "en": "“She seems to have become so very grown-up...”",
   "box": "dialogue",
   "speaker": "梅子"
  },
  {
   "id": "120:00c308",
   "jp": "「戻ったぜ」",
-  "en": "",
+  "en": "“I’m back.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "120:00c458",
   "jp": "「……どうだった」",
-  "en": "",
+  "en": "“...How was he?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00c5c0",
   "jp": "「相変わらず、だ」",
-  "en": "",
+  "en": "“Same as ever.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "120:00c720",
   "jp": "「……そう」",
-  "en": "",
+  "en": "“...I see.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00c7c8",
   "jp": "「……#Name[4]は？」",
-  "en": "",
+  "en": "“...And #Name[4]?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00c878",
   "jp": "「そっちも相変わらず、だ」",
-  "en": "",
+  "en": "“Same as ever there, too.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "120:00c92c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00c9d0",
   "jp": "「ありゃあ余り寝てないって感じだったぜ。\n　やつれちまって……」",
-  "en": "",
+  "en": "“Didn’t look to me like she’s been sleepin’ much.\nShe’s gone all haggard...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "120:00cad8",
   "jp": "「……そう」",
-  "en": "",
+  "en": "“...I see.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00cb80",
   "jp": "「……でも、\n　僕達にはどうにもできない……」",
-  "en": "",
+  "en": "“...But there is nothing that we can do...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "120:00cd34",
   "jp": "「わかっちゃいるけどよ……畜生メ」",
-  "en": "",
+  "en": "“I know that, but... Damn it all.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "120:00cef8",
   "jp": "（……結局、\n　プルウトウに乗っ取られていたノイン。）",
-  "en": "",
+  "en": "(...In the end, it was Pluto\nwho had taken Neun over.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00cfd4",
   "jp": "（その根源であるプルウトウを倒した\n　けれどノインは意識を取り戻さなかった）",
-  "en": "",
+  "en": "(We defeated Pluto, the root of it all, and yet Neun\ndid not regain consciousness.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d0c4",
   "jp": "（ノインは直ぐに病院に収容され、\n　それから面会謝絶で治療が行われた……）",
-  "en": "",
+  "en": "(He was taken straight to the hospital,\nand has been under treatment ever\nsince, with no visitors allowed...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d1b4",
   "jp": "（あちらのファウストは\n　大丈夫だと言っていたけれど……）",
-  "en": "",
+  "en": "(The Faust of that other time told\nus he would be all right, but...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d290",
   "jp": "（ノインは、未だ目は覚まさない……\n　いったい、何時まで？……）",
-  "en": "",
+  "en": "(Neun still has not opened his eyes... How long, I\nwonder? How much longer...?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d390",
   "jp": "（それでも、私は待ち続ける……）",
-  "en": "",
+  "en": "(Even so, I shall go on waiting...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d428",
   "jp": "（”お帰りなさい”といってあげる為に……）",
-  "en": "",
+  "en": "(So that I can say ‘welcome home’ to him...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d588",
   "jp": "「少し仮眠を取っては？」",
-  "en": "",
+  "en": "“Why not take a little nap?”",
   "box": "dialogue",
   "speaker": "看護婦"
  },
  {
   "id": "120:00d618",
   "jp": "「イエ……」",
-  "en": "",
+  "en": "“No...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d6c0",
   "jp": "「でも、貴方が倒れてしまいますよ」",
-  "en": "",
+  "en": "“But you’ll collapse yourself at this rate.”",
   "box": "dialogue",
   "speaker": "看護婦"
  },
  {
   "id": "120:00d758",
   "jp": "「大丈夫です」",
-  "en": "",
+  "en": "“I’m quite all right.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d7dc",
   "jp": "「この人が目覚めた時に傍に居て\n　上げたいんです」",
-  "en": "",
+  "en": "“I want to be at his side when he wakes.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00d8d4",
   "jp": "「そう……とても大切な人なんですね」",
-  "en": "",
+  "en": "“I see... He must be very dear to you.”",
   "box": "dialogue",
   "speaker": "看護婦"
  },
  {
   "id": "120:00d970",
   "jp": "「エエ、そう、とても、とても……」",
-  "en": "",
+  "en": "“Yes, he is. Very, very dear...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00db28",
   "jp": "……いつの間にかウトウトとして。\n仕舞った様だ。\n病院の時計の鐘の音が六ツを叩く",
-  "en": "",
+  "en": "...Before she knew it, she seemed to have dozed\noff. The chimes of the hospital clock struck six.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00dc90",
   "jp": "今日も日が落ちる……\n心地よい闇へ微睡んでゆく………",
-  "en": "",
+  "en": "Today, too, the sun was going down... She\ndrowsed, sinking into a pleasant darkness...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00dd30",
   "jp": "夢を見た。\nとても楽しい夢を……",
-  "en": "",
+  "en": "She dreamed a dream. A very happy dream...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00ddbc",
   "jp": "ノインに髪を撫でられ、その感触が余りに\n現実的で#Name[4]は目を覚まし、\nそして自分が眠っていた事に気付く。",
-  "en": "",
+  "en": "Neun was stroking her hair, and the touch was so\nvery real that #Name[4] woke, and only then\nrealized she had been asleep.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00df74",
   "jp": "「ノイン……？」",
-  "en": "",
+  "en": "“Neun...?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00e020",
   "jp": "「#Name[4]……？」",
-  "en": "",
+  "en": "“#Name[4]...?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e0a8",
   "jp": "「ああ、これは夢の続き？」",
-  "en": "",
+  "en": "“Oh, is this still the dream?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00e15c",
   "jp": "「ふふ。それを聞きたいのは僕のほうさ」",
-  "en": "",
+  "en": "“Haha. I’m the one who’d like to ask that.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e21c",
   "jp": "「……不思議だな。\n　もう何年も帰っていない気がするよ」",
-  "en": "",
+  "en": "“...How strange. I feel as if I haven’t been home in\nyears and years.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e31c",
   "jp": "「長い、長い夢を見た。\n　夢の中で君はいつも僕を呼び、\n　僕の為に手を伸ばしていた」",
-  "en": "",
+  "en": "“I had a long, long dream. In it you were always\ncalling me, always reaching out your hand for me.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e464",
   "jp": "「僕は何時だってそれに応えようとして\n　いたのに、何故か僕の世界は決して破れ\n　ない膜のようなもので覆われていたのさ」",
-  "en": "",
+  "en": "“I was forever trying to answer you,\nbut somehow my world was covered by\na kind of veil that would never tear.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e5d0",
   "jp": "「君はそれを取り除くために、\n　凛と立ち向かっていった……」",
-  "en": "",
+  "en": "“And to take that veil away, you\nstood up to it, so gallantly...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e6b0",
   "jp": "「エエ、エエ……！！」",
-  "en": "",
+  "en": "“Yes, yes...!!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00e760",
   "jp": "「#Name[4]、泣いているのかい？\n　もう僕が戻ってきたら、\n　君にそんな顔はさせない……」",
-  "en": "",
+  "en": "“#Name[4], are you crying? Now that I’m back, I\nwon’t let you make a face like that anymore...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e888",
   "jp": "「ノイン……！」",
-  "en": "",
+  "en": "“Neun...!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "120:00e934",
   "jp": "「……只今、#Name[4]」",
-  "en": "",
+  "en": "“...I’m home, #Name[4].”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "120:00e9c0",
   "jp": "「お帰りなさい、ノイン！」",
-  "en": "",
+  "en": "“Welcome home, Neun!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  }

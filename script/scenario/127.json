@@ -16,1733 +16,1733 @@
  {
   "id": "127:0055d0",
   "jp": "「#Name[1]、こんばんは」",
-  "en": "",
+  "en": "“Good evening, #Name[1].”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005628",
   "jp": "タカシマ氏だ。\nあれから色々調べてくれているようで、\n神経質そうな細面の顔は益々やせている……",
-  "en": "",
+  "en": "It was Mr. Takashima. He seemed to have been\ndigging into things for us ever since, and his thin,\nhigh-strung face looked more gaunt than ever...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005780",
   "jp": "「妹さんと望月に繋がる重要な証拠を\n　発見し……」",
-  "en": "",
+  "en": "“I’ve discovered a vital piece of evidence that leads\nto your sister and Mochizuki, and...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005960",
   "jp": "「！？　#Name[1]、この人たちは……」",
-  "en": "",
+  "en": "“!? #Name[1], these people are...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:0059c4",
   "jp": "世話になっている人たちだと説明する……",
-  "en": "",
+  "en": "I explained that they’d been helping me out...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005a88",
   "jp": "「間違いない、この顔……」",
-  "en": "",
+  "en": "“There is no mistake. Those faces...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005b40",
   "jp": "「今度は#Name[1]を連れて行くのか！？」",
-  "en": "",
+  "en": "“So this time it’s #Name[1]\nyou mean to take away!?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:005d18",
   "jp": "「お前……俺達の情報を？」",
-  "en": "",
+  "en": "“You... You’ve got info on us?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:005f24",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:00611c",
   "jp": "「一般人なのに”あたし達”まで繋がるのは\n　褒めてあげるわ……」",
-  "en": "",
+  "en": "“For an ordinary boy to trace things all the way to\n‘us’... I’ll give you credit for that, honey...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:0062e0",
   "jp": "「でも！　邪魔はさせない。\n　これはあたし達の領域よ」",
-  "en": "",
+  "en": "“But! I won’t have you getting in\nthe way. This is our territory.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:0063e0",
   "jp": "「お前達が誰であろうと、何を目的として\n　いようと関係ないさ。ただ、君達が現れる\n　ようになってから、怪異は加速している！」",
-  "en": "",
+  "en": "“Who you are and what you’re after are irrelevant.\nBut ever since you people appeared, the strange\nincidents have been accelerating!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:0064f4",
   "jp": "！　タカシマ氏にはそう見えるのか……",
-  "en": "",
+  "en": "! So that was how it looked to Mr. Takashima...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:0065b4",
   "jp": "「お前の気持ちはわかる……でも、\n　ここは俺たちに任せてくれないか」",
-  "en": "",
+  "en": "“I get how you feel... But can’t\nyou leave this one to us?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0066c4",
   "jp": "「そんなことできるわけ……」",
-  "en": "",
+  "en": "“I could hardly do such a...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:006720",
   "jp": "タカシマ氏を止める……",
-  "en": "",
+  "en": "I stopped Mr. Takashima...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:0067d4",
   "jp": "「どうして！　どうしてだ、#Name[1]！」",
-  "en": "",
+  "en": "“Why!? Tell me why, #Name[1]!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:006870",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0068b8",
   "jp": "今は何も言う事が出来ない……",
-  "en": "",
+  "en": "There was nothing I could tell him now...",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:006a30",
   "jp": "「わかったよ、\n　君達の覚悟は相当なものってことだ」",
-  "en": "",
+  "en": "“Very well. I can see that your\nresolve is no trifling thing.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:006b30",
   "jp": "「ならばなにもいわない。ただ、#Name[1]を\n　酷い目にあわせるなら許さない」",
-  "en": "",
+  "en": "“In that case, I’ll say no more. But if you let\n#Name[1] come to any harm, I will not forgive you.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:006c48",
   "jp": "「彼は僕の……大切な友人なんだ」",
-  "en": "",
+  "en": "“He is my... my very dear friend.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:006ce0",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:006e3c",
   "jp": "「おう、大丈夫。俺にとっても、コイツは\n　友達（ダチ）だ、悪いようにはしねぇ。\n　誓う」",
-  "en": "",
+  "en": "“Yeah, don’t you worry. He’s my buddy too. I won’t\ndo wrong by him. I swear it.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:007048",
   "jp": "「ああ」",
-  "en": "",
+  "en": "“Good.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:0070e8",
   "jp": "二人は握手を交わし……\nタカシマ氏は颯爽と去っていった。",
-  "en": "",
+  "en": "The two of them shook hands... and Mr. Takashima\nstrode briskly away.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:007438",
   "jp": "「それにしても、あたし達までたどり着くほど\n　の情報収集能力に長けた子が、あたしたちを\n　敵だと思うなんて不思議ね～」",
-  "en": "",
+  "en": "“Still, a boy so good at gathering information that\nhe got all the way to us, and he thinks we’re the\nenemy? How odd...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:0075a0",
   "jp": "「それだけ噂ってのは、\n　歪曲して伝わりやすいんだろうな」",
-  "en": "",
+  "en": "“Just goes to show how twisted a rumor gets by the\ntime it reaches ya, I guess.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00767c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0076c4",
   "jp": "タカシマ氏に心の中で礼を言うと、\nその場をあとにした。",
-  "en": "",
+  "en": "I thanked Mr. Takashima in my\nheart, and left that place behind.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:007974",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:007aec",
   "jp": "サークル＆ワッフル－－。",
-  "en": "",
+  "en": "Circle & Waffle—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:007ba0",
   "jp": "「いらっしゃいませ」",
-  "en": "",
+  "en": "“Welcome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "127:007c50",
   "jp": "「ありがとうございました」",
-  "en": "",
+  "en": "“Thank you very much!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "127:007eec",
   "jp": "「吃吃に入りますか？」",
-  "en": "",
+  "en": "“Go into Kitsukitsu?”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:007f30",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "choice"
  },
  {
   "id": "127:007f70",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "choice"
  },
  {
   "id": "127:00824c",
   "jp": "「いらっしゃい」",
-  "en": "",
+  "en": "“Welcome.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "127:0082fc",
   "jp": "「ありがとよ」",
-  "en": "",
+  "en": "“Thanks, now.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "127:0086f0",
   "jp": "「準備を整えてから行こう」",
-  "en": "",
+  "en": "“Let’s get ready before we go.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:008804",
   "jp": "「よし、行こう」",
-  "en": "",
+  "en": "“Okay, let’s go.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:008b5c",
   "jp": "「ここか……」",
-  "en": "",
+  "en": "“So this is the place...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:008c04",
   "jp": "「何か不穏な気を感じるわね」",
-  "en": "",
+  "en": "“I’m sensing something rather disturbing here.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:008cbc",
   "jp": "「あぁ、巧みに隠されちゃいるがな」",
-  "en": "",
+  "en": "“Yeah. They’ve hidden it damn well, though.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:008f3c",
   "jp": "「はぁ、胸がドキドキする。\n　何かが始まる前みたいに……」",
-  "en": "",
+  "en": "“Ahh, my heart’s pounding. It’s like something’s just\nabout to begin...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:0090a0",
   "jp": "「どれ？」",
-  "en": "",
+  "en": "“Yeah? Lemme see.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0093b4",
   "jp": "「うぉ～」",
-  "en": "",
+  "en": "“Whoooa!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:009514",
   "jp": "「ちょっと、\n　こんな時にくだらないことしないでよ」",
-  "en": "",
+  "en": "“Excuse me! Don’t fool around at a time like this.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:0096cc",
   "jp": "「すみません」",
-  "en": "",
+  "en": "“Sorry, ma’am.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:009774",
   "jp": "「君とアツシはココで待機。\n　私はマドカに事態を知らせにいくわ」",
-  "en": "",
+  "en": "“You and Atsushi wait right here. I’ll go and let\nMadoka know what’s happening.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:00987c",
   "jp": "「いい？　\n　絶対に二人で乗り込んで行ってはダメよ」",
-  "en": "",
+  "en": "“Got that? You two are absolutely not to go\ncharging in there by yourselves.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:009a34",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:009adc",
   "jp": "「返事は？」",
-  "en": "",
+  "en": "“And your answer is?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "127:009c40",
   "jp": "「……い、イエッサー」",
-  "en": "",
+  "en": "“...Y-Yessir.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:009ccc",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:009fa0",
   "jp": "「行ったか。怖ぇ女だよ」",
-  "en": "",
+  "en": "“She gone? Man, that’s one scary woman.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00a0cc",
   "jp": "「#Name[2]、#Name[2]」",
-  "en": "",
+  "en": "“#Name[2]! #Name[2]!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "127:00a200",
   "jp": "「#Name[2]」",
-  "en": "",
+  "en": "“#Name[2]!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00a284",
   "jp": "「……航！」",
-  "en": "",
+  "en": "“...Wataru!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00a2d0",
   "jp": "10日振りに見る航は少し痩せている。",
-  "en": "",
+  "en": "It was the first I’d seen of Wataru in ten days, and\nhe’d lost a little weight.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00a388",
   "jp": "「実は俺ずっと、\n　誄ちゃんを捜していたんだ」",
-  "en": "",
+  "en": "“Listen, dude, I’ve been out looking for Rui-chan\nthis whole time.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00a4cc",
   "jp": "「それで、最近、\n　真夜中にお前の姿を見かけて、それで俺……\n　今日、お前の後をつけてきたんだ」",
-  "en": "",
+  "en": "“And lately I kept spotting you around in the middle\nof the night, so I... I followed you here today.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00a5fc",
   "jp": "「航………」",
-  "en": "",
+  "en": "“Wataru...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00a7b8",
   "jp": "「つけてきたぁ？　おい、冗談じゃねぇよ。\n　さっさと帰んな」",
-  "en": "",
+  "en": "“You followed us? Hey, this ain’t\na joke. Get your ass home.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00a974",
   "jp": "「嫌だ。俺、このままじゃ……」",
-  "en": "",
+  "en": "“No way. If I leave things like this, I...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00aae4",
   "jp": "「俺……」",
-  "en": "",
+  "en": "“I...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00ac44",
   "jp": "「あん？」",
-  "en": "",
+  "en": "“Huh?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00ada0",
   "jp": "「俺、好きな女、守れなかったんだ」",
-  "en": "",
+  "en": "“I couldn’t protect the girl I love.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00ae58",
   "jp": "「告ろうって呼び出して、変なのが出てきて、\n　その後どこかいなくなっちゃって」",
-  "en": "",
+  "en": "“I asked her to meet me so I could tell her how I\nfelt, and then that freaky thing showed up, and\nafter that she was just gone.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00af68",
   "jp": "「誄ちゃんがいなくなったのは\n　俺のせいなんだ」",
-  "en": "",
+  "en": "“It’s my fault Rui-chan disappeared.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00b05c",
   "jp": "「だから、せめて俺の手で救い出す！」",
-  "en": "",
+  "en": "“So the least I can do is save\nher with my own two hands!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00b0f8",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00b254",
   "jp": "「おい！　怪我だけじゃすまないんだぞ」",
-  "en": "",
+  "en": "“Hey! You could end up with a lot worse than a few\nscrapes, y’know.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00b310",
   "jp": "「俺、もう決めてるから！」",
-  "en": "",
+  "en": "“I’ve already made up my mind!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00b464",
   "jp": "「おい待ちなよ、って、#Name[2]！　\n　お前まで……無理か……」",
-  "en": "",
+  "en": "“Hey, hold up! Wait, #Name[2]!\nNot you too... Ahh, it’s no use...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00b624",
   "jp": "「まったくしゃーないな……」",
-  "en": "",
+  "en": "“Jeez, what am I gonna do with you two...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00b6dc",
   "jp": "「鏡子が待てっていってたけど、\n　仕方ねぇ。俺も付いていってやるか」",
-  "en": "",
+  "en": "“Kyoko told us to wait, but what the hell. Guess I’ll\ntag along and look after ya.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00b938",
   "jp": "「ねぇねぇ、こんなストーカーみたいな事\n　やめようよ～」",
-  "en": "",
+  "en": "“Heyyy, let’s stop thiiis. We’re\nacting like a couple of stalkers...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "127:00baec",
   "jp": "「ノブヒコ。さっきの影を見なかったのか？\n　あれは望月だ」",
-  "en": "",
+  "en": "“Nobuhiko. Did you not see that figure just now?\nThat was Mochizuki.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:00bcac",
   "jp": "「え！？　望月君！？」",
-  "en": "",
+  "en": "“Whaaat!? Mochizuki-kun!?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "127:00bd60",
   "jp": "（これから何が始まると言うのだ……）",
-  "en": "",
+  "en": "(What in the world is about to begin...?)",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:00be74",
   "jp": "（僕達には……無事を祈る事しか出来ない）",
-  "en": "",
+  "en": "(All we can do... is pray for their safety.)",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:00bf3c",
   "jp": "「頼む、生きて帰ってくれ」",
-  "en": "",
+  "en": "“I beg of you, come back alive.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "127:00c200",
   "jp": "トウキョウ塔－－。\nそこには虚ろな目をした誄がいた。",
-  "en": "",
+  "en": "Tokyo Tower—There stood Rui, her eyes empty.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:00c380",
   "jp": "（誄！？）",
-  "en": "",
+  "en": "(Rui!?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00c534",
   "jp": "「誄ちゃん！」",
-  "en": "",
+  "en": "“Rui-chan!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00c600",
   "jp": "…！？",
-  "en": "",
+  "en": "...!?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:00c764",
   "jp": "「お待ちしてました、#Name[1]君」",
-  "en": "",
+  "en": "“I have been expecting you, #Name[1]-kun.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "127:00c7fc",
   "jp": "「！？　貴方は……九藤さん…？」",
-  "en": "",
+  "en": "“!? You’re... Kudo-san...?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00ca9c",
   "jp": "「おい、#Name[2]。\n　誄ちゃんの様子がおかしい」",
-  "en": "",
+  "en": "“Hey, #Name[2]. Something’s wrong with Rui-chan.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00cb70",
   "jp": "「誄！」",
-  "en": "",
+  "en": "“Rui!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00cd5c",
   "jp": "「誄に何をした！？」",
-  "en": "",
+  "en": "“What did you do to Rui!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00ce0c",
   "jp": "「私めが夢の中へお連れしました」",
-  "en": "",
+  "en": "“I have had the honor of\nescorting her into a dream.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "127:00cea4",
   "jp": "「ずっと……ずっと騙していたのか！」",
-  "en": "",
+  "en": "“All this time... You were lying to us all this time!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00d020",
   "jp": "「そうなるでしょうね……」",
-  "en": "",
+  "en": "“I suppose that is what it comes to...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "127:00d0b0",
   "jp": "「どうして！」",
-  "en": "",
+  "en": "“Why!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00d214",
   "jp": "「今日行われる見世物（ショー）に絶対に\n　来て頂きたかった。そう、なにしろ貴方は\n　主役なのですから」",
-  "en": "",
+  "en": "“I simply had to have you at\ntoday’s show, whatever the cost.\nYou are, after all, its leading man.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "127:00d34c",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00d504",
   "jp": "「……お前、何者だ？」",
-  "en": "",
+  "en": "“...Who the hell are you?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00d5b4",
   "jp": "「九藤、いえ、ノインと申します」",
-  "en": "",
+  "en": "“Kudo... or rather, Neun, at your service.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "127:00d670",
   "jp": "「ノイン、お前からは生気を感じねぇ」",
-  "en": "",
+  "en": "“I’m not feelin’ any life in you, Neun.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00d730",
   "jp": "「ふふ。流石、ファウストの使者。\n　たいした観察眼ですね」",
-  "en": "",
+  "en": "“Heh heh. Just what one would hope for in an\nemissary of Faust. What a keen eye you have.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00d834",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00d9bc",
   "jp": "「驚かずとも、闇に生きる者にとって、\n　ファウスト率いる”マサク・マヴディル”を\n　知らぬ者などいないでしょう」",
-  "en": "",
+  "en": "“There is no need for surprise. Among those who\nlive in darkness, who has not heard of Faust and his\n‘Masak Mavdil’?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00dbdc",
   "jp": "「ふふん。俺たちはそれ程有名人かい？」",
-  "en": "",
+  "en": "“Heh. We’re that famous, are we?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00de8c",
   "jp": "「貴方達が遅かれ早かれこの”儀式”に干渉\n　するのは分かっていました……#Name[1]君と\n　訪れる事は少々想定外でしたが」",
-  "en": "",
+  "en": "“I knew you would interfere in this ‘rite’ sooner or\nlater... though your coming with #Name[1]-kun was\na slight surprise.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00dff8",
   "jp": "「とにかく、”私”が動けば”ファウスト”が\n　動く事は分かっていました」",
-  "en": "",
+  "en": "“In any event, I knew that if ‘I’ made a move,\n‘Faust’ would make his.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00e1c4",
   "jp": "「御堂篤君。\n　貴方の存在も連れの三島鏡子さんも、京都に\n　いる日本円君も調査対象だったんですよ」",
-  "en": "",
+  "en": "“Atsushi Mido-kun. I looked into you, your\ncompanion Kyoko Mishima-san, and even Madoka\nHinomoto-kun in Kyoto.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00e3d8",
   "jp": "「ほう、トウキョウにいないマドカまで。\n　大した念の入れようだな」",
-  "en": "",
+  "en": "“Oh yeah? Even Madoka, and he wasn’t in Tokyo.\nYou sure were thorough.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00e4e0",
   "jp": "「事前調査なしでマサク・マヴディルに\n　仕掛ける程愚かではありませんよ」",
-  "en": "",
+  "en": "“I am not such a fool as to challenge Masak Mavdil\nwithout doing my research.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00e6ac",
   "jp": "「それは失礼した。調査した結果、\n　喧嘩を売ってきていたのか」",
-  "en": "",
+  "en": "“Well, pardon me. So you did your research, and\nthen you went and picked a fight with us anyway.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00e7b4",
   "jp": "「大した度胸だぜ！」",
-  "en": "",
+  "en": "“You’ve got some guts!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00e920",
   "jp": "「ふふ」",
-  "en": "",
+  "en": "“Heh heh.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00ea80",
   "jp": "「なめるのも大概にしろよ！」",
-  "en": "",
+  "en": "“You better quit lookin’ down on us!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00eb38",
   "jp": "「俺はな、\n　売られた喧嘩は買ってやるのが主義でな」",
-  "en": "",
+  "en": "“Y’see, when somebody picks a fight with me, I\nmake it a rule to give ’em one.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00ec34",
   "jp": "「その逆上しやすい性格。調査済みです」",
-  "en": "",
+  "en": "“That quick temper of yours.\nThat, too, is in my research.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00edb0",
   "jp": "「ふん。いいだろう、来な。\n　相手になってやるぜ」",
-  "en": "",
+  "en": "“Hmph. Fine by me. Bring it on. I’ll take you on.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00ef64",
   "jp": "「恐悦至極！」",
-  "en": "",
+  "en": "“I am honored beyond words!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:00f178",
   "jp": "「おい、#Name[2]。\n　な、何がどうなってるんだ？」",
-  "en": "",
+  "en": "“Hey, #Name[2]. Wh-What\nthe heck is going on here?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00f24c",
   "jp": "「………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00f414",
   "jp": "「お前の姫を助けたきゃ。\n　アイツを倒すしかないってことだ」",
-  "en": "",
+  "en": "“It means if you wanna save your princess, you\ngotta take that guy down.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:00f514",
   "jp": "「お、おう。俺も戦うぜ」",
-  "en": "",
+  "en": "“Y-Yeah! I’m fighting too!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00fd34",
   "jp": "突き立てられた死",
-  "en": "",
+  "en": "Death Driven Home",
   "box": "title"
  },
  {
   "id": "127:00feb0",
   "jp": "「……る……誄……」",
-  "en": "",
+  "en": "“...R... Rui...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00ff3c",
   "jp": "「わたる………」",
-  "en": "",
+  "en": "“Wataru...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:00ffbc",
   "jp": "「………………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:010118",
   "jp": "「クソッ……。なんて強さだ」",
-  "en": "",
+  "en": "“Dammit... He’s too damn strong.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:010280",
   "jp": "「ですから、調査済みと申しましたのに」",
-  "en": "",
+  "en": "“But I did tell you that I had done my research.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0103fc",
   "jp": "「……い、今に仲間が捜しにくるさ」",
-  "en": "",
+  "en": "“...O-Our people are gonna\ncome lookin’ for us any minute.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0104b8",
   "jp": "「その様ですね」",
-  "en": "",
+  "en": "“So it would seem.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:010620",
   "jp": "「それでは、手短に済ませるとしましょう」",
-  "en": "",
+  "en": "“In that case, let us make this brief.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0107c8",
   "jp": "「巫女よ」",
-  "en": "",
+  "en": "“Miko.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0109ac",
   "jp": "「はい……」",
-  "en": "",
+  "en": "“Yes...”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "127:010a54",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:010ad4",
   "jp": "「……る……誄……？……」",
-  "en": "",
+  "en": "“...R... Rui...?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:010b88",
   "jp": "「こちらへ」",
-  "en": "",
+  "en": "“Come to me.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:010d38",
   "jp": "「誄！」",
-  "en": "",
+  "en": "“Rui!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:010ddc",
   "jp": "「そう睨まないでください。\n　これは彼女の役目なのです」",
-  "en": "",
+  "en": "“Pray do not glare at me so. This\nis the role she was meant to play.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:010edc",
   "jp": "「……テメェ、何をする気だ……？……」",
-  "en": "",
+  "en": "“...You bastard, what’re you gonna do...?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:010f9c",
   "jp": "「世界を浄化します」",
-  "en": "",
+  "en": "“I shall purify the world.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01104c",
   "jp": "「……！？」",
-  "en": "",
+  "en": "“...!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:011144",
   "jp": "「彼女が……\n　探していた巫女（カギ）だったのか」",
-  "en": "",
+  "en": "“So she’s... the miko? The key we were lookin’ for?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:011240",
   "jp": "「ふふ。”鍵”とは良く言ったものです。冥府\n　への道を封じるだけが巫女の役目ではない」",
-  "en": "",
+  "en": "“Heh heh. ‘Key’ is well put indeed. Sealing the way\nto the Netherworld is not a miko’s only role.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01135c",
   "jp": "「時に巫女は、冥府への道を開放し、世界を\n　リセットする、気高い使命があります」",
-  "en": "",
+  "en": "“At times, a miko has a noble mission: to open the\nway to the Netherworld and reset the world.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011474",
   "jp": "「そして私は、彼女がその使命を果たせる\n　様に、手伝っているにすぎない」",
-  "en": "",
+  "en": "“And I am merely lending a hand, so that she may\nfulfill that mission.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011584",
   "jp": "「馬鹿な……。お前はカミヨリを利用して……\n　冥府の門を開こうというのか」",
-  "en": "",
+  "en": "“You’re nuts... You’re gonna use Kamiyori to... to\nopen the Gate of the Netherworld?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:011694",
   "jp": "「ご明察」",
-  "en": "",
+  "en": "“How perceptive.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011738",
   "jp": "「貴方は、今この世界がどういう状態か\n　お分かりですか？」",
-  "en": "",
+  "en": "“Do you understand what\nstate this world is in now?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01183c",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0118dc",
   "jp": "「人の子とは愚かなものです。\n　人をあやめたその手で赤子を抱く」",
-  "en": "",
+  "en": "“What foolish things the children of men are. With\nthe very hands that have slain others, they cradle\ntheir newborns.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0119e4",
   "jp": "「何故そのような不条理なことができるのか？\n　何故世界は純粋な黒ではなく灰色なのか？」",
-  "en": "",
+  "en": "“How are they capable of such absurdity? Why is\nthe world not pure black, but gray?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011b00",
   "jp": "「私には理解できません。\n　ささやかな喜びも、生も」",
-  "en": "",
+  "en": "“I cannot comprehend it. Not\ntheir modest joys, nor life itself.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011bfc",
   "jp": "「だから私はその世界を抹殺し、\n　新しい世界を創ります……混沌に満ちた、\n　純粋な闇の世界をね」",
-  "en": "",
+  "en": "“And so I shall obliterate that world,\nand create a new one... a world of\npure darkness, brimming with chaos.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:011d2c",
   "jp": "「そんな、そんなことのために誄が！」",
-  "en": "",
+  "en": "“That’s... You used Rui for something like that!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:011fc4",
   "jp": "「そんな事！　\n　君はまだ世界を知らないのですね」",
-  "en": "",
+  "en": "“Something like that! Ah, you do not yet know the\nworld, do you?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0120bc",
   "jp": "「大きな世界を知らないまま、目の前の肉親を\n　ささやかな情だけで救おうとする！」",
-  "en": "",
+  "en": "“Knowing nothing of the greater world, you try to\nsave the kin before your eyes, out of nothing but a\nscrap of affection!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0121d4",
   "jp": "「そ、そんなの人間だったら当たり前だろ！\n　#Name[2]は間違っていない！」",
-  "en": "",
+  "en": "“A-Anybody human would do that! #Name[2] hasn’t\ndone a damn thing wrong!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0122e4",
   "jp": "「ええ。人間としては当然でしょう。\n　貴方は間違っていませんよ」",
-  "en": "",
+  "en": "“Indeed. For a human being, it is\nonly natural. You are not wrong.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0123ec",
   "jp": "「ただ、それが私を苛立たせる……\n　それだけのことです」",
-  "en": "",
+  "en": "“It merely irritates me... That is all there is to it.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0124ec",
   "jp": "「……！？　狂ってる、狂ってるよ！\n　お前は！」",
-  "en": "",
+  "en": "“...!? You’re crazy. You’re outta your mind!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0126a0",
   "jp": "「ええ。狂っているでしょうね。\n　世界を壊そうとしている人間が、\n　まっとうであるはずがありません」",
-  "en": "",
+  "en": "“Yes, I daresay I am. A man who means to destroy\nthe world could hardly be in his right mind.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:012904",
   "jp": "「クク、#Name[1]君。そんな悲しい\n　表情（かお）をしないでください。\n　君こそが私の本命なのだから」",
-  "en": "",
+  "en": "“Heh heh... #Name[1]-kun. Please, do not look so\nsad. For you are the one I was truly after.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:012a5c",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:012b00",
   "jp": "「妹さんは確かに\n　巫女となりうる器ではあります」",
-  "en": "",
+  "en": "“Your sister does indeed have\nthe makings of a miko.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:012da0",
   "jp": "「私はね、ずっとカミヨリの儀は巫女、つまり\n　女性が引き継ぐものだと思っていました」",
-  "en": "",
+  "en": "“You see, I had always believed that\nthe rite of Kamiyori was passed down\nto a miko. That is, to a woman.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:012f78",
   "jp": "「そう、丁度あの時と同じようにね」",
-  "en": "",
+  "en": "“Yes, just as it was that other time.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013034",
   "jp": "「ですから霊力の強い女性には、妖魔を使って\n　私の許へお越し頂きましたし」",
-  "en": "",
+  "en": "“And so I had yoma bring women of strong spirit\npower to my side.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013200",
   "jp": "「妹さんを見た時はこの女（ひと）だと\n　思いましたよ」",
-  "en": "",
+  "en": "“When I saw your sister, I\nthought, ‘This is the one.’”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013300",
   "jp": "「だが、私が探しているのは、\n　ただ霊力の高い人間ではありません」",
-  "en": "",
+  "en": "“But what I seek is not merely\na human of great spirit power.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01340c",
   "jp": "「まさか……」",
-  "en": "",
+  "en": "“You don’t mean...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:013570",
   "jp": "「そう、験がなかった」",
-  "en": "",
+  "en": "“Precisely. She did not have the Sign.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013620",
   "jp": "「御堂君。私の探し物は、\n　先に君たちに出会っていたんです」",
-  "en": "",
+  "en": "“Mido-kun. The very thing I was searching for had\nalready met all of you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013724",
   "jp": "「#Name[1]君の右手の痣（あざ）、\n　まさしく巫覡の証」",
-  "en": "",
+  "en": "“The bruise on #Name[1]-kun’s right hand is the\nunmistakable proof of a fugeki.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013824",
   "jp": "「そして、#Name[1]君。君は自分の力に目覚め\n　始めていた」",
-  "en": "",
+  "en": "“And you, #Name[1]-kun, had begun to awaken to\nyour own power.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013924",
   "jp": "「目覚めた巫覡を操ることはもはや不可能」",
-  "en": "",
+  "en": "“To control a fugeki who has\nawakened is no longer possible.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0139e8",
   "jp": "「今この時に、どうやって貴方を連れ出すか。\n　私は考えました」",
-  "en": "",
+  "en": "“At this of all moments, how was I to lure you out? I\ngave it some thought.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013aec",
   "jp": "「しかし、私の元にも勝負できるだけの\n　カードが揃っていた」",
-  "en": "",
+  "en": "“But as it happened, I, too, held cards enough to\nplay the game.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013bf0",
   "jp": "「妹か……」",
-  "en": "",
+  "en": "“His sister, huh...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:013d54",
   "jp": "「そう！　なんて私は幸運なのでしょう。\n　まさか、”巫覡”の妹を攫っていたとは！」",
-  "en": "",
+  "en": "“Yes! How very fortunate I am! To think that the\ngirl I had carried off was the ‘fugeki’s’ own sister!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013e6c",
   "jp": "「力を持つ巫女に成り得る女性（うつわ）、\n　巫覡の印を持つ貴方……\n　私はついていますよ！」",
-  "en": "",
+  "en": "“A woman fit to be the vessel of a\nmighty miko, and you, who bear the\nmark of the fugeki... Luck is with me!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013fc0",
   "jp": "「後は情報を流すだけでした」",
-  "en": "",
+  "en": "“After that, I had only to let the information slip.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0140c8",
   "jp": "「#Name[1]君、高島君は君のために、\n　熱心に情報を集めていましたよ。\n　そこで私と出会った」",
-  "en": "",
+  "en": "“#Name[1]-kun, Takashima-kun was gathering\ninformation most eagerly for your sake. And that is\nhow he met me.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014218",
   "jp": "「すべて偶然。そう片付けてしまうには、\n　余りにも機は重なりすぎました」",
-  "en": "",
+  "en": "“All a coincidence. But the pieces fell into place far\ntoo neatly to be dismissed as that.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014328",
   "jp": "「私がこれを世界の意思だと、そう受け取って\n　も可笑しくはないでしょう？」",
-  "en": "",
+  "en": "“Would it be so strange for me to take this as the\nwill of the world itself?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014438",
   "jp": "「私の言いなりの代理巫女。\n　そしてその験……これさえあれば”門”を\n　開くには必要十分でしょう」",
-  "en": "",
+  "en": "“A substitute miko who does my every bidding. And\nthat Sign of yours... With these, I have all I need to\nopen the ‘gate.’”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014590",
   "jp": "「さあ、#Name[1]君」",
-  "en": "",
+  "en": "“Come now, #Name[1]-kun.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014640",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0147a0",
   "jp": "「その体に刻まれたものを私にください」",
-  "en": "",
+  "en": "“Give me that which is carved into your body.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014938",
   "jp": "「ダメだ。#Name[2]、逃げろ。\n　逃げてくれ！」",
-  "en": "",
+  "en": "“No! #Name[2], run. Get outta here!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:014a30",
   "jp": "「貴方には世界は創れない。\n　私が代わって差し上げよう」",
-  "en": "",
+  "en": "“You cannot create a world.\nAllow me to do so in your place.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014c3c",
   "jp": "「うわぁぁぁぁぁ」",
-  "en": "",
+  "en": "“Uwaaaaaah!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:014d98",
   "jp": "「ほう、これが巫覡の験ですか」",
-  "en": "",
+  "en": "“Oho, so this is the Sign of the fugeki.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:014e54",
   "jp": "「あうっ……」",
-  "en": "",
+  "en": "“Agh...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:014f0c",
   "jp": "「！？　貴様、なんてことを！」",
-  "en": "",
+  "en": "“!? You bastard, what have you done!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:014fa0",
   "jp": "「うぐ。はあ、はあ……あぁぁぁ」",
-  "en": "",
+  "en": "“Ngh... Hah, hah... Aaaaagh!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:01505c",
   "jp": "「これで終いではありませんよ。#Name[1]君」",
-  "en": "",
+  "en": "“We are not finished yet, #Name[1]-kun.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:015120",
   "jp": "「代わりといっては何ですが、失った右手の\n　穴埋めにコチラを差し上げます」",
-  "en": "",
+  "en": "“By way of compensation, allow me to\npresent you with this, to fill the place\nof the right hand you have lost.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0152f0",
   "jp": "「呪われろ」",
-  "en": "",
+  "en": "“Be cursed.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0153f0",
   "jp": "「な、何だ。あれ……」",
-  "en": "",
+  "en": "“Wh-What the hell is that...?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:015584",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "",
+  "en": "“Uwaaaaaah!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0156e8",
   "jp": "「素晴らしい手でしょう？」",
-  "en": "",
+  "en": "“A magnificent hand, is it not?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01579c",
   "jp": "「貴様、#Name[2]に何をした？」",
-  "en": "",
+  "en": "“You bastard, what did you do to #Name[2]!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0158a4",
   "jp": "「#Name[1]君には、私と同じ苦しみを味わって\n　頂いています」",
-  "en": "",
+  "en": "“I am giving #Name[1]-kun a taste of the same\nagony as my own.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0159a8",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:015a24",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "",
+  "en": "“Uwaaaaaah!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:015b94",
   "jp": "「ははは、そんなに喜んで頂けるとは、わざ\n　わざ地獄から呼び寄せた甲斐がありました」",
-  "en": "",
+  "en": "“Ha ha ha! To see you so delighted\nmakes it well worth the trouble of\nsummoning it all the way from Hell.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:015c8c",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "",
+  "en": "“Uwaaaaaah!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:015d40",
   "jp": "「貴様、何てことを……」",
-  "en": "",
+  "en": "“You bastard, how could you...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:015eb0",
   "jp": "「ふふふ、あーはっはははははは」",
-  "en": "",
+  "en": "“Heh heh heh... Aaah-ha-ha-ha-ha-ha!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:015f6c",
   "jp": "「君ら兄妹の犠牲を決して無駄にはしません。\n　今よりずっと素晴らしい世界を創って\n　見せますよ」",
-  "en": "",
+  "en": "“The sacrifice you and your sister have made shall\nnot be in vain. I will create a world far more\nsplendid than this one.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:0160c0",
   "jp": "「さぁ、巫女よ。その器よ」",
-  "en": "",
+  "en": "“Come, miko. Come, vessel.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:016280",
   "jp": "「貴方の全てをもって、\n　その役割を果しなさい」",
-  "en": "",
+  "en": "“With all that you are, fulfill your role.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01647c",
   "jp": "「我は契約者也。\n　古の契約に従い、我が前にその存在を示せ」",
-  "en": "",
+  "en": "“I am one bound by contract. By the ancient\ncontract, show yourself before me.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01657c",
   "jp": "「我は契約者也。\n　古の契約に従い、我が前にその存在を示せ」",
-  "en": "",
+  "en": "“I am one bound by contract. By the ancient\ncontract, show yourself before me.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "127:016680",
   "jp": "「我が右手に刻まれし契約の証。\n　冥府と繋がりし道を開ける鍵也」",
-  "en": "",
+  "en": "“The proof of the contract, carved\nin my right hand. It is the key that\nopens the road to the Netherworld.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:016784",
   "jp": "「我が体内（うち）に蓄えられし霊力。\n　冥府と繋がりし道を開ける鍵と成る」",
-  "en": "",
+  "en": "“The spirit power, stored within my\nbody. It becomes the key that opens\nthe road to the Netherworld.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "127:016874",
   "jp": "「誄！」",
-  "en": "",
+  "en": "“Rui!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0169c8",
   "jp": "「お兄ちゃん？……」",
-  "en": "",
+  "en": "“Onii-chan...?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "127:016c74",
   "jp": "「ルーイー！」",
-  "en": "",
+  "en": "“Ruuuiii!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0170c4",
   "jp": "「クソ、始まっちまった……」",
-  "en": "",
+  "en": "“Dammit, it’s started...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0172ac",
   "jp": "「#Name[2]、#Name[2]……」",
-  "en": "",
+  "en": "“#Name[2]! #Name[2]...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:01733c",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "127:0173e4",
   "jp": "「良かった。気を失っているだけか」",
-  "en": "",
+  "en": "“Thank god. He’s just out cold.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0174a0",
   "jp": "「ごめんな、俺……。でも、どんな事が\n　あっても、絶対お前は死なせねぇ。\n　命に代えても、俺が守りきってやる」",
-  "en": "",
+  "en": "“I’m sorry, man... But no matter what\nhappens, I ain’t lettin’ you die. I’ll\nprotect you, even if it costs me my life.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:0177c0",
   "jp": "「始まった……」",
-  "en": "",
+  "en": "“It has begun...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01786c",
   "jp": "「ついに”カミヨリ”が始まり、\n　神が地上に与えた血肉を、\n　我が家畜とする事が叶った」",
-  "en": "",
+  "en": "“At last, ‘Kamiyori’ has begun, and\nthe flesh and blood that God gave to\nthe earth are mine to keep as cattle.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017a74",
   "jp": "「我が僕（しもべ）たちよ、\n　神の与えた肉を心行くまで喰らい尽くせ」",
-  "en": "",
+  "en": "“My servants, devour the flesh God has given, to\nyour hearts’ content.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017b80",
   "jp": "「ふふ、闇に響く鎮魂歌（レクイエム）も\n　心地よい……」",
-  "en": "",
+  "en": "“Heh heh. How sweet the requiem sounds, echoing\nthrough the dark...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017c80",
   "jp": "「さあ、\n　人の世の過ちを更なる闇で塗りつぶせ\n　黒く暗く暗黒が支配する混沌へと」",
-  "en": "",
+  "en": "“Come, paint over the errors of the human world\nwith deeper darkness. Black and dim, into a chaos\nwhere darkness reigns.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017dc8",
   "jp": "「世界を更なる闇に閉ざし、この地を\n　我が千年王国（ミレニアム）とするのだ」",
-  "en": "",
+  "en": "“I shall shut the world away in deeper darkness\nstill, and make this land my Millennium, my\nthousand-year kingdom.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017fe4",
   "jp": "「……#Name[2]、今助けるからな」",
-  "en": "",
+  "en": "“...#Name[2], I’m comin’ to get you outta there.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:018150",
   "jp": "「あーはははははははは」",
-  "en": "",
+  "en": "“Aaah-ha-ha-ha-ha-ha-ha!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:018204",
   "jp": "「今のうちに……。こっち見るなよ～」",
-  "en": "",
+  "en": "“Now’s my chance... Don’t look\nthis way, don’t look this way...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:018484",
   "jp": "「ほう、家畜が２匹逃げ延びたか……。\n　まあ、良い。この世界にもはや逃げ場はない\n　……あはははは」",
-  "en": "",
+  "en": "“Oho, two of the cattle have slipped\naway... Ah, well. There is nowhere left\nin this world to run... Ah-ha-ha-ha!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:018698",
   "jp": "「ん、ぐぐぐ。ヤツめまだ生きて……」",
-  "en": "",
+  "en": "“Hm? Ngh, gggh... So he still lives, that wretch...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:018818",
   "jp": "「ア、アァ。どうか#Name[4]……世界を、\n　私を救ってください」",
-  "en": "",
+  "en": "“A-Aah... Please, #Name[4]...\nsave the world. Save me.”",
   "box": "dialogue",
   "speaker": "ノイン？"
  },
  {
   "id": "127:0189d8",
   "jp": "「こいつ……。そんなにあの女が忘れられぬ\n　のか……。なら、一層その時代にも\n　”カミヨリ”を起こし全て滅ぼしてやる」",
-  "en": "",
+  "en": "“You... Can you not forget that woman even now?\nThen I shall bring ‘Kamiyori’ upon that age as well,\nand destroy it all.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:018c04",
   "jp": "「ダメだ。\n　あぁ、#Name[4]、#Name[4]……」",
-  "en": "",
+  "en": "“No, don’t. Aah, #Name[4], #Name[4]...”",
   "box": "dialogue",
   "speaker": "ノイン？"
  },
  {
   "id": "127:018db4",
   "jp": "「ふふ、良かろう。\n　そんなにあの女が忘れられぬのなら、」",
-  "en": "",
+  "en": "“Heh heh, very well. If you find\nthat woman so hard to forget...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:018eb4",
   "jp": "「我は、\n　お前の好いた女の血肉でこの渇きを癒そう」",
-  "en": "",
+  "en": "“...then I shall quench this thirst with the flesh and\nblood of the woman you loved.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:01906c",
   "jp": "「今最高のシナリオでな……」",
-  "en": "",
+  "en": "“And with the finest of scenarios...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:019488",
   "jp": "ここに用はない。",
-  "en": "",
+  "en": "There was no reason to be here.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:019614",
   "jp": "ここに用はない。",
-  "en": "",
+  "en": "There was no reason to be here.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:0197a0",
   "jp": "ここに用はない。",
-  "en": "",
+  "en": "There was no reason to be here.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "127:019a2c",
   "jp": "「おっしゃあ！」",
-  "en": "",
+  "en": "“Hell yeah!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "127:019b88",
   "jp": "「貴方がここまで成長するのは\n　少々意外でした」",
-  "en": "",
+  "en": "“That you would grow this\nstrong is a slight surprise.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:019c80",
   "jp": "「クク……でも、まだ終わらせてはいません。\n　アンコールがまだあります」",
-  "en": "",
+  "en": "“Heh heh... But I have not brought the curtain\ndown just yet. There is still an encore.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:019d90",
   "jp": "「嘘だろ！？」",
-  "en": "",
+  "en": "“You gotta be kidding me!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  }

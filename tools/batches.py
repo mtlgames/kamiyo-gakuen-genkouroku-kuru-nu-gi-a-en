@@ -161,7 +161,7 @@ def typeset(text):
     """Curly quotes and the font's dash from plain ASCII typing."""
     text = re.sub(r" *---? *", "\u2014", text)
     text = re.sub(r"(^|[\s(\u2014\u2018]|\d\.\d\]|#n)\"", "\\1\u201c", text).replace('"', "\u201d")
-    text = re.sub(r"(^|[\s(\u2014\u201c]|#n)'(?!(?:em|til|cause|round|bout|tis|twas|kay|s|n)\b)", "\\1\u2018", text,
+    text = re.sub(r"(^|[\s(\u2014\u201c]|\u201c\.\.\.|#n)'(?!(?:em|til|cause|round|bout|tis|twas|kay|s|n)\b)", "\\1\u2018", text,
                   flags=re.I)
     return text.replace("'", "\u2019")
 
@@ -297,7 +297,8 @@ def game_problems(entry, en):
         if f"#Name[{n}]{HONORIFICS[jp_form]}" not in en:
             out.append(f"honorific: #Name[{n}]{jp_form} -> #Name[{n}]{HONORIFICS[jp_form]}")
     if entry["box"] == "dialogue":
-        if entry["jp"].startswith("「") != en.startswith("\u201c"):
+        speech = entry["jp"].startswith("「") or (entry["jp"].endswith("」") and "「" not in entry["jp"])  # typo: no 「
+        if speech != en.startswith("\u201c"):
             out.append("speech in 「」 opens with a double quote, narration does not")
         if entry["jp"].startswith("「") and entry["jp"].endswith("」") and not en.endswith("\u201d"):
             out.append("speech in 「」 must close its double quote")

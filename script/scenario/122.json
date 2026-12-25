@@ -16,1621 +16,1621 @@
  {
   "id": "122:004a28",
   "jp": "大正その後……",
-  "en": "",
+  "en": "Taisho: Afterwards...",
   "box": "title"
  },
  {
   "id": "122:004eec",
   "jp": "全ての不穏が去り、穏やかな昼下がり。\n#Name[4]はマサク・マヴデヰルへと\n向かっていた。",
-  "en": "",
+  "en": "All disquiet had passed, and it was\na gentle early afternoon. #Name[4]\nwas on her way to Masak Mavdil.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:004fdc",
   "jp": "”マサク・マヴデヰル”を自身たちの手で\n存続し、神代町を守っていく事に決めた\n#Name[4]たち。",
-  "en": "",
+  "en": "#Name[4] and the others had resolved to\ncarry on ‘Masak Mavdil’ with their own\nhands, and to protect Kamiyo Town.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:0050d0",
   "jp": "妖魔は出現しなくとも、まだまだ世界は\n#Name[4]たちの力を必要としている……。",
-  "en": "",
+  "en": "Though yoma no longer appeared,\nthe world still had great need of the\npower of #Name[4] and her friends...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:005188",
   "jp": "#Name[4]はマサク・マヴデヰルの\nまとめ役として忙しい日々を送っていた……。",
-  "en": "",
+  "en": "As the one who held Masak Mavdil together,\n#Name[4] passed her days busily...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00523c",
   "jp": "そして今日、ノインが前の大戦で得た\n傷を完治させ戻ってくる。",
-  "en": "",
+  "en": "And today, Neun was to come back\nto them, quite healed of the wounds\nhe had taken in the great battle.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:0052e4",
   "jp": "これから四人となるマサク・マヴデヰルの\n前途を祝う……",
-  "en": "",
+  "en": "They would celebrate the future of Masak Mavdil,\nwhich from now on would be four...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:005384",
   "jp": "日々は緩やかに元に戻り始め、\n幸せへと向かっているかに思われた。",
-  "en": "",
+  "en": "Little by little the days were returning\nto what they had been, and seemed to\nbe moving toward happiness.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:005430",
   "jp": "しかし、そんな日々に不穏な影。\nそれは新聞屋の呼びかけによって\n落とされた……。",
-  "en": "",
+  "en": "Yet over those days there fell an ominous shadow.\nIt was cast by the cry of a newspaper seller...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00559c",
   "jp": "「号外、号外ー！　号外だよー！」",
-  "en": "",
+  "en": "“Extra, extra! Read all about it! Extra!”",
   "box": "dialogue",
   "speaker": "新聞屋"
  },
  {
   "id": "122:005634",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00567c",
   "jp": "「神代モダンタイムス　号外」を\n手に入れました",
-  "en": "",
+  "en": "“Kamiyo Modern Times Extra” obtained",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:005730",
   "jp": "号外とは珍しい……。\n何気なく受け取る#Name[4]……。\nその見出しには”怪異再び”の文字が……。",
-  "en": "",
+  "en": "An extra was a rare thing... #Name[4] took it\nwithout much thought... In the headline stood the\nwords ‘Mysteries Strike Again’...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:005a84",
   "jp": "「そうそう、さっきそこに\n　ちんまい猫がいてだなァ」",
-  "en": "",
+  "en": "“Oh yeah, there was this teeny little cat out there\njust now, see...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:005b80",
   "jp": "「……ヘェ」",
-  "en": "",
+  "en": "“...Is that so.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:005ce4",
   "jp": "「煮干を上げようとしたら\n　何処かにいっちまったんだよ」",
-  "en": "",
+  "en": "“I went to give it a dried sardine,\nand it up and ran off on me.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:005de4",
   "jp": "「……ヘェ」",
-  "en": "",
+  "en": "“...Is that so.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:005e8c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:005f30",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:006144",
   "jp": "「それにしても、平和だなァ」",
-  "en": "",
+  "en": "“Sure is peaceful, though, ain’t it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0061fc",
   "jp": "「……良い事じゃないか」",
-  "en": "",
+  "en": "“...Is that not a good thing?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:0062b0",
   "jp": "「イヤ、こう急に平和になっちまうと\n　どうしたらいいかわかんねェや」",
-  "en": "",
+  "en": "“Nah, it’s just, when it goes all peaceful on me so\nsudden, I dunno what to do with myself.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:006470",
   "jp": "「……君は毎日不穏じゃないか」",
-  "en": "",
+  "en": "“...You are a disturbance of the\npeace every day, are you not?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:0065e4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0068ac",
   "jp": "「……クスクス」",
-  "en": "",
+  "en": "“...Heh heh.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:006a14",
   "jp": "「……何がおかしい、独逸」",
-  "en": "",
+  "en": "“...What’s so funny, Germany?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:006ac8",
   "jp": "「イヤ、君達相変わらずだな、って」",
-  "en": "",
+  "en": "“Oh, nothing. I was just thinking\nyou two haven’t changed a bit.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:006c38",
   "jp": "「……ノインさん」",
-  "en": "",
+  "en": "“...Neun-san.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:006ce4",
   "jp": "「……それにしても無事に退院出来て\n　良かったですよ……後遺症は？」",
-  "en": "",
+  "en": "“...At any rate, I am glad you were able to leave\nthe hospital safely... Are there any aftereffects?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:006ea8",
   "jp": "「ああ、特に無いみたいだ。\n　もう体を動かせるよ。\n　所々違和感はあるけどね」",
-  "en": "",
+  "en": "“No, nothing in particular, it seems. I\ncan move about already. Though it\ndoes feel a little odd here and there.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0070a4",
   "jp": "「ッたく、もうあんな無茶すんじゃねェよ\n　……まぁまたあんなことになったら\n　いつでもブッ倒してやるけどな！」",
-  "en": "",
+  "en": "“Sheesh, don’t ya ever pull a crazy stunt like that\nagain... Well, if it does happen again, I’ll knock ya\nflat any time ya like!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0072bc",
   "jp": "「ああ、頼りにしている……\n　僕もあんなのはもう御免だけどな」",
-  "en": "",
+  "en": "“Yes, I’m counting on you... Though I’ve had quite\nenough of that sort of thing myself.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:007530",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0075d4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:007730",
   "jp": "「……大丈夫、もう妖魔は現れない。\n　間違いなく封印したんだ、そうだろう？」",
-  "en": "",
+  "en": "“...It’s all right, the yoma won’t\nappear anymore. We sealed them\naway, beyond any doubt. Didn’t we?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:007a48",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:007aec",
   "jp": "「#Name[4]、お早う」",
-  "en": "",
+  "en": "“Good morning, #Name[4].”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:007b9c",
   "jp": "「ん？　遅かったじゃねェか」",
-  "en": "",
+  "en": "“Hm? Took your time, didn’t ya?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:007c54",
   "jp": "「……猫に煮干でも上げてたんですか？」",
-  "en": "",
+  "en": "“...Were you giving dried\nsardines to a cat, perhaps?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:007dd0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:007e18",
   "jp": "一同に号外を突きつけると、\n和やかだった場が硬直した。",
-  "en": "",
+  "en": "When she thrust the extra out before them all, the\nfriendly mood in the room froze.",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:008174",
   "jp": "「これは……？」",
-  "en": "",
+  "en": "“What’s this...?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0082dc",
   "jp": "「オイオイ、冗談きついぜ……\n　”　不穏な影、\n　　またしても神代町に襲来　”ィ！？」",
-  "en": "",
+  "en": "“Oi, oi, this ain’t funny... ‘Ominous Shadow\nDescends on Kamiyo Town Once More’!?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:008428",
   "jp": "「”何時の間にか収束していた先だっての怪異\n　と酷似。収束していたと思われた一連の出来\n　事は影をひそめていただけだったのか”」",
-  "en": "",
+  "en": "“‘Closely resembles the recent mysteries, which\nceased before anyone knew it. Had that chain of\nevents not ended, but merely gone into hiding?’”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00859c",
   "jp": "「……\n　”この事象について著名な探てい小説家\n　Ｋ氏はかく語る”……」",
-  "en": "",
+  "en": "“... ‘Of these phenomena, the celebrated detective\nnovelist Mr. K has this to say’...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:008794",
   "jp": "「おっと、そっから先はいらねぇ。\n　探てい小説家なんて胡散臭い野郎が\n　何を言っても的外れに違ェねェ」",
-  "en": "",
+  "en": "“Whoa, don’t need to hear the rest. Whatever some\nshady detective novelist’s got to say, it’s bound to\nbe way off the mark.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0089a4",
   "jp": "「……探てい小説を馬鹿にしないでもらい\n　ましょうか」",
-  "en": "",
+  "en": "“...I will thank you not to make\nlight of detective novels.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:008b5c",
   "jp": "「ウエッ、お前……」",
-  "en": "",
+  "en": "“Ugh, don’t tell me you...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:008cc4",
   "jp": "「やれやれ……本当に相変わらずだな」",
-  "en": "",
+  "en": "“Good grief... You two really haven’t changed.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:008e3c",
   "jp": "「さて、#Name[4]、どうする？」",
-  "en": "",
+  "en": "“Now then, #Name[4], what shall we do?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0091c0",
   "jp": "「ああ、又一緒に戦えるのは嬉しいな」",
-  "en": "",
+  "en": "“Yes, I’m glad to be fighting at your side again.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:009384",
   "jp": "「……僕に言わないでくださいよ……」",
-  "en": "",
+  "en": "“...Please do not say that to me...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00954c",
   "jp": "「ああ、理由はわからないが\n　また妖魔が出現しているなら、\n　調査しなくちゃいけない」",
-  "en": "",
+  "en": "“Yes. I don’t know the reason, but if yoma are\nappearing again, we have to look into it.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0097e0",
   "jp": "「そう来なくっちゃな！」",
-  "en": "",
+  "en": "“Now you’re talkin’!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:009900",
   "jp": "「神代町の調査を行いましょう！」",
-  "en": "",
+  "en": "“Let us investigate Kamiyo Town!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:009be4",
   "jp": "「応！」",
-  "en": "",
+  "en": "“Aye!”",
   "box": "dialogue",
   "speaker": "三人"
  },
  {
   "id": "122:009d3c",
   "jp": "「……ところで、ノインさん、\n　体は大丈夫なんですか？」",
-  "en": "",
+  "en": "“...By the way, Neun-san, is your body up to this?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:009ef4",
   "jp": "「ン？\n　ああ、でも君達が動いているのに\n　僕だけが寝ているわけにはいかないよ」",
-  "en": "",
+  "en": "“Hm? Oh, yes. But I can’t very well be the only one\nlying in bed while you’re all hard at work.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00a038",
   "jp": "「……イザとなったら置いていくから\n　安心しろ」",
-  "en": "",
+  "en": "“...If it comes down to it, we’ll just leave ya behind,\nso don’t you worry.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00a1e8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00a8c4",
   "jp": "「……この気配は……」",
-  "en": "",
+  "en": "“...This presence...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00a974",
   "jp": "「……街中に妖魔、もしくはそれに準ずる\n　何かが居るようです」",
-  "en": "",
+  "en": "“...It would seem there are yoma in the town, or\nelse something very like them.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00ab30",
   "jp": "「皆、気をつけてくれ」",
-  "en": "",
+  "en": "“Everyone, please be careful.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00ac9c",
   "jp": "「お前にいわれたかァねェわな。\n　ポックリいっちまわないように\n　休み休みやれよ」",
-  "en": "",
+  "en": "“You’re the last one I wanna hear that\nfrom. Take it easy, and rest plenty, so\nya don’t go droppin’ dead on us.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00ae98",
   "jp": "「……ハハ！　手厳しいね」",
-  "en": "",
+  "en": "“...Haha! You’re a hard man.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00be38",
   "jp": "文明通り－－。",
-  "en": "",
+  "en": "Civilization Street—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00c22c",
   "jp": "「また何処も店仕舞いしてやがるな……\n　早く終わらせねェと」",
-  "en": "",
+  "en": "“Every damn place is shut up again... We gotta get\nthis over with quick.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00c3d8",
   "jp": "「……君に掛かったらこのままのほうが\n　いいのでは？」",
-  "en": "",
+  "en": "“...In your case, might it not be\nbetter if they stayed that way?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00c4d8",
   "jp": "「……花も色もよくありませんよ」",
-  "en": "",
+  "en": "“...Neither the cards nor the\nladies do one any good.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00c570",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00c6c8",
   "jp": "「……君は知らなくていい」",
-  "en": "",
+  "en": "“...You don’t need to know.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00c838",
   "jp": "「お前、何で俺の金の使い道知ってる？」",
-  "en": "",
+  "en": "“Hey, how come you know\nwhat I spend my money on?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00c9a0",
   "jp": "「……小遣いを上げている僕が使用用途も\n　知らずに上げていると？」",
-  "en": "",
+  "en": "“...I am the one who gives you your\npocket money. Did you suppose I gave\nit without knowing where it goes?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00caa8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00cb28",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00ce24",
   "jp": "神代女学校－－。",
-  "en": "",
+  "en": "Kamiyo Girls’ School—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00ceac",
   "jp": "「此方に余り近寄ると\n　不良扱いされてしまうわ」",
-  "en": "",
+  "en": "“If we go too near, they will\ntake us for delinquents.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00d054",
   "jp": "「オッ、いいじゃねえか……それにしても\n　学校って不思議だよな。男女が並んで歩い\n　ちゃいけないって事を教えているのか？」",
-  "en": "",
+  "en": "“Ooh, sounds good to me... Funny things, though,\nschools. Do they teach ya that boys and girls ain’t\nallowed to walk side by side?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00d1a0",
   "jp": "「エッ！？　そうではないわ。皆\n　良妻賢母となるべく學園に通っているの」",
-  "en": "",
+  "en": "“What!? No, that isn’t it. We all attend the academy\nso as to become good wives and wise mothers.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00d36c",
   "jp": "「そんなん学んで身に付くのか？」",
-  "en": "",
+  "en": "“Can ya really pick that up by studyin’?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00d404",
   "jp": "「そ、それは……」",
-  "en": "",
+  "en": "“W-Well, that is...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00d4b0",
   "jp": "「ンじゃ、俺には意味無ェ……\n　ちと行ってみたかったんだが残念だ」",
-  "en": "",
+  "en": "“Then there’s no point in it for me... Too bad. I\nkinda wanted to give it a try.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00d678",
   "jp": "「ここを卒業したら”良妻賢母”ばかりの\n　世中になるのかァ～、へへ、\n　それもいいかもな」",
-  "en": "",
+  "en": "“So once they all graduate, the world’s gonna be\nfull of nothin’ but ‘good wives and wise mothers’,\nhuh? Heheh, might not be so bad.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:00d7a4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00d9f4",
   "jp": "影縫坂－－。",
-  "en": "",
+  "en": "Shadowstitch Slope—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00db48",
   "jp": "「影踏んだっと」",
-  "en": "",
+  "en": "“There! Stepped on your shadow.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00dbd0",
   "jp": "「きゃっ。ノインったら……」",
-  "en": "",
+  "en": "“Eek! Oh, Neun, really...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00dc64",
   "jp": "「良くそんな迷信知っているわね？」",
-  "en": "",
+  "en": "“However do you know a superstition like that?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00ddcc",
   "jp": "「ああ、当然さ。\n　神代町ジャンボ肉まん……」",
-  "en": "",
+  "en": "“Oh, but of course. The Kamiyo\nTown jumbo meat bun...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00dea0",
   "jp": "「エッ？　ノイン今なんて？」",
-  "en": "",
+  "en": "“Pardon? Neun, what did you say just now?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00df58",
   "jp": "「いや、何か鮮烈なイメージが来たんだ。\n　僕の記憶が混乱しているのか、この坂に\n　執着している魂のイメージかもしれない」",
-  "en": "",
+  "en": "“No, some vivid image just came to me. Perhaps my\nmemories are muddled, or perhaps it’s the image of\na soul that clings to this slope.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00e0a0",
   "jp": "「この坂で亡くなった方のかしら……」",
-  "en": "",
+  "en": "“Of someone who died on this slope, I wonder...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00e160",
   "jp": "「そうかもしれないね。\n　黙祷をささげておこうか」",
-  "en": "",
+  "en": "“It may be so. Shall we offer a silent prayer?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00e234",
   "jp": "「エエ……」",
-  "en": "",
+  "en": "“Yes...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00e2dc",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00e35c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00e5ac",
   "jp": "公衆電話－－。",
-  "en": "",
+  "en": "The public telephone—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00e700",
   "jp": "「そういえば\n　ここで初めて出会ったんだよな……」",
-  "en": "",
+  "en": "“Come to think of it, this is\nwhere we first met, isn’t it...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00e7d8",
   "jp": "「思い出すわね。\n　あの時は真逆こんなことになるなんて\n　思っていなかったわ」",
-  "en": "",
+  "en": "“It does take me back. I never dreamed then that it\nwould come to all this.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00e91c",
   "jp": "「僕もさ……」",
-  "en": "",
+  "en": "“Neither did I...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00e9a0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00ea44",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00eba0",
   "jp": "「……行こうか」",
-  "en": "",
+  "en": "“...Shall we go?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00ec28",
   "jp": "「エエ」",
-  "en": "",
+  "en": "“Yes.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00ee78",
   "jp": "甘味処－－。",
-  "en": "",
+  "en": "The sweets parlor—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00efc8",
   "jp": "「……僕は甘いものは苦手です」",
-  "en": "",
+  "en": "“...I do not care for sweet things.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00f05c",
   "jp": "「意外だわ」",
-  "en": "",
+  "en": "“Why, that’s a surprise.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00f1b8",
   "jp": "「……食べてると脳が溶けそうになります」",
-  "en": "",
+  "en": "“...When I eat them, my brain\nfeels as if it is about to melt.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00f258",
   "jp": "「確かにわかるかもしれないわ。\n　でも糖分は必要なのよ」",
-  "en": "",
+  "en": "“I believe I can understand that. But one does need\nsugar, you know.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00f358",
   "jp": "「……煮物から摂っているので大丈夫です」",
-  "en": "",
+  "en": "“...I get mine from simmered dishes, so there is no\nneed for concern.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00f4d0",
   "jp": "「……特に田作りは最高です」",
-  "en": "",
+  "en": "“...Candied sardines, in\nparticular, are the very best.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00f564",
   "jp": "「……美味しいわよね」",
-  "en": "",
+  "en": "“...They are delicious, aren’t they?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00f614",
   "jp": "「……ハイ」",
-  "en": "",
+  "en": "“...Yes.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:00f698",
   "jp": "（あれも十分甘い気がするけど……）",
-  "en": "",
+  "en": "(I should have thought those were quite sweet\nenough themselves...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:00f990",
   "jp": "（準備は大丈夫かしら……）",
-  "en": "",
+  "en": "(I wonder whether we are ready...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00f9e8",
   "jp": "大丈夫",
-  "en": "",
+  "en": "We are ready",
   "box": "choice"
  },
  {
   "id": "122:00fa28",
   "jp": "不安",
-  "en": "",
+  "en": "I feel uneasy",
   "box": "choice"
  },
  {
   "id": "122:00fc64",
   "jp": "トウキョウ塔－－。",
-  "en": "",
+  "en": "Tokyo Tower—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:00fdbc",
   "jp": "「ん？　この気配は……」",
-  "en": "",
+  "en": "“Hm? This presence...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:00ff00",
   "jp": "（……一度戻ったほうがよさそうね）",
-  "en": "",
+  "en": "(...I had better go back for now.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:010410",
   "jp": "赤池－－。",
-  "en": "",
+  "en": "Akaike Pond—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:010490",
   "jp": "「駄目ですよ、リョウさん」",
-  "en": "",
+  "en": "“You mustn’t, Ryo-san.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:0105ec",
   "jp": "「……何でわかったんですか？」",
-  "en": "",
+  "en": "“...How did you know?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:010680",
   "jp": "「さすがにわかります」",
-  "en": "",
+  "en": "“Even I can tell by now.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:0107e4",
   "jp": "「……でも隠れます」",
-  "en": "",
+  "en": "“...I shall hide all the same.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:010870",
   "jp": "「だ、駄目ですってば！！\n　さぁ、行きましょう」",
-  "en": "",
+  "en": "“Y-You mustn’t, I said!! Now, come along.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:010ad0",
   "jp": "古道具屋－－。",
-  "en": "",
+  "en": "The curio shop—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:010b50",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "店主"
  },
  {
   "id": "122:010bcc",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "店主"
  },
  {
   "id": "122:010d44",
   "jp": "今ここに用は無い、他の場所に行こう。",
-  "en": "",
+  "en": "She had no business here now. It was time to go\nsomewhere else.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:011384",
   "jp": "「……これは、この気配は……\n　妖魔では、ない？」",
-  "en": "",
+  "en": "“...This is... This presence... It is not a yoma?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:011480",
   "jp": "「何だって？」",
-  "en": "",
+  "en": "“What’d ya say?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0114cc",
   "jp": "日の神を宿す#Name[4]には分かる…\nあの時と同じ根源から力を得ている存在\n……即ち、神。",
-  "en": "",
+  "en": "#Name[4], who harbored the god of the Sun, could\ntell... This being drew its power from the same\nsource as before... It was a god.",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0115bc",
   "jp": "その事を三人に話す……",
-  "en": "",
+  "en": "She told the three of them so...",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:011720",
   "jp": "「……神？」",
-  "en": "",
+  "en": "“...A god?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:011884",
   "jp": "「ということは、敵じゃねぇってことか？」",
-  "en": "",
+  "en": "“So you’re sayin’ it ain’t an enemy?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:011a00",
   "jp": "「いや、一概にそうとは言えないだろう……\n　少なくとも敵意を持っている事は確か\n　なのだから……」",
-  "en": "",
+  "en": "“No, we can’t say that for certain... At the very\nleast, there’s no doubt that it bears us ill will...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:011e90",
   "jp": "「人の子よ……」",
-  "en": "",
+  "en": "“Child of man...”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:011f40",
   "jp": "「驕り昂ぶり、人の枠を超えた人間よ……」",
-  "en": "",
+  "en": "“Humans, swollen with pride, who have overstepped\nthe bounds of man...”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:0121c8",
   "jp": "「あれは……”ネメシス”」",
-  "en": "",
+  "en": "“That is... ‘Nemesis.’”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:012338",
   "jp": "「ねめしす？」",
-  "en": "",
+  "en": "“Neme-what?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:012498",
   "jp": "「人の罪を裁く存在……」",
-  "en": "",
+  "en": "“The one who judges the sins of men...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:012608",
   "jp": "「ヒエ～。\n　それにしても独逸、急に神やら何やらに\n　精通しちまったみたいだな」",
-  "en": "",
+  "en": "“Yeesh. Ya know, Germany, looks like\nyou’ve turned into a real expert on\ngods and whatnot all of a sudden.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:012804",
   "jp": "「ああ。それは、\n　向こうで色々見てきたからね……」",
-  "en": "",
+  "en": "“Yes. Well, I saw all sorts of things over there...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0129bc",
   "jp": "「便利！　便利！」",
-  "en": "",
+  "en": "“Handy! Real handy!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:012b20",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:012cd4",
   "jp": "「……でも、一体何の罪を裁きに？」",
-  "en": "",
+  "en": "“...But what sin can it have come to judge?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:012f00",
   "jp": "「”ファウスト”……人の因果を離れ、\n　定められた舞台（ステージ）から\n　飛び降りたトリック・スター……」",
-  "en": "",
+  "en": "“‘Faust’... The trickster who broke away from the\nkarma of man, and leapt down from the stage\nappointed to him...”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:013170",
   "jp": "「……ファウスト様だって？」",
-  "en": "",
+  "en": "“...Faust-sama, did you say?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:013340",
   "jp": "「因果に触れ、其れを曲げるなど愚か\n　極まりない……演目を捻じ曲げる事は\n　人の領分を超越している！」",
-  "en": "",
+  "en": "“To lay hands on karma and bend it is folly beyond\nmeasure... To twist the program is to go beyond the\ndomain of man!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:0134a0",
   "jp": "「よって、裁かれねばならない！」",
-  "en": "",
+  "en": "“Therefore, he must be judged!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:013668",
   "jp": "「お前達は私に裁かれねばならない！」",
-  "en": "",
+  "en": "“You must be judged by me!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:013830",
   "jp": "「チッ、\n　ファウストはもういないってのに……」",
-  "en": "",
+  "en": "“Tch, but Faust ain’t even here anymore...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0139d4",
   "jp": "「まだこの辺りは空間が不安定なんだ。\n　だからファウストの所ではなく此処に\n　現れたのだろう」",
-  "en": "",
+  "en": "“Space is still unstable around here. I suppose that’s\nwhy it appeared here, and not where Faust is.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:013be4",
   "jp": "「ったく、\n　立つ鳥後を濁しまくりじゃあねェか！\n　駄目な親の後始末は子供が、ってか！？」",
-  "en": "",
+  "en": "“Damn it, he sure left one hell of a mess behind\nhim! So the kids gotta clean up after their no-good\nparent, that it!?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:013e44",
   "jp": "「……ぼやいている暇はなさそうですよ」",
-  "en": "",
+  "en": "“...There appears to be no time for grumbling.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:01406c",
   "jp": "「行くぞ！！」",
-  "en": "",
+  "en": "“Here we go!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:0140f0",
   "jp": "「平穏な生活は誰にも壊させない……\n　行きます！」",
-  "en": "",
+  "en": "“I won’t let anyone destroy our\npeaceful life... Here I come!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:014908",
   "jp": "「グアアアアアアアッ、\n　これがプルートゥを倒した力！」",
-  "en": "",
+  "en": "“Graaaaaaagh! So this is the\npower that defeated Pluto!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:014a0c",
   "jp": "「グギャアアアアアアッ、\n　イタイイタイイイイッ」",
-  "en": "",
+  "en": "“Gyaaaaaaaagh! IT HURTS, IT HUUURTS!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:014aac",
   "jp": "ネメシスが消えていく……",
-  "en": "",
+  "en": "Nemesis faded away...",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
  {
   "id": "122:014c74",
   "jp": "「フウ……#Name[4]、分かるか？\n　この町が不安定な状況なのが……」",
-  "en": "",
+  "en": "“Phew... #Name[4], can you feel\nit? How unstable this town is...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:014d58",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:014dfc",
   "jp": "「いつまたこんなことが起こるか\n　わからない…だから、この場所を\n　浄化するんだ」",
-  "en": "",
+  "en": "“There’s no knowing when something like this may\nhappen again... So we’re going to purify this place.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:014f20",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:01507c",
   "jp": "「君の魂は今は日の神と一緒にいる……\n　だから、出来るね」",
-  "en": "",
+  "en": "“Your soul is together with the god of the Sun\nnow... So you can do it, can’t you?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01515c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:0151a4",
   "jp": "ノインに言われて目を閉じる……",
-  "en": "",
+  "en": "At Neun’s words, she closed her eyes...",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:0152b0",
   "jp": "自分のものではない意思が動く……",
-  "en": "",
+  "en": "A will that was not her own began to stir...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:015538",
   "jp": "半刻後－－。",
-  "en": "",
+  "en": "An hour later—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:015584",
   "jp": "寂しがるノインを置いて、\nお祝いのささやかな会を設けるために\n準備に奔走する三人……。",
-  "en": "",
+  "en": "Leaving a forlorn Neun behind, the\nthree of them bustled about getting\nready for a modest little celebration...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:015828",
   "jp": "「応、#Name[4]、待たせたな」",
-  "en": "",
+  "en": "“Aye, #Name[4], sorry to keep ya waitin’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0158e0",
   "jp": "「……この人、順番を待ちきれないで\n店員さんを怒鳴りつけちゃったんだよ」",
-  "en": "",
+  "en": "“...This person could not wait his turn, and shouted\nat the poor shop assistant.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:015aac",
   "jp": "「うるせェな、良いだろ」",
-  "en": "",
+  "en": "“Aw, shut it. What’s it matter?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:015c14",
   "jp": "「……別にいいけどね」",
-  "en": "",
+  "en": "“...I do not mind, really.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:015d80",
   "jp": "「そういうお前も、\n　ソワソワしてたじゃあないか」",
-  "en": "",
+  "en": "“You were pretty fidgety yourself, weren’t ya?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:015f2c",
   "jp": "「ウン、当たり前さね」",
-  "en": "",
+  "en": "“Yes. But of course I was.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:015fdc",
   "jp": "「ハッハァ……って、\n　普通に答えてるんじゃあねェよ」",
-  "en": "",
+  "en": "“Ha-haa... Hey, don’t just\ncome right out and admit it!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0160dc",
   "jp": "「……いいじゃあないか。\n　嬉しいんだからサ」",
-  "en": "",
+  "en": "“...And why not? I am happy, you see.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:016290",
   "jp": "「……ン、グ……」",
-  "en": "",
+  "en": "“...Mm, urk...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0163f8",
   "jp": "「マア、そうだな」",
-  "en": "",
+  "en": "“Well, yeah. Guess so.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0164a4",
   "jp": "「そんなことより、聞けよ、#Name[4]。\n　コイツ奮発しやがった」",
-  "en": "",
+  "en": "“Never mind that. Listen to this, #Name[4]. This guy\nreally splurged.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:016660",
   "jp": "「……ウン。\n　これから君達を抱えてどうなるか\n　分からないけど、お祝いだからね」",
-  "en": "",
+  "en": "“...Yes. I have no idea what will become\nof me with all of you on my hands, but\nthis is a celebration, after all.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:016864",
   "jp": "「良く言うぜ。\n　そんなに嫌なら帰ってもいいんだぜ。\n　もうあそこにお前がいる必要は無い」",
-  "en": "",
+  "en": "“Look who’s talkin’. If ya hate it that\nmuch, ya can go on home. There’s no\nneed for ya to be there anymore.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:016a68",
   "jp": "「……偶に意地の悪い事を言うな、君は。\n　君とノインさんをあそこに残すのは不安\n　だから善意で残ってあげるんだよ、僕は」",
-  "en": "",
+  "en": "“...You do say spiteful things at times. I would\nworry, leaving you and Neun-san there, so I am\nstaying on out of the goodness of my heart.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:016c90",
   "jp": "「ヘッ、良く言うな。\n　買い物すら一人で出来ないくせによ」",
-  "en": "",
+  "en": "“Heh, that’s rich. Ya can’t\neven go shoppin’ by yourself.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:016d94",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:016e38",
   "jp": "「なぁ、聞いてくれよ、#Name[4]。\n　コイツ、カウンターから頭半分出して\n　買ってるんだぜ」",
-  "en": "",
+  "en": "“Hey, get this, #Name[4]. When he\nbuys stuff, he’s got just the top half of\nhis head pokin’ out over the counter.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:01703c",
   "jp": "「……恭介君！」",
-  "en": "",
+  "en": "“...Kyosuke-kun!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:0170c4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:01721c",
   "jp": "「……って、オヤ。\n　もう心ここにあらずっていう感じだね」",
-  "en": "",
+  "en": "“...Oh, my. It would seem her\nheart is already elsewhere.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:01731c",
   "jp": "「まぁ、なー。\n　こんだけ騒いで何だが、当たり前だろ。\n　だから、そんなお前達に俺達からお祝いだ」",
-  "en": "",
+  "en": "“Well, yeah. After all the racket we’ve made, too,\nbut who can blame her? So here’s a present to the\ntwo of ya, from the two of us.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0174c0",
   "jp": "「トワイライト・ショウ　観劇チケット」\nを手に入れました",
-  "en": "",
+  "en": "“Twilight Show Theatre Ticket” obtained",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:0178dc",
   "jp": "「……二人でいってらっしゃい。\n　時間は今日の夜からです。",
-  "en": "",
+  "en": "“...Do go together, the two of\nyou. It begins this evening.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:017980",
   "jp": "こんな高価なものは受け取れないという\n#Name[4]……。",
-  "en": "",
+  "en": "#Name[4] said that she could not possibly accept\nanything so expensive...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:017a20",
   "jp": "しかし二人は断固として受け取らない……。\nならば四人で行こうと提案するが……。",
-  "en": "",
+  "en": "But the two of them flatly refused to take the\ntickets back... Then why not go all four together,\nshe suggested, but...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:017bec",
   "jp": "「……\n　残念ながら僕達はまだやる事があるので」",
-  "en": "",
+  "en": "“... Unfortunately, we still\nhave things to attend to.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:017da0",
   "jp": "「エッ？　俺達にはもう用なんて」",
-  "en": "",
+  "en": "“Huh? We ain’t got nothin’ left to...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:017f10",
   "jp": "「……野暮天」",
-  "en": "",
+  "en": "“...You oaf.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:018074",
   "jp": "「ン？　あぁ、そうだった。\n　そうそう、やんごとなき可及的速やかに\n　処理すべき問題があったな、ウン」",
-  "en": "",
+  "en": "“Hm? Oh, yeah, right. That’s right, we got a most\naugust matter that’s gotta be dealt with as speedily\nas possible. Yup.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0181cc",
   "jp": "「ってわけで、二人で行ってくれ、二人で」",
-  "en": "",
+  "en": "“So there ya have it. You\ntwo go. Just the two of ya.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:018290",
   "jp": "「………………嘘が下手だな」",
-  "en": "",
+  "en": "“...You are a terrible liar.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:018404",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0188c0",
   "jp": "「……あぁ、そうそう。これも、やる」",
-  "en": "",
+  "en": "“...Oh, yeah, that’s right. Have this, too.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:018924",
   "jp": "「古ぼけた豪奢な金時計」を渡された",
-  "en": "",
+  "en": "“Old and Splendid Gold Watch” was handed to her",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0189bc",
   "jp": "「これは……あの時の……」",
-  "en": "",
+  "en": "“This is... from that time...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:018b2c",
   "jp": "「そんな目で睨むない。\n　あの時と同じ気持ちで渡すんじゃあない」",
-  "en": "",
+  "en": "“Don’t glare at me like that. I ain’t givin’ it to ya\nfeelin’ the way I did back then.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:018c34",
   "jp": "「むしろ、俺が閣下のことを……\n　ファウストのことを吹っ切れたから\n　渡すんだ」",
-  "en": "",
+  "en": "“It’s more like, I’m over His Excellency... I’m over\nFaust now. That’s why I’m givin’ it to ya.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:018d54",
   "jp": "「聖君……」",
-  "en": "",
+  "en": "“Hijiri-kun...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:018eb8",
   "jp": "「俺ぁあの空間で……最後にファウストの\n　気持ちがわかった気がするんだ」",
-  "en": "",
+  "en": "“In that place, at the very end... I feel like I finally\ngot what was in Faust’s heart.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:019084",
   "jp": "「ファウストは最初から全体を見通していた\n　……愛情も何もかも、全部俺の一人相撲\n　だったってわけだ」",
-  "en": "",
+  "en": "“Faust saw the whole of it, right from the start...\nThe love and all the rest, it was just me wrestlin’\nwith myself the whole time.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:01929c",
   "jp": "「だから俺は過去の感情と……\n　閣下と決別する」",
-  "en": "",
+  "en": "“So I’m partin’ ways with how I used to feel... and\nwith His Excellency.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:019450",
   "jp": "「その金時計はその証明に……\n　お前に持っていて欲しいんだ」",
-  "en": "",
+  "en": "“That gold watch is the proof of\nit... and I want you to have it.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0194f8",
   "jp": "「古ぼけた豪奢な金時計」を手に入れた",
-  "en": "",
+  "en": "“Old and Splendid Gold Watch” obtained",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0195b0",
   "jp": "「ええ。大事に持っているわ」",
-  "en": "",
+  "en": "“Yes. I shall treasure it.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:019724",
   "jp": "「応」",
-  "en": "",
+  "en": "“Aye.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:0198d4",
   "jp": "「……#Name[4]さん。\n　そろそろ行かないと\n　間に合わなくなるのでは？」",
-  "en": "",
+  "en": "“...#Name[4]-san. If you do not\nleave soon, will you not be late?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:0199f0",
   "jp": "「ああ、そうね、いっけない。\n　ありがとう！　二人とも！」",
-  "en": "",
+  "en": "“Oh, yes, dear me! Thank you! Both of you!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "122:019ba8",
   "jp": "「……ええ、気をつけて」",
-  "en": "",
+  "en": "“...Yes. Do take care.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:019dcc",
   "jp": "「テメェ……」",
-  "en": "",
+  "en": "“Why, you...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:019f28",
   "jp": "「……横恋慕はなしですよ」",
-  "en": "",
+  "en": "“...No pining after another man’s sweetheart, now.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:01a090",
   "jp": "「……僕だって諦めたのですから」",
-  "en": "",
+  "en": "“...Even I have given up, after all.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:01a1fc",
   "jp": "「ア～ア、畜生め！\n　良、今日はめいっぱい遊んでやろうぜ」",
-  "en": "",
+  "en": "“Aaah, damn it all! Right, today we’re gonna live it\nup for all we’re worth!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "122:01a3b0",
   "jp": "「……仕様がない人ですね。\n　たまにはいいでしょう」",
-  "en": "",
+  "en": "“...You are quite hopeless. Well,\nonce in a while, I suppose.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:01a804",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01a97c",
   "jp": "「……不思議だな。一緒に来たのが\n　もう何年も前の事みたいだよ」",
-  "en": "",
+  "en": "“...How strange. It feels like years and years ago\nthat we came here together.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01aad4",
   "jp": "「#Name[4]、本当にありがとう。\n　何もかも君のお陰だ」",
-  "en": "",
+  "en": "“#Name[4], thank you, truly. I owe it all to you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01abd0",
   "jp": "「君のお陰で今僕はここにいる、\n　分かるね」",
-  "en": "",
+  "en": "“Thanks to you, I am here now. You understand\nthat, don’t you?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01acc4",
   "jp": "「これからの人生は君と共に歩もう。\n　そして今、\n　この瞬間からもう一度始めるんだ」",
-  "en": "",
+  "en": "“Let me walk the rest of my life\ntogether with you. And now, from\nthis very moment, we’ll begin again.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01ae0c",
   "jp": "「お手を、お嬢さん」",
-  "en": "",
+  "en": "“Your hand, young lady.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "122:01b28c",
   "jp": "強大な妖魔が襲い掛かってきた！",
-  "en": "",
+  "en": "A mighty yoma attacked!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "122:01b7e4",
   "jp": "（ここに来ても仕方ないわね）",
-  "en": "",
+  "en": "(There’s no use in coming here.)",
   "box": "dialogue",
   "speaker": ""
  }

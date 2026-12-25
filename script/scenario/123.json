@@ -16,1158 +16,1158 @@
  {
   "id": "123:004b4c",
   "jp": "ストーンヘンジ－－。",
-  "en": "",
+  "en": "Stonehenge—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:004d04",
   "jp": "神代町に古くからある、謎の巨石群だ……\n一説には宇宙との交信施設とも古代日本の\n祭事場の跡とも言われているが、",
-  "en": "",
+  "en": "Mysterious megaliths, in Kamiyo Town since long\nago... Some said they were for contacting outer\nspace, others a ritual site of ancient Japan,",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:004e08",
   "jp": "真相は解明されておらず、神代町\nミステリーのひとつとされている。\nしかしこの場所に来ると受験に合格したり",
-  "en": "",
+  "en": "but the truth was never uncovered, and they became\none of Kamiyo Town’s mysteries. Yet it was said\nthat coming here helped you pass your exams",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:004f08",
   "jp": "スポーツでいい結果を残せるなど\nいわくつきの場所だ……",
-  "en": "",
+  "en": "or do well in sports, among other such tales...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:0050b4",
   "jp": "「ウオオ、スゲェ！\n　なんだこれ、なんだこれ！」",
-  "en": "",
+  "en": "“Whooa, that’s awesome!\nWhat is this, what IS this!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:00525c",
   "jp": "「これは……\n　すごいな、なんだこの石は？」",
-  "en": "",
+  "en": "“This is... incredible. What are these stones?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:005350",
   "jp": "「なんだこれ！　こんなのあるなんて、\n　神代町、不思議すぎるだろ！」",
-  "en": "",
+  "en": "“What the hell is this!? They’ve got stuff like this\nhere? Kamiyo Town’s just too weird!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:0055cc",
   "jp": "「それにしても、本当に見事ね……」",
-  "en": "",
+  "en": "“Still, they really are magnificent...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00562c",
   "jp": "神代町を訪れたものはたいてい\n同じような反応をする……",
-  "en": "",
+  "en": "Most people who visited Kamiyo Town reacted in\nmuch the same way...",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0057e8",
   "jp": "「ン？　待って、この石……」",
-  "en": "",
+  "en": "“Hm? Wait, this stone...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0059b4",
   "jp": "「オイオイ、何気安く触ってるんだ！？\n　崩れたらどうすんだよ！」",
-  "en": "",
+  "en": "“Hey, hey, don’t just go touchin’\nit! What if it falls down!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:005b78",
   "jp": "「崩れるわけないでしょ！\n　っていうか、\n　あんた達何にも思わないわけ！？」",
-  "en": "",
+  "en": "“As if it would fall down! And anyway, don’t you\ntwo feel anything at all!?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:005d74",
   "jp": "「スゴイわぁ～、ビンビンきてる！」",
-  "en": "",
+  "en": "“Ooh, it’s amaaazing! I can feel\nit tingling right through me!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:005eec",
   "jp": "「#Name[2]はわかってるわよね？」",
-  "en": "",
+  "en": "“You can tell, can’t you, #Name[2]?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0062f8",
   "jp": "「ええ、そうよ。\n　やっぱり貴方ってすごいわ～、\n　って住人なんだから当然かしら？」",
-  "en": "",
+  "en": "“Yes, that’s it! You really are something, aren’t\nyou? Or is that only natural, since you live here?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00654c",
   "jp": "「やっぱりわかってるわよね」",
-  "en": "",
+  "en": "“I just knew you could tell.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:006710",
   "jp": "「え？　わかってなかったの！？」",
-  "en": "",
+  "en": "“Huh? You couldn’t tell!?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0068d8",
   "jp": "「そうそう、きっと便利になるわよ～」",
-  "en": "",
+  "en": "“That’s right, I’m sure it’ll come in very handy!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:006aa4",
   "jp": "「オイ、二人で話を進めるなよ」",
-  "en": "",
+  "en": "“Hey, don’t go runnin’ ahead, just the two of you.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:006c74",
   "jp": "「ああ、どういうことだ？」",
-  "en": "",
+  "en": "“Yeah. What’s this about?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:006de4",
   "jp": "「二人とも、この石に触れてみなさい」",
-  "en": "",
+  "en": "“Both of you, try touching this stone.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00711c",
   "jp": "「ゲェッ！　何だ、いまの！？\n　変な声が聞こえた……」",
-  "en": "",
+  "en": "“Geh! What the hell was that just now!? I heard\nsome weird voice...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:00721c",
   "jp": "「これは……新しい力？」",
-  "en": "",
+  "en": "“Is this... a new power?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:0073e8",
   "jp": "「ええ、個々の業（カルマ）を、\n　新しい能力と交換できるみたいね」",
-  "en": "",
+  "en": "“Yes. It seems we can each trade in our own karma\nfor new abilities.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0075ac",
   "jp": "「ウオオ、すげぇ便利じゃん、これ！」",
-  "en": "",
+  "en": "“Whooa, that’s crazy handy!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:007728",
   "jp": "「スゲェエエエエ！\n　ますますミステリー過ぎる！」",
-  "en": "",
+  "en": "“Awesooome! It’s even more of a mystery now!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:007874",
   "jp": "さすが、いわくのある\nストーンヘンジだ……",
-  "en": "",
+  "en": "Just what you’d hope for from Stonehenge, with all\nthose stories about it...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:00790c",
   "jp": "「ストーンヘンジ」が使えるようになりました\n「ストーンヘンジ」に訪れるとスキルを\n習得できます",
-  "en": "",
+  "en": "“Stonehenge” can now be used.\nVisit “Stonehenge” to learn skills.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:008148",
   "jp": "「ン？　これは」",
-  "en": "",
+  "en": "“Hm? What’s this?”",
   "box": "dialogue",
   "speaker": "宝生"
  },
  {
   "id": "123:0082a4",
   "jp": "「矢張り、気付かれましたか……」",
-  "en": "",
+  "en": "“I thought you would notice, sir...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:008478",
   "jp": "「さすがですね！\n　俺もすぐに気付いたんですけど！」",
-  "en": "",
+  "en": "“That’s our Hosho-san! ‘Course,\nI noticed it right away, too!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:00868c",
   "jp": "「ほんっっとに調子いいんだから……」",
-  "en": "",
+  "en": "“You are sooo full of it, honestly...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00874c",
   "jp": "「最後まで疑ってたのは誰よ」",
-  "en": "",
+  "en": "“And who was it that kept\ndoubting to the very end?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:008804",
   "jp": "「鏡子、うるせぇよ」",
-  "en": "",
+  "en": "“Shut up, Kyoko.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:0088b4",
   "jp": "「どの口が調子のいい嘘を\n　ついてるのかしら～？」",
-  "en": "",
+  "en": "“Which mouth is it that’s telling those smooth little\nlies, I wonder?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:008a6c",
   "jp": "「いてて、ごめんなさい！\n　ごめんなひゃい！」",
-  "en": "",
+  "en": "“Ow, ow, I’m sorry! I’m shorry!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:008cd4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "宝生"
  },
  {
   "id": "123:008d78",
   "jp": "「ふうん。こんなのまであるとはね」",
-  "en": "",
+  "en": "“Well, well. So you’ve even got one of these.”",
   "box": "dialogue",
   "speaker": "宝生"
  },
  {
   "id": "123:008e34",
   "jp": "「すごいね、神代町は。\n　ますます興味が湧いてきたよ」",
-  "en": "",
+  "en": "“Quite a place, this Kamiyo Town. I’m getting more\nand more curious about it.”",
   "box": "dialogue",
   "speaker": "宝生"
  },
  {
   "id": "123:008fe0",
   "jp": "「はい、ありがとうございます！」",
-  "en": "",
+  "en": "“Yes, sir! Thank you very much!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:009040",
   "jp": "マドカはこの町の住人ではない……\nどうやら宝生はマサクの面々を少し\nおかしくしてしまうようだ……",
-  "en": "",
+  "en": "Madoka didn’t even live in this town...\nIt seemed that Hosho made everyone\nfrom Masak Mavdil act a little funny...",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:009af8",
   "jp": "神代町巨石群－－。\n神代町に古くからある、謎の巨石群だ……",
-  "en": "",
+  "en": "The Kamiyo Megaliths—\nMysterious megaliths, in Kamiyo Town since long\nago...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:009b9c",
   "jp": "一説には古代日本の祭事場の跡とも、\n旧幕府の研究施設とも言われているが、\n真相は解明されておらず、",
-  "en": "",
+  "en": "Some said they were the remains of a ritual site of\nancient Japan, others a research facility of the old\nshogunate, but the truth had never been uncovered,",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:009c98",
   "jp": "迷信を嫌う政府によって出入りを\n禁止されている。しかしこの場所に来ると\n子供が安産だったり、",
-  "en": "",
+  "en": "and the superstition-hating government had\nforbidden all entry. Even so, it was said that those\nwho came here would have an easy childbirth,",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:009d8c",
   "jp": "戦場から無事に戻れるとされており、\nこっそりここにお参りに来る者は\n後を絶たない……",
-  "en": "",
+  "en": "or would come home safe from the\nbattlefield, and there was no end to the\npeople who stole in to offer up a prayer...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:00a02c",
   "jp": "「……ここは立ち入り禁止ですよ。\n　もしも見つかったら……」",
-  "en": "",
+  "en": "“...Entry is forbidden here.\nIf we should be found...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00a130",
   "jp": "「大丈夫大丈夫！\n　俺ァ、ここに参らないと、\n　どうも落ち着かなくてだなァ」",
-  "en": "",
+  "en": "“It’s fine, it’s fine! Me, I just can’t settle down till\nI’ve said my prayers here, y’see.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00a270",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00a428",
   "jp": "「あ、ヒジリ！」",
-  "en": "",
+  "en": "“Ah, Hijiri!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00a588",
   "jp": "「……手習い前の子供でもあるまいし」",
-  "en": "",
+  "en": "“...One would think he was a\nchild too young for his letters.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00a700",
   "jp": "「とにかく、追いかけよう」",
-  "en": "",
+  "en": "“In any case, let’s go after him.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00aa0c",
   "jp": "「間近で見ると益々凄い。\n　そう思いはしねェか、#Name[4]？」",
-  "en": "",
+  "en": "“They’re even grander up close.\nDon’t you think so, #Name[4]?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00ae60",
   "jp": "「おう！　なんだか活力が湧くんだ。\n　これは普通のもんじゃあるめぇ」",
-  "en": "",
+  "en": "“Aye! Fills me with vigor, somehow. This can’t be\nany ordinary thing.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00b078",
   "jp": "「ああ、もう、説教はたくさんだ」",
-  "en": "",
+  "en": "“Aah, enough already. I’ve had my fill of sermons.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00b240",
   "jp": "「見つかったら……って、\n　今まで散々沢山の奴がこっそり\n　参拝に来てるんだ、見つからねぇよ」",
-  "en": "",
+  "en": "“‘If we’re found’...? Look, droves of folk have been\nsneakin’ in here to pray all this time. We ain’t\ngonna be found.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00b4a0",
   "jp": "「って、おいおい、\n　一寸精力的になりすぎやしねぇか？」",
-  "en": "",
+  "en": "“Hey, hey, ain’t you gettin’\na mite too full of vigor?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00b704",
   "jp": "「ア！　この力は……」",
-  "en": "",
+  "en": "“Ah! This power...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00b85c",
   "jp": "「……ノインさん？」",
-  "en": "",
+  "en": "“...Neun-san?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00b9c4",
   "jp": "「ファウストに言われて居たんだ。\n　この町に強力な磁場がある」",
-  "en": "",
+  "en": "“Faust had told me about it. There is a powerful\nmagnetic field in this town.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00bacc",
   "jp": "「……磁場？」",
-  "en": "",
+  "en": "“...A magnetic field?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00bb74",
   "jp": "「そう。#Name[4]、この石に触れてみなよ」",
-  "en": "",
+  "en": "“That’s right. #Name[4], try touching this stone.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00c040",
   "jp": "「#Name[4]！？　何があった？」",
-  "en": "",
+  "en": "“#Name[4]!? What happened?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00c0d4",
   "jp": "「ええ……\n　はっきりとは言えないのだけれど……\n　新しい力を得たみたい」",
-  "en": "",
+  "en": "“Yes... I cannot say for certain, but... I seem to\nhave gained a new power.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "123:00c214",
   "jp": "「ウン、今までの経験を生かして、\n　新しい能力がここで習得できる」",
-  "en": "",
+  "en": "“Mm. Here, you can put all you’ve been through to\nuse and learn new abilities.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "123:00c3dc",
   "jp": "「ウオオ、すげぇ便利じゃないか、これ」",
-  "en": "",
+  "en": "“Whoa, now that’s damned handy, ain’t it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00c550",
   "jp": "「……はぁ」",
-  "en": "",
+  "en": "“...Haah.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "123:00c6b0",
   "jp": "「神代町巨石群」が使えるようになりました\n「神代町巨石群」に訪れると\nスキルを習得できます。",
-  "en": "",
+  "en": "“Kamiyo Megaliths” can now be used. Visit “Kamiyo\nMegaliths” to learn skills.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:00d454",
   "jp": "ノイズネット－－。",
-  "en": "",
+  "en": "NoiseNet—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:00d4a4",
   "jp": "キーボードを叩く音、\nその先にムコウ島君がいる……",
-  "en": "",
+  "en": "The clatter of a keyboard, and beyond it,\nMukojima-kun...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "123:00d650",
   "jp": "「いらっしゃい。何の用でしょーか」",
-  "en": "",
+  "en": "“Welcome. And what would you be wanting?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00d6b0",
   "jp": "どうしよう……？",
-  "en": "",
+  "en": "What should I do...?",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00d7a8",
   "jp": "何をしているのか聞く",
-  "en": "",
+  "en": "Ask what he’s doing",
   "box": "choice"
  },
  {
   "id": "123:00d7f8",
   "jp": "寂しくないのか聞く",
-  "en": "",
+  "en": "Ask if he isn’t lonely",
   "box": "choice"
  },
  {
   "id": "123:00dc58",
   "jp": "「あんたにはわからないこと」",
-  "en": "",
+  "en": "“Nothing you’d understand.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00dcb4",
   "jp": "やっぱり可愛くない……",
-  "en": "",
+  "en": "He really wasn’t cute at all...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00df9c",
   "jp": "「寂しい？　フン」",
-  "en": "",
+  "en": "“Lonely? Hmph.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00e338",
   "jp": "「何だよ、うるさいなぁ」",
-  "en": "",
+  "en": "“What? You’re so annoying.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00e390",
   "jp": "ムコウ島君が向き直る……",
-  "en": "",
+  "en": "Mukojima-kun turned to face us...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00e4f4",
   "jp": "「ほんっと、可愛くないわねぇ。\n　尋ねてるだけじゃない」",
-  "en": "",
+  "en": "“Honestly, you’re not cute\nat all. We’re only asking.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00e5f8",
   "jp": "「何が聞きたいんだよ。\n　ネット検索もさせてやってるだろ」",
-  "en": "",
+  "en": "“What do you want to know? I already let you do\nyour net searches here, don’t I?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00e69c",
   "jp": "異変が起こるまで”ムコウ島君”というのは\n単なる噂でしかなく、ここまで堂々と姿を\n現していなかったはずだが……",
-  "en": "",
+  "en": "Until the strange events began, “Mukojima-kun”\nhad been nothing more than a rumor. He shouldn’t\nhave been showing himself this openly...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00e804",
   "jp": "「うーん、そうなんだよ。\n　実は俺もそれが不思議で色々調べてるんだ」",
-  "en": "",
+  "en": "“Hmm, yeah, that’s just it. Actually, I think it’s\nweird, too, so I’ve been looking into it.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00ea28",
   "jp": "「恐らく、”力”でこの町自体が異界と\n　化しているんだろう」",
-  "en": "",
+  "en": "“Most likely, the ‘power’ has turned this town itself\ninto another world.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:00eb2c",
   "jp": "「だから君みたいな存在が現れた」",
-  "en": "",
+  "en": "“And that’s why someone like you has appeared.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:00ed00",
   "jp": "「ゲッ、じゃあムコウ島みたいなのが\n　そこかしこにいるってことか？」",
-  "en": "",
+  "en": "“Geh, so you’re sayin’ there’s guys like Mukojima\nall over the place?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:00ef24",
   "jp": "「ちょっと。変なこと言わないでくれる？」",
-  "en": "",
+  "en": "“Hey. Would you not say creepy things like that?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00f100",
   "jp": "「いや、よく考えろ。今までそんな奴に\n　会ってないだろ」",
-  "en": "",
+  "en": "“No, think about it. We haven’t met anyone like\nthat so far, have we?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:00f200",
   "jp": "「つまり、ムコウ島君、お前は特例なんだよ」",
-  "en": "",
+  "en": "“In other words, Mukojima-kun,\nyou’re a special case.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:00f2c8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00f36c",
   "jp": "「だからもしかしたらお前が情報収集\n　しても原因はわからないかもしれない」",
-  "en": "",
+  "en": "“So even if you keep on gathering information, you\nmay never find out the cause.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:00f480",
   "jp": "「原因……」",
-  "en": "",
+  "en": "“The cause...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00f52c",
   "jp": "「あんたたちに話す事じゃないけど、\n　もしかしたら、それ、\n　俺の死因にあるのかも」",
-  "en": "",
+  "en": "“Not that it’s any of your business, but maybe it’s\ngot to do with my cause of death.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00f78c",
   "jp": "「死因～？」",
-  "en": "",
+  "en": "“Your cause of death?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:00f838",
   "jp": "「ああ。\n　実は俺、自分が何で死んだか知らないんだ」",
-  "en": "",
+  "en": "“Yeah. The truth is, I don’t know what I died of.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00fa4c",
   "jp": "「ちょっと、それってどういう……」",
-  "en": "",
+  "en": "“Wait, what do you mean by that...?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:00fb0c",
   "jp": "「そう、普通はみんな自分の死因を\n　知っている。でも、俺はとにかく\n　ここから離れられない」",
-  "en": "",
+  "en": "“Right, normally everybody knows their own cause\nof death. But all I know is, I can’t leave this place.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00fc64",
   "jp": "「”カミヨリ”ってのが起きたおかげで\n　キーボードには触れるようになったからさ」",
-  "en": "",
+  "en": "“And thanks to this ‘Kamiyori’ thing happening, I\ncan touch a keyboard now.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00fd80",
   "jp": "「暇つぶしに色々調べてるだけなんだ」",
-  "en": "",
+  "en": "“So I’m just looking stuff up to kill time.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:00ff58",
   "jp": "「もしかして、それって、あれか？\n　この場所に未練とか原因があるってこと？」",
-  "en": "",
+  "en": "“Hey, so maybe it’s, y’know, one of\nthose things? Like, there’s some regret\nor some reason tyin’ you to this place?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:010070",
   "jp": "「そうかもしれないし、\n　そうじゃないかもしれない」",
-  "en": "",
+  "en": "“Maybe it is, maybe it isn’t.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010284",
   "jp": "「はっきりしないわねぇ」",
-  "en": "",
+  "en": "“You’re not being very clear, you know.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:01033c",
   "jp": "「仕方ないだろ。\n　俺にもよくわからないんだから」",
-  "en": "",
+  "en": "“What do you expect? I don’t really get it myself.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010550",
   "jp": "「ネットカフェだし、あれじゃないか？\n　感電とか、そういうの」",
-  "en": "",
+  "en": "“It’s a net cafe, so maybe it’s that? Like, you got\nelectrocuted or somethin’.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:01065c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010704",
   "jp": "「返事をする気にもなれないほど\n　短慮な考えだね」",
-  "en": "",
+  "en": "“That idea’s so half-baked, I\ndon’t even feel like answering.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010800",
   "jp": "「ていうか、君達、よほど暇なの？\n　こんなところで俺の相手してるなんてさ」",
-  "en": "",
+  "en": "“Anyway, do you guys have that much time on your\nhands? Hanging around a place like this with me.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010914",
   "jp": "「しゃーないだろ。\n　打つ手がないのは事実なんだから」",
-  "en": "",
+  "en": "“Gimme a break. Fact is, we’ve got no moves left.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:010b28",
   "jp": "「実は次の行動がまだ決まってないんだ。\n　それをこれから検討しようと思っててな」",
-  "en": "",
+  "en": "“The truth is, we haven’t settled on our next move\nyet. We were just about to go over it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:010c44",
   "jp": "「フン。だったら早くしてくれよ。\n　これが収まれば俺も成仏できるかも\n　しれないだろ」",
-  "en": "",
+  "en": "“Hmph. Then hurry it up, will you? If this all dies\ndown, maybe I’ll get to rest in peace, too.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:010ea8",
   "jp": "「ったく、つくづく可愛くねぇガキだな」",
-  "en": "",
+  "en": "“Sheesh, you are one seriously uncute brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:010f6c",
   "jp": "「余計なお世話だよ……」",
-  "en": "",
+  "en": "“Mind your own business...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:011024",
   "jp": "「どうせ暇なら、黄色い財布を\n　探してきてくれないかな」",
-  "en": "",
+  "en": "“If you’ve got nothing to do anyway, how about\nfinding me a yellow wallet?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:01123c",
   "jp": "「黄色い財布？」",
-  "en": "",
+  "en": "“A yellow wallet?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:0112ec",
   "jp": "「うん。ずっとそれが頭から離れないんだ。\n　もしかしたらそれ、\n　俺の大事なものなのかも」",
-  "en": "",
+  "en": "“Yeah. I can’t get it out of my head. Maybe it’s\nsomething important to me.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:011440",
   "jp": "「何かのついででいいからさ。\n　見つけたら持ってきてくれよ」",
-  "en": "",
+  "en": "“Just whenever you’re out doing something else. If\nyou find it, bring it to me, okay?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0114e8",
   "jp": "どうしよう……？",
-  "en": "",
+  "en": "What should I do...?",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:011638",
   "jp": "断る",
-  "en": "",
+  "en": "Refuse",
   "box": "choice"
  },
  {
   "id": "123:011678",
   "jp": "承諾する",
-  "en": "",
+  "en": "Agree",
   "box": "choice"
  },
  {
   "id": "123:011ad0",
   "jp": "「うん、無理にとは言わない。\n　さっさとこの現象おさめてくれるほうが\n　嬉しいし」",
-  "en": "",
+  "en": "“Fine, I’m not gonna force you. I’d\nbe happier if you just hurried up\nand put a stop to all this, anyway.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:011cc8",
   "jp": "「ったく、本当に可愛くねぇガキだな」",
-  "en": "",
+  "en": "“Sheesh, you really are one uncute brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012064",
   "jp": "「うん、じゃあお願い」",
-  "en": "",
+  "en": "“Okay. It’s all yours, then.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0121c4",
   "jp": "「ありがとう、くらい言えねぇのかよ」",
-  "en": "",
+  "en": "“Can’t you even manage a ‘thank you’?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012924",
   "jp": "「ホラ、見つけてきてやったぜ。\n　#Name[2]が」",
-  "en": "",
+  "en": "“Here, we found it for ya. Well, #Name[2] did.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012a1c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:012a64",
   "jp": "「黄色い財布」を渡した！",
-  "en": "",
+  "en": "“Yellow Wallet” handed over!",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:012b1c",
   "jp": "「そうそう、これこれ」",
-  "en": "",
+  "en": "“Yeah, yeah, this is the one.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:012bcc",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012c70",
   "jp": "「って、そんだけかよ！\n　なんか満足して成仏～、\n　とかねぇの！？」",
-  "en": "",
+  "en": "“Wait, that’s it!? Aren’t you gonna, like, feel all\nsatisfied and pass on or somethin’!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012dac",
   "jp": "「ないみたいだね」",
-  "en": "",
+  "en": "“Doesn’t look like it.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:012e58",
   "jp": "「チェッ、つまんねぇ」",
-  "en": "",
+  "en": "“Tch, what a letdown.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:013020",
   "jp": "「まぁまぁ、良かったじゃないの！」",
-  "en": "",
+  "en": "“Now, now, isn’t this wonderful!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0130e0",
   "jp": "「頭撫でようとするなんて、\n　ちょっと頭が足りてないよね、オバサン」",
-  "en": "",
+  "en": "“Trying to pat me on the head? You’re not quite\nright in the head, are you, Auntie?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0131ec",
   "jp": "「オバ……ッ」",
-  "en": "",
+  "en": "“Aun...!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0133ac",
   "jp": "「それにしても、財布が気がかりで\n　成仏できないなんてお前もどっかの誰かに\n　負けず劣らず守銭奴だな」",
-  "en": "",
+  "en": "“Still, can’t rest in peace ’cause you’re worried\nabout your wallet? You’re every bit as big a\nmoney-grubber as a certain somebody.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:013800",
   "jp": "「誰が守銭奴だ～！」",
-  "en": "",
+  "en": "“Who’s a money-grubber!?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "123:0138b0",
   "jp": "「だ～！」",
-  "en": "",
+  "en": "“Grubber!?”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "123:013eb8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:013f38",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "123:013fdc",
   "jp": "「強ち否定できないかも、それ」",
-  "en": "",
+  "en": "“I can’t exactly deny it, actually.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:014098",
   "jp": "「なんか思い出してきた……これ、\n　母さんに初めて買ってもらった財布だ」",
-  "en": "",
+  "en": "“I’m starting to remember... This is the first wallet\nmy mom ever bought me.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0141ac",
   "jp": "「確か……何かで１位になった記念に\n　じゃなかったかな」",
-  "en": "",
+  "en": "“I think... it was to celebrate me\ncoming in first at something.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0142b0",
   "jp": "「……ふん、こんなのに縛られている\n　なんて俺も女々しいよな」",
-  "en": "",
+  "en": "“...Hmph. Tied down by a thing like this... I’m\npretty pathetic myself.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:01464c",
   "jp": "「ウン、わかっただけ良かったかも。\n　って、何俺より喜んでるんだよ」",
-  "en": "",
+  "en": "“Yeah, maybe it’s good just to have found that out.\nHey, how come you’re happier about it than I am?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:01475c",
   "jp": "「ほんっと、子供だね、あんたって」",
-  "en": "",
+  "en": "“You really are such a kid, you know that?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:01486c",
   "jp": "「わかってるんだから大声出すなよ、\n　もういわねーよ」",
-  "en": "",
+  "en": "“I know, I know, so don’t yell. I won’t say it again.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0149bc",
   "jp": "「フッ、\n　何あんたが泣きそうな顔してるんだ」",
-  "en": "",
+  "en": "“Heh. What are you looking\nlike you’re about to cry for?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:014b08",
   "jp": "「えっ？　何いってるんだ？」",
-  "en": "",
+  "en": "“Huh? What are you talking about?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:014c14",
   "jp": "「道に落ちたこれを拾おうとして、\n　俺は車に……」",
-  "en": "",
+  "en": "“I went to pick this up off the road, and a car...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0150d0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:015174",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:015218",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "123:015534",
   "jp": "「相変わらず、本名は思い出せないけど」",
-  "en": "",
+  "en": "“I still can’t remember my real name, though.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0155f4",
   "jp": "「！？\n　名前って忘れてるだけだったのね」",
-  "en": "",
+  "en": "“!? You mean you’d only forgotten your name?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "123:0156e8",
   "jp": "「ああ、そうだよ。\n　誰も隠してるとは言ってないじゃないか」",
-  "en": "",
+  "en": "“Yeah, that’s right. Nobody\never said I was hiding it.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015904",
   "jp": "「ハハ……ほんっと、可愛くねぇガキ」",
-  "en": "",
+  "en": "“Ha ha... You really are one uncute brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:0159c8",
   "jp": "「………………#Name[1]、サンキュ」",
-  "en": "",
+  "en": "“...Thanks, #Name[1].”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015bf4",
   "jp": "「そうそう、#Name[1]。\n　良かったらこれ、もっててくれないかな」",
-  "en": "",
+  "en": "“Oh yeah, #Name[1]. If you don’t mind, could you\nhold on to this for me?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015d00",
   "jp": "「なんか、その方がいい気がする」",
-  "en": "",
+  "en": "“I kinda feel like that’d be better.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015dc0",
   "jp": "「俺、もう使えないしね」",
-  "en": "",
+  "en": "“It’s not like I can use it anymore.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015e18",
   "jp": "大事なものなのではないのか？\nと尋ねると……",
-  "en": "",
+  "en": "When I asked if it wasn’t\nsomething important to him...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015f10",
   "jp": "「いーんだ」",
-  "en": "",
+  "en": "“It’s fiiine.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:015fbc",
   "jp": "「それよりも、中に俺の本名が\n　あるかもしれない」",
-  "en": "",
+  "en": "“More to the point, my real name might be\nsomewhere inside.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:0160bc",
   "jp": "「そんで、できたら母さんを探して\n　くれないかな。そんで、これ渡して\n　やってくんないかな」",
-  "en": "",
+  "en": "“So, if you can, could you look for my mom? And\nthen, could you give her this for me?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:016210",
   "jp": "「なんかそうした方がいいと思うんだ」",
-  "en": "",
+  "en": "“I just kinda feel like that’s what I should do.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:016274",
   "jp": "「黄色い財布」を手に入れた！",
-  "en": "",
+  "en": "“Yellow Wallet” obtained!",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "123:01634c",
   "jp": "「頼んだぜ、#Name[1]」",
-  "en": "",
+  "en": "“I’m counting on you, #Name[1].”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  }

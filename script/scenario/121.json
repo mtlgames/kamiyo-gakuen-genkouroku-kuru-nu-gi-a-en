@@ -16,2870 +16,2870 @@
  {
   "id": "121:0049cc",
   "jp": "現代その後……",
-  "en": "",
+  "en": "The Present: Afterwards...",
   "box": "title"
  },
  {
   "id": "121:004d68",
   "jp": "カミヨリを封印した２ヶ月後－－。",
-  "en": "",
+  "en": "Two months after Kamiyori was sealed—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:004dc8",
   "jp": "神代町は、またいつも通り平和な日々に\n戻っていた。",
-  "en": "",
+  "en": "Kamiyo Town had gone back\nto its usual peaceful days.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:004e68",
   "jp": "九藤によって行方が不明になっていた\n女の子も、皆無事に家に戻った様子で、",
-  "en": "",
+  "en": "The girls who had gone missing because of Kudo\nhad all, it seemed, made it home safe and sound.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:004f1c",
   "jp": "神代町を騒がせた行方不明事件も\nこれで幕を引いたようだ。",
-  "en": "",
+  "en": "And with that, the curtain seemed to have come\ndown on the disappearances that had caused such a\nstir in Kamiyo Town.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:004fc0",
   "jp": "ただ、皆一様に居なくなっていた時の記憶は\n一切無く、当分”神隠し”の噂は絶えない\nだろう。",
-  "en": "",
+  "en": "Only, not one of them remembered a thing about\nthe time she was gone, so the ‘spirited away’ rumors\nwouldn’t be dying out for a while.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:0050b4",
   "jp": "そして、僕の隣には、いつも通り誄と\n航がいる。僕は平和で平凡な日常を、\n取り戻したのだ……そう思っていた。",
-  "en": "",
+  "en": "And beside me, same as always, were\nRui and Wataru. I had my peaceful,\nordinary life back... or so I thought.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:0052e4",
   "jp": "「#Name[2]。\n　また神代町に、ヘンな噂があんだけどよ」",
-  "en": "",
+  "en": "“Hey, #Name[2]. There’s another weird rumor going\naround Kamiyo Town.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0053c0",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:00545c",
   "jp": "「真夜中のトウキョウ塔から、怪しい光が\n　この所、毎晩上がってるんだって」",
-  "en": "",
+  "en": "“They say there’s this creepy light coming up from\nTokyo Tower in the middle of the night. Like, every\nsingle night lately.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:005548",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:005704",
   "jp": "「お兄ちゃん、誄も聞いた事がある」",
-  "en": "",
+  "en": "“Rui’s heard about that too, Onii-chan.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:005878",
   "jp": "「誄ちゃんも？　そっか……。\n　また”神隠し”みたいに騒ぎに\n　ならなきゃいいけどよ」",
-  "en": "",
+  "en": "“You too, Rui-chan? Huh... Man, I hope it doesn’t\nblow up into another ‘spirited away’ kinda mess.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0059a0",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:005a3c",
   "jp": "「なんだか、怖い…」",
-  "en": "",
+  "en": "“It’s kinda scary...”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:005ba4",
   "jp": "「大丈夫だよ。\n　誄ちゃんには、俺がいるんだし」",
-  "en": "",
+  "en": "“It’ll be fine. You’ve got me, Rui-chan!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:005c78",
   "jp": "「………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:005d1c",
   "jp": "「よぉ！」",
-  "en": "",
+  "en": "“Yo!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "121:005ef4",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:006168",
   "jp": "「マドカさん！」",
-  "en": "",
+  "en": "“Madoka-san!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:006324",
   "jp": "「出た……」",
-  "en": "",
+  "en": "“Here comes trouble...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0063cc",
   "jp": "「久しぶり！　元気だったか？　って\n　あれから１ヶ月もたってねぇけど……」",
-  "en": "",
+  "en": "“Long time no see! Been keeping well? Not that it’s\neven been a month...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:006480",
   "jp": "マドカたち”マサク・マヴディル”の面々は\n事件終了後一ヶ月の休暇をもらい、\nその間ずっとこの神代町で過ごしていた。",
-  "en": "",
+  "en": "When the case was over, Madoka and the rest of\nMasak Mavdil had been given a month off, and\nthey’d spent all of it here in Kamiyo Town.",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00658c",
   "jp": "その間に神代學園の面々とも友達になり、\n航などマドカ達が京都に帰る\nときには涙ぐんでさえいたが……",
-  "en": "",
+  "en": "In that time they’d made friends with the Kamiyo\nAcademy gang, too. When they left for Kyoto,\nWataru had even gotten teary-eyed...",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0066bc",
   "jp": "（そうか……、\n　あれからもう一ヶ月近く経つんだな……）",
-  "en": "",
+  "en": "(Right... It’s been almost a month since then...)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:006874",
   "jp": "「なんか、不吉な事が起きてそうな……」",
-  "en": "",
+  "en": "“I’ve got a feeling something bad’s going down...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0069f0",
   "jp": "「あ？　酷ぇ言われようだな」",
-  "en": "",
+  "en": "“Huh? That’s a hell of a thing to say.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:006ba4",
   "jp": "「何時こちらへ来たんですか？」",
-  "en": "",
+  "en": "“When did you get here?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:006d18",
   "jp": "「今日！　#Name[2]にちょっと話があって」",
-  "en": "",
+  "en": "“Today! There’s something I need to talk to\n#Name[2] about.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:006eec",
   "jp": "「へぇ～、#Name[2]に。じゃあ、\n　俺と誄ちゃんはここで失礼しますよ」",
-  "en": "",
+  "en": "“Ohhh, to #Name[2], huh? Then me and Rui-chan\nwill just be on our way.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0070b4",
   "jp": "「ん、そうか。悪いな」",
-  "en": "",
+  "en": "“Hm? Oh. Sorry about that.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:007160",
   "jp": "「いえ、いえ。\n　その方が都合が良いんで…」",
-  "en": "",
+  "en": "“No, no. Actually, that works out great for us...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:007230",
   "jp": "「………？」",
-  "en": "",
+  "en": "“...?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:007394",
   "jp": "「都合が良い？」",
-  "en": "",
+  "en": "“Works out great?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0074f8",
   "jp": "「わーー。何でも無いですよ。\n　じゃあ、邪魔になるといけないから、\n　誄ちゃん行こうか」",
-  "en": "",
+  "en": "“Waaah! It’s nothing, nothing! Well, we don’t\nwanna get in your way, so let’s go, Rui-chan!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:007754",
   "jp": "「え？　あ、はい」",
-  "en": "",
+  "en": "“Huh? Oh, okay.”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:007930",
   "jp": "「何か、怪しいよな」",
-  "en": "",
+  "en": "“Something’s fishy there.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0079bc",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:007b18",
   "jp": "「あぁ、話って言うのは……」",
-  "en": "",
+  "en": "“Right, what I wanted to talk about...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:007bf8",
   "jp": "「すまん。\n　もう一度、俺たちに力を貸してくれ！」",
-  "en": "",
+  "en": "“Sorry. Lend us your strength one more time!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:007ccc",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:007d60",
   "jp": "えっと……",
-  "en": "",
+  "en": "Uh...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:007da8",
   "jp": "任せておけ！",
-  "en": "",
+  "en": "Leave it to me!",
   "box": "choice"
  },
  {
   "id": "121:007df0",
   "jp": "せっかく平和な日常に戻ったのに……",
-  "en": "",
+  "en": "Just when I’d gotten my peaceful life back...",
   "box": "choice"
  },
  {
   "id": "121:0080e0",
   "jp": "「#Name[2]なら、そう言ってくれると\n　思っていたよ」",
-  "en": "",
+  "en": "“I knew you’d say that, #Name[2].”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00826c",
   "jp": "「そうだよな…。\n　本当に悪いって思ってるんだけど、\n　#Name[2]の力が必要なんだ」",
-  "en": "",
+  "en": "“Yeah, I know... I really do feel bad about it, but\nwe need your power, #Name[2].”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0084c0",
   "jp": "「とりあえず、今何が起きているのか、\n　説明しなくちゃな」",
-  "en": "",
+  "en": "“First off, I’d better explain what’s going on.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0085c4",
   "jp": "「トウキョウ塔にここ数日、\n　夜中に光の柱が立ってるのを知ってるか」",
-  "en": "",
+  "en": "“Did you know there’s been a pillar of\nlight at Tokyo Tower in the middle of\nthe night, these past few days?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0086ac",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:008808",
   "jp": "「そうか、もう噂になってるのか…」",
-  "en": "",
+  "en": "“So the rumor’s already out, huh...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008980",
   "jp": "「その光の柱なんだが、\n　とりあえず妖魔の気配を感じない」",
-  "en": "",
+  "en": "“About that pillar of light. For now, I’m not sensing\nany yoma from it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008a80",
   "jp": "「だから、カミヨリは無事に封印されたのは、\n　まず間違いないんだ」",
-  "en": "",
+  "en": "“So there’s pretty much no doubt that Kamiyori was\nsealed the way it should be.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008b88",
   "jp": "「だが、人為的な光とも違う」",
-  "en": "",
+  "en": "“But it’s not a man-made light, either.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008c1c",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:008cbc",
   "jp": "「ここから先は、今夜トウキョウ塔に\n　行って見ないと判らないんだが」",
-  "en": "",
+  "en": "“Beyond that, we won’t know a thing until we go to\nTokyo Tower tonight and see for ourselves.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008dc8",
   "jp": "「ただ、楽観視できる状態じゃないって\n　事だけは、心に刻んでおいてくれ」",
-  "en": "",
+  "en": "“Just get this into your head: the situation’s nothing\nto be optimistic about.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:008eb4",
   "jp": "「………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:008f58",
   "jp": "「あぁ、そうだ。\n　みんなに声かけなくちゃな」",
-  "en": "",
+  "en": "“Oh, that’s right. We’ve got\nto go round everybody up.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00902c",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0090cc",
   "jp": "「今回の事でよ、みんな神代町に\n　集まっているハズなんだ」",
-  "en": "",
+  "en": "“With all this going on, everybody should be here in\nKamiyo Town already.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0091cc",
   "jp": "「#Name[2]。\n　すまないけど、みんなが居そうな所に、\n　俺を連れて行ってくれないか」",
-  "en": "",
+  "en": "“#Name[2]. Sorry, but could you take me around to\nthe places they’re likely to be?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0095dc",
   "jp": "「みんな神代町に集まっているハズなんだ」",
-  "en": "",
+  "en": "“Everybody should be here\nin Kamiyo Town already.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0096a0",
   "jp": "「すまないが、一緒に探してくれないか」",
-  "en": "",
+  "en": "“Sorry, but help me look for them, will you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00a830",
   "jp": "科学通り－－。",
-  "en": "",
+  "en": "Science Street—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00aad0",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00ad18",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00b038",
   "jp": "神代學園－－。",
-  "en": "",
+  "en": "Kamiyo Academy—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00b2d8",
   "jp": "「戻ったって誰もいないぜ。\n　街に探しに行こう」",
-  "en": "",
+  "en": "“There’s nobody back there. Let’s go look in town.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00b55c",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00b87c",
   "jp": "影縫坂－－。",
-  "en": "",
+  "en": "Shadowstitch Slope—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00bb1c",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00bd64",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00c084",
   "jp": "電話ボックス－－。",
-  "en": "",
+  "en": "The phone booth—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00c34c",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00c594",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00c910",
   "jp": "サークル＆ワッフル－－。",
-  "en": "",
+  "en": "Circle & Waffle—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00cdb0",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00d070",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00d390",
   "jp": "吃吃－－。",
-  "en": "",
+  "en": "Kitsukitsu—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00d62c",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00d874",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00db94",
   "jp": "ノイズネット－－。",
-  "en": "",
+  "en": "NoiseNet—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00de5c",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00e0a4",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00e520",
   "jp": "「まだメンバーが揃ってないぜ」",
-  "en": "",
+  "en": "“We don’t have the whole crew yet.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00e5d8",
   "jp": "「すまないが、全員に声をかけてくれ」",
-  "en": "",
+  "en": "“Sorry, but we need to talk to every one of them.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00e824",
   "jp": "「良し、みんなが待ってる。行こう！」",
-  "en": "",
+  "en": "“All right, everybody’s waiting. Let’s go!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00eb48",
   "jp": "赤池公園－－。",
-  "en": "",
+  "en": "Akaike Park—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00ede8",
   "jp": "「誰か居そうだな。行ってみよう」",
-  "en": "",
+  "en": "“Looks like somebody’s here. Let’s go see.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00f030",
   "jp": "「誰も居ないようだな。次に行こう」",
-  "en": "",
+  "en": "“Looks like nobody’s here. On to the next.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00f738",
   "jp": "向こうから誄と航が歩いてくる。\n二人はこちらには気がついていない様だ。",
-  "en": "",
+  "en": "Rui and Wataru came walking from the other\ndirection. They didn’t seem to have noticed us.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:00f998",
   "jp": "「よ！　お二人さん」",
-  "en": "",
+  "en": "“Yo, you two!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00fb00",
   "jp": "「うわぁ、#Name[2]にマドカ…」",
-  "en": "",
+  "en": "“Gah! #Name[2] and Madoka...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:00fc68",
   "jp": "「あ！　お兄ちゃん。マドカさん」",
-  "en": "",
+  "en": "“Oh! Onii-chan! Madoka-san!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:00fd00",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:00fda0",
   "jp": "「これから二人揃ってどこ行くのかな～。\n　デート？」",
-  "en": "",
+  "en": "“And where might you two be\noff to together, hmm? A date?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:00fe98",
   "jp": "「別に、いいだろ。どこだって…」",
-  "en": "",
+  "en": "“What’s it to you? We can go wherever we want...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:00ff54",
   "jp": "「#Name[2]、\n　兄としては気になるんじゃないか？」",
-  "en": "",
+  "en": "“#Name[2], as her big brother,\naren’t you a little curious?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01039c",
   "jp": "「おぉ、寛大な兄貴！\n　これからも末永く頼むぜ」",
-  "en": "",
+  "en": "“Whoa, what a generous big brother! I’m counting\non you for many, many years to come!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:0104e0",
   "jp": "「怒る事ないだろ？\n　帰りはそんなに遅くならないからさぁ」",
-  "en": "",
+  "en": "“C’mon, no need to get mad, right? I won’t keep her\nout that late, okay?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:01062c",
   "jp": "「な、なんだよ。\n　そんなに俺と一緒だと心配か……　」",
-  "en": "",
+  "en": "“Wh-What? Are you that worried\nabout her being with me...?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:010778",
   "jp": "「それなら、お兄ちゃんも一緒に行く？」",
-  "en": "",
+  "en": "“Then do you wanna come along too, Onii-chan?”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:010834",
   "jp": "「誄ちゃん、そりゃないよ……」",
-  "en": "",
+  "en": "“Aw, Rui-chan, c’mon, that’s just cruel...”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:01093c",
   "jp": "「ま、\n　お二人さんが、幸せそうで何よりだよ」",
-  "en": "",
+  "en": "“Well, glad to see you two looking so happy.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:010a0c",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:010aac",
   "jp": "「じゃあな、\n　俺たちも行くところがあるから」",
-  "en": "",
+  "en": "“See you. We’ve got places to be, too.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:010c54",
   "jp": "「お兄ちゃん！　絶対に帰ってきてね」",
-  "en": "",
+  "en": "“Onii-chan! You’d better\ncome home, no matter what!”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:010dcc",
   "jp": "「？　誄ちゃんどうしたの？」",
-  "en": "",
+  "en": "“Huh? Rui-chan, what’s wrong?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:010e80",
   "jp": "「なんとなく……」",
-  "en": "",
+  "en": "“I don’t know, I just...”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:010f08",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:010fa8",
   "jp": "「大丈夫だ。こっちも遅くならないよ」",
-  "en": "",
+  "en": "“Don’t worry. We won’t be out late, either.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:011068",
   "jp": "「それよりも……航。送り狼になるなよ！」",
-  "en": "",
+  "en": "“More to the point... Wataru. See her home, and no\nturning into a wolf on the way!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0111e4",
   "jp": "「ばーか」",
-  "en": "",
+  "en": "“Oh, shut up.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "121:011338",
   "jp": "「クスクス……」",
-  "en": "",
+  "en": "“Hee hee...”",
   "box": "dialogue",
   "speaker": "誄"
  },
  {
   "id": "121:011a34",
   "jp": "「花に宿りし精霊よ。美しき薔薇は秘事。\n　あらゆる事象をその花片（ベール）に隠す」",
-  "en": "",
+  "en": "“O spirit that dwells within the flower. The beautiful\nrose is a secret, hiding every phenomenon beneath\nthe veil of its petals.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:011b50",
   "jp": "「貴方のその存在は、私をかくも…」",
-  "en": "",
+  "en": "“Your very existence, how it makes me...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:011d20",
   "jp": "「ファウスト」",
-  "en": "",
+  "en": "“Faust.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:011dcc",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:011e10",
   "jp": "昼に見るファウストはか細く、\nその印象が薄い。",
-  "en": "",
+  "en": "Seen by day, Faust was slight,\nand left only a faint impression.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:0120ec",
   "jp": "「#Name[2]、私たちは闇の存在。\n　光のある所に存在しません」",
-  "en": "",
+  "en": "“#Name[2], we are beings of the dark. Where there\nis light, we do not exist.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:01227c",
   "jp": "あの言葉も単なる例えではない様に感じた。\n夜の闇の中ではあんなにも、輝きを放つのに。",
-  "en": "",
+  "en": "I had a feeling those words of his\nweren’t just a figure of speech. In the\ndark of night, he shone so brightly.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:01244c",
   "jp": "「円、それに#Name[2]。お久しぶりです」",
-  "en": "",
+  "en": "“Madoka, and #Name[2] as\nwell. It has been some time.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:0124e8",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:01258c",
   "jp": "「#Name[2]。この度はお力をお貸し頂き、\n　ありがとうございます」",
-  "en": "",
+  "en": "“#Name[2], I thank you for lending us your strength\non this occasion.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:012670",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0127c0",
   "jp": "「ファウスト。#Name[2]が居れば、\n　怖いもの無しですね」",
-  "en": "",
+  "en": "“Faust. With #Name[2] here, we’ve\ngot nothing to be afraid of.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0128c4",
   "jp": "「ええ。それに私は何よりも、\n　#Name[2]にまた会えたのが嬉しい」",
-  "en": "",
+  "en": "“Indeed. And more than anything, I am glad to\nhave met #Name[2] again.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:012d20",
   "jp": "「貴方も私との再会を、\n　喜んでくれているのでしょうか」",
-  "en": "",
+  "en": "“Might I hope that you, too,\nare pleased at our reunion?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:012f30",
   "jp": "「また貴方の力を借りる事になってしまって、\n　本当に申し訳なく思っています」",
-  "en": "",
+  "en": "“I am truly sorry that we must\nborrow your strength once more.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:013098",
   "jp": "「私は貴方の気持ちを考えていなかった様だ。\n　申し訳ない」",
-  "en": "",
+  "en": "“It would seem I failed to consider\nyour feelings. Forgive me.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:0131e8",
   "jp": "「おう！　また一緒に戦おうぜ！」",
-  "en": "",
+  "en": "“Yeah! Let’s fight side by side again!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0132a8",
   "jp": "「円、少々不謹慎なのではないでしょうか」",
-  "en": "",
+  "en": "“Madoka, is that not a trifle indiscreet?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:0133c0",
   "jp": "「#Name[2]。今回の敵は、\n　あのプルートゥをも凌ぐ強敵。\n　準備を万端にしておいてください」",
-  "en": "",
+  "en": "“#Name[2]. This time our enemy is mightier even\nthan Pluto. Please make every preparation.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:013510",
   "jp": "「ファウスト。\n　また、あの時のメンバーが揃うんだ。\n　心配は要らない。な？」",
-  "en": "",
+  "en": "“Faust. We’ll have the whole crew from\nback then together again. There’s\nnothing to worry about. Right?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:013630",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0136d4",
   "jp": "「クス、期待しています」",
-  "en": "",
+  "en": "“Heh. I shall look forward to it.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:013788",
   "jp": "「ファウスト。では、夜トウキョウ塔で」",
-  "en": "",
+  "en": "“Till tonight then, Faust. At Tokyo Tower.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01384c",
   "jp": "「分かりました」",
-  "en": "",
+  "en": "“Very well.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:01394c",
   "jp": "後には優しく薔薇を口説く、\nファウストの声が聞こえた。",
-  "en": "",
+  "en": "Behind us, I could hear Faust’s voice, tenderly\nwooing the roses.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:013d9c",
   "jp": "「えーっと、\n　ここに厄介なのがいるんだ……」",
-  "en": "",
+  "en": "“Uhh, we’ve got a troublesome pair in here...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:013e70",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:013f3c",
   "jp": "「お前ら、何やってるんだ！」",
-  "en": "",
+  "en": "“What the hell are you two doing!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:013ff4",
   "jp": "「あちゃー、予想通りの展開……」",
-  "en": "",
+  "en": "“Oh, boy. Exactly what I expected...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:014278",
   "jp": "「しょうがないだろ！\n　知らなかったんだから」",
-  "en": "",
+  "en": "“So what! We not know!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "121:014374",
   "jp": "「そういう問題じゃねぇだろうが！\n　どこの店が、客に食べかけのラーメンを\n　出すんだ」",
-  "en": "",
+  "en": "“That ain’t the damn point! What kinda shop serves\nits customers half-eaten ramen!?”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:01457c",
   "jp": "「味と命を保障するには、\n　食べるのが一番早いアルネ」",
-  "en": "",
+  "en": "“To guarantee taste and life, eating it first is\nquickest way, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:014898",
   "jp": "「大丈夫、半分は残してるアル」",
-  "en": "",
+  "en": "“No worry! Half still left, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:014954",
   "jp": "「量の問題を言ってるんじゃねぇ！\n　人に出すものに口を付けるな！」",
-  "en": "",
+  "en": "“I ain’t talkin’ about how much is left! Keep your\nmouths off food that’s for other people!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:014b1c",
   "jp": "「！？　皆、此処のラーメンは危険ヨ」",
-  "en": "",
+  "en": "“!? Everybody, ramen here is very danger!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:014c98",
   "jp": "「毒入りヨ」",
-  "en": "",
+  "en": "“Got poison in it!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:014df4",
   "jp": "「あ！　コラ。止めないか！」",
-  "en": "",
+  "en": "“Hey! You brats! Cut that out!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:015068",
   "jp": "「ミチル、カケル。いい加減にしろ」",
-  "en": "",
+  "en": "“Michiru, Kakeru. That’s enough out of you.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:015328",
   "jp": "「ふん、お前にどうこう言われる筋合いは\n　ないアル」",
-  "en": "",
+  "en": "“Hmph! You got no right to boss us, no, no!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:015424",
   "jp": "「引っ込んでろアル」",
-  "en": "",
+  "en": "“You butt out, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:015590",
   "jp": "「#Name[2]。\n　何か言ってやってくれないか？」",
-  "en": "",
+  "en": "“#Name[2]. Say something to them, will you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:015794",
   "jp": "（えっと、どうしよう？）",
-  "en": "",
+  "en": "(Uh, what should I do?)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:0157ec",
   "jp": "食べかけのラーメンを出しちゃいけないよ。",
-  "en": "",
+  "en": "You shouldn’t serve half-eaten ramen.",
   "box": "choice"
  },
  {
   "id": "121:015850",
   "jp": "ミチルは、吃吃のラーメンが大好きなんだね。",
-  "en": "",
+  "en": "You really love Kitsukitsu’s ramen, huh, Michiru?",
   "box": "choice"
  },
  {
   "id": "121:015bf4",
   "jp": "「お客に食べかけのラーメンを出すのは、\n　良くないと思うよ」",
-  "en": "",
+  "en": "“I don’t think it’s good to serve customers\nhalf-eaten ramen.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:015e58",
   "jp": "「………！」",
-  "en": "",
+  "en": "“...!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:015f00",
   "jp": "「………！」",
-  "en": "",
+  "en": "“...!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:015fa8",
   "jp": "「分った。#Name[2]がそう言うなら」",
-  "en": "",
+  "en": "“Okay. If #Name[2] says so.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:016064",
   "jp": "「#Name[2]がそう言うなら」",
-  "en": "",
+  "en": "“If #Name[2] says so.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:016288",
   "jp": "「おぉ！　珍しく聞き分けがいいじゃないか」",
-  "en": "",
+  "en": "“Whoa! You’re actually listening, for once!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:016514",
   "jp": "「一口でも食べたら、全部食べるアル」",
-  "en": "",
+  "en": "“You take one bite, you eat it all, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:0165d4",
   "jp": "「残さず食べるアル」",
-  "en": "",
+  "en": "“Eat it all, yes! No leftovers!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:0167f4",
   "jp": "「意味が違ぇ」",
-  "en": "",
+  "en": "“That’s not what he meant.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0168d0",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:016b04",
   "jp": "「ミチルとカケルは、\n　吃吃のラーメンが大好きなんだね」",
-  "en": "",
+  "en": "“You two really love Kitsukitsu’s ramen, huh,\nMichiru, Kakeru?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:016d64",
   "jp": "「うん！」",
-  "en": "",
+  "en": "“Yeah!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:016e08",
   "jp": "「うん！」",
-  "en": "",
+  "en": "“Yeah!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:017020",
   "jp": "「ミチル……、カケル……」",
-  "en": "",
+  "en": "“Michiru... Kakeru...”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:017194",
   "jp": "「俺は、俺は……。\n　お前たちのラーメンへの、\n　人一倍デカイ愛情に感動したぜ！」",
-  "en": "",
+  "en": "“I... I... That love you two got for ramen, it’s twice\nas big as anybody else’s! I’m touched, damn it!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:0174a0",
   "jp": "「親父さんの作るラーメンは、世界一アル」",
-  "en": "",
+  "en": "“Pops makes best ramen in the world, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:017564",
   "jp": "「世界一、世界一！」",
-  "en": "",
+  "en": "“In the world! In the world!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:017804",
   "jp": "「何だ、\n　ココのラーメンはそんなに美味しいのか」",
-  "en": "",
+  "en": "“What’s this? Is the ramen here really that good?”",
   "box": "dialogue",
   "speaker": "通行人"
  },
  {
   "id": "121:017900",
   "jp": "「みたいだな」",
-  "en": "",
+  "en": "“Sounds like it.”",
   "box": "dialogue",
   "speaker": "通行人"
  },
  {
   "id": "121:0179a8",
   "jp": "「食っていこうぜ」",
-  "en": "",
+  "en": "“Let’s grab a bowl.”",
   "box": "dialogue",
   "speaker": "通行人"
  },
  {
   "id": "121:017b50",
   "jp": "「いっらっしゃい！」",
-  "en": "",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "121:017dbc",
   "jp": "「なんだ？　急に活気づいて来たな」",
-  "en": "",
+  "en": "“What the? The place got lively all of a sudden.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01807c",
   "jp": "「私も手伝うアル」",
-  "en": "",
+  "en": "“I help too, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:018128",
   "jp": "「手伝うアル」",
-  "en": "",
+  "en": "“Help too, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:0181d0",
   "jp": "「ミチル！\n　手伝うのはいいが、夜にトウキョウ塔。\n　忘れるなよ」",
-  "en": "",
+  "en": "“Michiru! Helping out’s fine, but it’s Tokyo Tower\ntonight. Don’t you forget it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:018304",
   "jp": "「判ってるアルヨ」",
-  "en": "",
+  "en": "“I know, I know, yes, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:0183b0",
   "jp": "「アルヨ」",
-  "en": "",
+  "en": "“Yes, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "121:018ab0",
   "jp": "「目に見えぬブランデーの霊よ。\n　おまえに名乗る名がないのなら、\n　デヴィルと呼ぶぞ」",
-  "en": "",
+  "en": "“O thou invisible spirit of wine, if thou hast no\nname to be known by, let us call thee devil!”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:018ba0",
   "jp": "ワインを片手に、\n古い蔵書に目を向ける紳士がいる。",
-  "en": "",
+  "en": "There was a gentleman with a glass of wine in one\nhand, his eyes on an old volume.",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:018db0",
   "jp": "「伯爵！」",
-  "en": "",
+  "en": "“Count!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:018e54",
   "jp": "「あぁ、日本か。それに#Name[1]。\n　久しぶりだ」",
-  "en": "",
+  "en": "“Ah, Hinomoto. And #Name[1].\nIt has been a while.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:018f28",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:018fc8",
   "jp": "「こんな所で、何やってるんですか？」",
-  "en": "",
+  "en": "“What are you doing in a place like this?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:019314",
   "jp": "「#Name[1]。以前ここの研究所で、\n　君に秘薬を授けたのを覚えているかね？」",
-  "en": "",
+  "en": "“#Name[1]. Do you recall that I once bestowed a\nsecret elixir upon you, in the laboratory here?”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:019404",
   "jp": "「………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:01944c",
   "jp": "えっと、僕は……",
-  "en": "",
+  "en": "Uh, I...",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0194ec",
   "jp": "もちろん、覚えている",
-  "en": "",
+  "en": "Of course I remember",
   "box": "choice"
  },
  {
   "id": "121:01953c",
   "jp": "記憶にない",
-  "en": "",
+  "en": "I have no memory of it",
   "box": "choice"
  },
  {
   "id": "121:019734",
   "jp": "「もちろん、覚えています」",
-  "en": "",
+  "en": "“Of course I remember.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0198a0",
   "jp": "「ふん、当たり前だ」",
-  "en": "",
+  "en": "“Hmph. Naturally.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:019a68",
   "jp": "「聞いといてその反応って…」",
-  "en": "",
+  "en": "“You ask him, and that’s how you react...?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:019bb4",
   "jp": "「ちょっと、記憶にないんですけど…」",
-  "en": "",
+  "en": "“Um, I don’t really have any memory of that...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:019d2c",
   "jp": "「……。君の脳は、\n　記憶するという事が困難なようだ」",
-  "en": "",
+  "en": "“... It appears that your brain finds the act of\nremembering difficult.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:019e28",
   "jp": "「獣が進化して手に入れた脳だ。\n　もっと磨き給え」",
-  "en": "",
+  "en": "“It is a brain the beasts evolved to obtain. Kindly\npolish it a little more.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01a038",
   "jp": "「随分と手厳しいな」",
-  "en": "",
+  "en": "“That’s pretty harsh.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01a1a0",
   "jp": "「あぁ、以前この地に来た時、\n　素晴らしい霊薬を創ったのだよ」",
-  "en": "",
+  "en": "“Ah, yes. When I last came to this place, I created a\ntruly magnificent elixir, you see.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01a358",
   "jp": "「へぇ～、そりゃ凄い！」",
-  "en": "",
+  "en": "“Whoa, that’s amazing!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01a5c8",
   "jp": "「また、あの時の薬を造ろうと思うのだが、\n　あれは偶然の代物でね。\n　造り方がいまいち把握できていないのだ」",
-  "en": "",
+  "en": "“I mean to make that medicine once more, but it\nwas the product of chance. I have not quite grasped\nhow it is made.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01a7dc",
   "jp": "「マサク本部の研究所（ラボ）じゃ\n　ダメなんですかね」",
-  "en": "",
+  "en": "“Couldn’t you do that in the\nlab at Masak headquarters?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01a994",
   "jp": "「偶然の代物だからな。あの時の状況を、\n　ここで細かに再現しようとしているのだ」",
-  "en": "",
+  "en": "“It was the product of chance, after all. I am\nattempting to reproduce the circumstances here,\ndown to the finest detail.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01ab68",
   "jp": "「ちゃんと、許可とってやって下さいよ」",
-  "en": "",
+  "en": "“Just make sure you get permission first, all right?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01ace0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01ae40",
   "jp": "「え？　その反応ってなんですか？」",
-  "en": "",
+  "en": "“Huh? What’s that reaction supposed to mean?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01aefc",
   "jp": "「ふん、つまらない事を言う人間だ」",
-  "en": "",
+  "en": "“Hmph. What tiresome things you humans say.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01b074",
   "jp": "「そういう問題じゃ……。\n　まあいいや、夜にトウキョウ塔で待って\n　ますから、ちゃんと来てくださいよ」",
-  "en": "",
+  "en": "“That’s not the point... Oh, forget it.\nWe’ll be waiting at Tokyo Tower\ntonight, so make sure you show up.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01b288",
   "jp": "「判っている。\n　大船に乗ったつもりでいたまえ」",
-  "en": "",
+  "en": "“I am aware. Kindly put your mind at rest and leave\neverything to me.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01b43c",
   "jp": "「それと、飲酒はダメですからね」",
-  "en": "",
+  "en": "“And no drinking, got it?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01b5b0",
   "jp": "「…………。はあ、つまらん」",
-  "en": "",
+  "en": "“... Hah. How dreary.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:01b724",
   "jp": "「やれやれ……」",
-  "en": "",
+  "en": "“Good grief...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01bda0",
   "jp": "「どこかに、いい男いないかしら～」",
-  "en": "",
+  "en": "“I wonder if there are any\ngood men around heeere...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01bf18",
   "jp": "「あ！　ちょっとそこの君！\n　私とこの後デート……」",
-  "en": "",
+  "en": "“Oh! You there, honey! How\nabout a date with me after this...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01bff0",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:01c1a8",
   "jp": "「鏡子？　何やってるんだ、\n　#Name[2]の腕にしがみついたりして」",
-  "en": "",
+  "en": "“Kyoko? What are you doing, hanging on to\n#Name[2]’s arm like that?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01c36c",
   "jp": "「あれ～、マドカに#Name[2]君！　やだ、\n　好みのタイプをやっと見つけたと思ったら、\n　#Name[2]君とはね～」",
-  "en": "",
+  "en": "“Oh myyy, Madoka and #Name[2]-kun! No way, I\nthought I’d finally found a man who’s just my type,\nand it’s you, #Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01c660",
   "jp": "「やっぱりあたし達、\n　運命の赤い糸で繋がっているのよ、\n　そう思わない？」",
-  "en": "",
+  "en": "“I knew it, the two of us are joined by the red\nthread of fate. Don’t you think so?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01cb40",
   "jp": "「でしょ？　でしょ？　ウフ、嬉しいわ」",
-  "en": "",
+  "en": "“Right? Right? Ooh, I’m so happy!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01cd14",
   "jp": "「気は確かか？　#Name[2]。\n　こいつに話を合わせてやることはないぞ」",
-  "en": "",
+  "en": "“Are you out of your mind, #Name[2]? You don’t\nhave to play along with her.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01ce20",
   "jp": "「あくまで自然に従っただけよね、\n　そうでしょ？」",
-  "en": "",
+  "en": "“He was only doing what comes\nnaturally. Weren’t you, honey?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01cfd8",
   "jp": "「ふん、ならば俺は何もいうまい。\n　任務だけはちゃんとこなせよ」",
-  "en": "",
+  "en": "“Hmph. Then I won’t say another word. Just do\nyour job properly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01d19c",
   "jp": "「アラアラ、フフ……」",
-  "en": "",
+  "en": "“My, my. Hee hee...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01d358",
   "jp": "「怒る事ないじゃないの！」",
-  "en": "",
+  "en": "“You don’t have to get mad about it!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01d520",
   "jp": "「それだけ鬱陶しいってことだろ。\n　わかったら#Name[2]から離れてやれ」",
-  "en": "",
+  "en": "“That’s how annoying you are. If you get it now, let\ngo of #Name[2].”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01d6ec",
   "jp": "「……ハァイ」",
-  "en": "",
+  "en": "“...Okaaay.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01d8a0",
   "jp": "「え、え、何、そんなに嫌だってわけ？」",
-  "en": "",
+  "en": "“Huh? Wait, what, you hate it that much?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01da74",
   "jp": "「ハハ！　こいつは愉快だ……クク、\n　離れてやれ……クククッ」",
-  "en": "",
+  "en": "“Haha! Now that’s funny... Heh heh, let go of the\npoor guy... Heh heh heh...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01dc34",
   "jp": "「ちょっと、\n　そんなに笑う事ないじゃないの！\n　離れるわよ、離れればいいんでしょ！」",
-  "en": "",
+  "en": "“Hey, you don’t have to laugh that hard! Fine, I’ll\nlet go! I’ll let go, okay!?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01de8c",
   "jp": "「そうよ、恋って楽しいものなのよ」",
-  "en": "",
+  "en": "“That’s right. Love is supposed to be fun.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01e05c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01e1bc",
   "jp": "「男の嫉妬はみっともないわ」",
-  "en": "",
+  "en": "“Jealousy doesn’t look good on a man, you know.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01e274",
   "jp": "「誰が嫉妬してるって……ハァ。\n　#Name[2]、お前には良識を期待して\n　いたんだがな」",
-  "en": "",
+  "en": "“Who’s jealous...? Hahh. And here I was counting\non you to have some sense, #Name[2].”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01e478",
   "jp": "「それどういうことよ！」",
-  "en": "",
+  "en": "“What’s that supposed to mean!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01e638",
   "jp": "「お前、今日トウキョウ塔に集まるの、\n　まさか忘れてないよな？」",
-  "en": "",
+  "en": "“You haven’t gone and forgotten that we’re meeting\nat Tokyo Tower today, have you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01e7fc",
   "jp": "「もちろんよ～。ふふふ」",
-  "en": "",
+  "en": "“Of course nooot. Hee hee hee.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01e96c",
   "jp": "「本当か？　まったく…」",
-  "en": "",
+  "en": "“Really? Honestly...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01eadc",
   "jp": "「明日をも判らぬ命ですからね。\n　いい思い出を作ろうかと…。\n　#Name[2]君、この後どう？」",
-  "en": "",
+  "en": "“We might not live to see tomorrow, after all. I\nthought I’d make some nice memories... How about\nit, #Name[2]-kun? After this?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01ece8",
   "jp": "「鏡子」",
-  "en": "",
+  "en": "“Kyoko.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01ee48",
   "jp": "「判ってるわよ。\n　全く、#Name[2]君には過保護なんだから」",
-  "en": "",
+  "en": "“I know, I know. Honestly, you’re so overprotective\nof #Name[2]-kun.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01f008",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01f168",
   "jp": "「エッ、やだ、図星？」",
-  "en": "",
+  "en": "“Huh? Oh my, did I hit the mark?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01f218",
   "jp": "「……呆れているんだ。\n　そもそも、あの一件を経て少しは落ち\n　着いたかと思ったら、相変わらずだな」",
-  "en": "",
+  "en": "“...I’m appalled, that’s all. I thought you’d have\nsettled down some after what we went through, but\nyou’re the same as ever.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01f42c",
   "jp": "「当たり前よ、\n　そうそう簡単に変わってたまるもんですか。\n　これはポリシーよ、信念。わかる？」",
-  "en": "",
+  "en": "“Naturally. As if I’d change that easily! This is my\npolicy, my creed. Understand?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01f580",
   "jp": "「何だその妙な自信は……\n　俺としてはさっさと、そんな信念捨てて\n　欲しいね、全く」",
-  "en": "",
+  "en": "“Where do you get that weird confidence...?\nPersonally, I wish you’d hurry up and ditch that\ncreed. Honestly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01f784",
   "jp": "「お前といい、アツシといい、ハァ……」",
-  "en": "",
+  "en": "“First you, then Atsushi... Hahh...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01f900",
   "jp": "「何よー」",
-  "en": "",
+  "en": "“What’s thaaat?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01fa60",
   "jp": "「いや、いい。\n　お前には何を言っても無駄ってわかった。\n　行こうぜ、#Name[2]」",
-  "en": "",
+  "en": "“Nah, never mind. I can see nothing I say to you\ndoes any good. Let’s go, #Name[2].”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01fc60",
   "jp": "「ちょっと、ちょっと！\n　見捨てないでよ！\n　ファウストに言いつけるわよ！」",
-  "en": "",
+  "en": "“Hey, wait, wait! Don’t give up\non me! I’ll tell Faust on you!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:01fe5c",
   "jp": "「俺もお前の所業をいいつけるぞ」",
-  "en": "",
+  "en": "“Then I’ll tell him what you’ve been up to.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:01ffd4",
   "jp": "「……ぐ。\n　わかったわよ。トウキョウ塔よね」",
-  "en": "",
+  "en": "“...Urk. All right, all right. Tokyo Tower, yes?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:0200c8",
   "jp": "「最初からわかればいいんだ。\n　じゃあ、夜トウキョウ塔で」",
-  "en": "",
+  "en": "“You could’ve just said so in the first place.\nTonight, then, at Tokyo Tower.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:020288",
   "jp": "「はい、はい」",
-  "en": "",
+  "en": "“Yes, yes.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:0203ec",
   "jp": "「本当に大丈夫かな？」",
-  "en": "",
+  "en": "“Is she really going to be okay?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:020478",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0205dc",
   "jp": "「……だよな」",
-  "en": "",
+  "en": "“...Yeah, I thought so.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:020870",
   "jp": "「いらっしゃいませ～」",
-  "en": "",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:020920",
   "jp": "「当店は３時間パック、\n　５時間パックと分かれておりまして」",
-  "en": "",
+  "en": "“We have a three-hour pack\nand a five-hour pack, so...”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:020ad4",
   "jp": "「えーっと、じゃあ５時間パックで……」",
-  "en": "",
+  "en": "“Uhh, gimme the five-hour pack, then...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:020b94",
   "jp": "「かしこまりました」",
-  "en": "",
+  "en": "“Certainly, sir.”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:020d58",
   "jp": "「アツシ……」",
-  "en": "",
+  "en": "“Atsushi...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:020ebc",
   "jp": "「うぉぉぉ、マドカ、#Name[2]も！\n　何だよ脅かすなよ」",
-  "en": "",
+  "en": "“Whoaaa! Madoka! #Name[2], too! Damn, don’t\nscare me like that!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:020fbc",
   "jp": "「こんな所で何やってんだ？\n　今夜、トウキョウ塔に集まるのを、\n　忘れてる訳じゃあないよな？」",
-  "en": "",
+  "en": "“What are you doing in a place like this? You\nhaven’t forgotten we’re meeting at Tokyo Tower\ntonight, have you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0211c8",
   "jp": "「馬ッ鹿やろう、覚えてるよ。\n　だから３時間パックにしただろ？」",
-  "en": "",
+  "en": "“I remember, dumbass! That’s why I got the\nthree-hour pack, right?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:0212d0",
   "jp": "「嘘だね。頼んだのは５時間パックだった」",
-  "en": "",
+  "en": "“Liar. The one you asked\nfor was the five-hour pack.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "121:021370",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0214d0",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:021858",
   "jp": "「あ！　ムコウ島。\n　何バラしてるんだよ」",
-  "en": "",
+  "en": "“Hey! Mukojima! What’re you rattin’ me out for?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02194c",
   "jp": "「嘘は良くないね。\n　#Name[1]、久しぶり」",
-  "en": "",
+  "en": "“Lying’s not nice, you know.\nLong time no see, #Name[1].”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:021a18",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:021abc",
   "jp": "「なんか、今日大変な戦いがあるんだって？」",
-  "en": "",
+  "en": "“So I hear you’ve got some big fight today?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:021b5c",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:021c00",
   "jp": "「俺さ、また夜にショップ開くから、\n　良かったら寄って行きなよ」",
-  "en": "",
+  "en": "“I’m opening up my shop again tonight, so drop by\nif you feel like it.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:021dc4",
   "jp": "「お！　そいつは助かるな」",
-  "en": "",
+  "en": "“Oh! That’d be a big help.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:021f34",
   "jp": "「何ちゃっかり、営業やってるんだよ」",
-  "en": "",
+  "en": "“Slippin’ in a sales pitch,\nhuh? You don’t miss a trick.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:021ff8",
   "jp": "「ふん、いいだろ別に……」",
-  "en": "",
+  "en": "“Hmph. So what if I am...”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:022168",
   "jp": "「アツシ、\n　後１時間後にトウキョウ塔だからな」",
-  "en": "",
+  "en": "“Atsushi, it’s Tokyo Tower in one hour. Got it?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02231c",
   "jp": "「え？　マジで。\n　後１２冊も残ってるのに……？」",
-  "en": "",
+  "en": "“Huh? Seriously? But I’ve still\ngot twelve volumes to go...!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:022418",
   "jp": "「１時間で１２冊は読めねぇなあ」",
-  "en": "",
+  "en": "“No way I can read twelve\nvolumes in an hour, man.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:022590",
   "jp": "「知るか！\n　俺と#Name[2]は先に行っているからな。\n　ちゃんと集まれよ」",
-  "en": "",
+  "en": "“Like I care! #Name[2] and I are going on ahead.\nMake sure you show up.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:022788",
   "jp": "「はい、はい」",
-  "en": "",
+  "en": "“Yeah, yeah.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:022944",
   "jp": "「はあ、心配だ…」",
-  "en": "",
+  "en": "“Hahh, I’m worried...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:022af8",
   "jp": "「ありがとうございました。\n　またのご来店をお待ちしております」",
-  "en": "",
+  "en": "“Thank you very much. We look\nforward to your next visit.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:022ba4",
   "jp": "ムコウ島君に見送られながら、\nノイズネットを後にした。",
-  "en": "",
+  "en": "With Mukojima-kun seeing us\noff, we left NoiseNet behind.",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
  {
   "id": "121:023048",
   "jp": "「マフユ君、ソレ食べないの？」",
-  "en": "",
+  "en": "“Mafuyu-kun, aren’t you gonna eat thaaat?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:0231c0",
   "jp": "「ああ、頼んでみたものの、\n　あまり食欲がないんだ」",
-  "en": "",
+  "en": "“Ah. I did order it, but I find I\ndon’t have much of an appetite.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:0232c0",
   "jp": "「ノブヒコ、良かったら、食べてくれ」",
-  "en": "",
+  "en": "“Nobuhiko, you may have it, if you like.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:02343c",
   "jp": "「ホント？　ありがとう。\n　なんか今日のマフユ君、元気ないね……」",
-  "en": "",
+  "en": "“Really? Thaaanks. You don’t seem very cheerful\ntoday, Mafuyu-kun...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:02354c",
   "jp": "「うん？　今日街で奴らを見たんだ……」",
-  "en": "",
+  "en": "“Hm? Well, I saw them in town today...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:0236c8",
   "jp": "「奴ら……？」",
-  "en": "",
+  "en": "“Them...?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:023774",
   "jp": "「マサク・マヴディル……。\n　”深淵”のメンバーだ」",
-  "en": "",
+  "en": "“Masak Mavdil... The members of the ‘Abyss.’”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:023a8c",
   "jp": "「よお！　元気だったか？」",
-  "en": "",
+  "en": "“Yo! Been keeping well?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:023c00",
   "jp": "「！？　噂をすれば……」",
-  "en": "",
+  "en": "“!? Speak of the devil...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:023d70",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:023e14",
   "jp": "「#Name[2]君、円さん。こんにちわ」",
-  "en": "",
+  "en": "“#Name[2]-kun, Madoka-san. Hellooo.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:023eac",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:024008",
   "jp": "「おう、その後はどうだ、\n　元気だったか？」",
-  "en": "",
+  "en": "“Hey. How’s it been since\nthen? You doing all right?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:024100",
   "jp": "「うん、僕は別に変わりないよ。\n　でも、マフユ君がね……」",
-  "en": "",
+  "en": "“Yeah, I’m the same as always.\nBut Mafuyu-kun’s been kinda...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:0242c0",
   "jp": "「僕は別に……」",
-  "en": "",
+  "en": "“There is nothing the matter with me...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:024348",
   "jp": "「？」",
-  "en": "",
+  "en": "“?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:0243e8",
   "jp": "「どうした？」",
-  "en": "",
+  "en": "“What’s wrong?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:024494",
   "jp": "「お前たちの、\n　神代町での役目は終わったんだろ？」",
-  "en": "",
+  "en": "“Your role in Kamiyo Town is over, is it not?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:024594",
   "jp": "「しかし、何故また姿を現した？」",
-  "en": "",
+  "en": "“Why, then, have you shown yourselves again?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:02470c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0247b4",
   "jp": "「#Name[1]を、\n　また面倒ごとに巻き込む様だな」",
-  "en": "",
+  "en": "“It would appear you mean to drag #Name[1] into\ntrouble once more.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:0248ac",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:024954",
   "jp": "「そうなの？」",
-  "en": "",
+  "en": "“Is that truuue?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:0249fc",
   "jp": "「すまない……」",
-  "en": "",
+  "en": "“I’m sorry...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:024a84",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:024be4",
   "jp": "「#Name[1]は、俺らの大切な友人だ。\n　絶対に返してくれよ！」",
-  "en": "",
+  "en": "“#Name[1] is our precious friend. You had better\nbring him back to us, no matter what!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "121:024da4",
   "jp": "「絶対に約束する！」",
-  "en": "",
+  "en": "“I swear I will!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:024f10",
   "jp": "「#Name[2]君、また肉まん。\n　食べに行こうね！」",
-  "en": "",
+  "en": "“#Name[2]-kun, let’s go eat\nmeat buns again, okaaay?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "121:024fe4",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:025594",
   "jp": "「あら？　どうしたの」",
-  "en": "",
+  "en": "“Oh my? What brings you here?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:025798",
   "jp": "「おー！　#Name[2]にマドカー！」",
-  "en": "",
+  "en": "“Heyyy! #Name[2] and Madokaaa!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:0259a8",
   "jp": "「なんだお前達、二人揃って……」",
-  "en": "",
+  "en": "“What’s this? You two, together...?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:025be0",
   "jp": "「まだ集合時間まで間があるから何か\n　食べていこうってことになったのよ～！」",
-  "en": "",
+  "en": "“There’s still some time before we have to meet up,\nso we decided to grab a bite to eat!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:025cf4",
   "jp": "「#Name[2]も一緒に食べていかない？」",
-  "en": "",
+  "en": "“Won’t you stay and eat with us, #Name[2]?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:026048",
   "jp": "「そうよね、お腹すいちゃったわよね～」",
-  "en": "",
+  "en": "“That’s right, you must be starving, honey!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:0262a0",
   "jp": "「ここ、嫌いだったっけ？」",
-  "en": "",
+  "en": "“Oh, did you not like this place?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:026548",
   "jp": "「なんだよ、食べられなかったっけ？\n　ベーグル」",
-  "en": "",
+  "en": "“What, you can’t eat ’em or\nsomethin’? Bagels, I mean.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:026834",
   "jp": "「だよなっ！\n　美味しいもんを皆で食べるのは楽しい！\n　これ、鉄則ってな！」",
-  "en": "",
+  "en": "“Damn right! Eatin’ good stuff with everybody is a\nblast! That’s, like, an iron rule!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:026c64",
   "jp": "「とにかく、今日は俺の驕り！\n　食ってけ食ってけ！」",
-  "en": "",
+  "en": "“Anyway, today’s on me! Eat up, eat up!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:026e10",
   "jp": "「お、おい！」",
-  "en": "",
+  "en": "“H-Hey!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:026e5c",
   "jp": "カウンターに並ばされる……",
-  "en": "",
+  "en": "We were made to line up at the counter...",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:026f10",
   "jp": "「俺はレジに先に行ってるわ、\n　お前ら好きなの選んで持ってきてくれ！\n　な！」",
-  "en": "",
+  "en": "“I’ll go wait at the register. You guys pick whatever\nyou like and bring it over! ’Kay?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:027120",
   "jp": "「ア、アツシ、俺は……」",
-  "en": "",
+  "en": "“A-Atsushi, I...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0271d4",
   "jp": "「いらっしゃいませ～」",
-  "en": "",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:027284",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0273e4",
   "jp": "「ご注文は何にしますか？」",
-  "en": "",
+  "en": "“What would you like to order?”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:02743c",
   "jp": "？\n様子が変だ……",
-  "en": "",
+  "en": "? Something was up with him...",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:0274b8",
   "jp": "どうしよう……？",
-  "en": "",
+  "en": "What should I do...?",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:027558",
   "jp": "甘いの苦手？",
-  "en": "",
+  "en": "Not good with sweets?",
   "box": "choice"
  },
  {
   "id": "121:0275a0",
   "jp": "店員さん、この人にも自分と同じものを",
-  "en": "",
+  "en": "Miss, he’ll have the same as me",
   "box": "choice"
  },
  {
   "id": "121:0279f8",
   "jp": "「#Name[2]……」",
-  "en": "",
+  "en": "“#Name[2]...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:027b60",
   "jp": "「ああ、\n　この生クリームとかがどうもな……\n　見ているだけで気持ち悪くなる」",
-  "en": "",
+  "en": "“Yeah. All this whipped cream and stuff, it’s just...\nIt makes me sick just looking at it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:027d60",
   "jp": "「いや！　それもそうなんだが、\n　それだけじゃなくて……\n　これ、どうやって頼むんだ？」",
-  "en": "",
+  "en": "“No! I mean, that’s true too, but that’s not all of\nit... How do you order this stuff?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:027e50",
   "jp": "マドカは注文方法で悩んでいたらしい……\n京都にサークル＆ワッフルはなかったの\nだろうか？",
-  "en": "",
+  "en": "So it was how to order that had him stumped...\nWasn’t there a Circle & Waffle in Kyoto?",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:027f9c",
   "jp": "「ない……いや、分からないな。\n　俺が行かなかっただけでアツシや鏡子は\n　こういうところに行っていたのかも」",
-  "en": "",
+  "en": "“There isn’t... Well, I don’t really know. Maybe it’s\njust me who never went, and Atsushi and Kyoko\nused to go to places like this.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0280d8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:028238",
   "jp": "「#Name[2]、俺がまごついていたことは\n　内緒な」",
-  "en": "",
+  "en": "“#Name[2], don’t tell anyone I got flustered, okay?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0282d4",
   "jp": "マドカにも意外と人間らしい面が\nあるようだ……",
-  "en": "",
+  "en": "So even Madoka had a\nsurprisingly human side to him...",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02860c",
   "jp": "「#Name[2]！？」",
-  "en": "",
+  "en": "“#Name[2]!?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0286b8",
   "jp": "「はい、ありがとうございますー！\n　プレーンワッフル生クリーム、\n　チョコレートソースがけ二つー」",
-  "en": "",
+  "en": "“Okay, thank you very much! Two\nplain waffles with whipped cream\nand chocolate sauce, coming up!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "121:028810",
   "jp": "「……うぅ」",
-  "en": "",
+  "en": "“...Ugh.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02885c",
   "jp": "？\nマドカは甘いものが嫌いだったのだろうか？",
-  "en": "",
+  "en": "? Did Madoka maybe not like sweet things?",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0289b0",
   "jp": "大丈夫といいながら明らかに無理に\nワッフルを口に運ぶマドカを見て\n少し悪い事をしたと思った……",
-  "en": "",
+  "en": "He kept saying he was fine, but he was clearly\nforcing the waffle down. Watching him, I felt a\nlittle bad about what I’d done...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:02911c",
   "jp": "「かんぱーい」",
-  "en": "",
+  "en": "“Cheeers!”",
   "box": "dialogue",
   "speaker": "三人"
  },
  {
   "id": "121:029168",
   "jp": "アイスティで乾杯する……",
-  "en": "",
+  "en": "They toasted with iced tea...",
   "box": "dialogue",
   "speaker": "三人"
  },
  {
   "id": "121:0292d8",
   "jp": "「ふぅ」",
-  "en": "",
+  "en": "“Phew.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02937c",
   "jp": "「あー、生き返る！\n　てか、やっぱりここのサーモンベーグル、\n　サイコー！」",
-  "en": "",
+  "en": "“Ahh, I’m alive again! Man, this place’s salmon\nbagel really is the best!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:029460",
   "jp": "アツシはサーモンのマリネをはさんで、\nアンチョビをトッピングしたベーグルを\n食べている。",
-  "en": "",
+  "en": "Atsushi was eating a bagel filled with marinated\nsalmon and topped with anchovies.",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02966c",
   "jp": "「ええ、もうこの味が食べられなくなると\n　思うとねぇ～。\n　京都に支店ないのかしら」",
-  "en": "",
+  "en": "“Mm-hm. When I think I won’t get\nto taste this anymore... I wonder\nif they have a branch in Kyoto?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:029758",
   "jp": "鏡子はプレーンベーグルに\nチキン、レタスをはさんだ健康的な\nベーグルだ！",
-  "en": "",
+  "en": "Kyoko had a nice, healthy bagel: a plain one with\nchicken and lettuce!",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:029954",
   "jp": "「お前らも遊んでばかりいないで\n　ちゃんと働けよ……」",
-  "en": "",
+  "en": "“You two, quit goofing off all\nthe time and do some work...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:0299f4",
   "jp": "#Name[2]に手伝われ四苦八苦しながら頼んだ\nマドカはプレーンベーグルにチーズを\nはさんでオーブンで焼いたものを食べている。",
-  "en": "",
+  "en": "Madoka, who had struggled through his order with\n#Name[2]’s help, was eating a plain bagel filled\nwith cheese and baked in the oven.",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:029c0c",
   "jp": "これを機に気になっていたことを\n聞いてみようか……",
-  "en": "",
+  "en": "Maybe this was my chance to ask something I’d\nbeen wondering about...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:029ca8",
   "jp": "何を聞く？",
-  "en": "",
+  "en": "What should I ask?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:029d40",
   "jp": "マドカ、京都では何をしているんだ？",
-  "en": "",
+  "en": "Madoka, what do you do in Kyoto?",
   "box": "choice"
  },
  {
   "id": "121:029d9c",
   "jp": "鏡子、彼氏はいるのか？",
-  "en": "",
+  "en": "Kyoko, do you have a boyfriend?",
   "box": "choice"
  },
  {
   "id": "121:029dec",
   "jp": "アツシ、好みのタイプは？",
-  "en": "",
+  "en": "Atsushi, what’s your type?",
   "box": "choice"
  },
  {
   "id": "121:02a318",
   "jp": "「え？　京都で？　そうだなぁ……」",
-  "en": "",
+  "en": "“Huh? In Kyoto? Let’s see...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02a490",
   "jp": "「お前達みたいに\n　普通に高校行ったりしてるよ」",
-  "en": "",
+  "en": "“I go to high school and all\nthat, same as you guys.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02a588",
   "jp": "「でも俺はそれ以外はずっとファウストの\n　手伝いをしているからな」",
-  "en": "",
+  "en": "“But apart from that, I’m always helping Faust out.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02a690",
   "jp": "「あんまりそれ以外のことは詳しくないんだ。\n　もしも京都に遊びにきたらアツシとかに\n　案内を頼んだほうがいいかもな」",
-  "en": "",
+  "en": "“So I don’t know much about anything else. If you\never come visit Kyoto, you’d be better off asking\nAtsushi to show you around.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02a7d4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:02a98c",
   "jp": "「何？　#Name[2]京都に来るの？」",
-  "en": "",
+  "en": "“What? You’re comin’ to Kyoto, #Name[2]?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02ab04",
   "jp": "「バカ。来るんだったら、だ」",
-  "en": "",
+  "en": "“Idiot. I said if.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02ac78",
   "jp": "「チェ。なんだよ」",
-  "en": "",
+  "en": "“Tch. Aw, man.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02ade0",
   "jp": "「あーでもでも、\n　#Name[2]ならいつでも大歓迎だから！\n　いつでも遊びに来いよ、な！」",
-  "en": "",
+  "en": "“Oh, but, but! You’re always welcome, #Name[2]!\nCome hang out anytime, ’kay?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02b1bc",
   "jp": "「えっ……」",
-  "en": "",
+  "en": "“Huh...?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02b320",
   "jp": "「なになに、あらあら！\n　随分ストレートねぇ～」",
-  "en": "",
+  "en": "“What’s this, what’s this? My, my! You don’t beat\naround the bush, do you?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02b418",
   "jp": "「彼氏？　絶賛募集中よ～」",
-  "en": "",
+  "en": "“A boyfriend? I’m now\naccepting applications, honey!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02b588",
   "jp": "「もしかして、このあたしに興味が\n　出てきちゃったのかしら～？」",
-  "en": "",
+  "en": "“Could it be you’ve started to\ntake an interest in little old me?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02b690",
   "jp": "「いいわよ！　#Name[2]なら大歓迎！」",
-  "en": "",
+  "en": "“I don’t mind! You’re more\nthan welcome, #Name[2]!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02b864",
   "jp": "「ゲッ……#Name[2]、お前、趣味悪いよ～」",
-  "en": "",
+  "en": "“Gack... #Name[2], man, you’ve got awful taste...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02b9e4",
   "jp": "「ていうか、聞くまでもなくナンパばっか\n　しているようなやつに彼氏がいるわけ\n　ねぇだろうが～」",
-  "en": "",
+  "en": "“I mean, do you even need to ask? She’s out pickin’\nup guys all the time. No way somebody like that’s\ngot a boyfriend!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02bbf4",
   "jp": "「アツシ？　いっぺん死んでくる？」",
-  "en": "",
+  "en": "“Atsushi? Would you like to go and die once?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02bf40",
   "jp": "「えっ！？　ええ！？\n　な、なんだよ急に！」",
-  "en": "",
+  "en": "“Huh!? Whaaat!? Wh-Where’d that come from!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02c034",
   "jp": "「そんなの考えた事もねぇよ！」",
-  "en": "",
+  "en": "“I’ve never even thought about that stuff!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02c1a8",
   "jp": "「そ、そうだなぁ～、強いて言うなら\n　明るくて可愛い子かな……」",
-  "en": "",
+  "en": "“L-Lemme see... If I had to say, I guess a girl who’s\ncheerful and cute...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02c2b0",
   "jp": "「って、俺だけに言わせるなよ！\n　マドカはどうなんだよ！」",
-  "en": "",
+  "en": "“Hey, don’t make me the only one who has to spill!\nWhat about you, Madoka!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02c4c4",
   "jp": "「俺！？　俺は別に……」",
-  "en": "",
+  "en": "“Me!? I don’t really...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02c634",
   "jp": "「そうだな、まぁ……\n　何事にも一生懸命な子が好きかな」",
-  "en": "",
+  "en": "“Let’s see. Well... I guess I like a girl who gives\neverything her all.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02c8ac",
   "jp": "「二人とも、本当はあたしに興味\n　あるんじゃないの～？」",
-  "en": "",
+  "en": "“You two, isn’t it really me you’re interested in?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02ca68",
   "jp": "「それは、ない」",
-  "en": "",
+  "en": "“That’s a no.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02cbd0",
   "jp": "「……ハァ」",
-  "en": "",
+  "en": "“...Hahh.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02cd34",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02cfb4",
   "jp": "こんな感じで、楽しく食事をした……",
-  "en": "",
+  "en": "And so it went, and we had a fun meal together...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:02d67c",
   "jp": "トウキョウ塔－－。",
-  "en": "",
+  "en": "Tokyo Tower—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:02d7dc",
   "jp": "「全員、揃っていますか？」",
-  "en": "",
+  "en": "“Is everyone present?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:02d890",
   "jp": "「はい！」",
-  "en": "",
+  "en": "“Yes, sir!”",
   "box": "dialogue",
   "speaker": "全員で"
  },
  {
   "id": "121:02d938",
   "jp": "「宜しい」",
-  "en": "",
+  "en": "“Very good.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:02d9e0",
   "jp": "「今回、我々が対峙しなければいけない\n　敵は、恐らくプルートゥをも凌ぐ強敵」",
-  "en": "",
+  "en": "“The enemy we must confront this time is, in all\nlikelihood, mightier even than Pluto.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:02dc08",
   "jp": "「プルートゥ（アイツ）よりも？」",
-  "en": "",
+  "en": "“Worse than that Pluto guy?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02ddd8",
   "jp": "「左様。\n　恐らく、神の使いと呼ばれる者だろう」",
-  "en": "",
+  "en": "“Indeed. In all probability, it is one they call a\nmessenger of God.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "121:02dfe8",
   "jp": "「#Name[2]。\n　思ったより厄介だった様だ。\n　すまない」",
-  "en": "",
+  "en": "“#Name[2]. Looks like this is\nnastier than I thought. Sorry.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02e230",
   "jp": "「私たち、随分大変な者を、\n　相手にしなければならないのね……」",
-  "en": "",
+  "en": "“So we have to take on someone\nreally terrible, do we...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "121:02e4ac",
   "jp": "「えぇ。\n　準備不足は即死に繋がるでしょう」",
-  "en": "",
+  "en": "“Yes. To be ill prepared will mean instant death.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:02e5a4",
   "jp": "「#Name[2]、準備の方は\n　万全でしょうか？」",
-  "en": "",
+  "en": "“#Name[2], are your preparations complete?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "121:02e694",
   "jp": "準備は……",
-  "en": "",
+  "en": "My preparations were...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "121:02e6dc",
   "jp": "万全",
-  "en": "",
+  "en": "Complete",
   "box": "choice"
  },
  {
   "id": "121:02e71c",
   "jp": "ちょっと、待って！",
-  "en": "",
+  "en": "Wait a second!",
   "box": "choice"
  },
  {
   "id": "121:02eaa8",
   "jp": "「大丈夫です」",
-  "en": "",
+  "en": "“I’m ready.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "121:02ec00",
   "jp": "「よーし、特攻！」",
-  "en": "",
+  "en": "“Aaall right, chaaarge!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "121:02f10c",
   "jp": "「よし、一度街へ戻って準備するか」",
-  "en": "",
+  "en": "“Okay, let’s head back to town and get ready.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:02f1c8",
   "jp": "「相手は強敵だ。\n　準備の方、宜しく頼むぜ！」",
-  "en": "",
+  "en": "“This is one tough enemy. Make\nsure you’re good and prepared!”",
   "box": "dialogue",
   "speaker": "マドカ"
  }

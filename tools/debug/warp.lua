@@ -15,6 +15,7 @@
 --   TEXTLOG=1 writes textlog.tsv: every distinct text the game prints with its window (tools/textlog.py reads it):
 --     frame, window, x, y, w, h, text x, text y, scale, text in hex.
 --   PRINT="path" ("window<TAB>cp932 text" lines): these windows show that text instead of their own.
+--   SPRITELOG=1 writes sprites.tsv: every distinct sprite: frame, texture slot, its box in the texture, box on screen.
 --   TRACE="0x1a21e0,0x1aa240" logs the first call of each address (TRACE_FROM=N: only from frame N).
 
 local CHAPTERS = { -- the game's own chapter list: script 101 (debug menu), sure3..sure6
@@ -206,6 +207,38 @@ if TEXTLOG or PRINT then
         return
       end
     end
+  end)
+end
+
+if SPRITELOG then -- AD_GpTran_ALL(mode, slot name, source box, screen box): boxes are four floats
+  local function float(a) return (string.unpack("<f", string.pack("<I4", pcsx2.read32(a) & 0xffffffff))) end
+  local out, seen = assert(io.open(OUT .. "sprites.tsv", "wb")), {}
+  local names = {} -- slot number -> name, from the lookups AD_GpIdBackNum(name) just before a draw
+  local asked
+  L.on_exec(0x167e80, function()
+    for _, reg in ipairs({ "a0", "a1" }) do
+      local at, name = pcsx2.get_reg(reg) & 0x1ffffff, {}
+      for k = 0, 31 do
+        local b = at > 0x100000 and pcsx2.read8(at + k) or 0
+        if b < 0x20 or b > 0x7e then break end
+        name[#name + 1] = string.char(b)
+      end
+      if #name > 1 then asked = table.concat(name) end
+    end
+  end)
+  L.on_exec(0x165fb0, function()
+    local slot = pcsx2.get_reg("a1") & 0xffff
+    if asked then names[slot], asked = asked, nil end
+    local row = { string.format("%d %s", slot, names[slot] or "?") }
+    for _, reg in ipairs({ "a2", "a3" }) do
+      local at = pcsx2.get_reg(reg) & 0x1ffffff
+      for k = 0, 3 do row[#row + 1] = string.format("%.0f", float(at + 4 * k)) end
+    end
+    local key = table.concat(row, "\t")
+    if seen[key] then return end
+    seen[key] = true
+    out:write(string.format("%d\t%s\n", L.frame, key))
+    out:flush()
   end)
 end
 

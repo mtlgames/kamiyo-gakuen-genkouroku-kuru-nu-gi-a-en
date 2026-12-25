@@ -16,348 +16,348 @@
  {
   "id": "125:004dbc",
   "jp": "どこからとも無くすさまじい瘴気が\nあふれ出てきた……",
-  "en": "",
+  "en": "From out of nowhere, a terrible\nmiasma came pouring forth...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:004e5c",
   "jp": "右手が反応している……",
-  "en": "",
+  "en": "My right hand was reacting...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00723c",
   "jp": "進む",
-  "en": "",
+  "en": "Go on",
   "box": "choice"
  },
  {
   "id": "125:00727c",
   "jp": "引き返す",
-  "en": "",
+  "en": "Turn back",
   "box": "choice"
  },
  {
   "id": "125:0076c8",
   "jp": "今の#Name[2]では制御できずに、\n乗っ取られてしまう。\n今は諦めるしかないだろう",
-  "en": "",
+  "en": "As he was now, #Name[2] couldn’t control it, and\nwould only be taken over. There was nothing for it\nbut to give up for the time being.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:007918",
   "jp": "（マレブランケは全員掌握した）",
-  "en": "",
+  "en": "(I’ve mastered every one of the Malebranche.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "125:0083fc",
   "jp": "闇だ……\nしかし、君は\n【これ】を覚えているはずだ。",
-  "en": "",
+  "en": "Darkness... And yet, you should remember [this].",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0084cc",
   "jp": "君は【マレブランケ】を覚えているはずだ。\nその一人が、ルビカンテに続き、\n今、君の前に現れる……。",
-  "en": "",
+  "en": "You should remember the [Malebranche]. One of\ntheir number, following after Rubicante, now\nappears before you...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0085c8",
   "jp": "君を蹂躙しようとする意識。\n右手が脈打つ！",
-  "en": "",
+  "en": "A will that seeks to overrun\nyou. Your right hand throbs!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:008694",
   "jp": "（……#Name[2]……）",
-  "en": "",
+  "en": "(...#Name[2]...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:008720",
   "jp": "（……#Name[2]……#Name[2]！）",
-  "en": "",
+  "en": "(...#Name[2]... #Name[2]!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0087b4",
   "jp": "（アハ！　僕だよ、\n　ファルファレッロだよ！）",
-  "en": "",
+  "en": "(Aha! It’s me, Farfarello!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:008db0",
   "jp": "マレブランケ『ファルファレッロ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Farfarello.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:008fb4",
   "jp": "（……#Name[2]……）",
-  "en": "",
+  "en": "(...#Name[2]...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:009040",
   "jp": "（グラッフィアカーネ）",
-  "en": "",
+  "en": "(Graffiacane.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0095f8",
   "jp": "マレブランケ『グラッフィアカーネ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power of\nthe Malebranche ‘Graffiacane.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:009800",
   "jp": "（……#Name[2]……）",
-  "en": "",
+  "en": "(...#Name[2]...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00988c",
   "jp": "（チ……\n　チリアット也（なり）！）",
-  "en": "",
+  "en": "(C... Ciriatto am I!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:009e80",
   "jp": "マレブランケ『チリアット』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Ciriatto.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00a080",
   "jp": "（……#Name[2]……）",
-  "en": "",
+  "en": "(...#Name[2]...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00a10c",
   "jp": "（ドラギニャッツォ\n　ドラギニャッツォ……！）",
-  "en": "",
+  "en": "(Draghignazzo, Draghignazzo...!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00a708",
   "jp": "マレブランケ『ドラギニャッツォ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power of\nthe Malebranche ‘Draghignazzo.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00a8d4",
   "jp": "君は気づいている。\nマレブランケの名を持つものを倒すたびに、\n君は力を得る……。",
-  "en": "",
+  "en": "You have noticed it. Each time you\nbring down one who bears the name of\nthe Malebranche, you gain power...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00a9f4",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00aa78",
   "jp": "（#Name[2]……人の子如きに名乗る名は……\n　持ち合わせていない……）",
-  "en": "",
+  "en": "(#Name[2]... I have no name to\ngive... to a mere child of man...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00ab28",
   "jp": "（#Name[2]……\n　掌握せし時、我が名を刻め！）",
-  "en": "",
+  "en": "(#Name[2]... When you have mastered me, carve my\nname within you!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00b140",
   "jp": "マレブランケ『リビコッコ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Libicocco.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00b1d8",
   "jp": "君は間違いなく、強くなっている。",
-  "en": "",
+  "en": "Beyond any doubt, you are growing stronger.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00b3a0",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00b424",
   "jp": "（#Name[2]……#Name[2]は\n　我らを使いこなせて居ない）",
-  "en": "",
+  "en": "(#Name[2]... #Name[2] does not wield us as we\nshould be wielded.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00b4c8",
   "jp": "（#Name[2]に代わり、#Name[2]を掌握しよう\n　我が名はカニャッツォ）",
-  "en": "",
+  "en": "(In #Name[2]’s stead, I shall be master of #Name[2].\nMy name is Cagnazzo.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00badc",
   "jp": "マレブランケ『カニャッツォ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Cagnazzo.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00bd5c",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00bde0",
   "jp": "（#Name[2]、\n　我はカルカブリーナ）",
-  "en": "",
+  "en": "(#Name[2], I am Calcabrina.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00be70",
   "jp": "（#Name[2]、我を掌握せし後は、よしなに）",
-  "en": "",
+  "en": "(#Name[2], once you have mastered me, I pray you\nwill treat me well.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00c43c",
   "jp": "マレブランケ『カルカブリーナ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power of\nthe Malebranche ‘Calcabrina.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00c6c0",
   "jp": "（#Name[2]、\n　我はアリキーノ……）",
-  "en": "",
+  "en": "(#Name[2], I am Alichino...)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00c750",
   "jp": "（我を掌握し、\n　己が力とせよ！）",
-  "en": "",
+  "en": "(Master me, and make me your own power!)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00cd40",
   "jp": "マレブランケ『アリキーノ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Alichino.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00cfc0",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00d00c",
   "jp": "（我を蹂躙し、汝の糧とせよ。\n　我が名はスカルミリオーネ）",
-  "en": "",
+  "en": "(Overrun me, and make of me your sustenance. My\nname is Scarmiglione.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00d618",
   "jp": "マレブランケ『スカルミリオーネ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power of\nthe Malebranche ‘Scarmiglione.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00d89c",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00d8e8",
   "jp": "（我を制圧し、汝の力とせよ。\n　我が名はバルバリッチャ）",
-  "en": "",
+  "en": "(Subdue me, and make of me your\npower. My name is Barbariccia.)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00def0",
   "jp": "マレブランケ『バルバリッチャ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power of\nthe Malebranche ‘Barbariccia.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00df8c",
   "jp": "【あの】マレブランケと同一ならば\n残すマレブランケはあと一体……",
-  "en": "",
+  "en": "If these are one and the same as [those]\nMalebranche, then only one of them remains...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00e1a0",
   "jp": "（#Name[2]）",
-  "en": "",
+  "en": "(#Name[2].)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00e1ec",
   "jp": "（我は汝となり、汝は我となる……\n　汝は掌握せし者か？　果てる者か？）",
-  "en": "",
+  "en": "(I become you, and you become me... Are you the\none who masters? Or the one who perishes?)",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00e804",
   "jp": "マレブランケ『マラコーダ』の\n力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof the Malebranche ‘Malacoda.’",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:00e89c",
   "jp": "君はすべてのマレブランケの力を掌握した。",
-  "en": "",
+  "en": "You have mastered the power\nof all the Malebranche.",
   "box": "dialogue",
   "speaker": ""
  }

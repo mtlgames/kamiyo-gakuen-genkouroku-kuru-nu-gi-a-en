@@ -16,2795 +16,2795 @@
  {
   "id": "107:004a28",
   "jp": "かなしみ",
-  "en": "",
+  "en": "Sorrow",
   "box": "title"
  },
  {
   "id": "107:004bec",
   "jp": "「静かにーー」",
-  "en": "",
+  "en": "“Quiet, please!”",
   "box": "dialogue",
   "speaker": "先生"
  },
  {
   "id": "107:004c94",
   "jp": "「望月君が先週から家に\n　帰っていないそうです」",
-  "en": "",
+  "en": "“I’m told that Mochizuki-kun hasn’t been home\nsince last week.”",
   "box": "dialogue",
   "speaker": "先生"
  },
  {
   "id": "107:004d8c",
   "jp": "「心当たりのある者は\n　職員室まで来てください」",
-  "en": "",
+  "en": "“If anybody knows anything,\nplease come to the staff room.”",
   "box": "dialogue",
   "speaker": "先生"
  },
  {
   "id": "107:004e60",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:004f0c",
   "jp": "誄が失踪してから\n早くも３週間が過ぎてしまった。",
-  "en": "",
+  "en": "Three weeks had already\ngone by since Rui vanished.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:004fa8",
   "jp": "警察も一応は動いてはくれたが\n一切の手がかりも見出せないまま\n時だけが過ぎていった……。",
-  "en": "",
+  "en": "The police had gone through the\nmotions, but time simply slipped by\nwithout their finding a single clue...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:005098",
   "jp": "さらに、１週間ほど前から\n航が学校に来ていない。",
-  "en": "",
+  "en": "On top of that, Wataru hadn’t\ncome to school for about a week.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:005134",
   "jp": "……『神隠し』。\nそして、『妖魔』。",
-  "en": "",
+  "en": "...People being “spirited away.” And “yoma.”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0051c4",
   "jp": "一体、何がおきているんだろうか……。",
-  "en": "",
+  "en": "What on earth was going on...?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:005330",
   "jp": "「#Name[2]君、#Name[2]君」",
-  "en": "",
+  "en": "“#Name[2]-kun! #Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:005388",
   "jp": "帰る所を誰かに呼び止められた。",
-  "en": "",
+  "en": "Somebody called out to me as I was heading home.",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0054c8",
   "jp": "「#Name[2]君」",
-  "en": "",
+  "en": "“#Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:005514",
   "jp": "振り向くとサカモト君が走ってきた。",
-  "en": "",
+  "en": "I turned around to see\nSakamoto-kun running toward me.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0055d4",
   "jp": "「ハアハア、さっきから呼んでいるのに、\n　どんどん行っちゃうんだもの」",
-  "en": "",
+  "en": "“Haah, haah... I’ve been calling you all this time,\nand you just keep on walking...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00579c",
   "jp": "「あのさ……」",
-  "en": "",
+  "en": "“Um, you know...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:005900",
   "jp": "「うまくいえないけど、\n　望月君はきっと……大丈夫だよ、どこかに\n　遊びに行っているだけだよ！」",
-  "en": "",
+  "en": "“I can’t put it very well, but I’m sure\nMochizuki-kun’s... he’s fine! He’s just gone off\nsomewhere to have fun!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:005a30",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:005a78",
   "jp": "用事がそれだけなら、と告げると\nサカモト君はすごい勢いで首を振る……\n顔の肉が左右にぶるんぶるんと揺れた。",
-  "en": "",
+  "en": "When I asked if that was all he wanted,\nSakamoto-kun shook his head like mad... The flesh\non his face wobbled from side to side.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:005c94",
   "jp": "「これから吃吃（きつきつ）で\n　肉まんでも食べない？」",
-  "en": "",
+  "en": "“Wanna go to Kitsukitsu now and get some meat\nbuns or something?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:005e50",
   "jp": "「あのね、吃吃で新商品の『神代町肉まん』を\n　売り始めたんだ。普通の肉まんの２倍の大き\n　さらしいよ」",
-  "en": "",
+  "en": "“You see, Kitsukitsu’s started selling this new thing,\nthe ‘Kamiyo Town Meat Bun.’ They say it’s twice as\nbig as a normal one!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006064",
   "jp": "「あの、どうかな？」",
-  "en": "",
+  "en": "“Um, so, what do you think?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006464",
   "jp": "「良かった、少しは元気になったのかな」",
-  "en": "",
+  "en": "“Oh, good. Maybe you’re feeling a little better.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006630",
   "jp": "「今はそれどころじゃないのは\n　分かっているけど……」",
-  "en": "",
+  "en": "“I know this isn’t really the time for it, but...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00683c",
   "jp": "「食欲なんてないよね……」",
-  "en": "",
+  "en": "“I guess you don’t have any appetite, huh...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0069fc",
   "jp": "「肉まん、美味しいよね」",
-  "en": "",
+  "en": "“Meat buns are so yummy, aren’t they?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006bbc",
   "jp": "「#Name[2]君、元気ないから……」",
-  "en": "",
+  "en": "“You’ve been so down, #Name[2]-kun...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006c7c",
   "jp": "「僕、すごく、すごく心配で……。\n　あんなことがあった後だから、\n　気持ちはすごく分かるんだけど」",
-  "en": "",
+  "en": "“I’ve been really, really worried... I\nmean, after what happened, I totally\nunderstand how you feel, but...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006dd8",
   "jp": "「あのね、少しは何かお腹に入れないとね」",
-  "en": "",
+  "en": "“You know, you’ve gotta put a\nlittle something in your tummy.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:006f58",
   "jp": "「それでね、今日は僕がおごっちゃうから、\n　ドンドン食べてよ！」",
-  "en": "",
+  "en": "“So today’s my treat. Eat as much as you like!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:007064",
   "jp": "「ね」",
-  "en": "",
+  "en": "“Okay?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0070a8",
   "jp": "サカモト君と吃吃へ肉まんを食べに\n行くことにした。",
-  "en": "",
+  "en": "I decided to go to Kitsukitsu with\nSakamoto-kun to eat meat buns.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:007468",
   "jp": "「吃吃の肉まん、とっても美味しいんだよ」",
-  "en": "",
+  "en": "“Kitsukitsu’s meat buns are sooo yummy!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:008444",
   "jp": "「帰っちゃうの？」",
-  "en": "",
+  "en": "“You’re going home?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0087a8",
   "jp": "「ぐう～～」",
-  "en": "",
+  "en": "“Grooowl...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:008854",
   "jp": "「早く行こうよ！」",
-  "en": "",
+  "en": "“C’mon, let’s hurry up and go!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:008aac",
   "jp": "影縫坂－－。",
-  "en": "",
+  "en": "Shadowstitch Slope—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:008c04",
   "jp": "「へへっ、お腹空いてきちゃった」",
-  "en": "",
+  "en": "“Heh heh, I’m getting hungry.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:008f78",
   "jp": "「早く、吃吃に行こう」",
-  "en": "",
+  "en": "“Let’s hurry and get to Kitsukitsu.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0092e0",
   "jp": "「そこも捨てがたいけど、\n　今日は肉まんの日！」",
-  "en": "",
+  "en": "“That place is hard to pass up,\ntoo, but today’s a meat bun day!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:009690",
   "jp": "「『神代町肉まん』楽しみだね」",
-  "en": "",
+  "en": "“I can’t wait for that ‘Kamiyo Town Meat Bun’!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00999c",
   "jp": "「違うよ、そこじゃないよ」",
-  "en": "",
+  "en": "“Nooo, not there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:009d08",
   "jp": "「違うよ、そこじゃないよ」",
-  "en": "",
+  "en": "“Nooo, not there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a074",
   "jp": "「誄ちゃん、早く帰ってくるといいね」",
-  "en": "",
+  "en": "“I hope Rui-chan comes home soon.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a388",
   "jp": "吃吃に来てみると\n『新商品！　神代町　肉まん』と\nチラシが貼られている。",
-  "en": "",
+  "en": "When we got to Kitsukitsu, there was a flyer up:\n“New Item! Kamiyo Town Meat Bun.”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00a574",
   "jp": "「うわー、良い匂い～」",
-  "en": "",
+  "en": "“Wooow, it smells so good...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a628",
   "jp": "「僕、この前からずっと、\n　ココの肉まんが食べたかったんだ」",
-  "en": "",
+  "en": "“I’ve been craving the meat buns here for ages.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a730",
   "jp": "「#Name[2]君も『神代町肉まん』に\n　挑戦してみようよ」",
-  "en": "",
+  "en": "“You should take on the ‘Kamiyo Town Meat Bun,’\ntoo, #Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a834",
   "jp": "「あ、すいません」",
-  "en": "",
+  "en": "“Oh, excuse me!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00a9f4",
   "jp": "「あいよー、いらっしゃい」",
-  "en": "",
+  "en": "“Yeah, yeah, welcome!”",
   "box": "dialogue",
   "speaker": "店主"
  },
  {
   "id": "107:00aaac",
   "jp": "「えーっと、\n　『神代町肉まん』を２つお願いします」",
-  "en": "",
+  "en": "“Ummm, two ‘Kamiyo Town Meat Buns,’ please.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00aba8",
   "jp": "「はい、神代町肉まん２つね。\n　いつもご贔屓にありがとさん」",
-  "en": "",
+  "en": "“Right, two Kamiyo Town Meat Buns. Thanks for\nalways comin’ by.”",
   "box": "dialogue",
   "speaker": "店主"
  },
  {
   "id": "107:00ad68",
   "jp": "「へへへ」",
-  "en": "",
+  "en": "“Heh heh heh.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00ae0c",
   "jp": "「ほら、熱いから気をつけてよ」",
-  "en": "",
+  "en": "“Here ya go. They’re hot, so watch yourself.”",
   "box": "dialogue",
   "speaker": "店主"
  },
  {
   "id": "107:00aec8",
   "jp": "「はい、#Name[2]君。熱いから気をつけてね」",
-  "en": "",
+  "en": "“Here, #Name[2]-kun. It’s hot, so be careful.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00afe0",
   "jp": "サカモト君に手渡された肉まんは、\n通常の２倍も大きい超ビッグサイズだ。",
-  "en": "",
+  "en": "The meat bun Sakamoto-kun handed me was\ncolossal, twice as big as normal.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00b094",
   "jp": "中を割ると熱い湯気とともに肉汁が溢れ出す。",
-  "en": "",
+  "en": "I broke it open, and juice came spilling out with a\ncloud of hot steam.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00b208",
   "jp": "「………。もぐもぐ……」",
-  "en": "",
+  "en": "“... Munch, munch...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00b260",
   "jp": "サカモト君は美味しそうに肉まんを\n頬張っている。",
-  "en": "",
+  "en": "Sakamoto-kun was happily\nstuffing his cheeks with meat bun.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00b2fc",
   "jp": "#Name[2]も手にした肉まんを口に入れた。",
-  "en": "",
+  "en": "#Name[2] took a bite of his meat bun, too.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00b3c0",
   "jp": "「おいしいね。もぐもぐ……」",
-  "en": "",
+  "en": "“Yummy, huh? Munch, munch...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00b41c",
   "jp": "久しぶりに、食べ物の味がした。",
-  "en": "",
+  "en": "For the first time in a long while,\nI could actually taste my food.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00b798",
   "jp": "「影縫坂の夕日でも見て帰ろうか」",
-  "en": "",
+  "en": "“Wanna go look at the sunset from Shadowstitch\nSlope on the way home?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00c734",
   "jp": "「帰っちゃうの？」",
-  "en": "",
+  "en": "“You’re going home?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00ca7c",
   "jp": "「そこには用事はないよ」",
-  "en": "",
+  "en": "“We don’t need anything there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00ccc0",
   "jp": "影縫坂－－。",
-  "en": "",
+  "en": "Shadowstitch Slope—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00ce18",
   "jp": "「今の時間帯が一番夕日がキレイなんだよ」",
-  "en": "",
+  "en": "“The sunset’s at its prettiest right around now.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00d114",
   "jp": "「そっちじゃないよ」",
-  "en": "",
+  "en": "“Not that way.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00d460",
   "jp": "「今日はもうお腹いっぱい」",
-  "en": "",
+  "en": "“I’m all full for today.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00d7b0",
   "jp": "「さっき行ったよ」",
-  "en": "",
+  "en": "“We just went there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00daf8",
   "jp": "「違うよ、そこじゃないよ」",
-  "en": "",
+  "en": "“Nooo, not there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00de48",
   "jp": "「違うよ、そこじゃないよ」",
-  "en": "",
+  "en": "“Nooo, not there.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00e198",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00e768",
   "jp": "影縫坂の真実",
-  "en": "",
+  "en": "Truth of Shadowstitch Slope",
   "box": "title"
  },
  {
   "id": "107:00e850",
   "jp": "吃吃の帰り道－－。",
-  "en": "",
+  "en": "On the way back from Kitsukitsu—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00e9ac",
   "jp": "「肉、肉、肉まん♪」",
-  "en": "",
+  "en": "“Meat, meat, meat buns♪”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00ea58",
   "jp": "サカモト君はあの後、自宅用に神代町肉まんを\n10個テイクアウトした。",
-  "en": "",
+  "en": "Before we left, Sakamoto-kun had bought ten\nKamiyo Town Meat Buns to take home.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00eb04",
   "jp": "紙袋いっぱいの肉まんを抱えて、\nとても嬉しそうだ。",
-  "en": "",
+  "en": "He looked overjoyed, hugging a paper bag stuffed\nfull of meat buns.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00eba0",
   "jp": "夕日に照らされ長く影が伸びる……\n誄は小さい頃から、この坂を怖がって、\n一人で近寄る事が出来なかった",
-  "en": "",
+  "en": "The setting sun stretched our shadows out long...\nEver since she was little, Rui had been too scared to\ncome near this slope alone.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00eca0",
   "jp": "誄……。今、どうしているだろうか？",
-  "en": "",
+  "en": "Rui... What was she doing right now?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00edf4",
   "jp": "坂道を、足元から伸びる影を引きずりながら\n登る。この光景から”影縫坂”という\n名称になった。",
-  "en": "",
+  "en": "You climb the slope dragging the shadow that\nstretches from your feet. That sight gave\n“Shadowstitch Slope” its name.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00eee8",
   "jp": "この坂で影を踏まれると動けなくなるという\n迷信のようなものが伝わっている。",
-  "en": "",
+  "en": "There’s a kind of superstition here that\nif someone steps on your shadow on\nthis slope, you won’t be able to move.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00efa0",
   "jp": "坂を登る時は、自分の影を誰かに踏まれては\nいけない。",
-  "en": "",
+  "en": "When you climb the slope, you mustn’t let anyone\nstep on your shadow.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f040",
   "jp": "いつ頃からかそんな説が生まれた場所だ。\n神代町で育った子供は必ず一度は\nその言い伝えに怯える。",
-  "en": "",
+  "en": "Nobody knows when that story began,\nbut every child raised in Kamiyo Town\nhas been frightened by it at least once.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f184",
   "jp": "僕らは、坂を登り始めると\nいつしか口数が減っていた。",
-  "en": "",
+  "en": "As we started up the slope, we found ourselves\ntalking less and less.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f278",
   "jp": "ぽとっ。",
-  "en": "",
+  "en": "Plop.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f2c0",
   "jp": "坂の真ん中を過ぎた時、何かが道に落ちた。",
-  "en": "",
+  "en": "Just past the middle of the slope,\nsomething fell onto the road.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f328",
   "jp": "これは、肉まん？",
-  "en": "",
+  "en": "Was this... a meat bun?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f378",
   "jp": "隣のサカモト君を見ると、その手に持っている\n包みから次々に肉まんが落ちていく。",
-  "en": "",
+  "en": "I looked at Sakamoto-kun beside me.\nMeat buns were dropping one after\nanother from the bag in his hands.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f430",
   "jp": "どうやら動けない様で、サカモト君は坂を\n転がる肉まんを切なそうに見送っている。",
-  "en": "",
+  "en": "He seemed unable to move, and\nwas gazing forlornly after the meat\nbuns as they rolled down the slope.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f4e8",
   "jp": "サカモト君の額からは、汗がにじみ出ていた。",
-  "en": "",
+  "en": "Sweat was beading on Sakamoto-kun’s forehead.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f550",
   "jp": "ぽとっ、ぽとっ。",
-  "en": "",
+  "en": "Plop. Plop.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f5a0",
   "jp": "肉まんが次々に坂を転がっていく。",
-  "en": "",
+  "en": "One after another, the meat buns\nwent rolling down the slope.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:00f70c",
   "jp": "「に、肉まん……」",
-  "en": "",
+  "en": "“M-My meat buns...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00f7bc",
   "jp": "「フーっ、フーっ」",
-  "en": "",
+  "en": "“Hnngh! Hnngh!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00f80c",
   "jp": "横でサカモト君はフーっフーっと鼻息荒く、\n動かない体を懸命に動かそうとしている。\nそして、その後ろには……。",
-  "en": "",
+  "en": "Beside me, Sakamoto-kun was snorting hard,\nstruggling to move a body that wouldn’t budge. And\nbehind him was...",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00fa4c",
   "jp": "「#Name[2]君、\n　ぼ、僕の影に何か乗ってる……？」",
-  "en": "",
+  "en": "“#Name[2]-kun, i-is something\nstanding on my shadow...?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00fae8",
   "jp": "妖魔がサカモト君の影をふみふみしていた。",
-  "en": "",
+  "en": "A yoma was going stomp, stomp, stomp on\nSakamoto-kun’s shadow.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00fbb0",
   "jp": "「#Name[2]君、\n　あの、う、噂は本当だったんだね……」",
-  "en": "",
+  "en": "“#Name[2]-kun, um, s-so the\nrumors were true after all...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00fc50",
   "jp": "僕は妖魔相手に戦闘態勢に入ると、\n突如後ろから声がかかった。",
-  "en": "",
+  "en": "Just as I squared off to fight the yoma, voices\nsuddenly came from behind me.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:00fdcc",
   "jp": "「この肉まんアンタの？」",
-  "en": "",
+  "en": "“This meat bun yours?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:00fe80",
   "jp": "「この肉まんオマエの？」",
-  "en": "",
+  "en": "“Bun yours?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:01009c",
   "jp": "その声に振り向くと、\n不敵に笑う双子が立っていた。",
-  "en": "",
+  "en": "I turned toward the voices. There stood a pair of\ntwins, grinning fearlessly.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:010238",
   "jp": "いつかの食い逃げ犯だ……",
-  "en": "",
+  "en": "The dine-and-dashers from the other day...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0103a8",
   "jp": "「食い逃げ違う！」",
-  "en": "",
+  "en": "“Not dine-and-dash!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010510",
   "jp": "「違う、違う！」",
-  "en": "",
+  "en": "“Not dash! Not dash!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0105bc",
   "jp": "「金、なかった！」",
-  "en": "",
+  "en": "“Just had no money!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010668",
   "jp": "「世の中、金！」",
-  "en": "",
+  "en": "“World is all money!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010a14",
   "jp": "「そうだろうそうだろう！」",
-  "en": "",
+  "en": "“Of course, of course!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010bc4",
   "jp": "「そうだ、そうだ！」",
-  "en": "",
+  "en": "“Of course! Of course!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010dc0",
   "jp": "「お前、生意気！」",
-  "en": "",
+  "en": "“You, very cheeky!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010f28",
   "jp": "「生意気だ！」",
-  "en": "",
+  "en": "“Very cheeky!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0110dc",
   "jp": "「別に悲しい事情はないぞ」",
-  "en": "",
+  "en": "“Is no sad story behind it, you know!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:01124c",
   "jp": "「ミチルが金にがめついだけだ……」",
-  "en": "",
+  "en": "“Michiru is just greedy for money...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0113c4",
   "jp": "「カケル！」",
-  "en": "",
+  "en": "“Kakeru!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011528",
   "jp": "「キャア！」",
-  "en": "",
+  "en": "“Eek!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0116dc",
   "jp": "「そうそう、楽して生きるのが一番だ！」",
-  "en": "",
+  "en": "“Yes, yes! Easy life is best life!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011858",
   "jp": "「良い子は真似しちゃだめだ……」",
-  "en": "",
+  "en": "“Good children must not copy this...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011930",
   "jp": "とにかく、食い逃げ犯は捕まえて\nおしりぺんぺんしなくちゃいけない！\nそれがこの子達のためだ！",
-  "en": "",
+  "en": "In any case, dine-and-dashers had to be caught and\ngiven a good spanking! It was for their own good!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:011b3c",
   "jp": "「できるもんならやってみろ！」",
-  "en": "",
+  "en": "“Try it if you can!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011cb0",
   "jp": "「やってみろ！！」",
-  "en": "",
+  "en": "“If you can!!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:012634",
   "jp": "「#Name[2]君！　体が動くようになったよ」",
-  "en": "",
+  "en": "“#Name[2]-kun! I can move again!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0127b4",
   "jp": "「あ！　ごめんね。転がった肉まん、\n　そのままにしておけないから……」",
-  "en": "",
+  "en": "“Oh! Sorry. I can’t just leave the meat buns lying\nwhere they rolled...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:012864",
   "jp": "そう言うとサカモト君は、転がった肉まんを\n切なそうに拾い集めている。",
-  "en": "",
+  "en": "With that, Sakamoto-kun went around mournfully\ngathering up the fallen meat buns.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:012914",
   "jp": "サカモト君は拾い集めた肉まんを、\n道のゴミ箱へと葬った。",
-  "en": "",
+  "en": "He laid the meat buns he’d gathered to rest in a\nroadside trash can.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0129b8",
   "jp": "そして、今はそのゴミ箱に黙祷を捧げている。",
-  "en": "",
+  "en": "And now he was offering a\nsilent prayer to that trash can.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:012c34",
   "jp": "「なぁ、オマエ名前は？」",
-  "en": "",
+  "en": "“Hey, you. What is name?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:012ce8",
   "jp": "「オマエ名前は？」",
-  "en": "",
+  "en": "“What is name?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:012d38",
   "jp": "#Name[2]は名前を名乗った。",
-  "en": "",
+  "en": "#Name[2] told them his name.",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:012dec",
   "jp": "「ふうん」",
-  "en": "",
+  "en": "“Hmmm.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013000",
   "jp": "「#Name[2]君、お待たせしました」",
-  "en": "",
+  "en": "“Sorry to keep you waiting, #Name[2]-kun!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:013178",
   "jp": "「あれ？　この人たちは？」",
-  "en": "",
+  "en": "“Huh? Who are these two?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0134d4",
   "jp": "「……ごくっ」",
-  "en": "",
+  "en": "“...Gulp.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013580",
   "jp": "「ゴク？」",
-  "en": "",
+  "en": "“Gulp?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0136e0",
   "jp": "「！？　我々のことは忘れろ。いいなッ？」",
-  "en": "",
+  "en": "“!? You forget all about us. Got it?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013860",
   "jp": "「いいなッ！」",
-  "en": "",
+  "en": "“Got it!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013a28",
   "jp": "「これはもらっていくぞ」",
-  "en": "",
+  "en": "“We take these!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013b98",
   "jp": "「あ！　僕の肉まん」",
-  "en": "",
+  "en": "“Ah! My meat buns!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:013d04",
   "jp": "「じゃあな」",
-  "en": "",
+  "en": "“Bye, then!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013e68",
   "jp": "「あばよ！」",
-  "en": "",
+  "en": "“Bye-bye!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013f64",
   "jp": "二人はあっさりと行ってしまった。",
-  "en": "",
+  "en": "And just like that, the two of them were gone.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:014024",
   "jp": "「あぁ～、残った肉まん。\n　持ってかれちゃった」",
-  "en": "",
+  "en": "“Awww, they took all the meat buns I had left...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0141d8",
   "jp": "「あの人たち誰だろうね。\n　ここら辺じゃ見ない制服だけど……」",
-  "en": "",
+  "en": "“I wonder who they were. I’ve never seen those\nuniforms around here...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:01430c",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:0143b8",
   "jp": "「僕、背中を向けていたから、何が起きたのか\n　分からなかったけど……」",
-  "en": "",
+  "en": "“I had my back turned, so I don’t really know what\nhappened, but...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0144c8",
   "jp": "「何か、何か助けてもらったみたいだね」",
-  "en": "",
+  "en": "“I kinda, sorta feel like you saved me.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:014644",
   "jp": "「#Name[2]君、ありがとう」",
-  "en": "",
+  "en": "“Thank you, #Name[2]-kun.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0147b4",
   "jp": "「今のが望月君が言っていた\n　妖怪なのかな……？」",
-  "en": "",
+  "en": "“Was that one of the monsters Mochizuki-kun was\ntalking about...?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:014888",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:0149ec",
   "jp": "「あ、ごめんね。じゃあ、ここで」",
-  "en": "",
+  "en": "“Oh, sorry. Well, this is where I turn off.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:014b64",
   "jp": "「明日學園で会おうね」",
-  "en": "",
+  "en": "“See you at the academy tomorrow, okay?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:014c10",
   "jp": "サカモト君は手を振ると帰って行った。\n……もう夜だ。",
-  "en": "",
+  "en": "Sakamoto-kun waved and headed\nhome. ...It was already night.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:014cb0",
   "jp": "アツシと鏡子と誄を探しに行くことにした。",
-  "en": "",
+  "en": "I decided to go and look for\nRui with Atsushi and Kyoko.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:014fe0",
   "jp": "「おう、待ってたぞ」",
-  "en": "",
+  "en": "“Yo, we’ve been waitin’ for you.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:015140",
   "jp": "「妹さんに繋がる手がかりを\n　見つけましょうね」",
-  "en": "",
+  "en": "“Let’s find a clue that leads\nus to your sister, all right?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:015e9c",
   "jp": "今日はもう引き上げますか？",
-  "en": "",
+  "en": "Call it a day?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:015ef4",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "choice"
  },
  {
   "id": "107:015f34",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "choice"
  },
  {
   "id": "107:016328",
   "jp": "サークル＆ワッフル－－。",
-  "en": "",
+  "en": "Circle & Waffle—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0163dc",
   "jp": "「いらっしゃいませ」",
-  "en": "",
+  "en": "“Welcome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "107:01648c",
   "jp": "「ありがとうございました」",
-  "en": "",
+  "en": "“Thank you very much!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "107:016718",
   "jp": "「吃吃に入りますか？」",
-  "en": "",
+  "en": "“Go into Kitsukitsu?”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:01676c",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "choice"
  },
  {
   "id": "107:0167ac",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "choice"
  },
  {
   "id": "107:016a88",
   "jp": "「へい、いらっしゃい！」",
-  "en": "",
+  "en": "“Hey there, welcome!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "107:016b40",
   "jp": "「ありがとさん！」",
-  "en": "",
+  "en": "“Thanks a bunch!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "107:016d18",
   "jp": "今日は、もう閉館時間を過ぎているようだ",
-  "en": "",
+  "en": "It seemed to be past closing time for today.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:016fb4",
   "jp": "「#Name[1]」",
-  "en": "",
+  "en": "“#Name[1].”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:017000",
   "jp": "自分を呼ぶ声に振り向くと、\nタカシマ氏が立っていた。",
-  "en": "",
+  "en": "I turned at the sound of my name to find Mr.\nTakashima standing there.",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0171b0",
   "jp": "「#Name[1]。\n　今日の放課後、ちょっとつきあわないか？」",
-  "en": "",
+  "en": "“#Name[1]. Would you spare me\nsome time after school today?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01728c",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:017338",
   "jp": "「お前に聞いてもらいたい話があるんだ」",
-  "en": "",
+  "en": "“There is something I would like you to hear.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:0173fc",
   "jp": "「放課後、赤池公園で待っている」",
-  "en": "",
+  "en": "“I shall be waiting in Akaike Park after school.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:0178d4",
   "jp": "”九”の字を持つ男",
-  "en": "",
+  "en": "A Man with ‘Nine’ in His Name",
   "box": "title"
  },
  {
   "id": "107:0179c0",
   "jp": "赤池公園に行くとタカシマ氏が先に来ていた。",
-  "en": "",
+  "en": "When I got to Akaike Park, Mr.\nTakashima was already there.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:017b10",
   "jp": "「#Name[1]」",
-  "en": "",
+  "en": "“#Name[1].”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:017bbc",
   "jp": "「すまないな、こんな所に呼び出したりして」",
-  "en": "",
+  "en": "“I’m sorry for calling you out to a place like this.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:017d40",
   "jp": "「この場所で妹さんが姿を消して\n　もう１ヶ月か……」",
-  "en": "",
+  "en": "“A month already since your sister vanished from\nthis very spot...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:017e40",
   "jp": "「今頃どうしてるんだろうな。心配だね」",
-  "en": "",
+  "en": "“I wonder what has become of her. It’s a worry.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:017edc",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:017f88",
   "jp": "「それに、望月だ……君は仲が良かったから、\n　余計に心配だろう……」",
-  "en": "",
+  "en": "“And then there is Mochizuki... The two of you were\nclose, so you must be all the more worried...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018098",
   "jp": "「望月は、妹さんを、誄ちゃんを\n　捜しているんだろうか？」",
-  "en": "",
+  "en": "“Do you suppose Mochizuki is out searching for your\nsister, for Rui-chan?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018174",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:018220",
   "jp": "「#Name[1]、\n　そんなに悲しい顔をしないでくれ、\n　僕まで辛くなるよ」",
-  "en": "",
+  "en": "“#Name[1], please don’t look\nso sad. It pains me, too.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01841c",
   "jp": "「僕は君の力になりたくて、\n　あれから色々調べたんだ……」",
-  "en": "",
+  "en": "“I wanted to be of help to you, so I have been\nlooking into all sorts of things since then...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018520",
   "jp": "「そしてね、同じ様にこの事件を\n　調べている人物に会ってね」",
-  "en": "",
+  "en": "“And in doing so, I met someone who is\ninvestigating this case just as I am.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018628",
   "jp": "「あの人なら、君に有力な情報を教えてくれる\n　かもしれない。そう思って、今日ここで待ち\n　合わせているんだ」",
-  "en": "",
+  "en": "“I thought he might have some valuable\ninformation for you. That is why I\narranged for us to meet him here today.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:0187e0",
   "jp": "「おーい！」",
-  "en": "",
+  "en": "“Heeey!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:01893c",
   "jp": "「あ、丁度来たみたいだ」",
-  "en": "",
+  "en": "“Ah, that seems to be him now.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018b04",
   "jp": "「待たせたね」",
-  "en": "",
+  "en": "“Sorry to keep you waiting.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:018bb0",
   "jp": "「いえ、お忙しいのにすみません」",
-  "en": "",
+  "en": "“Not at all. I’m sorry to trouble\nyou when you are so busy.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018d28",
   "jp": "「いや、いや。気にしないで。\n　こんにちは、#Name[1]君」",
-  "en": "",
+  "en": "“No, no, don’t give it a thought.\nHello there, #Name[1]-kun.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:018ee8",
   "jp": "「#Name[1]、知り合いだったのか？」",
-  "en": "",
+  "en": "“#Name[1], you two know each other?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:018fa4",
   "jp": "「そう！　以前、化け物に襲われた時に、\n　助けてもらったんだ」",
-  "en": "",
+  "en": "“We do! He came to my rescue a while back, when\nsome monsters attacked me.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:0190d4",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:019234",
   "jp": "「へぇ～。なら話が早いですね」",
-  "en": "",
+  "en": "“Is that so? Well, that will make this quicker.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:0193d4",
   "jp": "「#Name[1]、僕はこの前から、僕なりにだが、\n　この事件について考えを巡らせていたんだ。\n　今年に入って次々に発生した行方不明事件」",
-  "en": "",
+  "en": "“#Name[1], I have been giving this case some\nthought in my own way. The disappearances, one\nafter another since the new year...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:019604",
   "jp": "「しかも、居なくなったのは決まって１５歳\n　から１７歳くらいまでの少女たち……\n　つまり、高校生の女の子だってね」",
-  "en": "",
+  "en": "“What’s more, the ones who vanish are\nalways girls of about fifteen to seventeen...\nHigh school girls, in other words.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:019770",
   "jp": "「えぇ、とても変な事件です」",
-  "en": "",
+  "en": "“Yes. It is a most peculiar case.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01982c",
   "jp": "「それに#Name[1]と望月は、何度も異形の者、\n　化け物に遭遇しています」",
-  "en": "",
+  "en": "“Moreover, #Name[1] and Mochizuki have\nencountered grotesque creatures, monsters, on\nseveral occasions.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:019914",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:019a78",
   "jp": "「通りで強いはずだね。君の強さの秘密も\n　いつかインタビューさせてほしいな」",
-  "en": "",
+  "en": "“No wonder you’re so strong. I’d love to interview\nyou about the secret of that strength someday.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:019b30",
   "jp": "ウインクをされる……\nおもわず痣のついている腕を庇う。\nタカシマ氏が溜息をついた。",
-  "en": "",
+  "en": "He winked at me... Without thinking, I covered the\narm with the bruise. Mr. Takashima heaved a sigh.",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:019c7c",
   "jp": "「九藤さん……」",
-  "en": "",
+  "en": "“Kudo-san...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:019de4",
   "jp": "「ごめんごめん、ついジャーナリストとしての\n　血が騒いじゃってさ。\n　……それでその、モチヅキという子は？」",
-  "en": "",
+  "en": "“Sorry, sorry. The journalist in me just can’t help\nhimself. ...So, what about this Mochizuki?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01a004",
   "jp": "「望月は……。その、友人も今は行方が\n　分からない状態なんです」",
-  "en": "",
+  "en": "“Mochizuki is... Well, he is our friend, and now his\nwhereabouts are unknown, too.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01a1c8",
   "jp": "「行方が分からない？」",
-  "en": "",
+  "en": "“His whereabouts are unknown?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01a27c",
   "jp": "「えぇ、恐らく#Name[1]の妹を探しに行って、\n　事件に巻き込まれたのではないかと」",
-  "en": "",
+  "en": "“Yes. I suspect that he went looking for #Name[1]’s\nsister and got caught up in the case.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01a394",
   "jp": "「なるほど……」",
-  "en": "",
+  "en": "“I see...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01a500",
   "jp": "「その友人が言うには、”少女行方不明事件”\n　には、異形の者が関係していると」",
-  "en": "",
+  "en": "“According to that friend, grotesque creatures are\ninvolved in the ‘missing girls case.’”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01a614",
   "jp": "「あぁ、俺と同じ考えだ。俺も二つの\n　事件は、裏で繋がっていると考えている」",
-  "en": "",
+  "en": "“Ah, then he and I think alike. I, too, believe that\nthe two cases are connected behind the scenes.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01a72c",
   "jp": "「ええ。今日貴方にお越し頂いたのは、\n　その事件についての情報を、僕らに教えて\n　頂きたくて」",
-  "en": "",
+  "en": "“Yes. We asked you here today in the hope that you\nwould share what you know about the case with us.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01a93c",
   "jp": "「それは構わないけど、期待に添えるかな」",
-  "en": "",
+  "en": "“I don’t mind, but I wonder if I\ncan live up to your expectations.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01aa04",
   "jp": "「お願いします」",
-  "en": "",
+  "en": "“Please.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01abbc",
   "jp": "「そうだね。ではまず、何故今年に入って、\n　神代町でおかしな事件が起きているのか？」",
-  "en": "",
+  "en": "“Let’s see. First of all, why have strange\nthings been happening in Kamiyo Town\nsince the start of this year?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01acd8",
   "jp": "「それを知るためには、\n　１００年前のこの街で起きた出来事について\n　知らなければならない」",
-  "en": "",
+  "en": "“To understand that, you need to\nknow about something that happened\nin this town a hundred years ago.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01ae04",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:01aeac",
   "jp": "「１００年前？」",
-  "en": "",
+  "en": "“A hundred years ago?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01af58",
   "jp": "「そう。同じ事件が、およそ１００年前の\n　神代町でも起こっていた」",
-  "en": "",
+  "en": "“That’s right. The very same case also occurred in\nthe Kamiyo Town of about a hundred years ago.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b060",
   "jp": "「時代を経て同じ町で起こる二つの事件……\n　関連性がないと考えるほうが\n　無理があるよな？」",
-  "en": "",
+  "en": "“Two cases in the same town, in two different\neras... It’d be harder to believe they aren’t related,\nwouldn’t you say?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b4b4",
   "jp": "「ああ、きっと手がかりはある……\n　君に提供する事が出来ると思う」",
-  "en": "",
+  "en": "“Yes, I’m sure there are clues to be found... and I\nbelieve I can provide you with them.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b610",
   "jp": "「嘘をついていると思っているのかい？\n　まぁ、話は最後まで聞きなよ」",
-  "en": "",
+  "en": "“Do you think I’m lying? Now,\nnow, hear me out to the end.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b76c",
   "jp": "「どうしたんだい？　嘘じゃあないよ。\n　まぁ、最後まで聞いてから判断してくれ」",
-  "en": "",
+  "en": "“What’s the matter? It’s no lie, you\nknow. Well, hear me out to the\nend, and then judge for yourself.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b990",
   "jp": "「ハハ！　歴史のロマンってやつだよな。\n　俺も好きだぜ、そういうの」",
-  "en": "",
+  "en": "“Haha! The romance of history, eh? I’m fond of that\nsort of thing myself.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01bac8",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:01bc2c",
   "jp": "「まさか……」",
-  "en": "",
+  "en": "“It can’t be...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01bd90",
   "jp": "「そう正に、驚愕の事実ってやつなんだ」",
-  "en": "",
+  "en": "“Yes, it’s what you’d call an astonishing truth.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01bf10",
   "jp": "「歴史は繰り返される……\n　と言う事でしょうか」",
-  "en": "",
+  "en": "“History repeats itself... Is that what you mean?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01c0c4",
   "jp": "「まあ、そんな所だろうね。そして、時代は\n　今から遡ること大正時代の神代町」",
-  "en": "",
+  "en": "“Well, something along those lines.\nAnd so we go back in time, to the\nKamiyo Town of the Taisho era.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01c2fc",
   "jp": "「#Name[1]君、高島君。君たちは、この神代町の\n　大通りが、”五芒星”の形になっているのは\n　もう気づいているかな？」",
-  "en": "",
+  "en": "“#Name[1]-kun, Takashima-kun. Have you two\nnoticed that the main streets of Kamiyo Town form\na ‘pentagram’?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01c468",
   "jp": "「えぇ、特に意識をした事はありませんが」",
-  "en": "",
+  "en": "“Yes, though I have never given\nit any particular thought.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01c52c",
   "jp": "「そうだね。実際、神代町（ここ）に住む\n　者にとっては、意識しないかもしれない。\n　けど、他から見るととても稀有だ」",
-  "en": "",
+  "en": "“True. People who actually live in this town may\nnever think about it. But to an outsider, it’s an\nextraordinary sight.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01c698",
   "jp": "「確かに……。言われてみれば……」",
-  "en": "",
+  "en": "“Indeed... Now that you mention it...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01c7b8",
   "jp": "「そして、その神代町の街並みの、\n　基盤になったのは大正時代。\n　つまり約１００年前に遡る」",
-  "en": "",
+  "en": "“And the foundations of Kamiyo’s streets\nwere laid in the Taisho era. In other\nwords, about a hundred years ago.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01c90c",
   "jp": "「大通りの五芒星も、\n　そしてその中央にあるトウキョウ塔も、\n　みな同じ時に造られているんだ」",
-  "en": "",
+  "en": "“The pentagram of main streets, and Tokyo Tower\nat its center... They were all built at the same time.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01ca64",
   "jp": "「それは……。\n　行方不明事件とどう繋がるのでしょうか？」",
-  "en": "",
+  "en": "“But... how does that connect to the\ndisappearances?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01cd38",
   "jp": "「ここからは、\n　俺の推測と思って聞いて欲しい。\n　この五芒星も中央にある巨大な塔も、」",
-  "en": "",
+  "en": "“From here on, take what I say as\nmy own conjecture. This pentagram,\nand the giant tower at its center...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01ce84",
   "jp": "「何かを封じる封印域に\n　なっていたんだと思う」",
-  "en": "",
+  "en": "“I believe they formed a sealed area, one meant to\nkeep something locked away.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d03c",
   "jp": "「異形の者！？」",
-  "en": "",
+  "en": "“The grotesque creatures!?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01d0e8",
   "jp": "「そう考えるのが自然だろうね」",
-  "en": "",
+  "en": "“That would be the natural conclusion, I’d say.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d1a0",
   "jp": "「それがここ数年で進んだ都市計画で、街の形\n　状は変化。元の形は失われてしまった」",
-  "en": "",
+  "en": "“But city planning has moved ahead\nthese past few years, and the town has\nchanged shape. Its original form is lost.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d378",
   "jp": "「それで、封印の陣ともいうべく、\n　五芒星が消失してしまった」",
-  "en": "",
+  "en": "“And so the pentagram, which one might call a\nsealing circle, ceased to exist.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01d53c",
   "jp": "「そう。そして当時の神代町では、\n　ある儀式を行っていた」",
-  "en": "",
+  "en": "“That’s right. And in the Kamiyo Town of those\ndays, a certain rite was performed.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d644",
   "jp": "「え？　それは……」",
-  "en": "",
+  "en": "“What? You mean...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01d71c",
   "jp": "「それは、”カミヨリ”と呼ばれる儀式だ」",
-  "en": "",
+  "en": "“A rite known as ‘Kamiyori.’”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d7e0",
   "jp": "「神代町では、古くから７月１日に一定の\n　周期で、その儀式を行っていたらしい」",
-  "en": "",
+  "en": "“It seems that since ancient times,\nthe rite was held in Kamiyo Town at\nfixed intervals, always on July 1.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01d9b0",
   "jp": "「だが、それも大正時代以降\n　伝わってきていない……」",
-  "en": "",
+  "en": "“But nothing of that has been handed down since\nthe Taisho era, either...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01dab0",
   "jp": "「五芒星の封印も、儀式も」",
-  "en": "",
+  "en": "“Neither the pentagram’s seal nor the rite.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01db64",
   "jp": "「あぁ、どちらも近年では壊され、\n　廃れてしまったものだね」",
-  "en": "",
+  "en": "“Right. In recent years, the one was destroyed and\nthe other fell out of use.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01dd24",
   "jp": "「どうだろう？　なんか関連性があるような\n　気がしないかい？」",
-  "en": "",
+  "en": "“What do you think? Doesn’t it feel as if there’s\nsome connection?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01de30",
   "jp": "「えぇ、特に去年の年末から今年にかけて、\n　街の変化には目を見張るものがあります」",
-  "en": "",
+  "en": "“Yes. The changes in the town have\nbeen quite striking, especially from\nthe end of last year into this one.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01e00c",
   "jp": "「！？　あ、明日は７月１日だ」",
-  "en": "",
+  "en": "“!? T-Tomorrow is July 1!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01e180",
   "jp": "「あぁ、何かしら起こるかもしれない。\n　何しろ封じる術が無いんだから」",
-  "en": "",
+  "en": "“That’s right, something or other may well happen.\nAfter all, there’s no longer any means of sealing it.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01e26c",
   "jp": "「どうしたら……、誄を、妹を助ける\n　ためにはどうしたらいいんですか？」",
-  "en": "",
+  "en": "“What should I do...? What do I have to do to save\nRui... to save my sister?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:01e37c",
   "jp": "「大正で一体何が起きていたのか、\n　また儀式の内容は何か？　その調べは\n　まだついていないが……」",
-  "en": "",
+  "en": "“What on earth was going on in the\nTaisho era? And what did the rite consist\nof? I haven’t got that far yet, but...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01e4d4",
   "jp": "「しかし、トウキョウ塔は街の中心で、\n　五芒星の結界の中心。そこに行けば、\n　何かしらの情報を得られるだろう」",
-  "en": "",
+  "en": "“Tokyo Tower stands at the center of town, at the\ncenter of the pentagram barrier. Go there, and you\nshould learn something.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01e6f8",
   "jp": "「なるほど！」",
-  "en": "",
+  "en": "“I see!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01e85c",
   "jp": "「まぁ、俺が言うのは全て推論にすぎない。\n　何も起こらなくて、妹さんが帰ってくるのが\n　一番だしね」",
-  "en": "",
+  "en": "“Well, everything I say is pure conjecture.\nIt’d be best if nothing happened and your\nsister simply came home.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01ea70",
   "jp": "「でも、気が向いたら明日にでも、\n　トウキョウ塔に行ってみてくれ」",
-  "en": "",
+  "en": "“But if you feel like it, go and take a look at Tokyo\nTower, tomorrow perhaps.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01eb58",
   "jp": "「はい」",
-  "en": "",
+  "en": "“I will.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:01ebfc",
   "jp": "「俺は大正時代に何が起きていたのか、\n　もう少し情報を集めてみるよ」",
-  "en": "",
+  "en": "“I’ll try to gather a little more information on what\nhappened in the Taisho era.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01edc8",
   "jp": "「ありがとうございます！」",
-  "en": "",
+  "en": "“Thank you very much!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01ef38",
   "jp": "「いや、なんかの役に立つといいんだけど」",
-  "en": "",
+  "en": "“Not at all. I just hope it’s of some use.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01f0b8",
   "jp": "「じゃあ、早く妹さんが見つかるといいね」",
-  "en": "",
+  "en": "“Well, then. I hope you find your sister soon.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01f178",
   "jp": "九藤はいつかのように手を振り去っていった。",
-  "en": "",
+  "en": "Kudo walked off with a wave,\njust as he had the other day.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:01f370",
   "jp": "「なんか凄い話だったな。\n　普通にはありえない事なのかもしれないが、\n　現に奇怪な事件が多い」",
-  "en": "",
+  "en": "“That was quite a story. Such things may not be\npossible ordinarily, but there have in fact been\nmany bizarre incidents.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01f4c8",
   "jp": "「あの人の話を軽んじる訳にはいかない\n　だろう」",
-  "en": "",
+  "en": "“We can hardly afford to\nmake light of what he told us.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01f5c4",
   "jp": "「僕も明日、時間を見つけてトウキョウ塔へ\n　上がってみる事にするよ」",
-  "en": "",
+  "en": "“I, too, shall find the time to\ngo up Tokyo Tower tomorrow.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01f6d4",
   "jp": "「じゃあ明日、学校で会おう」",
-  "en": "",
+  "en": "“Well, I shall see you at school tomorrow.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01f788",
   "jp": "そう言うと、タカシマ氏は#Name[2]の肩を\n強く叩き去っていった。",
-  "en": "",
+  "en": "With that, Mr. Takashima gave #Name[2] a hard\nslap on the shoulder and left.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:01f960",
   "jp": "トウキョウ塔へ",
-  "en": "",
+  "en": "To Tokyo Tower",
   "box": "title"
  },
  {
   "id": "107:01fc04",
   "jp": "「おう、待ってたぞ」",
-  "en": "",
+  "en": "“Yo, we’ve been waitin’ for you.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:01fcb4",
   "jp": "「君にひとつ謝らないと、\n　私たち明日の夜は一緒にいられないのよ」",
-  "en": "",
+  "en": "“There’s something I have to apologize for, honey.\nWe can’t be with you tomorrow night.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:01fe7c",
   "jp": "「ちょっとヤボ用でな。明日はトウキョウ塔に\n　様子を見に行かないといけないんだ」",
-  "en": "",
+  "en": "“Got a little errand to run. We’ve gotta go check on\nthings at Tokyo Tower tomorrow.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:01ff70",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:01ffb4",
   "jp": "アツシと鏡子に昼間、\n九藤から聞いた話をした。",
-  "en": "",
+  "en": "I told Atsushi and Kyoko what I’d\nheard from Kudo that afternoon.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:020168",
   "jp": "「え？　何？」",
-  "en": "",
+  "en": "“Hm? What is it?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:0202cc",
   "jp": "「トウキョウ塔に儀式？」",
-  "en": "",
+  "en": "“A rite at Tokyo Tower?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:02043c",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:02059c",
   "jp": "「！？」",
-  "en": "",
+  "en": "“!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:020640",
   "jp": "「何？　#Name[2]君、知ってたの？」",
-  "en": "",
+  "en": "“What? You knew about that, #Name[2]-kun?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:0206d8",
   "jp": "「そこに、妹の、\n　誄の手がかりがあるかもしれない！\n　一緒に連れて行ってくれないか」",
-  "en": "",
+  "en": "“There might be some clue to my sister there, to\nRui! Please, take me with you.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:0208e0",
   "jp": "「うーん、でも、これ以上の危険に\n　素人を巻き込むのはなぁ」",
-  "en": "",
+  "en": "“Hmmm. But draggin’ an amateur into even more\ndanger? I dunno...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:020aa0",
   "jp": "「いいじゃない、まだ何が起こるか判らない\n　わけだし、それに危なかったら引き返して\n　もらいましょ？」",
-  "en": "",
+  "en": "“Oh, why not? We don’t know yet what’s going to\nhappen, and if it gets dangerous, we’ll just have\nhim turn back, hm?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:020bfc",
   "jp": "「うーん、俺の一存じゃなんとも」",
-  "en": "",
+  "en": "“Hmmm. That’s not somethin’\nI can decide on my own.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:020d74",
   "jp": "「それに、マドカも明日の夜にはコッチに\n　到着する予定だし」",
-  "en": "",
+  "en": "“Besides, Madoka’s due to get\nhere tomorrow night, too.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:020f34",
   "jp": "「……わかったよ、\n　その代わり俺らから離れるなよ」",
-  "en": "",
+  "en": "“...Fine, I get it. But you\nstick close to us, you hear?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:021ccc",
   "jp": "今日はもう引き上げますか？",
-  "en": "",
+  "en": "Call it a day?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:021d24",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "choice"
  },
  {
   "id": "107:021d64",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "choice"
  },
  {
   "id": "107:022094",
   "jp": "「じゃあ、明日！」",
-  "en": "",
+  "en": "“See you tomorrow, then!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:0221f0",
   "jp": "「おい、鏡子、やっぱり明日は……」",
-  "en": "",
+  "en": "“Hey, Kyoko, about tomorrow.\nMaybe we really should...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:022368",
   "jp": "「この子は一人でも乗り込んでいって\n　しまうわよ」",
-  "en": "",
+  "en": "“This boy would go charging in there even if he had\nto do it alone, you know.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:02251c",
   "jp": "「はあ、しょうがないか……」",
-  "en": "",
+  "en": "“Haah. Guess there’s no way around it...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:022a3c",
   "jp": "サークル＆ワッフル－－。",
-  "en": "",
+  "en": "Circle & Waffle—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:022af0",
   "jp": "「いらっしゃいませ」",
-  "en": "",
+  "en": "“Welcome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "107:022ba0",
   "jp": "「ありがとうございました」",
-  "en": "",
+  "en": "“Thank you very much!”",
   "box": "dialogue",
   "speaker": "店員"
  },
  {
   "id": "107:022e3c",
   "jp": "「吃吃に入りますか？」",
-  "en": "",
+  "en": "“Go into Kitsukitsu?”",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:022e80",
   "jp": "はい",
-  "en": "",
+  "en": "Yes",
   "box": "choice"
  },
  {
   "id": "107:022ec0",
   "jp": "いいえ",
-  "en": "",
+  "en": "No",
   "box": "choice"
  },
  {
   "id": "107:02318c",
   "jp": "「いらっしゃい」",
-  "en": "",
+  "en": "“Welcome.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "107:02323c",
   "jp": "「ありがとよ」",
-  "en": "",
+  "en": "“Thanks, now.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
  {
   "id": "107:023410",
   "jp": "今日は、もう閉館時間を過ぎているようだ",
-  "en": "",
+  "en": "It seemed to be past closing time for today.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023794",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:0239cc",
   "jp": "神代學園旧校舎－－。",
-  "en": "",
+  "en": "The old school building, Kamiyo Academy—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023a20",
   "jp": "築１００年余りの旧校舎が解体される\n事になった。",
-  "en": "",
+  "en": "The old school building, which had stood for over a\nhundred years, was being demolished.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023abc",
   "jp": "作業は学生達が登校してくる前に始まって\nいた様で、お昼過ぎにはもう半壊状態になって\nいた。",
-  "en": "",
+  "en": "Work must have begun before the students\narrived that morning, for by early\nafternoon it was already half torn down.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023bac",
   "jp": "今は作業が中断された状態で放置されて\nいる……",
-  "en": "",
+  "en": "Now the work had stopped, and the building had\nbeen left just as it was...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023c48",
   "jp": "月の光に照らされ、余生を静かに過ごして\nいるようだ……",
-  "en": "",
+  "en": "Bathed in moonlight, it seemed to be quietly living\nout its last days...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:023df4",
   "jp": "「ウウ、もよおしてきた！」",
-  "en": "",
+  "en": "“Urgh, I gotta go!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:023f58",
   "jp": "「ちょっと、汚いわよ！」",
-  "en": "",
+  "en": "“Hey, don’t be disgusting!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:02400c",
   "jp": "「ンなこと言っても自然現象なんだから、\n　しょうがないだろ！」",
-  "en": "",
+  "en": "“What d’you want me to do? It’s\nnature callin’! I can’t help it!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:024110",
   "jp": "「おい、#Name[2]！　ここ、お前の学校だろ？\n　だったらちょっとお邪魔してトイレ行って\n　きてもいいよな！？」",
-  "en": "",
+  "en": "“Hey, #Name[2]! This is your school, right? So it’s\nokay if I just pop in and use the toilet, yeah!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:024214",
   "jp": "さすがにそれはまずい……\n工事現場のプレハブトイレならいいんじゃ\nないかと答える……",
-  "en": "",
+  "en": "That really wouldn’t be a good idea...\nI told him the portable toilet at the\nconstruction site might be all right...",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:02435c",
   "jp": "「サンキュッ」",
-  "en": "",
+  "en": "“Thanks!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:02445c",
   "jp": "「あ～ぁ、あたしもちょっとこの辺りを\n　見てくるわね」",
-  "en": "",
+  "en": "“Oh, well. I’ll go have a little\nlook around, too, then.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:024558",
   "jp": "鏡子は止める間もなく去っていってしまう……",
-  "en": "",
+  "en": "Kyoko was gone before I could stop her...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0245f8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:024640",
   "jp": "一人取り残されてしまった……",
-  "en": "",
+  "en": "They’d left me all alone...",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:02469c",
   "jp": "ふと、誰かの気配を察して振り向く。",
-  "en": "",
+  "en": "Suddenly, I sensed someone\nthere and turned around.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:024724",
   "jp": "そこには”九藤”が立っていた。\n月の光がその肢体を艶かしく照らす……。",
-  "en": "",
+  "en": "There stood “Kudo.” The moonlight played\nseductively over his figure...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0248e0",
   "jp": "「やぁ。君も散歩かい」",
-  "en": "",
+  "en": "“Hello there. Out for a stroll, too?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:02496c",
   "jp": "「どうしてここに？」",
-  "en": "",
+  "en": "“What are you doing here?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:024a1c",
   "jp": "「俺はここの……」",
-  "en": "",
+  "en": "“Me? I’m this place’s...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:024af4",
   "jp": "「九藤さんは、神代學園を以前から\n　ご存知だったんですか？」",
-  "en": "",
+  "en": "“Kudo-san, did you already know about Kamiyo\nAcademy from before?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:024bf8",
   "jp": "「…………」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:024d00",
   "jp": "その問いに、九藤は曖昧な表情を見せた。\nあまり触れられたくないのだろうか……",
-  "en": "",
+  "en": "At that question, an ambiguous\nlook came over Kudo’s face. Maybe\nhe didn’t want to talk about it...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:024df0",
   "jp": "「九藤さん、\n　妹は行方不明の女の子たちは……」",
-  "en": "",
+  "en": "“Kudo-san, my sister and the\nmissing girls, are they...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:024fa4",
   "jp": "「悪いが、俺は何も知らないな……しかし、\n　夜の闇は危険だぜ。しかも、こんなに\n　ねっとりとしているとびきりのやつはさ」",
-  "en": "",
+  "en": "“Sorry, but I don’t know a thing... The dark of\nnight is dangerous, though. Especially an exquisite\none that clings like this.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:025114",
   "jp": "「……まぁ、\n　何か分かったら連絡はしてあげよう」",
-  "en": "",
+  "en": "“...Well, if I find anything out,\nI’ll be sure to let you know.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:0252cc",
   "jp": "「君もあんまり闇に深入りしないほうが\n　いいぜ。お遊びの時は余計、な」",
-  "en": "",
+  "en": "“You’d better not go too deep into the dark, either.\nAll the less when you’re out to play.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:0253d8",
   "jp": "九藤は意味ありげな目線をよこして\n去っていった……。",
-  "en": "",
+  "en": "Kudo gave me a meaningful\nlook and walked away...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0255ac",
   "jp": "「悪ぃ悪ぃ、\n　勝手が違うから手間取っちまったぜ！」",
-  "en": "",
+  "en": "“Sorry, sorry! It’s not what I’m\nused to, so it took me a while!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:025764",
   "jp": "「あれ？　鏡子は？」",
-  "en": "",
+  "en": "“Huh? Where’s Kyoko?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:0257f0",
   "jp": "「……さぁ」",
-  "en": "",
+  "en": "“...Who knows?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:025894",
   "jp": "その時のっそりと影が……",
-  "en": "",
+  "en": "Just then, a shadow lumbered up...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0259f8",
   "jp": "「お？　鏡子遅い遅い」",
-  "en": "",
+  "en": "“Oh? Kyoko, you’re late, you’re late!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:025c64",
   "jp": "「……って、ええええええええっ」",
-  "en": "",
+  "en": "“...Wait, whaaaaaaaaat!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:025cfc",
   "jp": "「！」",
-  "en": "",
+  "en": "“!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:025d9c",
   "jp": "「チッ、こんな時に妖魔かよ……オイ、鏡子！\n　どこだ！？」",
-  "en": "",
+  "en": "“Tch, yoma, at a time like this...? Hey, Kyoko!\nWhere are you!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:025ef0",
   "jp": "その時、\n鏡子の間の抜けた声が聞こえてきた……",
-  "en": "",
+  "en": "Just then, Kyoko’s voice reached\nus, sounding perfectly silly...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:025fe8",
   "jp": "「にゃあー」",
-  "en": "",
+  "en": "“Meowww!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:0260e4",
   "jp": "猫なで声にそっちを見ると\n鏡子が猫を呼んでいるところだった……",
-  "en": "",
+  "en": "I looked toward the coaxing purr and saw Kyoko\ncalling to a cat...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:02624c",
   "jp": "視線に気付いたのか振り向いて頬を心なしか\n赤く染める。",
-  "en": "",
+  "en": "She must have felt our eyes on her,\nbecause she turned around, and\nher cheeks seemed to flush a little.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:02634c",
   "jp": "「何よ……\n　べ、別に猫が好きだっていいでしょ！」",
-  "en": "",
+  "en": "“What...? I-I’m allowed to like cats, aren’t I!?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:026558",
   "jp": "「ウエッ、気持ちわりぃ」",
-  "en": "",
+  "en": "“Ugh, gives me the creeps.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:0266c8",
   "jp": "「……アツシ？　死にたい？」",
-  "en": "",
+  "en": "“...Atsushi? Do you want to die?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:02683c",
   "jp": "「ヤベッ！　じゃなかった！\n　鏡子、それどころじゃねぇんだ、妖魔だ！」",
-  "en": "",
+  "en": "“Yikes! I mean, no! Kyoko, there’s no time for that!\nWe’ve got yoma!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:026948",
   "jp": "「！？　それを先に言いなさい！」",
-  "en": "",
+  "en": "“!? Say that first!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:027080",
   "jp": "「ったく、さっきまでこの辺りには妖魔の\n　気配はなかったんだがなぁ……」",
-  "en": "",
+  "en": "“Damn it. There wasn’t a trace of\nyoma around here till just now...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:027240",
   "jp": "「おかしいわね……」",
-  "en": "",
+  "en": "“How strange...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "107:027448",
   "jp": "「やはり……」",
-  "en": "",
+  "en": "“I knew it...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:027768",
   "jp": "半壊状態の校舎の前で誰かが踊っている……",
-  "en": "",
+  "en": "Someone was dancing in front of the\nhalf-demolished school building...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:02799c",
   "jp": "「半壊♪」",
-  "en": "",
+  "en": "“Half wrecked♪”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:027a40",
   "jp": "「全壊♪」",
-  "en": "",
+  "en": "“All wrecked♪”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:027c58",
   "jp": "「何だ？　あの子供達は……」",
-  "en": "",
+  "en": "“What’s this? Who are those children...?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:027dc0",
   "jp": "「オーイ、そんなところにいると、\n　危ないよぉ～」",
-  "en": "",
+  "en": "“Heeey, it’s dangerous to stand over theeere!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:02801c",
   "jp": "「あ！　お前！」",
-  "en": "",
+  "en": "“Ah! You!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:02821c",
   "jp": "「お前は！」",
-  "en": "",
+  "en": "“It is you!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0282c4",
   "jp": "「肉まん男！」",
-  "en": "",
+  "en": "“Meat bun man!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:02836c",
   "jp": "「今日は持ってないのか！」",
-  "en": "",
+  "en": "“You have none today!?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:028574",
   "jp": "「ごめんね～、今日は持ってないんだ」",
-  "en": "",
+  "en": "“Sorryyy, I don’t have any today.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:0286f0",
   "jp": "「でも、あの肉まん美味しいよね！」",
-  "en": "",
+  "en": "“But those meat buns are so yummy, aren’t they?”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:028868",
   "jp": "「美味！」",
-  "en": "",
+  "en": "“Very tasty!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0289c8",
   "jp": "「美味！」",
-  "en": "",
+  "en": "“Very tasty!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:028a70",
   "jp": "「よかった～！　こんな所にも解ってく\n　れる人がいた！」",
-  "en": "",
+  "en": "“I’m so glad! Somebody out here gets it, too!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "107:028c2c",
   "jp": "「ぐ」",
-  "en": "",
+  "en": "“Ngh.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:028d88",
   "jp": "「調子が狂う」",
-  "en": "",
+  "en": "“He throws us off.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:028eec",
   "jp": "「とにかく、お前！　お前だ！」",
-  "en": "",
+  "en": "“Anyway, you! Yes, you!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:028f48",
   "jp": "どうやら#Name[2]を指差しているようだ……",
-  "en": "",
+  "en": "Apparently, they were pointing at #Name[2]...",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:02900c",
   "jp": "「まだしぶとく生きてた！」",
-  "en": "",
+  "en": "“So stubborn! You still alive!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:02917c",
   "jp": "「た！」",
-  "en": "",
+  "en": "“Alive!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:02932c",
   "jp": "二人は大はしゃぎでそこらを駆け回っている。\nそんな事よりこの二人、そこかしこで見たこと\nがある……",
-  "en": "",
+  "en": "The two of them romped around in\nhigh spirits. More to the point, I’d\nseen this pair all over the place...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:029424",
   "jp": "この双子は何なんだ？",
-  "en": "",
+  "en": "What was with these twins?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0295d8",
   "jp": "そう思っていると、\nまるで僕の考えが分かったように\n二人は同じタイミングでぴたりと止まり、",
-  "en": "",
+  "en": "Just as I was thinking that, the two of\nthem stopped dead at the very same\nmoment, as if they’d read my mind,",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0296f0",
   "jp": "こっちを見てにやぁ～っと笑った。",
-  "en": "",
+  "en": "then looked at me and grinned from ear to ear.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:029750",
   "jp": "妖しい……",
-  "en": "",
+  "en": "They were up to something...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:0297f4",
   "jp": "「ボクはミチル」",
-  "en": "",
+  "en": "“I am Michiru.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:0298a0",
   "jp": "「ボクはカケル」",
-  "en": "",
+  "en": "“I am Kakeru.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:02994c",
   "jp": "「二人は一つ」",
-  "en": "",
+  "en": "“The two are one.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:0299f4",
   "jp": "「二人は一つ」",
-  "en": "",
+  "en": "“The two are one.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:029a9c",
   "jp": "「月に太陽が必要なように」",
-  "en": "",
+  "en": "“As the moon needs the sun...”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:029b50",
   "jp": "「月が姿を変えるように」",
-  "en": "",
+  "en": "“As the moon changes its shape...”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:029c04",
   "jp": "「ボクたちはずっと一緒！」",
-  "en": "",
+  "en": "“We are together, always!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:029cb8",
   "jp": "「ボクはミチルで、ミチルがカケル！」",
-  "en": "",
+  "en": "“I am Michiru, and Michiru is Kakeru!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:029ef4",
   "jp": "「ねー♪」",
-  "en": "",
+  "en": "“Riiight♪”",
   "box": "dialogue",
   "speaker": "ミチカケ"
  },
  {
   "id": "107:029f3c",
   "jp": "めまいがしそうだ……。",
-  "en": "",
+  "en": "It was enough to make my head spin...",
   "box": "dialogue",
   "speaker": "ミチカケ"
  },
  {
   "id": "107:02a150",
   "jp": "「フン、何をいっている。\n　単なる双子だろう？」",
-  "en": "",
+  "en": "“Hmph. What are you talking about? You are simply\ntwins, are you not?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:02a1ec",
   "jp": "本当にそうだろうか？\n思っている間に二人は走っていく……\n日の光の闇の中へ。",
-  "en": "",
+  "en": "Was that really all? While I was\nwondering, the two of them ran off...\ninto the darkness within the sunlight.",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:02a434",
   "jp": "「お前、”#Name[2]”だな！」",
-  "en": "",
+  "en": "“You are ‘#Name[2]’!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:02a574",
   "jp": "「#Name[2]、#Name[2]、”#Name[2]”！」",
-  "en": "",
+  "en": "“#Name[2], #Name[2], ‘#Name[2]’!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:02a6f0",
   "jp": "「せいぜいあがくんだな！」",
-  "en": "",
+  "en": "“Struggle all you like!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:02a860",
   "jp": "「知ってる、知ってる！」",
-  "en": "",
+  "en": "“We know! We know!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:02a914",
   "jp": "「お前達の行く道を、ボクたちは知ってる！」",
-  "en": "",
+  "en": "“We know the road you will take!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "107:02a9d8",
   "jp": "「知ってるぞ！」",
-  "en": "",
+  "en": "“We know it!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "107:02aad8",
   "jp": "今度こそ二人は消える……。",
-  "en": "",
+  "en": "This time, the two of them really did vanish...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:02ab68",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:02acc0",
   "jp": "「気にするな、#Name[1]」",
-  "en": "",
+  "en": "“Pay them no mind, #Name[1].”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:02ad50",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "107:02b224",
   "jp": "「おう、待ってたぞ」",
-  "en": "",
+  "en": "“Yo, we’ve been waitin’ for you.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:02b2d4",
   "jp": "「今日は何が起きるか判らないから、\n　万全の準備を頼むわね」",
-  "en": "",
+  "en": "“There’s no telling what will happen today, so do\nmake sure you’re fully prepared, all right?”",
   "box": "dialogue",
   "speaker": "鏡子"
  }
