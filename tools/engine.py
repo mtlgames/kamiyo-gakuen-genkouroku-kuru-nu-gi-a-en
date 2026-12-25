@@ -2,6 +2,7 @@
 
 patch() assembles asm/engine.asm, fills the width table, adds glyphs, moves strings that outgrew their slot into the
 font's rare-kanji bitmaps and stores the long texts that #T[n] shows. encode() is the build's character encoding."""
+import re
 import struct
 import subprocess
 import sys
@@ -12,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import dwarf1  # noqa: E402
 import font  # noqa: E402
+import frames  # noqa: E402
 
 ARMIPS = ROOT / "tools/armips" / ("armips.exe" if sys.platform == "win32" else "armips")
 ASM = ROOT / "asm/engine.asm"
@@ -29,12 +31,23 @@ DIGIT_WIDTH = 25       # half pixels: what the game's number fields were laid ou
 WIDTHS = {" ": 15, "I": 18, "~": 34, "'": 9}  # half pixels, where the font's own width reads badly
 
 # Characters outside ASCII, on the half-width katakana codes (one byte, and the English has no katakana).
-EXTRA = {"\u2018": 0xA1, "\u2019": 0xA2, "\u201c": 0xA3, "\u201d": 0xA4, "\u2014": 0xA5, "\u00e9": 0xA6}
+EXTRA = {"\u2018": 0xA1, "\u2019": 0xA2, "\u201c": 0xA3, "\u201d": 0xA4, "\u2014": 0xA5, "\u00e9": 0xA6,
+         "\uff03": 0xA7}
+NUMBER_SIGN = "\uff03"
+
+
+# Name entry grid: 4 lines of 3 groups of 5 keys. KEY_CAPS is what the grid shows where it is not the full-width letter.
+KEYS = ("ABCDE", "FGHIJ", "KLMNO", "PQRST", "UVWXY", "Z\u2019-. ", "abcde", "fghij", "klmno", "pqrst", "uvwxy", "z!?&,")
+KEY_CAPS = {" ": "\uff3f", "\u2019": "\u2019", "-": "\uff0d"}
+KEY_STRINGS = 0x227AB0  # 12 strings of 11 bytes
+KEY_POPUPS = 0x227A70   # popup of each cell; -1 = the cursor skips the cell
 
 
 def encode(text):
-    """English text to the game's bytes. Raises UnicodeEncodeError on a character the font can't show."""
+    """English text to the game's bytes. Raises UnicodeEncodeError on a character the font can't show. A '#' starts a
+    code only before a letter; elsewhere it is the sign, on its own character code (the game skips a stray 0x23)."""
     out = bytearray()
+    text = re.sub(r"#(?![A-Za-z])", NUMBER_SIGN, text)
     for ch in text:
         out += bytes([EXTRA[ch]]) if ch in EXTRA else ch.encode("cp932")
     return bytes(out)
@@ -81,12 +94,19 @@ def new_glyphs(fnt):
     acute = [[0] * 24 for _ in range(23)]
     for y, x in ((5, 7), (6, 6), (7, 5)):
         acute[y][x] = acute[y][x + 1] = 3
+    grave = [[0] * 24 for _ in range(23)]
+    for y, x in ((4, 2), (5, 3), (6, 4)):
+        grave[y][x] = grave[y][x + 1] = 3
+    slash_width = fnt.glyph(fnt.index(ord("/")))[0]
+    backslash = [(row[:slash_width][::-1] + [0] * 24)[:24] for row in pixels(fnt, "/")]  # the font has a yen sign
     dash = [[3 if y in (13, 14) and 1 <= x <= 18 else 0 for x in range(24)] for y in range(23)]
     capital_i = [row if y < 19 else [0] * 24 for y, row in enumerate(pixels(fnt, "I"))]
     return {"\u2018": (7, upside_down), "\u2019": (7, close),
             "\u201c": (11, _merge(upside_down, _shift(upside_down, 5, 0))),
             "\u201d": (11, _merge(close, _shift(close, 5, 0))),
             "\u2014": (20, dash), "\u00e9": (12, _merge(_shift(pixels(fnt, "e"), 0, 0), acute)),
+            NUMBER_SIGN: (fnt.glyph(fnt.index(ord("#")))[0], _shift(pixels(fnt, "#"), 0, 0)),
+            "`": (8, grave), "\\": (slash_width, backslash),
             "I": (9, _shift(capital_i, -5, 0))}
 
 
@@ -183,7 +203,7 @@ def patch(elf, moved=None, long_texts=()):
     redirected. long_texts: encoded strings for #T[0], #T[1], ..."""
     moved = moved or {}
     fnt = font.Font(elf)
-    out, symbols = _assemble(elf, len(long_texts))
+    out, symbols = _assemble(frames.grow(elf, dwarf1.functions(elf)), len(long_texts))
     free = symbols["cavefree"]
 
     def store(data, align=8):
@@ -206,7 +226,7 @@ def patch(elf, moved=None, long_texts=()):
         data = pack(rows, width)
         struct.pack_into("<BBHI", out, fnt.pos + fnt.info + fnt.index(EXTRA.get(ch, ord(ch) & 0xFF)) * 8,
                          width, len(rows), len(data), store(data) - bitmaps_va)
-    for code in [ord(c) for c in ";$@[]~{|}_"] + list(EXTRA.values()):
+    for code in [ord(c) for c in ";$@[]~{|}_\\^`"] + list(EXTRA.values()):
         out[file_offset(DRAW_FLAGS) + code] = 0
 
     low, high = map(file_offset, PADDED_NUMBERS)
@@ -217,6 +237,14 @@ def patch(elf, moved=None, long_texts=()):
             pad = len(out[pos:end]) - len(out[pos:end].lstrip(b" "))
             out[pos:pos + pad] = bytes([FIGURE_SPACE]) * pad
         pos = end + 1
+
+    at = file_offset(symbols["namekeys"])
+    out[at:at + 60] = encode("".join(KEYS))
+    out[file_offset(KEY_POPUPS):file_offset(KEY_POPUPS) + 60] = bytes(60)
+    for i, keys in enumerate(KEYS):
+        caps = "".join(KEY_CAPS.get(k, chr(ord(k) + 0xFEE0)) for k in keys).encode("cp932")
+        at = file_offset(KEY_STRINGS) + i * 11
+        out[at:at + 11] = caps + b"\0"
 
     for i, text in enumerate(long_texts):
         struct.pack_into("<I", out, file_offset(symbols["longtext"]) + i * 4, store(text + b"\0", 1))

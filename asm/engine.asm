@@ -63,6 +63,63 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x1a9d2c :: jal DisplayLength
 .org 0x20fa74 :: jal DisplayLength      ; mcsDrawFrameTitleWindow
 
+; --- Name entry: one-byte letters typed straight from the grid (no popup), at most NAME_BYTES letters and NAME_WIDTH
+; pixels. The buffer is at NAME_BUFFER, its length in bytes at NAME_COUNT (it counted two-byte characters).
+.definelabel NAME_BUFFER, 0x130e8e2
+.definelabel NAME_COUNT, 0x130e8f0
+NAME_BYTES equ 10
+NAME_WIDTH equ 100
+.org 0x1cd8d4 :: j NameType :: nop      ; AD_TextInputProc, circle on a grid cell; v1 = the cell's line
+.org 0x1cd9b4 :: nop                    ; delete button: cut at buffer + count, not count * 2
+.org 0x1cdac0 :: nop                    ; cross
+.org 0x1cef50 :: addiu a2, zero, 14     ; AD_TextInputSet: clear the whole buffer
+.org 0x1cef7c :: nop                    ;   count = length
+.org 0x1cf204 :: addiu a2, zero, 14     ; AD_TextInputStart
+.org 0x1cf240 :: nop
+.org 0x1ced34 :: nop                    ; AD_TextInputOpen
+.org 0x1ce664                           ; AD_TextInputProc: the cursor behind the last letter
+        jal     NameCursor
+        nop
+        lui     at, 0x131
+        lh      a1, -0x1736(at)
+        lui     a0, 0x33
+        addiu   a0, a0, 0x1470
+        addiu   a3, zero, 0x1a
+        move    t0, a3
+        addiu   t1, zero, 0x80
+        addiu   t2, zero, 3
+        b       0x1ce6b0
+        nop
+.org 0x1cf088                           ; AD_TextInputSet: the same
+        jal     NameCursor
+        nop
+        lui     at, 0x131
+.org 0x1cf098 :: nop
+.org 0x1cf0a0 :: nop
+.org 0x1cf0a8 :: nop
+.org 0x1cf0b0 :: nop
+.org 0x1cf448                           ; AD_TextInputStart: the same
+        jal     NameCursor
+        nop
+        lh      a3, 0x122(sp)
+.org 0x1cf458 :: nop
+.org 0x1cf460 :: nop
+.org 0x1cf468 :: nop
+.org 0x1cf470 :: nop
+; the line under the name: four cells instead of three
+.org 0x1ce648 :: lui a1, hi(NameLine)
+.org 0x1ce654 :: addiu a1, a1, lo(NameLine)
+.org 0x1cf030 :: lui a1, hi(NameLine)
+.org 0x1cf03c :: addiu a1, a1, lo(NameLine)
+.org 0x1cf3f0 :: lui a1, hi(NameLine)
+.org 0x1cf3fc :: addiu a1, a1, lo(NameLine)
+.org 0x1faaf0 :: lui a1, hi(ShownLine)
+.org 0x1faafc :: addiu a1, a1, lo(ShownLine)
+.org 0x1fac78 :: lui a1, hi(ShownLine)
+.org 0x1fac84 :: addiu a1, a1, lo(ShownLine)
+.org 0x1faf48 :: lui a1, hi(ShownLine)
+.org 0x1faf54 :: addiu a1, a1, lo(ShownLine)
+
 .org CAVE_CODE
 .area CAVE_END - CAVE_CODE
 
@@ -212,6 +269,98 @@ DisplayLength:                          ; a0 = string; v0 = its widest line in 1
         mflo    v0
         jr      ra
         nop
+
+NameType:
+        lui     at, 0x131
+        sll     v0, v1, 4
+        subu    v0, v0, v1              ; line * 15
+        lb      a0, -0x173e(at)         ; group of five
+        lb      a1, -0x173f(at)         ; cell in the group
+        addu    v0, v0, a1
+        addu    v0, v0, a0
+        sll     a0, a0, 2
+        addu    v0, v0, a0
+        lui     at, hi(NameKeys)
+        addu    at, at, v0
+        jal     NameWidth
+        lbu     s0, lo(NameKeys)(at)
+        slti    at, v1, NAME_BYTES
+        beqz    at, @@full
+        lui     at, hi(CharWidth)
+        addu    at, at, s0
+        lbu     t0, lo(CharWidth)(at)
+        addu    v0, v0, t0
+        slti    at, v0, NAME_WIDTH * 2 + 1
+        beqz    at, @@full
+        lui     a0, hi(NAME_BUFFER)
+        addiu   a0, a0, lo(NAME_BUFFER)
+        addu    a0, a0, v1
+        sb      s0, 0(a0)
+        sb      zero, 1(a0)
+        addiu   v1, v1, 1
+        lui     at, hi(NAME_COUNT)
+        sb      v1, lo(NAME_COUNT)(at)
+        addiu   a0, zero, 3             ; the game's sound for a typed letter
+        jal     0x146ee0                ; AD_SEPlay
+        move    a1, zero
+@@full:
+        j       0x1cda38                ; redraw the name
+        nop
+
+NameWidth:                              ; v0 = width of the name in half pixels, v1 = its length in bytes
+        lui     a0, hi(NAME_BUFFER)
+        addiu   a0, a0, lo(NAME_BUFFER)
+        move    v0, zero
+        move    v1, zero
+@@next:
+        addu    at, a0, v1
+        lbu     a1, 0(at)
+        beqz    a1, @@end
+        addiu   v1, v1, 1
+        sltiu   at, a1, 0x81
+        bnez    at, @@single
+        sltiu   at, a1, 0xa0
+        bnez    at, @@double
+        sltiu   at, a1, 0xe0
+        beqz    at, @@double
+        nop
+@@single:
+        lui     at, hi(CharWidth)
+        addu    at, at, a1
+        lbu     a1, lo(CharWidth)(at)
+        b       @@next
+        addu    v0, v0, a1
+@@double:                               ; a name from a Japanese save
+        addiu   v1, v1, 1
+        b       @@next
+        addiu   v0, v0, 50
+@@end:
+        jr      ra
+        addiu   v1, v1, -1
+
+NameCursor:                             ; v0 = the cursor's distance from the first cell; keeps a2, a3 and t1 up
+        addiu   sp, sp, -0x10
+        sd      ra, 0(sp)
+        jal     NameWidth
+        nop
+        srl     v0, v0, 1
+        slti    at, v0, NAME_WIDTH - 25
+        bnez    at, @@fits
+        nop
+        addiu   v0, zero, NAME_WIDTH - 25
+@@fits:
+        ld      ra, 0(sp)
+        jr      ra
+        addiu   sp, sp, 0x10
+
+NameLine:                               ; under the name being typed
+        .ascii  "#Pos[0,3]"
+        .byte   0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0
+ShownLine:                              ; under the other name
+        .ascii  "#Pos[0,0]"
+        .byte   0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0
+NameKeys:                               ; filled in by engine.py
+        .fill   60, 0
 
         .align 64
 MediaBuffer:                            ; only ever accessed uncached: alone in its cache line

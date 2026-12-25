@@ -2,11 +2,10 @@
 
 ## Encoding (**verified**: decodes readable dialogue)
 
-Shift-JIS (cp932), NUL-terminated. The engine also takes single-byte ASCII (`GetWordByte` 0x1e3da0 returns 1 for
-bytes outside the SJIS lead ranges; **verified** by disassembly, not yet seen on screen).
+Shift-JIS (cp932), NUL-terminated, mixed with single-byte ASCII. English is encoded by `engine.encode` (`engine.md`).
 
-Control codes seen in text: `#n` (line break, ELF strings), `#Name[1]`..`#Name[4]` (player-entered names),
-`#Scale[x]`. The list is from what the data uses; `MkFontPrint` (0x1e5cf0) handles `#` codes and was not mapped fully.
+Control codes seen in text: `#n` (line break, tables and ELF strings), `#Name[1]`..`#Name[4]` (player-entered names),
+`#Scale[x]`, `#Pos[x,y]`, `#Speed[n]`, `#Color[n]`, and our own `#T[n]`.
 
 ## STCM2 script files (`SCRIPT.UNI` ids 0-7 and 101-130)
 
@@ -35,7 +34,10 @@ inserter may add or remove lines. A `0xd2` with no data block prints a string va
 | 0xe7 | choice / menu item | 344 |
 | 0x1e6 | place name | 139 |
 | 0xd8, 0x3f | chapter / scene title | 52 |
-| 0x34, 0x1d8 | affection label, small name lists | 33 |
+| 0x1d8 | default names of the player | 4 |
+
+0x34 sets a named script variable (`switch`, and one Japanese name in the debug file 102): code, not text.
+
 
 (0x20, 0x22, 0x23 carry a byte string that only looks like text.) About 188,000 Japanese characters, 159,000 in unique
 strings. A box holds up to 3 lines (a few hold more); lines run to about 22 full-width characters.
@@ -47,8 +49,9 @@ tool. 102-130 are the story. 0-7 are system scripts (6 = map, 7 = enemy entry).
 
 ## Fixed-record tables (**verified**: round trip)
 
-`SCRIPT.UNI` 50-56 (party, skills, items, enemies, ujat charms, key items, combo attacks; 57 has no text) and `SUB.UNI`
-58, 72, 102, 103 (character, album file and calendar-voice entries): u32 count, u32 header size (8), records of a fixed
+`SCRIPT.UNI` 50-54 and 56 (party, skills, items, enemies, ujat charms, combo attacks). `SCRIPT` 55 (key items) and
+`SUB.UNI` 58, 72, 102, 103 (character, album file and calendar-voice entries) hold placeholders of the shared engine that
+never show: `textio.UNUSED_TABLES`, not extracted. 57 has no text. Format: u32 count, u32 header size (8), records of a fixed
 stride; each text field has a fixed width, NUL-terminated and padded with 0xFF. Strides and fields: `textio.TABLES`.
 English is limited to width - 1 bytes unless the engine is changed.
 
@@ -56,25 +59,25 @@ English is limited to width - 1 bytes unless the engine is changed.
 
 Strings are reached two ways (**verified** on samples with `disasm.py`-style scans): pointer words in data tables, and
 `lui` + `addiu` pairs in code. A moved string needs every reference patched. The one loaded segment is file 0x80,
-va 0x100000, file size 0x237400, memory size 0x1b67580, so there is no room to append after it (BSS follows). Zero runs
-of 6,996 bytes at va 0x223054 and 2,656 at 0x222568 are **candidates** only; trap-fill before use. STCM2 files and UNI2
-archives can be rebuilt at any size.
+va 0x100000, file size 0x237400, memory size 0x1b67580, so there is no room to append after it (BSS follows). Free space
+for the build: the level-2 kanji bitmaps in the font (`engine.CAVE`, about 470 KB). STCM2 files and UNI2 archives can be
+rebuilt at any size.
 
 ## Executable strings
 
-751 Japanese strings, mostly at va `0x329f00-0x337400`, plus name arrays at `0x226f10` and the name entry palette at
+800 Japanese strings, mostly at va `0x329f00-0x337400`, plus name arrays at `0x226f10` and the name entry palette at
 `0x227ab0-0x229500`. `tools/exe_strings.tsv` is the reviewed list (class by the referring function and the call the
 string is passed to); `--verify` fails when the scan and the list differ. `ui` and `cmp` go into `script/exe.json`.
 
 - **`cmp` (verified by disassembly):** `BtlDataInit` and `BtlSetBg` `strcmp` the enemy's name against boss names
   (battle BGM and background), and `MapPointSelectWinMake` compares map point names. Their English must be the same as
   in the table (`SCRIPT/53`) or the place name.
-- **`namepal`:** the name entry screen's kana palette. Engine work (phase 5): an English keyboard.
-- Slot size is the string plus its padding (8-byte aligned). Longer English needs relocation (not written yet:
-  patch the data pointer or the `lui`/`addiu` pair).
+- **`namepal`:** the name entry screen's kana palette; `engine.KEYS` replaces it with an English keyboard.
+- Slot size is the string plus its padding (8-byte aligned). Longer English moves to free space: `engine.patch` rewrites
+  the data pointer or the `lui`/`addiu` pair. `textio.ELF_FIXED` lists the few strings that can't move.
 
 ## Entries (`script/`, written by `tools/extract.py`)
 
 `scenario/NNN.json` (one box per entry, lines joined with `\n`; choices, titles; id = `file:offset`), `names.json`
-(speaker, place, default name and label strings, once each), `tables.json`, `exe.json`. `textio.insert` puts `en`
+(speaker, place and default name strings, once each), `tables.json`, `exe.json`. `textio.insert` puts `en`
 (else `jp`) back.

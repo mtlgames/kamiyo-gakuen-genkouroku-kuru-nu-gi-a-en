@@ -5,6 +5,7 @@
 --fill    target width as a multiple of the group's budget in docs/boxes.tsv (default 1.0; 2 is a stress build)
 --only    mark only ids that match; the rest stays Japanese (to bisect a hang)
 --set     put TEXT on one id (\\n for a line break), over the marker
+--torture every printable character, double spaces and a full line in the first boxes of chapter 1-2 (scene ch_1_2)
 Ids on screen: 103:00012a = script file and offset, t51n003 = table SCRIPT/51 name 3, x32a660 = executable address."""
 import argparse
 import re
@@ -16,24 +17,20 @@ sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import disc  # noqa: E402
 import engine  # noqa: E402
+import textboxes  # noqa: E402
+import textio  # noqa: E402
 
+# Every printable character, runs of spaces, a full-width line and the longest speaker name: the first boxes of ch_1_2.
+TORTURE = {
+    "104:004958": "!\"#$%&'()*+,-./0123456789:;<=>\\n?@ABCDEFGHIJKLMNOPQRS\\nTUVWXYZ[\\]^_`abcdefghijk",
+    "104:004ac0": "lmnopqrstuvwxyz{|}~ 100% #1, room #2, 50 %d\\n"
+                  "Two  spaces,   three; \u201cquoted\u201d \u2018it\u2019s\u2019 caf\u00e9 <=;:>\\n"
+                  "wait\u2014what: this line ends at the 560 pixel edge...|",
+    "103:005c14": "Wwwwwwwwwwwwwwwwwwwwwww",
+}
 FILLER = "The quick brown fox jumps over the lazy dog while seven wizards vex a jolly king. "
 OUT = ROOT / "build/marker.iso"
 CODE = re.compile(r"(#n|#\w+\[[^\]]*\]|%-?\d*[a-z]|[\x00-\x7f]+|\u3000+)")
-
-
-def budgets():
-    """{group: (pixels per line, lines)} from docs/boxes.tsv's note column ("px=560 lines=3 ...")."""
-    out = {}
-    path = ROOT / "docs/boxes.tsv"
-    if not path.is_file():
-        return out
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if line and not line.startswith("#"):
-            group, _wrap, _max, _shot, note = (line.split("\t") + [""] * 5)[:5]
-            px, lines = re.search(r"px=(\d+)", note), re.search(r"lines=(\d+)", note)
-            out[group] = (int(px.group(1)) if px else None, int(lines.group(1)) if lines else 1)
-    return out
 
 
 def fill(prefix, px, table, max_bytes):
@@ -58,30 +55,36 @@ def short_id(entry):
 
 def mark(entry, table, limits, factor):
     ident, box, jp = short_id(entry), entry["box"], entry["jp"]
-    px, lines = limits.get(box, (None, 1))
+    limit = limits[textboxes.group(entry)]
+    px, lines, max_bytes = limit["px"] * factor, limit["lines"], limit["bytes"] or 95
+    if box.startswith("exe_") and textio.fixed_size(int(entry["id"][4:], 16)):
+        code = re.match(r"(#\w+\[[^\]]*\])?", jp).group()
+        return code + fill(ident[-4:], limits[textboxes.group(entry)]["px"] * factor, table, entry["max"] - len(code))
     if box.startswith("exe_"):  # keep codes, formats and layout spaces; swap each Japanese run
         first = True
+        parts = [part for part in CODE.split(jp) if part]
+        alone = sum(not CODE.fullmatch(part) for part in parts) == 1  # else columns: keep the Japanese widths
+
+        names = [limits[g]["px"] for g in textboxes.NAMES_IN.get(textboxes.group(entry), ())]
+        room = limit["px"] - jp.count("%s") * max(names, default=0)
 
         def swap(run):
             nonlocal first
-            width = 25 * len(run) * factor
+            width = (max(room, 100) if alone else min(25 * len(run), limit["px"])) * factor
             prefix, first = (ident + " " if first else ""), False
-            return fill(prefix, max(width, 25), table, 200) or run[0]
-        return "".join(part if CODE.fullmatch(part) else swap(part) for part in CODE.split(jp) if part)
-    jp_px = max(engine.text_px(table, line.encode("cp932")) for line in jp.replace("#n", "\n").split("\n"))
-    px = (px or jp_px * 1.2) * factor
+            around = max(len(line.encode("cp932")) for line in jp.split("#n")) - len(run.encode("cp932"))
+            return fill(prefix, max(width, 25), table, max_bytes - around) or run[0]
+        return "".join(part if CODE.fullmatch(part) else swap(part) for part in parts)
     if box == "dialogue":
-        head = fill(f"[{ident}] ", px, table, 95)
-        return "\n".join([head] + [fill("", px, table, 95)] * (max(lines, 1) - 1))
+        return "\n".join([fill(f"[{ident}] ", px, table, max_bytes)] + [fill("", px, table, max_bytes)] * (lines - 1))
     if box.endswith("_desc"):
-        rows = max(lines, jp.count("#n") + 1)
-        return "#n".join([fill(ident + " ", px, table, 90)] + [fill("", px, table, 90)] * (rows - 1))
-    limit = {"speaker": 23, "choice": 54, "place": 43, "default_name": 16}.get(box, entry.get("max", 60))
-    return fill(ident + (" " if limit > 12 else ""), px, table, limit) if limit >= 6 else ident[-limit:]
+        return "#n".join([fill(ident + " ", px, table, 90)] + [fill("", px, table, 90)] * (lines - 1))
+    max_bytes = min(max_bytes, entry.get("max", max_bytes))
+    return fill(ident + (" " if max_bytes > 12 else ""), px, table, max_bytes)
 
 
 def marked(docs, table, factor=1.0, only="", overrides=None):
-    limits = budgets()
+    limits = textboxes.load()
     names = {}  # Japanese table and place names, which the executable compares its own copies with
     for doc in docs.values():
         for e in doc:
@@ -107,9 +110,11 @@ def main():
     ap.add_argument("--only", default="")
     ap.add_argument("--set", action="append", default=[], metavar="ID=TEXT")
     ap.add_argument("--out", type=Path, default=OUT)
+    ap.add_argument("--torture", action="store_true")
     a = ap.parse_args()
     table = engine.widths(disc.read(build.ORIGINAL, build.EXECUTABLE))
-    docs = marked(build.read_script(), table, a.fill, a.only, dict(s.split("=", 1) for s in a.set))
+    overrides = {**(TORTURE if a.torture else {}), **dict(s.split("=", 1) for s in a.set)}
+    docs = marked(build.read_script(), table, a.fill, a.only, overrides)
     out = build.build(a.out.resolve(), docs=docs)
     print(f"{out} sha1 {build.sha1(out)}")
     return 0

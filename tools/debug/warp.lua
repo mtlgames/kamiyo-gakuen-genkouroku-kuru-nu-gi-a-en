@@ -4,11 +4,17 @@
 -- SCENE is a name in SCENES below or "file:label" (tools/stcm2.py work/uni/SCRIPT/00104.bin --labels).
 -- The script queues its own input (boot route, NEW GAME, per-scene steps): pass no --route.
 -- --var options:
+--   EXTRA="6 circle;60 -" presses more steps after the scene's own; without SCENE it goes on from --state-in.
 --   SCENE_FLAG/SCENE_VAL (scene_states.py): SCENE_FLAG is a function address. SCENE_VAL 1 = it ran after the warp;
 --     2 = it ran within the last 30 frames (the screen is up now). Logs SCENE_OK/SCENE_FAIL.
+--   HUNT="steps" on the map: walk until a random fight starts, then press these steps.
+--   RICH=1, POINT_TYPE=n, BONUS=n fill the party, change the map point, open the level-up window (see below).
 --   VIEW="path" string viewer: each dialogue line shown is replaced by the next "id<TAB>cp932 text" line of the
 --     file, logged as "SHOWN id frame" (tools/stcm2.py FILE --strings writes it).
 --   GOD=1 keeps the hero's HP and stats at 999.
+--   TEXTLOG=1 writes textlog.tsv: every distinct text the game prints with its window (tools/textlog.py reads it):
+--     frame, window, x, y, w, h, text x, text y, scale, text in hex.
+--   PRINT="path" ("window<TAB>cp932 text" lines): these windows show that text instead of their own.
 --   TRACE="0x1a21e0,0x1aa240" logs the first call of each address (TRACE_FROM=N: only from frame N).
 
 local CHAPTERS = { -- the game's own chapter list: script 101 (debug menu), sure3..sure6
@@ -111,10 +117,13 @@ if SCENE and SCENE ~= "" then
   if #(ROUTE_STEPS or {}) == 0 then
     steps(route_file(file and "tools/routes/newgame.txt" or "tools/routes/boot.txt"))
     if extra then steps(extra) end
+    if EXTRA then steps(EXTRA) end -- more "frames button;..." steps after the scene's own, to explore
   end
 end
 
-local warped = false
+-- Without SCENE the run goes on from a savestate (emu.py --state-in): only EXTRA is pressed, and the options below work.
+local warped = not (SCENE and SCENE ~= "")
+if warped and EXTRA then steps(EXTRA) end
 if file then
   L.on_exec(START_PROC, function()
     if warped then return end
@@ -153,6 +162,53 @@ if VIEW and VIEW ~= "" then
   end)
 end
 
+-- MkFontPrint(window name, text, ...) draws every text in the game (docs/re/engine.md)
+if TEXTLOG or PRINT then
+  local FONT_PRINT, WINDOWS = 0x1e5cf0, 0x13d0560 -- 64 windows of 0x118 bytes: u16 used, name, then floats
+  local function cstring(a, limit)
+    local out = {}
+    for k = 0, limit - 1 do
+      local b = pcsx2.read8(a + k)
+      if b == 0 then break end
+      out[#out + 1] = string.char(b)
+    end
+    return table.concat(out)
+  end
+  local function float(a) return (string.unpack("<f", string.pack("<I4", pcsx2.read32(a) & 0xffffffff))) end
+  local forced = {}
+  if PRINT then
+    local path = (PRINT:match("^%a:") or PRINT:match("^/")) and PRINT or (ROOT .. PRINT)
+    for line in assert(io.open(path, "rb")):lines() do
+      local name, text = line:match("^([^\t]+)\t([^\r]*)")
+      if name then forced[name] = text end
+    end
+  end
+  local out, seen = assert(io.open(OUT .. "textlog.tsv", "wb")), {}
+  L.on_exec(FONT_PRINT, function()
+    local name_at, text_at = pcsx2.get_reg("a0") & 0x1ffffff, pcsx2.get_reg("a1") & 0x1ffffff
+    local name = cstring(name_at, 32)
+    if forced[name] then
+      for k = 1, #forced[name] do pcsx2.write8(SCRATCH + 0x1000 + k - 1, forced[name]:byte(k)) end
+      pcsx2.write8(SCRATCH + 0x1000 + #forced[name], 0)
+      pcsx2.set_reg("a1", SCRATCH + 0x1000)
+    end
+    local text = forced[name] or cstring(text_at, 900)
+    if text == "" or seen[name .. "\0" .. text] then return end
+    seen[name .. "\0" .. text] = true
+    local scale = text_at == name_at + 0x14 and float(name_at - 1 + 0x34c) or 1 -- text inside the window's own struct
+    for i = 0, 63 do
+      local w = WINDOWS + i * 0x118
+      if pcsx2.read16(w) == 1 and cstring(w + 2, 32) == name then
+        out:write(string.format("%d\t%s\t%.0f\t%.0f\t%.0f\t%.0f\t%.0f\t%.0f\t%.3f\t%s\n", L.frame, name,
+          float(w + 0x2c), float(w + 0x30), float(w + 0x40), float(w + 0x44), float(w + 0x34), float(w + 0x38), scale,
+          (text:gsub(".", function(c) return string.format("%02x", c:byte()) end))))
+        out:flush()
+        return
+      end
+    end
+  end)
+end
+
 local function trace()
   for a in tostring(TRACE):gmatch("[^,%s]+") do
     local addr, seen = tonumber(a), false
@@ -184,12 +240,19 @@ if SCENE == "battle_result" or GOD then
     for _, off in ipairs({ 0x0e, 0x12, 0x14, 0x16, 0x18, 0x28 }) do pcsx2.write16(0x1308140 + off, 999) end
   end)
 end
-if SCENE == "battle_result" then
+if SCENE == "battle_result" or HUNT then
   local inBattle, result, steps_taken = -1000, false, 0
   L.on_exec(0x179860, function() inBattle = L.frame end)
   L.on_exec(0x17e620, function() result = true end)
   L.on_frame(function(n)
-    if not warped or not L.route_done() or result or n % 45 >= 6 then return end
+    if not warped or not L.route_done() or result then return end
+    if HUNT and inBattle < 0 then pcsx2.write8(ENCOUNTERS, 1) end
+    if HUNT and inBattle >= 0 then -- the fight is on: press HUNT's own steps instead
+      result = true
+      L.log("BATTLE frame " .. n)
+      steps(HUNT)
+    end
+    if result or n % 45 >= 6 then return end
     if n - inBattle <= 30 then
       pcsx2.set_input("circle")
     else
@@ -199,9 +262,46 @@ if SCENE == "battle_result" then
   end)
 end
 
+-- BONUS=2 (hero) or 3 (second member), from a battle_result state: BtlResultProc2 answers as after a level-up, which
+-- opens the window that spends bonus points.
+if BONUS then
+  local done = false
+  L.on_exec(0x17b264, function()
+    if done or L.frame <= 30 then return end
+    done = true
+    pcsx2.set_reg("v0", BONUS)
+  end)
+end
+
+-- RICH=1: party of three, every item and key item, money and eight skills each, so that every menu has rows.
+-- POINT_TYPE=n: the map's current point opens the shop of that type (docs/re/debug.md), for scenes that name one.
+local PARTY, STRIDE = 0x1308140, 0x14c
+if RICH or (RICH_SCENES and RICH_SCENES[SCENE]) then
+  L.on_frame(function(n)
+    if not warped or n % 20 ~= 0 then return end
+    for i = 0, 26 do pcsx2.write32(0x13090d0 + i * 4, i + (9 << 16)) end
+    for i = 0, 14 do pcsx2.write8(0x13091c0 + i, 1) end
+    pcsx2.write32(0x13091d0, 99999)
+    for i = 0, 2 do pcsx2.write16(0x130e820 + i * 2, i) end
+    for m = 0, 2 do
+      for k = 0, 7 do pcsx2.write8(PARTY + m * STRIDE + 0x109 + k, (SKILL_FROM or 0) + k) end
+      for _, off in ipairs({ 0x0e, 0x10, 0x28, 0x2a }) do pcsx2.write16(PARTY + m * STRIDE + off, 500) end
+      pcsx2.write32(PARTY + m * STRIDE + 0x30, 9999) -- karma points
+    end
+  end)
+end
+local point_type = POINT_TYPE or (POINT_TYPES and POINT_TYPES[SCENE])
+if point_type then
+  L.on_frame(function()
+    if not warped then return end
+    local i = pcsx2.read16(0x130c4c0)
+    if i < 32 then pcsx2.write8(0x1309364 + i * 0x2c, point_type) end
+  end)
+end
+
 local last
 L.on_frame(function(n)
-  if warped and file == 124 and SCENE ~= "battle_result" then pcsx2.write8(ENCOUNTERS, 0) end
+  if warped and file == 124 and SCENE ~= "battle_result" and not HUNT then pcsx2.write8(ENCOUNTERS, 0) end
   if SCENE_FLAG then
     local ok = lastHit ~= nil and (SCENE_VAL == 1 or n - lastHit <= 30)
     if ok ~= last then

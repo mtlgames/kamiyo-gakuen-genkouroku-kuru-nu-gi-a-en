@@ -8,4 +8,8 @@ One line each: the reference file it belongs in, then the fact.
 - `emulator-qa.md` (scene_states.py): it passes no `--route`, so a PS2 warp.lua queues its own input with `L.press`; SCENE_FLAG can be a function address read as "this code ran" (`L.on_exec`).
 - `emulator-qa.md` (--var paths): the Lua script's cwd is not the repo; open repo files as `ROOT .. path`.
 - `pipeline.md` (Identity / iso9660.py put): a PS2 DVD can be a UDF bridge, and `iso9660.py put` updates only ISO9660 (and appends past the UDF anchor); this repo's `tools/disc.py` updates both and reuses padding files.
+- `platform-ps2` (none exists yet; PCSX2): GameIndex.yaml game patches are tied to the executable's CRC, so any edited executable loses them and can hang on black. Look the game up there first and put the fix into the build.
+- `pipeline.md` (Marker): strings a compiler copies with fixed-size loads (`char buf[20] = "..."`) show garbage when longer or moved. Scan the code for loads from each string's own address (`textio.copied_strings`).
+- `pipeline.md` (Extract): Python's `str.isprintable()` is False for U+3000, so a string scan built on it drops Japanese with full-width spaces.
 - `pipeline.md` (guard hook): a command that pipes any `--help` of emu.py through `head` is blocked like a smoke run; print it on its own.
+- `pipeline.md` (Marker): menu text is often built with sprintf/strcat in stack buffers sized for Japanese; a full list of long names then kills the game, while short lists look fine. List every sprintf/strcat destination on the stack, open full lists on an over-filled marker build, and widen the frames in the build (`tools/frames.py`).

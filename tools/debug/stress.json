@@ -1,0 +1,18 @@
+{
+ "s_torture1": {"scene": "ch_1_2", "rom": "build/torture.iso", "extra": "-900", "frames": 3700, "proof": {"final": "torture1"}},
+ "s_torture2": {"scene": "ch_1_2", "rom": "build/torture.iso", "extra": "-900 circle*700", "frames": 4400, "proof": {"final": "torture2"}},
+ "s_text": {"scene": "ch_1_1", "rom": "build/stress.iso", "extra": "circle*200 circle*200 circle*200 l1*200", "frames": 4200, "shots": [2900, 130]},
+ "s_choice": {"scene": "debugmenu", "rom": "build/stress.iso", "extra": "circle*200 circle*200", "frames": 4000, "shots": [2900, 110]},
+ "s_battle": {"scene": "battle", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "-400 cross*60 right*80 circle*200 cross*60 circle*60 circle*60 circle*400", "frames": 5900, "shots": [3900, 200]},
+ "s_union": {"scene": "battle", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "-400 cross*60 left*80 circle*300 circle*60 circle*60 circle*300", "frames": 5900, "shots": [4500, 200]},
+ "s_bitem": {"scene": "battle", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "-400 cross*60 right*60 right*60 circle*300 circle*60 circle*60 circle*300", "frames": 5900, "shots": [4500, 200]},
+ "s_equip": {"scene": "equip", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "circle*200 circle*200", "frames": 5800, "shots": [4900, 150]},
+ "s_keys": {"scene": "items", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "cross*60 up*60 circle*300", "frames": 5900, "shots": [4900, 200]},
+ "s_stone": {"scene": "shop", "rom": "build/stress.iso", "vars": ["RICH=1", "POINT_TYPE=4"], "extra": "right*90 circle*150 left*60 circle*250 circle*200", "frames": 6100, "shots": [4650, 200]},
+ "s_status": {"scene": "status", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "-200", "frames": 5500, "shots": [4900, 200]},
+ "s_items": {"scene": "items", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "cross*60 up*60 circle*300", "frames": 5900, "shots": [4900, 200]},
+ "s_shop": {"scene": "shop_buy", "rom": "build/stress.iso", "vars": ["RICH=1"], "extra": "circle*200 circle*200", "frames": 6300, "shots": [5300, 200]},
+ "s_affinity": {"scene": "affinity", "rom": "build/stress.iso", "extra": "circle*200", "frames": 5500, "shots": [4900, 200]},
+ "s_save": {"scene": "save_slots", "rom": "build/stress.iso", "extra": "circle*200", "frames": 7600, "shots": [4400, 400]},
+ "s_options": {"scene": "settings_game", "rom": "build/stress.iso", "extra": "down*60 circle*200", "frames": 5400, "shots": [4700, 150]}
+}

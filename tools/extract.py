@@ -83,9 +83,10 @@ def check_coverage(files, problems):
                 if len(raw) != (len(s) // 4 + 1) * 4:
                     continue
                 text = s.decode("cp932", "replace")
-                if textio.is_japanese(text) and "�" not in text and (is_call or op not in textio.BOX_OF):
+                if textio.is_japanese(text) and "�" not in text and (is_call or op not in (*textio.BOX_OF, *textio.NOT_SHOWN)):
                     problems.append(f"{key} {off:06x}: op {op:x} holds Japanese that is not extracted: {text}")
-    fields = {key: [off for _i, _b, off, _w in textio.table_fields(key, files[key])] for key in textio.TABLES}
+    fields = {key: [off for _i, _b, off, _w in textio.table_fields(key, files[key])]
+              for key in (*textio.TABLES, *textio.UNUSED_TABLES)}
     for key, at, text in strings_in(files):
         end = files[key].index(b"\0", at)
         # a field's string ends this run; bytes before the field (a number ending in a printable byte) are not text
@@ -95,7 +96,10 @@ def check_coverage(files, problems):
             problems.append(f"{key} +{at:#x}: Japanese outside every table field: {text}")
     classes = textio.read_classes(CLASSES)
     found = textio.elf_strings(files["ELF"])
-    problems += [f"ELF {va:06x}: not in {CLASSES.name}" for va in sorted(found.keys() - classes.keys())]
+    shown = {va for va, cls in classes.items() if cls in textio.ELF_CLASSES_IN_SCRIPT}
+    problems += [f"ELF {va:06x}: {name} copies it with fixed-size loads: add it to textio.ELF_FIXED"
+                 for va, name in textio.copied_strings(files["ELF"], shown).items() if not textio.fixed_size(va)]
+    problems += [f"ELF {va:06x}: not in {CLASSES.name}"for va in sorted(found.keys() - classes.keys())]
     problems += [f"ELF {va:06x}: in {CLASSES.name} but not found" for va in sorted(classes.keys() - found.keys())]
 
 

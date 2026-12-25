@@ -29,8 +29,27 @@ def string_at(data, va):
 
 def test_encoding_uses_one_byte_per_letter_and_refuses_unknown_characters():
     assert engine.encode("caf\u00e9 \u2014 I\u2019m") == b"caf\xa6 \xa5 I\xa2m"
+    assert engine.encode("room #2#n#Name[0]") == b"room \xa72#n#Name[0]"
     with pytest.raises(UnicodeEncodeError):
         engine.encode("\U0001f600")
+
+
+def test_the_name_grid_types_one_byte_letters_and_shows_two_byte_caps():
+    keys = "".join(engine.KEYS)
+    assert len(keys) == 60 and len(set(keys)) == 60 and len(engine.encode(keys)) == 60
+    for cap in engine.KEY_CAPS.values():
+        assert len(cap.encode("cp932")) == 2
+
+
+@needs_rom
+def test_strings_copied_into_a_fixed_buffer_are_never_moved(elf):
+    assert textio.elf_slot(elf, 0x226F10) == 31 and textio.elf_slot(elf, 0x227640) == 19
+    found = textio.copied_strings(elf, {0x226EF0, 0x227640, 0x227720, 0x227960, 0x32D3A0})
+    assert set(found) == {0x226EF0, 0x227640, 0x227720, 0x227960}
+    files = textio.game_files()
+    docs = {"exe.json": [{"id": "exe:226f10", "jp": "\u8a2d\u5b9a", "en": "S" * 32, "box": "exe_data"}]}
+    with pytest.raises(ValueError):
+        textio.insert(files, docs, english_engine=True)
 
 
 def test_text_width_skips_codes():
@@ -53,7 +72,7 @@ def test_every_letter_is_drawn_and_has_a_width(elf):
     for code in [*range(0x21, 0x7F), *engine.EXTRA.values()]:
         width, height, bitmap = fnt.glyph(fnt.index(code))
         assert 4 <= table[code] <= 25 and height == 23 and any(bitmap), hex(code)
-        if chr(code) not in "#\\^`":
+        if chr(code) != "#":  # starts a code; the sign itself is NUMBER_SIGN
             assert out[engine.file_offset(engine.DRAW_FLAGS) + code] != 0xFF, chr(code)
 
 

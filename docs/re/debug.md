@@ -39,19 +39,42 @@ function's entry, so `file:label` starts anywhere. Labels fit 9 bytes there.
 - STCM2 opcode handlers: pointer table at va 0x3272f0, index = opcode (0x64 init script list, 0x65 start, 0x66
   thread change, 0x67 file change, 0x68 prologue, 0x63 movie play, 0xd2 dialogue line).
 - `STCM2_maintxt_print` (0x2199f0) takes its string pointer from 0x13c04d0, copies it into the text window struct at
-  *0x417614, and raises a developer error if it is 46 bytes or longer (**disasm only**; matters for phase 5).
+  *0x417614, and raises a developer error if it is 46 bytes or longer (96 in our build, `engine.md`).
 
 ## String viewer
 
 `--var VIEW="path"` replaces each dialogue line the game prints with the next line of the file, so any string shows
 in the game's own box; `SHOWN id frame` goes to log.txt. Make the file with
 `python -X utf8 tools/stcm2.py work/uni/SCRIPT/00104.bin --strings > work/view.tsv` and run a chapter scene with
-`--mash 40 --mash-key circle`. Choices, place names and table strings are not covered; the marker build (phase 5)
-shows them where they belong. Single-byte ASCII draws in the dialogue box as is, with wide letter spacing
-(**verified** on the first disclaimer screen): a starting point for the phase 5 font work.
+`--mash 40 --mash-key circle`. Choices, place names and table strings are not covered; the marker build
+(`tools/marker.py`) shows them where they belong.
 
 Chapters 3-2, 6-2, 7-2 and file 126 open on the town map, not on dialogue: their scenes prove the map, and the
 text is reached by walking to a point.
+
+## Looking at the text of a build
+
+- `--var TEXTLOG=1` writes `textlog.tsv`: every distinct text with its window. `python -X utf8 tools/textlog.py DIR...`
+  prints the windows; `--unseen` lists the entries no run has shown, `--japanese` the texts still in Japanese.
+- `python -X utf8 tools/debug/explore.py PLAN.json [NAME...]` runs many short looks at once (from the states in
+  `work/marker/` or a cold boot), one contact sheet each. `tools/debug/boxes.json` is the plan behind the proof shots
+  of `docs/boxes.tsv`; make the states first:
+  `python -X utf8 tools/marker.py && python -X utf8 tools/debug/regen.py --rom build/marker.iso --out work/marker --jobs 10`.
+- Without `SCENE`, warp.lua goes on from `--state-in`: `EXTRA` steps, `HUNT` (find a random fight), `RICH=1` (three
+  members, all items, money, skills), `POINT_TYPE=4` (Stonehenge at the shop's point), `BONUS=2` (level-up window).
+
+Buttons in the story: circle = next, cross = hide the window, triangle = menu, L1 = backlog, L2 = forced skip, square =
+auto. In battle the hexagons go right = skill, right right = item, left = team attack, right down = escape.
+
+## Addresses
+
+- Party record +0x30 karma (s32), +0x109 eight skills. Items: 27 x {s16 id, s16 count} at 0x13090d0; key items 15 bytes
+  at 0x13091c0; money s32 0x13091d0; party order 12 x s16 at 0x130e820.
+- Map points: 0x1309340, 0x2c bytes each, type at +0x24 (1 = event, 3 = 吃吃 shop, 4 = Stonehenge, 5 and 6 = other
+  shops); current point u16 0x130c4c0.
+- Battle state u16 0x130c6f0; `BtlResultProc2` returning 2 or 3 opens the level-up window. Story sub-menu state u16
+  0x342f5c (2 backlog, 3 hidden, 6 menu, 7 options). Key table 0x416d40, 20 bytes each.
+- Emotion choice: opcode 0x1e4 (`STCM2_res_system`), picked with the face buttons; script 102 label `sure2` shows it.
 
 ## Not covered
 

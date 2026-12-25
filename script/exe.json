@@ -1,94 +1,101 @@
 [
  {
+  "id": "exe:226ef0",
+  "jp": "メニュー",
+  "en": "",
+  "box": "exe_MapMenuTextSet",
+  "max": 31
+ },
+ {
   "id": "exe:226f10",
   "jp": "設定",
   "en": "",
   "box": "exe_data",
-  "max": 7
+  "max": 31
  },
  {
   "id": "exe:226f30",
   "jp": "セーブ",
   "en": "",
   "box": "exe_data",
-  "max": 7
+  "max": 31
  },
  {
   "id": "exe:226f50",
   "jp": "ロード",
   "en": "",
   "box": "exe_data",
-  "max": 7
+  "max": 31
  },
  {
   "id": "exe:226f70",
   "jp": "戻る",
   "en": "",
   "box": "exe_data",
-  "max": 7
+  "max": 31
  },
  {
   "id": "exe:227640",
   "jp": "#Scale[0.85]力　",
   "en": "",
   "box": "exe_StaStatusNameWinMake",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:227660",
   "jp": "#Scale[0.85]魔　",
   "en": "",
   "box": "exe_StaStatusNameWinMake",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:227680",
   "jp": "#Scale[0.85]防　",
   "en": "",
   "box": "exe_StaStatusNameWinMake",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:2276a0",
   "jp": "#Scale[0.85]運　",
   "en": "",
   "box": "exe_StaStatusNameWinMake",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:2276c0",
   "jp": "#Scale[0.85]力　",
   "en": "",
   "box": "exe_StaStatusNameWinUpdate",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:2276e0",
   "jp": "#Scale[0.85]魔　",
   "en": "",
   "box": "exe_StaStatusNameWinUpdate",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:227700",
   "jp": "#Scale[0.85]防　",
   "en": "",
   "box": "exe_StaStatusNameWinUpdate",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:227720",
   "jp": "#Scale[0.85]運　",
   "en": "",
   "box": "exe_StaStatusNameWinUpdate",
-  "max": 23
+  "max": 19
  },
  {
   "id": "exe:227960",
   "jp": "#Scale[0.9]はずす",
   "en": "",
   "box": "exe_StaEquipWinMake",
-  "max": 23
+  "max": 39
  },
  {
   "id": "exe:32a5c0",
@@ -1097,13 +1104,6 @@
   "jp": "%sが魅了から回復！",
   "en": "",
   "box": "exe_ItemActionProc",
-  "max": 23
- },
- {
-  "id": "exe:32cd10",
-  "jp": "%sに%sを使ったよ",
-  "en": "",
-  "box": "exe_ItemStaAction",
   "max": 23
  },
  {
@@ -3907,20 +3907,6 @@
   "en": "",
   "box": "exe_mcsDrawFrameTitleWindow",
   "max": 15
- },
- {
-  "id": "exe:336190",
-  "jp": "てやてや",
-  "en": "",
-  "box": "exe_mcsDrawFrameTitleWindow",
-  "max": 15
- },
- {
-  "id": "exe:3361b8",
-  "jp": "とら",
-  "en": "",
-  "box": "exe_mcsPutHeaderDataWindow",
-  "max": 7
  },
  {
   "id": "exe:3361e0",

@@ -28,6 +28,12 @@ is unproven**: check on screen before redrawing them (phase 2/5).
 | SUB_00050, SUB_00055 | 好感度確認 終了する, character name tags | affection screen |
 | BACK_00300-00321 | 22 special attack names (お色気攻撃！, 偉大なる深淵, ..., 浮雲) | attack cards |
 
+Seen in Japanese on screen in the marker build (2026-12-26), so each needs a redraw: the story menu bar (セーブ ロード
+オプション タイトルへ 戻る), 強制スキップ and auto icons, 音声再生 in the backlog, the emotion wheel, the memory card screen
+(はい いいえ, セーブする場所を選んでください: file not found yet), name entry (名前入力, 主人公の名前を入力してください, 姓 名 削除 初期
+戻る 決定), the field menu and item menu buttons, 相性値, and the shop's column heads (アイテム 装備 所持 and the two price
+heads). The battle screen already shows ATTACK, SKILL, ESCAPE and AUTO BATTLE in English.
+
 ### Probably leftovers (Will o' Wisp)
 
 SYSTEM_00006, 00007, 00014, 00015, 00021, 00025, 00026, 00030, 00031, 00080-00083, 00085, 00090, 00093 (title menu,

@@ -8,6 +8,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds rebuilds and emulator runs)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kuru_nu_gi_a_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); one scene: `emu.py <iso> --script tools/debug/warp.lua --var "SCENE='shop'"` (`docs/re/debug.md`)
+- Marker:   `python -X utf8 tools/marker.py` -> build/marker.iso (every string shows its id; `--fill 2` stress, `--torture` glyphs); look at screens in bulk: `python -X utf8 tools/debug/explore.py PLAN.json` (`docs/re/debug.md`)
+- Widths:   `python -X utf8 tools/textboxes.py` (every string against its measured box in `docs/boxes.tsv`; `--overflow` lists them)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

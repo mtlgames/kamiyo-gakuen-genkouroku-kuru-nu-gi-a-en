@@ -17,9 +17,10 @@ ELF_BASE, ELF_FILE_OFFSET, ELF_SEGMENT = 0x100000, 0x80, 0x237400
 
 # STCM2 opcodes whose string the player reads. "name" boxes are translated once per distinct string (names.json),
 # the rest per occurrence.
-BOX_OF = {0xd2: "dialogue", 0xd4: "speaker", 0x1e6: "place", 0x1d8: "default_name", 0x34: "label",
+BOX_OF = {0xd2: "dialogue", 0xd4: "speaker", 0x1e6: "place", 0x1d8: "default_name",
           0xe7: "choice", 0xd8: "title", 0x3f: "title"}
-UNIQUE = ("speaker", "place", "default_name", "label")
+NOT_SHOWN = (0x34,)  # sets a named script variable ("switch", once a Japanese name in the debug file 102)
+UNIQUE = ("speaker", "place", "default_name")
 
 # Fixed-record tables: u32 record count, u32 header size (8), then records of `stride` bytes. Each text field is
 # (offset in the record, width, name): a NUL-terminated string padded with 0xFF.
@@ -29,8 +30,11 @@ TABLES = {
     "SCRIPT/52": (144, ((0, 32, "name"), (32, 100, "desc"))),  # items
     "SCRIPT/53": (82, ((0, 32, "name"),)),  # enemies
     "SCRIPT/54": (100, ((0, 32, "name"), (32, 50, "desc"))),  # ujat charms
-    "SCRIPT/55": (64, ((0, 32, "name"), (32, 32, "desc"))),  # key items
     "SCRIPT/56": (130, ((0, 32, "name"), (32, 80, "desc"))),  # combo attacks
+}
+# Placeholder tables of the shared engine ("Key item 3", "Character 1 / New Year greeting"): never shown, not extracted.
+UNUSED_TABLES = {
+    "SCRIPT/55": (64, ((0, 32, "name"), (32, 32, "desc"))),  # key items; the real ones are in the executable
     "SUB/58": (38, ((0, 16, "name"),)),
     "SUB/72": (76, ((52, 24, "name"),)),  # album files
     "SUB/102": (190, ((6, 20, "name"), (26, 120, "desc"))),  # calendar voices
@@ -137,7 +141,7 @@ def extract_stcm2(files):
 
 def table_fields(key, data):
     """[(entry id, box, file offset, width)] of every text field in a table."""
-    stride, fields = TABLES[key]
+    stride, fields = {**TABLES, **UNUSED_TABLES}[key]
     count, header = struct.unpack_from("<II", data)
     out = []
     for i in range(count):
@@ -202,7 +206,7 @@ def elf_strings(elf, refs=None):
         va = at - ELF_FILE_OFFSET + ELF_BASE
         ref = refs.get(va, set())
         n = jp_count(text)
-        if (elf[at - 1] or not n or any("｡" <= c <= "ﾟ" for c in text)
+        if ((elf[at - 1] and not ref) or not n or any("｡" <= c <= "ﾟ" for c in text)
                 or not all(c.isprintable() or c in "\n\r\t\u3000" for c in text)  # isprintable: no for U+3000
                 or (not ref and (n < 2 or not any(low <= va < high for low, high in ELF_STRING_AREAS)))
                 or (n < 2 and len(text) > 1 and not re.search(r"[#%]", text))):
@@ -211,8 +215,45 @@ def elf_strings(elf, refs=None):
     return out
 
 
+# Strings the code copies with fixed-size loads (char buf[20] = "..."): a longer one would lose its end, so these never
+# move. (va, count, distance, bytes copied); the first is one char[5][32].
+ELF_FIXED = ((0x226ef0, 5, 0x20, 0x20), (0x227640, 8, 0x20, 20), (0x227960, 1, 0x20, 40))
+
+
+def fixed_size(va):
+    """Bytes of the buffer the string at va is copied into, or 0 when the code only passes its address on."""
+    return next((size for at, n, step, size in ELF_FIXED if va in range(at, at + n * step, step)), 0)
+
+
+LOADS = {0x1e: 16, 0x37: 8, 0x23: 4, 0x31: 4, 0x21: 2, 0x25: 2, 0x20: 1, 0x24: 1}  # lq ld lw lwc1 lh lhu lb lbu
+
+
+def copied_strings(elf, wanted):
+    """{va: function} for the wanted strings whose own bytes some code loads: they need a row in ELF_FIXED."""
+    out = {}
+    for low, high, name, _unit in dwarf1.functions(elf):
+        reg = {}
+        for pc in range(low, high, 4):
+            w = struct.unpack_from("<I", elf, pc - ELF_BASE + ELF_FILE_OFFSET)[0]
+            op, rs, rt, rd, imm = w >> 26, (w >> 21) & 31, (w >> 16) & 31, (w >> 11) & 31, w & 0xffff
+            offset = imm - ((imm & 0x8000) << 1)
+            if LOADS.get(op, 0) >= 4 and offset == 0 and reg.get(rs) in wanted:
+                out[reg[rs]] = name
+            if op == 0x0f:
+                reg[rt] = imm << 16
+            elif op in (0x09, 0x19) and rs in reg:
+                reg[rt] = reg[rs] + offset
+            elif op == 0 and rd:
+                reg.pop(rd, None)
+            elif op in LOADS and op != 0x31 or op in (0x09, 0x19):
+                reg.pop(rt, None)
+    return out
+
+
 def elf_slot(elf, va):
     """Bytes available to the string at va: it and the NULs after it, minus the terminator."""
+    if fixed_size(va):
+        return fixed_size(va) - 1
     off = va - ELF_BASE + ELF_FILE_OFFSET
     end = elf.index(b"\0", off)
     while end + 1 < len(elf) and elf[end + 1] == 0 and (end + 1) % 8:
@@ -305,7 +346,7 @@ def insert(files, docs, english_engine=False):
         off, slot = va - ELF_BASE + ELF_FILE_OFFSET, elf_slot(files["ELF"], va)
         s = encoded(e)
         if len(s) > slot:
-            if not english_engine:
+            if not english_engine or fixed_size(va):
                 raise ValueError(f"{e['id']}: {len(s)} bytes, the slot takes {slot}")
             moved[va] = s
             continue

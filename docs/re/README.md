@@ -13,7 +13,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | disc.md | disc layout, UNI2 archives, ISO9660 + UDF, executable symbols, room to grow | verified |
-| text.md | Shift-JIS, STCM2 script format, tables, executable strings, pointers | partly guessed (relocation) |
-| debug.md | warps, scene list, debug menu, string viewer | verified |
-| font.md | the 2bpp proportional font in the executable | rendered; not yet proven on screen |
+| text.md | Shift-JIS, STCM2 script format, tables, executable strings, pointers | verified |
+| engine.md | English text engine: drawing, limits, windows, what an edited executable needs to boot | verified |
+| debug.md | warps, scene list, debug menu, string viewer, addresses | verified |
+| font.md | the 2bpp proportional font in the executable | verified |
 | graphics.md | ART2 format, survey of text in images and movies | format verified; screen use unproven |

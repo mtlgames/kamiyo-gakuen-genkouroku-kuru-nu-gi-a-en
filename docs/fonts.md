@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| none: the font in the game's executable | the original disc | the game's | the patch carries only the changes | all text drawn by the engine | per-glyph widths; ‘ ’ “ ” — é # ` \ I drawn by `engine.new_glyphs` from the font's own shapes |
