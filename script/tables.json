@@ -1,0 +1,4202 @@
+[
+ {
+  "id": "SCRIPT/50:000:surname",
+  "jp": "司摩",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:000:given",
+  "jp": "始",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:001:surname",
+  "jp": "日本",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:001:given",
+  "jp": "円",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:002:surname",
+  "jp": "御堂",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:002:given",
+  "jp": "篤",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:003:surname",
+  "jp": "三島",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:003:given",
+  "jp": "鏡子",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:004:surname",
+  "jp": "夜空",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:004:given",
+  "jp": "満月",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:005:surname",
+  "jp": "夜空",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:005:given",
+  "jp": "三日月",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:006:surname",
+  "jp": "宝生",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:006:given",
+  "jp": "凱",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:007:surname",
+  "jp": "岡野",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:007:given",
+  "jp": "陽子",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:008:surname",
+  "jp": "ノイン",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:008:given",
+  "jp": "シュルツ",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:009:surname",
+  "jp": "不破",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:009:given",
+  "jp": "良",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:010:surname",
+  "jp": "聖",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:010:given",
+  "jp": "恭介",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:011:surname",
+  "jp": "望月",
+  "en": "",
+  "box": "SCRIPT50_surname",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/50:011:given",
+  "jp": "航",
+  "en": "",
+  "box": "SCRIPT50_given",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:000:name",
+  "jp": "フィール",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:000:desc",
+  "jp": "聖なる光が対象を包み込み、#nＨＰが少量回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:001:name",
+  "jp": "ユフィール",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:001:desc",
+  "jp": "聖なる光が対象を包み込み、#nＨＰが大幅に回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:002:name",
+  "jp": "フィールズ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:002:desc",
+  "jp": "聖なる光が複数の対象を包み#n複数のＨＰを小量回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:003:name",
+  "jp": "ユフィールズ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:003:desc",
+  "jp": "聖なる光が複数の対象を包み#n込み、複数のＨＰを回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:004:name",
+  "jp": "ストラス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:004:desc",
+  "jp": "解放の魔術によって#n味方の状態異常を回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:005:name",
+  "jp": "フォラス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:005:desc",
+  "jp": "天使の聖なる羽を召還して#n戦闘不能を回復する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:006:name",
+  "jp": "ファン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:006:desc",
+  "jp": "火属性下級魔法。#n対象に小さな爆発が起きる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:007:name",
+  "jp": "ザファン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:007:desc",
+  "jp": "火属性中級魔法。#n対象に複数回の爆発が起きる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:008:name",
+  "jp": "グザファン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:008:desc",
+  "jp": "火属性上級魔法。#n強烈な爆発が複数回起きる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:009:name",
+  "jp": "アゼル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:009:desc",
+  "jp": "水属性下級魔法。#n対象が水球に包まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:010:name",
+  "jp": "アザエル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:010:desc",
+  "jp": "水属性中級魔法。#n強烈な水しぶきが当たる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:011:name",
+  "jp": "アザゼル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:011:desc",
+  "jp": "水属性上級魔法。#n大量の水しぶきが当たる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:012:name",
+  "jp": "ベヒーモス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:012:desc",
+  "jp": "土属性下級魔法。#n対象に巨石が落ちてくる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:013:name",
+  "jp": "ベヘモット",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:013:desc",
+  "jp": "土属性中級魔法。#n数個の巨石が落ちてくる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:014:name",
+  "jp": "ベヘモス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:014:desc",
+  "jp": "土属性上級魔法。#n対象に巨石の雨が降る。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:015:name",
+  "jp": "ロタン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:015:desc",
+  "jp": "木属性下級魔法。#n対象がつむじ風に包まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:016:name",
+  "jp": "リタン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:016:desc",
+  "jp": "木属性中級魔法。#n対象が強い風に包まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:017:name",
+  "jp": "レヴィアタン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:017:desc",
+  "jp": "木属性上級魔法。#n対象がかまいたちに包まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:018:name",
+  "jp": "アスモデ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:018:desc",
+  "jp": "金属性下級魔法。#n対象に小さな雷が落ちる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:019:name",
+  "jp": "アスモダイ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:019:desc",
+  "jp": "金属性中級魔法。#n対象に雷が数個落ちてくる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:020:name",
+  "jp": "アスモデウス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:020:desc",
+  "jp": "金属性上級魔法。#n対象に強力な雷を落とす。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:021:name",
+  "jp": "ベルゼブル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:021:desc",
+  "jp": "無属性中級魔法。#n重力の玉が、対象を飲み込む。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:022:name",
+  "jp": "ベルゼビュート",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:022:desc",
+  "jp": "無属性上級魔法。#n複数の重力の玉に包まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:023:name",
+  "jp": "インフェルノ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:023:desc",
+  "jp": "火属性最上級魔法。#n全てを巨大な炎で包み込む。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:024:name",
+  "jp": "神罰",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:024:desc",
+  "jp": "水属性最上級魔法。#n巨大な波に飲み込まれる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:025:name",
+  "jp": "大厄災",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:025:desc",
+  "jp": "土属性最上級魔法。#n巨大な砂嵐が発生する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:026:name",
+  "jp": "暗黒の種",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:026:desc",
+  "jp": "木属性最上級魔法。#n闇の種が砕け、黒い竜巻を起こす",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:027:name",
+  "jp": "審判",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:027:desc",
+  "jp": "金属性最上級魔法。#n周囲に幾つもの落雷が発生する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:028:name",
+  "jp": "原初の闇",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:028:desc",
+  "jp": "無属性最上級魔法。#n周囲を漆黒の闇が覆い尽くす。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:029:name",
+  "jp": "お仕置き",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:029:desc",
+  "jp": "すばやい２連撃を繰り出す。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:030:name",
+  "jp": "死刑執行",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:030:desc",
+  "jp": "強力な一撃を繰り出す。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:031:name",
+  "jp": "神の悪意",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:031:desc",
+  "jp": "精神を汚染する霧を発生させ#nＭＰへ強力なダメージを与える。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:032:name",
+  "jp": "コンティン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:032:desc",
+  "jp": "精神を冒す霧を発生させ#nＭＰへダメージを与える。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:033:name",
+  "jp": "アナーヒド",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:033:desc",
+  "jp": "天使の祝福により#n全ステータスが上昇する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:034:name",
+  "jp": "イズン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:034:desc",
+  "jp": "火の精霊が対象に#n爆発的な力の加護を与える。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:035:name",
+  "jp": "オアンネス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:035:desc",
+  "jp": "知恵の雫が落ちてきて#n対象の魔力を増幅させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:036:name",
+  "jp": "オハン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:036:desc",
+  "jp": "加護の盾を魔力で紡ぎだし#n対象の防御力を上昇させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:037:name",
+  "jp": "ジイラ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:037:desc",
+  "jp": "幸運の星を呼び寄せ#n対象の運を上昇させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:038:name",
+  "jp": "テイレシアス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:038:desc",
+  "jp": "変化の呪文により#n対象の属性を無属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:039:name",
+  "jp": "テイレ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:039:desc",
+  "jp": "変化の呪文により#n対象の属性を無属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:040:name",
+  "jp": "ボーティス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:040:desc",
+  "jp": "毒の霧が噴出し、#n対象を毒状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:041:name",
+  "jp": "死臭",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:041:desc",
+  "jp": "毒の霧が周りに充満して#n全対象を毒状態へする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:042:name",
+  "jp": "シャクス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:042:desc",
+  "jp": "対象に怪しいガスを吹き付けて#n対象を麻痺状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:043:name",
+  "jp": "地獄怨嗟",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:043:desc",
+  "jp": "対象に麻痺ガスを流して#n周囲の対象を麻痺状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:044:name",
+  "jp": "ファリー",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:044:desc",
+  "jp": "封印の魔方陣が出現し#n対象を封印状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:045:name",
+  "jp": "ファリドゥーン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:045:desc",
+  "jp": "幾つもの封印の魔方陣が出現し#n全ての対象を封印状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:046:name",
+  "jp": "ネビル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:046:desc",
+  "jp": "空からゾンビパウダーが降り#n対象をアンデット状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:047:name",
+  "jp": "ネビロス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:047:desc",
+  "jp": "ゾンビパウダーを散布し#n全対象をアンデット化する。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:048:name",
+  "jp": "オーレ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:048:desc",
+  "jp": "睡眠の魔法水を召還して#n対象を睡眠状態にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:049:name",
+  "jp": "オーレルゲイエ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:049:desc",
+  "jp": "睡眠の魔法水が全ての対象に#nあたり、睡眠状態へとする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:050:name",
+  "jp": "闇の一滴",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:050:desc",
+  "jp": "闇の水が辺りに染み渡り#n全対象を全状態異常にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:051:name",
+  "jp": "アモン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:051:desc",
+  "jp": "対象から全ての希望を奪い去り#n全ステータスを減少させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:052:name",
+  "jp": "レライエ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:052:desc",
+  "jp": "対象の腕力を下げて#n攻撃力を低下させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:053:name",
+  "jp": "ビフロンズ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:053:desc",
+  "jp": "対象の知性を下げて#n魔力を低下させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:054:name",
+  "jp": "アンドラス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:054:desc",
+  "jp": "対象の守備を下げて#n防御力を低下させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:055:name",
+  "jp": "ベリス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:055:desc",
+  "jp": "対象の運勢を奪い取り#n運を低下させる。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:056:name",
+  "jp": "エワズ・ロタン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:056:desc",
+  "jp": "変化の呪文により#n対象の属性を木属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:057:name",
+  "jp": "エワズ・ファン",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:057:desc",
+  "jp": "変化の呪文により#n対象の属性を火属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:058:name",
+  "jp": "エワズ・ベヘモス",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:058:desc",
+  "jp": "変化の呪文により#n対象の属性を土属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:059:name",
+  "jp": "エワズ・アスモデ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:059:desc",
+  "jp": "変化の呪文により#n対象の属性を金属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:060:name",
+  "jp": "エワズ・アゼル",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:060:desc",
+  "jp": "変化の呪文により#n対象の属性を水属性にする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:061:name",
+  "jp": "シームルグ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:061:desc",
+  "jp": "異常ステータスリセットにする。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/51:062:name",
+  "jp": "カオスウォーズ",
+  "en": "",
+  "box": "SCRIPT51_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/51:062:desc",
+  "jp": "全てを暗黒の渦で包み込み#n恐怖の底へ落とす。",
+  "en": "",
+  "box": "SCRIPT51_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/52:000:name",
+  "jp": "強軟膏",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:000:desc",
+  "jp": "傷の侵食を防ぐ、強力な軟膏。#n味方のＨＰが１００回復する",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:001:name",
+  "jp": "傷仙膏",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:001:desc",
+  "jp": "仙人が使用したと言われる軟膏。#n味方のＨＰが２５０回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:002:name",
+  "jp": "傷玉膏",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:002:desc",
+  "jp": "高位の仙人のみ使用を許された#n軟膏。味方のＨＰが全快する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:003:name",
+  "jp": "天使の涙",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:003:desc",
+  "jp": "天から与えられた清らかな水。味#n方全体のＨＰを１００回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:004:name",
+  "jp": "女神の涙",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:004:desc",
+  "jp": "女神の聖遺物と称された聖水。味#n方全体のＨＰを２５０回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:005:name",
+  "jp": "マナドロップ",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:005:desc",
+  "jp": "マナを凝縮して作った魔法の飴。#n味方のＭＰが１００回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:006:name",
+  "jp": "ハオマドロップ",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:006:desc",
+  "jp": "ハオマを練り合わせて作った飴。#n味方のＭＰが２５０回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:007:name",
+  "jp": "ネクタードロップ",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:007:desc",
+  "jp": "ネクタル酒を合わせて作られた#n飴。味方のＭＰが全快する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:008:name",
+  "jp": "毒蛇の血清",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:008:desc",
+  "jp": "猛毒蛇の毒から造られた血清剤。#nポイズンを解除する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:009:name",
+  "jp": "カミツレの花弁",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:009:desc",
+  "jp": "抗痙攣作用を持った花の花弁。#nマヒを解除する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:010:name",
+  "jp": "反魂の勾玉",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:010:desc",
+  "jp": "魂を浄化する祈りが込められた#n勾玉。アンデットを解除する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:011:name",
+  "jp": "解放の小鍵",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:011:desc",
+  "jp": "解呪の魔法がかけられた鍵。#n封印を解除する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:012:name",
+  "jp": "目覚ましベル",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:012:desc",
+  "jp": "どんな爆睡も解消する魔法の鈴。#n睡眠を解除する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:013:name",
+  "jp": "万能薬",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:013:desc",
+  "jp": "市販されている万能薬。#n味方の全状態異常が回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:014:name",
+  "jp": "ヘルメスの万能薬",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:014:desc",
+  "jp": "医神ヘルメスの名がついた薬。#n味方全体の状態異常が全回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:015:name",
+  "jp": "黄金のスカラベ",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:015:desc",
+  "jp": "蘇生の力を持った純金のスカラ#nベ。味方の戦闘不能が回復する。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:016:name",
+  "jp": "ケーンの石",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:016:desc",
+  "jp": "炎のルーン文字が刻まれた石。#n敵単体にファンの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:017:name",
+  "jp": "魔法の宝貝",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:017:desc",
+  "jp": "水を引き寄せると言われる宝貝#n敵単体にアゼルの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:018:name",
+  "jp": "隕石の破片",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:018:desc",
+  "jp": "宇宙から飛来した隕石の破片。#n敵単体にベビーモスの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:019:name",
+  "jp": "ヤドリギの枝",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:019:desc",
+  "jp": "魔力のこもったヤドリギの枝。#n敵単体にロタンの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:020:name",
+  "jp": "アケロン金貨",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:020:desc",
+  "jp": "三途の川の渡し賃といわれる#n金貨。敵単体にアスモデの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:021:name",
+  "jp": "スルトの剣",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:021:desc",
+  "jp": "炎の巨人の魔剣……のレプリカ。#n敵単体にザファンの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:022:name",
+  "jp": "トライデント",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:022:desc",
+  "jp": "海神の槍……のレプリカ。#n敵単体にアザエルの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:023:name",
+  "jp": "ミョルニル",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:023:desc",
+  "jp": "北欧の雷神の槌……のレプリカ。#n敵単体にベヘモットの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:024:name",
+  "jp": "ミストルティン",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:024:desc",
+  "jp": "ヤドリギからできた魔杖……の#nレプリカ。敵単体にリタンの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:025:name",
+  "jp": "ゼウスの雷霆",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:025:desc",
+  "jp": "ゼウス神の宝杓……のレプリカ#n敵単体にアスモダイの効果。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/52:026:name",
+  "jp": "ハルモニアの贈り物",
+  "en": "",
+  "box": "SCRIPT52_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/52:026:desc",
+  "jp": "売却用アイテム。何故か微かに#n傷を癒してもくれる謎の一品。",
+  "en": "",
+  "box": "SCRIPT52_desc",
+  "max": 99
+ },
+ {
+  "id": "SCRIPT/53:000:name",
+  "jp": "インプ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:001:name",
+  "jp": "ガーゴイル",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:002:name",
+  "jp": "タキシム",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:003:name",
+  "jp": "仮死魔霊子",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:004:name",
+  "jp": "首なしライダー",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:005:name",
+  "jp": "グール",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:006:name",
+  "jp": "ワイドスペクター",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:007:name",
+  "jp": "魔女",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:008:name",
+  "jp": "花ちゃん",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:009:name",
+  "jp": "三つ子の魂",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:010:name",
+  "jp": "一本ダタラ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:011:name",
+  "jp": "火車",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:012:name",
+  "jp": "ガシャ髑髏",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:013:name",
+  "jp": "懸衣翁",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:014:name",
+  "jp": "河童",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:015:name",
+  "jp": "朧車",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:016:name",
+  "jp": "狐火",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:017:name",
+  "jp": "女郎蜘蛛",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:018:name",
+  "jp": "奪衣婆",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:019:name",
+  "jp": "黄泉醜女",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:020:name",
+  "jp": "ルビカンテ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:021:name",
+  "jp": "ファルファレッロ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:022:name",
+  "jp": "グラッフィアカーネ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:023:name",
+  "jp": "チリアット",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:024:name",
+  "jp": "ドラギニャッツォ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:025:name",
+  "jp": "リビコッコ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:026:name",
+  "jp": "カニャッツォ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:027:name",
+  "jp": "カルカブリーナ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:028:name",
+  "jp": "アリキーノ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:029:name",
+  "jp": "スカルミリオーネ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:030:name",
+  "jp": "バルバリッチャ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:031:name",
+  "jp": "マラコーダ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:032:name",
+  "jp": "九藤",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:033:name",
+  "jp": "ミノス",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:034:name",
+  "jp": "八雷神",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:035:name",
+  "jp": "黄泉津大神",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:036:name",
+  "jp": "九藤",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:037:name",
+  "jp": "プルートゥー",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:038:name",
+  "jp": "エウリノーム",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:039:name",
+  "jp": "エレシュキガル",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:040:name",
+  "jp": "サマエル",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:041:name",
+  "jp": "ネメシス",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/53:042:name",
+  "jp": "リッチ",
+  "en": "",
+  "box": "SCRIPT53_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:000:name",
+  "jp": "灯火のウジャト",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:000:desc",
+  "jp": "火属性攻撃で受ける#nダメージが３０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:001:name",
+  "jp": "雨水のウジャト",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:001:desc",
+  "jp": "水属性攻撃で受ける#nダメージが３０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:002:name",
+  "jp": "砂のウジャト",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:002:desc",
+  "jp": "土属性攻撃で受ける#nダメージが３０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:003:name",
+  "jp": "草原のウジャト",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:003:desc",
+  "jp": "木属性攻撃で受ける#nダメージが３０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:004:name",
+  "jp": "鋼のウジャト",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:004:desc",
+  "jp": "金属性攻撃で受ける#nダメージが３０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:005:name",
+  "jp": "火炎のペンタグラム",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:005:desc",
+  "jp": "火属性攻撃で受ける#nダメージが５０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:006:name",
+  "jp": "流水のペンタグラム",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:006:desc",
+  "jp": "水属性攻撃で受ける#nダメージが５０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:007:name",
+  "jp": "大地のペンタグラム",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:007:desc",
+  "jp": "土属性攻撃で受ける#nダメージが５０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:008:name",
+  "jp": "樹木のペンタグラム",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:008:desc",
+  "jp": "木属性攻撃で受ける#nダメージが５０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:009:name",
+  "jp": "銀のペンタグラム",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:009:desc",
+  "jp": "金属性攻撃で受ける#nダメージが５０％減少する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:010:name",
+  "jp": "獄炎のルーン石",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:010:desc",
+  "jp": "火属性攻撃を無効化する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:011:name",
+  "jp": "極光のルーン石",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:011:desc",
+  "jp": "水属性攻撃を無効化する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:012:name",
+  "jp": "琥珀のルーン石",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:012:desc",
+  "jp": "土属性攻撃を無効化する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:013:name",
+  "jp": "世界樹のルーン石",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:013:desc",
+  "jp": "木属性攻撃を無効化する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:014:name",
+  "jp": "黄金のルーン石",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:014:desc",
+  "jp": "金属性攻撃を無効化する。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:015:name",
+  "jp": "ウェスタの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:015:desc",
+  "jp": "防をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:016:name",
+  "jp": "ネプトスの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:016:desc",
+  "jp": "運をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:017:name",
+  "jp": "メルクスの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:017:desc",
+  "jp": "魔をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:018:name",
+  "jp": "ウルカスの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:018:desc",
+  "jp": "力をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:019:name",
+  "jp": "ケレスの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:019:desc",
+  "jp": "ＭＰをＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:020:name",
+  "jp": "ディアナの指輪",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:020:desc",
+  "jp": "ＨＰをＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:021:name",
+  "jp": "マルスのバングル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:021:desc",
+  "jp": "力と防をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:022:name",
+  "jp": "ウェヌスのバングル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:022:desc",
+  "jp": "運と魔をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:023:name",
+  "jp": "アポロのバングル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:023:desc",
+  "jp": "ＨＰと力をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:024:name",
+  "jp": "ミネルウァのバングル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:024:desc",
+  "jp": "ＭＰと魔をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:025:name",
+  "jp": "ユノのラリエット",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:025:desc",
+  "jp": "ＨＰ・力・魔をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:026:name",
+  "jp": "ユピテルのラリエット",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:026:desc",
+  "jp": "ＭＰ・防・運をＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:027:name",
+  "jp": "プルートのアンクル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:027:desc",
+  "jp": "ＨＰを大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:028:name",
+  "jp": "プロセナのアンクル",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:028:desc",
+  "jp": "ＭＰを大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:029:name",
+  "jp": "アスカロン",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:029:desc",
+  "jp": "力を大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:030:name",
+  "jp": "ガエボルグ",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:030:desc",
+  "jp": "魔を大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:031:name",
+  "jp": "カルンウェナン",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:031:desc",
+  "jp": "防を大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/54:032:name",
+  "jp": "クロケア・モルス",
+  "en": "",
+  "box": "SCRIPT54_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/54:032:desc",
+  "jp": "運を大幅にＵＰする。",
+  "en": "",
+  "box": "SCRIPT54_desc",
+  "max": 49
+ },
+ {
+  "id": "SCRIPT/55:000:name",
+  "jp": "貴重品０",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:000:desc",
+  "jp": "貴重品０説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:001:name",
+  "jp": "貴重品１",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:001:desc",
+  "jp": "貴重品１説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:002:name",
+  "jp": "貴重品２",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:002:desc",
+  "jp": "貴重品２説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:003:name",
+  "jp": "貴重品３",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:003:desc",
+  "jp": "貴重品３説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:004:name",
+  "jp": "貴重品４",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:004:desc",
+  "jp": "貴重品４説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:005:name",
+  "jp": "貴重品５",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:005:desc",
+  "jp": "貴重品５説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:006:name",
+  "jp": "貴重品６",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:006:desc",
+  "jp": "貴重品６説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:007:name",
+  "jp": "貴重品７",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:007:desc",
+  "jp": "貴重品７説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:008:name",
+  "jp": "貴重品８",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:008:desc",
+  "jp": "貴重品８説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:009:name",
+  "jp": "貴重品９",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:009:desc",
+  "jp": "貴重品９説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:010:name",
+  "jp": "貴重品１０",
+  "en": "",
+  "box": "SCRIPT55_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/55:010:desc",
+  "jp": "貴重品１０説明文",
+  "en": "",
+  "box": "SCRIPT55_desc",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:000:name",
+  "jp": "お色気攻撃！",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:000:desc",
+  "jp": "鏡子とミチルの強烈な（？）色気#nで金属性攻撃！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:001:name",
+  "jp": "偉大なる深淵",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:001:desc",
+  "jp": "現マサク・マヴディルのメンバー#nによる強烈な一撃！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:002:name",
+  "jp": "星食の掩蔽",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:002:desc",
+  "jp": "ミチルが全員からＨＰを吸い取り#nちゃっかり回復する土属性の技",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:003:name",
+  "jp": "双月",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:003:desc",
+  "jp": "双子の絶妙のコンビネーションで#n攻撃！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:004:name",
+  "jp": "ロックオブファイヤー",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:004:desc",
+  "jp": "熱いビートに急きたてられるまま#n放つ、火属性の攻撃！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:005:name",
+  "jp": "友情パワー",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:005:desc",
+  "jp": "固く結ばれた二人の厚い友情が放#nつ木属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:006:name",
+  "jp": "真・友情パワー",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:006:desc",
+  "jp": "固く結ばれた友情にマドカが加わ#nり更に力を生む火属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:007:name",
+  "jp": "皇帝龍",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:007:desc",
+  "jp": "一見不仲の二人が力を合わせ更な#nる被害を生む火属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:008:name",
+  "jp": "疾走する光線",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:008:desc",
+  "jp": "長年コンビを組んできた二人が光#nとなり味方全員を回復する！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:009:name",
+  "jp": "魅惑的殺人",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:009:desc",
+  "jp": "鏡子の色気に敵が眼を奪われてい#nる間に攻撃する金属性必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:010:name",
+  "jp": "儀仗の月",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:010:desc",
+  "jp": "脇に控える家臣としてミチカケが#n力を振るい強力な攻撃を行う！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:011:name",
+  "jp": "殺戮の月",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:011:desc",
+  "jp": "ミチカケと宝生が放つ月すらも#n赤く染まる木属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:012:name",
+  "jp": "妖魔狩人への道！",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:012:desc",
+  "jp": "宝生に憧れるマドカとアツシが見#n様見真似で放つ火属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:013:name",
+  "jp": "月輪月薙",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:013:desc",
+  "jp": "宝生の思惑により発動される、極#n上の香りを放つ木属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:014:name",
+  "jp": "不浄の蒼",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:014:desc",
+  "jp": "清きと穢れがあわさり発動される#n水属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:015:name",
+  "jp": "瑣末の朱",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:015:desc",
+  "jp": "所詮この世は浮世…博打を楽しむ#nごとく発動される木属性必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:016:name",
+  "jp": "双黒の果",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:016:desc",
+  "jp": "慈しみあう者により発動される必#n殺技…二人の未来にある物とは？",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:017:name",
+  "jp": "雲霞の獄",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:017:desc",
+  "jp": "新生マサク・マヴディルによって#n放たれる木属性の必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:018:name",
+  "jp": "必中の呪",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:018:desc",
+  "jp": "ヒジリとリョウが協力（？）し放#nつ木属性の超必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:019:name",
+  "jp": "赤き生贄",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:019:desc",
+  "jp": "マサク・マヴディルの三人が力を#nあわせて発動する必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:020:name",
+  "jp": "空蝉の沙汰",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:020:desc",
+  "jp": "ノインがリョウのサポートをして#n放たれる火属性の超必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SCRIPT/56:021:name",
+  "jp": "浮雲",
+  "en": "",
+  "box": "SCRIPT56_name",
+  "max": 31
+ },
+ {
+  "id": "SCRIPT/56:021:desc",
+  "jp": "世を諦観するノインとヒジリによ#nって放たれる必殺技！",
+  "en": "",
+  "box": "SCRIPT56_desc",
+  "max": 79
+ },
+ {
+  "id": "SUB/58:000:name",
+  "jp": "楓",
+  "en": "",
+  "box": "SUB58_name",
+  "max": 15
+ },
+ {
+  "id": "SUB/58:001:name",
+  "jp": "久慈",
+  "en": "",
+  "box": "SUB58_name",
+  "max": 15
+ },
+ {
+  "id": "SUB/58:002:name",
+  "jp": "和臣",
+  "en": "",
+  "box": "SUB58_name",
+  "max": 15
+ },
+ {
+  "id": "SUB/58:003:name",
+  "jp": "双子",
+  "en": "",
+  "box": "SUB58_name",
+  "max": 15
+ },
+ {
+  "id": "SUB/58:004:name",
+  "jp": "蓮沼",
+  "en": "",
+  "box": "SUB58_name",
+  "max": 15
+ },
+ {
+  "id": "SUB/72:000:name",
+  "jp": "ファイル１０１",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:001:name",
+  "jp": "ファイル１０４",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:002:name",
+  "jp": "ファイル１０８",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:003:name",
+  "jp": "ファイル１１１",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:004:name",
+  "jp": "ファイル１１５",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:005:name",
+  "jp": "ファイル１１８",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:006:name",
+  "jp": "ファイル１２２",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:007:name",
+  "jp": "ファイル１２５",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:008:name",
+  "jp": "ファイル１２９",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:009:name",
+  "jp": "ファイル１３２",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:010:name",
+  "jp": "ファイル１３６",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:011:name",
+  "jp": "ファイル１３９",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:012:name",
+  "jp": "ファイル１４３",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:013:name",
+  "jp": "ファイル１４６",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:014:name",
+  "jp": "ファイル１５０",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/72:015:name",
+  "jp": "ファイル１５３",
+  "en": "",
+  "box": "SUB72_name",
+  "max": 23
+ },
+ {
+  "id": "SUB/102:000:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:000:desc",
+  "jp": "キャラ１の#n元旦お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:001:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:001:desc",
+  "jp": "キャラ１の#n建国記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:002:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:002:desc",
+  "jp": "キャラ１の#nバレンタインデーお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:003:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:003:desc",
+  "jp": "キャラ１の#n雛祭りお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:004:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:004:desc",
+  "jp": "キャラ１の#n電気記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:005:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:005:desc",
+  "jp": "キャラ１の#nエイプリルお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:006:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:006:desc",
+  "jp": "キャラ１の#nみどりの日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:007:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:007:desc",
+  "jp": "キャラ１の#n憲法記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:008:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:008:desc",
+  "jp": "キャラ１の#n麦茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:009:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:009:desc",
+  "jp": "キャラ１の#n時の記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:010:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:010:desc",
+  "jp": "キャラ１の#n七夕お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:011:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:011:desc",
+  "jp": "キャラ１の#n終戦記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:012:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:012:desc",
+  "jp": "キャラ１の#n重陽の節句お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:013:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:013:desc",
+  "jp": "キャラ１の#n日本茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:014:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:014:desc",
+  "jp": "キャラ１の#nハロウィンお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:015:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:015:desc",
+  "jp": "キャラ１の#n文化の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:016:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:016:desc",
+  "jp": "キャラ１の#nクリスマスお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:017:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:017:desc",
+  "jp": "キャラ１の#n大晦日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:018:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:018:desc",
+  "jp": "キャラ１の#n誕生日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:019:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:019:desc",
+  "jp": "キャラ２の#n元旦お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:020:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:020:desc",
+  "jp": "キャラ２の#n建国記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:021:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:021:desc",
+  "jp": "キャラ２の#nバレンタインデーお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:022:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:022:desc",
+  "jp": "キャラ２の#n雛祭りお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:023:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:023:desc",
+  "jp": "キャラ２の#n電気記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:024:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:024:desc",
+  "jp": "キャラ２の#nエイプリルお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:025:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:025:desc",
+  "jp": "キャラ２の#nみどりの日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:026:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:026:desc",
+  "jp": "キャラ２の#n憲法記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:027:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:027:desc",
+  "jp": "キャラ２の#n麦茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:028:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:028:desc",
+  "jp": "キャラ２の#n時の記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:029:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:029:desc",
+  "jp": "キャラ２の#n七夕お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:030:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:030:desc",
+  "jp": "キャラ２の#n終戦記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:031:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:031:desc",
+  "jp": "キャラ２の#n重陽の節句お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:032:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:032:desc",
+  "jp": "キャラ２の#n日本茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:033:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:033:desc",
+  "jp": "キャラ２の#nハロウィンお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:034:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:034:desc",
+  "jp": "キャラ２の#n文化の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:035:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:035:desc",
+  "jp": "キャラ２の#nクリスマスお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:036:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:036:desc",
+  "jp": "キャラ２の#n大晦日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:037:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:037:desc",
+  "jp": "キャラ２の#n誕生日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:038:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:038:desc",
+  "jp": "キャラ３の#n元旦お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:039:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:039:desc",
+  "jp": "キャラ３の#n建国記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:040:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:040:desc",
+  "jp": "キャラ３の#nバレンタインデーお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:041:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:041:desc",
+  "jp": "キャラ３の#n雛祭りお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:042:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:042:desc",
+  "jp": "キャラ３の#n電気記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:043:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:043:desc",
+  "jp": "キャラ３の#nエイプリルお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:044:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:044:desc",
+  "jp": "キャラ３の#nみどりの日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:045:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:045:desc",
+  "jp": "キャラ３の#n憲法記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:046:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:046:desc",
+  "jp": "キャラ３の#n麦茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:047:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:047:desc",
+  "jp": "キャラ３の#n時の記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:048:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:048:desc",
+  "jp": "キャラ３の#n七夕お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:049:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:049:desc",
+  "jp": "キャラ３の#n終戦記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:050:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:050:desc",
+  "jp": "キャラ３の#n重陽の節句お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:051:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:051:desc",
+  "jp": "キャラ３の#n日本茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:052:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:052:desc",
+  "jp": "キャラ３の#nハロウィンお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:053:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:053:desc",
+  "jp": "キャラ３の#n文化の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:054:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:054:desc",
+  "jp": "キャラ３の#nクリスマスお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:055:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:055:desc",
+  "jp": "キャラ３の#n大晦日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:056:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:056:desc",
+  "jp": "キャラ３の#n誕生日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:057:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:057:desc",
+  "jp": "キャラ４の#n元旦お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:058:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:058:desc",
+  "jp": "キャラ４の#n建国記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:059:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:059:desc",
+  "jp": "キャラ４の#nバレンタインデーお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:060:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:060:desc",
+  "jp": "キャラ４の#n雛祭りお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:061:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:061:desc",
+  "jp": "キャラ４の#n電気記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:062:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:062:desc",
+  "jp": "キャラ４の#nエイプリルお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:063:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:063:desc",
+  "jp": "キャラ４の#nみどりの日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:064:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:064:desc",
+  "jp": "キャラ４の#n憲法記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:065:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:065:desc",
+  "jp": "キャラ４の#n麦茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:066:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:066:desc",
+  "jp": "キャラ４の#n時の記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:067:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:067:desc",
+  "jp": "キャラ４の#n七夕お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:068:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:068:desc",
+  "jp": "キャラ４の#n終戦記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:069:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:069:desc",
+  "jp": "キャラ４の#n重陽の節句お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:070:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:070:desc",
+  "jp": "キャラ４の#n日本茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:071:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:071:desc",
+  "jp": "キャラ４の#nハロウィンお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:072:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:072:desc",
+  "jp": "キャラ４の#n文化の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:073:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:073:desc",
+  "jp": "キャラ４の#nクリスマスお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:074:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:074:desc",
+  "jp": "キャラ４の#n大晦日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:075:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:075:desc",
+  "jp": "キャラ４の#n誕生日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:076:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:076:desc",
+  "jp": "キャラ５の#n元旦お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:077:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:077:desc",
+  "jp": "キャラ５の#n建国記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:078:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:078:desc",
+  "jp": "キャラ５の#nバレンタインデーお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:079:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:079:desc",
+  "jp": "キャラ５の#n雛祭りお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:080:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:080:desc",
+  "jp": "キャラ５の#n電気記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:081:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:081:desc",
+  "jp": "キャラ５の#nエイプリルお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:082:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:082:desc",
+  "jp": "キャラ５の#nみどりの日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:083:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:083:desc",
+  "jp": "キャラ５の#n憲法記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:084:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:084:desc",
+  "jp": "キャラ５の#n麦茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:085:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:085:desc",
+  "jp": "キャラ５の#n時の記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:086:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:086:desc",
+  "jp": "キャラ５の#n七夕お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:087:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:087:desc",
+  "jp": "キャラ５の#n終戦記念日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:088:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:088:desc",
+  "jp": "キャラ５の#n重陽の節句お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:089:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:089:desc",
+  "jp": "キャラ５の#n日本茶の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:090:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:090:desc",
+  "jp": "キャラ５の#nハロウィンお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:091:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:091:desc",
+  "jp": "キャラ５の#n文化の日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:092:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:092:desc",
+  "jp": "キャラ５の#nクリスマスお祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:093:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:093:desc",
+  "jp": "キャラ５の#n大晦日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/102:094:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB102_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/102:094:desc",
+  "jp": "キャラ５の#n誕生日お祝い。",
+  "en": "",
+  "box": "SUB102_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/103:000:name",
+  "jp": "キャラ１",
+  "en": "",
+  "box": "SUB103_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/103:000:desc",
+  "jp": "キャラ１の#n終了ボイス。",
+  "en": "",
+  "box": "SUB103_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/103:001:name",
+  "jp": "キャラ２",
+  "en": "",
+  "box": "SUB103_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/103:001:desc",
+  "jp": "キャラ２の#n終了ボイス。",
+  "en": "",
+  "box": "SUB103_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/103:002:name",
+  "jp": "キャラ３",
+  "en": "",
+  "box": "SUB103_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/103:002:desc",
+  "jp": "キャラ３の#n終了ボイス。",
+  "en": "",
+  "box": "SUB103_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/103:003:name",
+  "jp": "キャラ４",
+  "en": "",
+  "box": "SUB103_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/103:003:desc",
+  "jp": "キャラ４の#n終了ボイス。",
+  "en": "",
+  "box": "SUB103_desc",
+  "max": 119
+ },
+ {
+  "id": "SUB/103:004:name",
+  "jp": "キャラ５",
+  "en": "",
+  "box": "SUB103_name",
+  "max": 19
+ },
+ {
+  "id": "SUB/103:004:desc",
+  "jp": "キャラ５の#n終了ボイス。",
+  "en": "",
+  "box": "SUB103_desc",
+  "max": 119
+ }
+]

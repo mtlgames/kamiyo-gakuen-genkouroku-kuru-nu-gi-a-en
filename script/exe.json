@@ -1,0 +1,3750 @@
+[
+ {
+  "id": "exe:226f10",
+  "jp": "設定",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:226f30",
+  "jp": "セーブ",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:226f50",
+  "jp": "ロード",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:226f70",
+  "jp": "戻る",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:227960",
+  "jp": "#Scale[0.9]はずす",
+  "en": "",
+  "box": "exe_StaEquipWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:32a5c0",
+  "jp": "%sの速度を設定します",
+  "en": "",
+  "box": "exe_AD_OptSkipProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32a5f0",
+  "jp": "%sの設定をします",
+  "en": "",
+  "box": "exe_AD_OptGameProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32a660",
+  "jp": "#Scale[0.8] 設定を初期化します#n  よろしいですか？",
+  "en": "",
+  "box": "exe_AD_OptMainProc",
+  "max": 55
+ },
+ {
+  "id": "exe:32a6a0",
+  "jp": "ゲーム中の設定を行います",
+  "en": "",
+  "box": "exe_AD_OptWinMake",
+  "max": 31
+ },
+ {
+  "id": "exe:32a6d0",
+  "jp": "戻る",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a6d8",
+  "jp": "戻ります",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a6e8",
+  "jp": "音楽",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a710",
+  "jp": "音楽の音量を設定します",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32a728",
+  "jp": "効果音",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a730",
+  "jp": "効果音の音量を設定します",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 31
+ },
+ {
+  "id": "exe:32a750",
+  "jp": "音声",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a760",
+  "jp": "音声の音量を設定します",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32a7a0",
+  "jp": "強制スキップ",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a7f8",
+  "jp": "選択",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a800",
+  "jp": "%s後も%sを継続します",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32a818",
+  "jp": "選択肢",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a820",
+  "jp": "スキップ",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a830",
+  "jp": "%sで%sを解除します",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32a848",
+  "jp": "既読スキップ",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a858",
+  "jp": "オートプレイ",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a868",
+  "jp": "オート",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a870",
+  "jp": "未読",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a878",
+  "jp": "未読文章",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a888",
+  "jp": "スキップモード",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32a8a0",
+  "jp": "スキップモードを設定します",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 31
+ },
+ {
+  "id": "exe:32a8c0",
+  "jp": "既読",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a8d0",
+  "jp": "既読スキップ：既に読んだ文章をスキップします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 47
+ },
+ {
+  "id": "exe:32a900",
+  "jp": "強制",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a910",
+  "jp": "強制スキップ：全ての文章をスキップします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 47
+ },
+ {
+  "id": "exe:32a940",
+  "jp": "スキップ・オートプレイ設定",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 31
+ },
+ {
+  "id": "exe:32a960",
+  "jp": "スキップとオートプレイの詳細な設定をします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 47
+ },
+ {
+  "id": "exe:32a990",
+  "jp": "テキストウィンドウ",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32a9b0",
+  "jp": "テキストウィンドウの設定をします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 39
+ },
+ {
+  "id": "exe:32a9d8",
+  "jp": "背景",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32a9e0",
+  "jp": "テキストウィンドウの背景の透明度を設定します",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 47
+ },
+ {
+  "id": "exe:32aa10",
+  "jp": "薄",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32aa18",
+  "jp": "濃",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32aa20",
+  "jp": "文字速度",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32aa30",
+  "jp": "テキストの表示される速度を設定します",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 39
+ },
+ {
+  "id": "exe:32aa58",
+  "jp": "遅",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32aa60",
+  "jp": "速",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32aa68",
+  "jp": "振動",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32aa70",
+  "jp": "振動の有無を設定します",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32aa90",
+  "jp": "振動を有効にします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32aab0",
+  "jp": "振動を無効にします",
+  "en": "",
+  "box": "exe_AD_OptGameWinTextSet",
+  "max": 23
+ },
+ {
+  "id": "exe:32aac8",
+  "jp": "ゲーム設定",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32aad8",
+  "jp": "サウンド設定",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32aaf0",
+  "jp": "サウンドの設定を行います",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 31
+ },
+ {
+  "id": "exe:32ab10",
+  "jp": "設定初期化",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32ab20",
+  "jp": "全ての設定をデフォルトに戻します",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 39
+ },
+ {
+  "id": "exe:32ab48",
+  "jp": "決定",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32ab50",
+  "jp": "設定の変更を決定して戻ります",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 31
+ },
+ {
+  "id": "exe:32ab70",
+  "jp": "キャンセル",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32ab80",
+  "jp": "設定の変更をキャンセルして戻ります",
+  "en": "",
+  "box": "exe_AD_OptWinTextSet",
+  "max": 39
+ },
+ {
+  "id": "exe:32abf0",
+  "jp": "なし",
+  "en": "",
+  "box": "exe_AD_GameInit",
+  "max": 7
+ },
+ {
+  "id": "exe:32b178",
+  "jp": " はい",
+  "en": "",
+  "box": "exe_AD_CheckWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:32b188",
+  "jp": "いいえ",
+  "en": "",
+  "box": "exe_AD_CheckWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:32b650",
+  "jp": "%sが出現した",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32b660",
+  "jp": "%s達が出現した",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32b670",
+  "jp": "攻撃",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 7
+ },
+ {
+  "id": "exe:32b678",
+  "jp": "スキル",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 7
+ },
+ {
+  "id": "exe:32b680",
+  "jp": "アイテム",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32b690",
+  "jp": "相陣連技",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32b6a0",
+  "jp": "防御",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 7
+ },
+ {
+  "id": "exe:32b6a8",
+  "jp": "逃げる",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 7
+ },
+ {
+  "id": "exe:32b6b0",
+  "jp": "敵を全てやっつけた！",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32b6c8",
+  "jp": "全滅した！",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32b6e0",
+  "jp": "%sは逃げ出した！",
+  "en": "",
+  "box": "exe_BtlModeProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32ba00",
+  "jp": "%sの攻撃",
+  "en": "",
+  "box": "exe_BtlEnemyAction",
+  "max": 15
+ },
+ {
+  "id": "exe:32ba20",
+  "jp": "%sが%sに攻撃→%dのダメージ",
+  "en": "",
+  "box": "exe_BtlEnemyAction",
+  "max": 31
+ },
+ {
+  "id": "exe:32ba40",
+  "jp": "%sが%sをやっつけた！",
+  "en": "",
+  "box": "exe_BtlEnemyAction",
+  "max": 23
+ },
+ {
+  "id": "exe:32ba80",
+  "jp": "%sは目を覚ました",
+  "en": "",
+  "box": "exe_BtlStatusCheck",
+  "max": 23
+ },
+ {
+  "id": "exe:32ba98",
+  "jp": "%sは寝ている！",
+  "en": "",
+  "box": "exe_BtlStatusCheck",
+  "max": 15
+ },
+ {
+  "id": "exe:32bab0",
+  "jp": "%sは麻痺が解けた",
+  "en": "",
+  "box": "exe_BtlStatusCheck",
+  "max": 23
+ },
+ {
+  "id": "exe:32bad0",
+  "jp": "%sは麻痺している！",
+  "en": "",
+  "box": "exe_BtlStatusCheck",
+  "max": 23
+ },
+ {
+  "id": "exe:32bae8",
+  "jp": "%sのHPは%d／%d",
+  "en": "",
+  "box": "exe_BtlPlayerAction",
+  "max": 15
+ },
+ {
+  "id": "exe:32bb40",
+  "jp": "%sは身を守っている",
+  "en": "",
+  "box": "exe_BtlPlayerAction",
+  "max": 23
+ },
+ {
+  "id": "exe:32bb60",
+  "jp": "%sは逃走に成功した",
+  "en": "",
+  "box": "exe_BtlPlayerAction",
+  "max": 23
+ },
+ {
+  "id": "exe:32bb80",
+  "jp": "%sは逃走に失敗した",
+  "en": "",
+  "box": "exe_BtlPlayerAction",
+  "max": 23
+ },
+ {
+  "id": "exe:32bbe0",
+  "jp": "スキルは覚えてない！！",
+  "en": "",
+  "box": "exe_BtlSelectProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32bc00",
+  "jp": "アイテムはもっていない！！",
+  "en": "",
+  "box": "exe_BtlSelectProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32bc20",
+  "jp": "使用できる相陣連技がない！！",
+  "en": "",
+  "box": "exe_BtlSelectProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32bc40",
+  "jp": "逃げられない！！",
+  "en": "",
+  "box": "exe_BtlSelectProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32bc58",
+  "jp": "MPがたりない！",
+  "en": "",
+  "box": "exe_BtlSelectProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32bf30",
+  "jp": "プルートゥー",
+  "en": "",
+  "box": "exe_BtlDataInit",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bf40",
+  "jp": "サマエル",
+  "en": "",
+  "box": "exe_BtlDataInit",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bf50",
+  "jp": "ネメシス",
+  "en": "",
+  "box": "exe_BtlDataInit",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bf60",
+  "jp": "黄泉津大神",
+  "en": "",
+  "box": "exe_BtlDataInit",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bf90",
+  "jp": "九藤",
+  "en": "",
+  "box": "exe_BtlSetBg",
+  "max": 7,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bfa0",
+  "jp": "八雷神",
+  "en": "",
+  "box": "exe_BtlSetBg",
+  "max": 7,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bfb0",
+  "jp": "エウノリーム",
+  "en": "",
+  "box": "exe_BtlSetBg",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32bfc0",
+  "jp": "エレシュキガル",
+  "en": "",
+  "box": "exe_BtlSetBg",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32c0a0",
+  "jp": "#Scale[0.9]ボーナス %d #n攻  %d#n#n魔  %d#n#n防  %d#n#n運  %d",
+  "en": "",
+  "box": "exe_BtlResultExMake",
+  "max": 63
+ },
+ {
+  "id": "exe:32c1a0",
+  "jp": "逃走しますか？",
+  "en": "",
+  "box": "exe_BtlEscapeWinMake",
+  "max": 15
+ },
+ {
+  "id": "exe:32c1b0",
+  "jp": "はい",
+  "en": "",
+  "box": "exe_BtlEscapeWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:32c1b8",
+  "jp": "いいえ",
+  "en": "",
+  "box": "exe_BtlEscapeWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:32c260",
+  "jp": "%sは%dのダメージ！",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32c280",
+  "jp": "%sはHPが%d回復！",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32c298",
+  "jp": "%sのHPは%d／%d",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32c2b0",
+  "jp": "%sは%dのMPダメージ！",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32c2d0",
+  "jp": "%sはMPが%d回復！",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32c2e8",
+  "jp": "%sのMPは%d／%d",
+  "en": "",
+  "box": "exe_UniActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32c748",
+  "jp": "神代町忌憚誌",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c760",
+  "jp": "神代町の由来が掲載されいる。#n下巻は最近図書館に入書された。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c7a0",
+  "jp": "肉まんクーポン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c7b0",
+  "jp": "吃吃のジャンボ餃子ラーメンを#n完食するともらえるクーポン券。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c7f0",
+  "jp": "誄のお守り",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c800",
+  "jp": "誄が心配して#n渡してくれたお守り。",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:32c828",
+  "jp": "永劫回帰",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c840",
+  "jp": "「輪廻を超えて破滅へ誘う者」#nという意味のノイン愛用銃。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c880",
+  "jp": "霊珠１",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c890",
+  "jp": "ポイントに配置する事で、神代町#nの力の循環に干渉できる。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c8d0",
+  "jp": "霊珠２",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c8d8",
+  "jp": "霊珠３",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c8e0",
+  "jp": "霊珠４",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c8e8",
+  "jp": "霊珠５",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c8f0",
+  "jp": "霊珠６",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c8f8",
+  "jp": "霊珠７",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32c900",
+  "jp": "モダンタイムス号外",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:32c920",
+  "jp": "モダンタイムスが発行した号外。#n最近おきた怪異について記載。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c960",
+  "jp": "観劇チケット",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c970",
+  "jp": "流行の最先端の名曲「トワイライ#nト・ショウ」の観劇チケット。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32c9b0",
+  "jp": "古ぼけた金時計",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32c9c0",
+  "jp": "ヒジリがファウストから貰った金#n時計。装飾が剥げ落ちている。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32ca00",
+  "jp": "黄色い財布",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32ca10",
+  "jp": "財布の内側には女性の文字で、#n「たける」と名前が書いてある。",
+  "en": "",
+  "box": "exe_data",
+  "max": 63
+ },
+ {
+  "id": "exe:32ca60",
+  "jp": "%sは%dのダメージ！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32ca80",
+  "jp": "%sはHPが%d回復！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32ca98",
+  "jp": "%sのHPは%d／%d",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32cab0",
+  "jp": "%sは%dのMPダメージ！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cad0",
+  "jp": "%sはMPが%d回復！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cae8",
+  "jp": "%sのMPは%d／%d",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32cba0",
+  "jp": "%sの毒が消えた！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cbc0",
+  "jp": "%sが麻痺から回復！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cbe0",
+  "jp": "%sがアンデッドから回復！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32cc00",
+  "jp": "%sが目を覚ました！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cc20",
+  "jp": "%sの封印が消えた！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cc40",
+  "jp": "%sが%sを使った！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cca0",
+  "jp": "%sが魅了から回復！",
+  "en": "",
+  "box": "exe_ItemActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32cd10",
+  "jp": "%sに%sを使ったよ",
+  "en": "",
+  "box": "exe_ItemStaAction",
+  "max": 23
+ },
+ {
+  "id": "exe:32cd90",
+  "jp": "#Scale[0.8]貴重品は持ってません",
+  "en": "",
+  "box": "exe_VItemStaWinMake",
+  "max": 31
+ },
+ {
+  "id": "exe:32cde0",
+  "jp": "#Scale[0.8]アイテムは持ってません",
+  "en": "",
+  "box": "exe_ItemStaWinMake",
+  "max": 39
+ },
+ {
+  "id": "exe:32ce30",
+  "jp": "#Scale[0.7]アイテムはありません",
+  "en": "",
+  "box": "exe_ItemStaWinUpdate",
+  "max": 31
+ },
+ {
+  "id": "exe:32d230",
+  "jp": "サークル＆ワッフル",
+  "en": "",
+  "box": "exe_MapPointSelectWinMake",
+  "max": 23,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32d278",
+  "jp": "ストーンヘンジ",
+  "en": "",
+  "box": "exe_MapPointSelectWinMake",
+  "max": 15,
+  "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32d598",
+  "jp": "感情選択#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32d5a8",
+  "jp": "→喜#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32d5b0",
+  "jp": "→怒#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32d5b8",
+  "jp": "→哀#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32d5c0",
+  "jp": "→楽#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32d5c8",
+  "jp": "取得失敗#n",
+  "en": "",
+  "box": "exe_RES_SelectTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32d650",
+  "jp": "次へ",
+  "en": "",
+  "box": "exe_AD_AdvSelectWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:32d678",
+  "jp": "時間切れ#n",
+  "en": "",
+  "box": "exe_AD_AdvSelectTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:32d690",
+  "jp": "→",
+  "en": "",
+  "box": "exe_AD_AdvSelectTxtSet",
+  "max": 7
+ },
+ {
+  "id": "exe:32d700",
+  "jp": "#Scale[0.9]買う#n売る#n店を出る",
+  "en": "",
+  "box": "exe_ShopMainProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32d730",
+  "jp": "#Scale[0.9]アクセサリー#nアイテム",
+  "en": "",
+  "box": "exe_ShopMainProc",
+  "max": 39
+ },
+ {
+  "id": "exe:32d920",
+  "jp": "%sは%dのダメージ！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32d940",
+  "jp": "%sはHPが%d回復！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32d958",
+  "jp": "%sのHPは%d／%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32d970",
+  "jp": "%sは%dのMPダメージ！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32d990",
+  "jp": "%sはMPが%d回復！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32d9a8",
+  "jp": "%sのMPは%d／%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32d9c0",
+  "jp": "%sの攻撃力が%d下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32d9e0",
+  "jp": "%sの攻撃力が%d上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32da00",
+  "jp": "%sのSTRは%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32da10",
+  "jp": "%sの魔力が%d下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32da30",
+  "jp": "%sの魔力が%d上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32da48",
+  "jp": "%sのMAGは%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32da60",
+  "jp": "%sの防御力が%d下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32da80",
+  "jp": "%sの防御力が%d上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32daa0",
+  "jp": "%sのDEFは%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32dab0",
+  "jp": "%sの運が%d下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dad0",
+  "jp": "%sの運が%d上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dae8",
+  "jp": "%sのLUKは%d",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32db20",
+  "jp": "%sの毒が消えた！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32db40",
+  "jp": "%sが麻痺から回復！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32db60",
+  "jp": "%sがアンデッドから復活！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32db80",
+  "jp": "%sが目を覚ました！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dba0",
+  "jp": "%sの封印が消えた！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dbc0",
+  "jp": "%sがアンデッド！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dbd8",
+  "jp": "%sがねた！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32dbe8",
+  "jp": "%sがふういん！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32dc00",
+  "jp": "%sが毒をくらった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dc18",
+  "jp": "%sが麻痺した！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 15
+ },
+ {
+  "id": "exe:32dc70",
+  "jp": "%sの攻撃力が下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dc90",
+  "jp": "%sの攻撃力が上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dcb0",
+  "jp": "%sの魔力が下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dcd0",
+  "jp": "%sの魔力が上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dcf0",
+  "jp": "%sの防御力が下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dd10",
+  "jp": "%sの防御力が上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dd30",
+  "jp": "%sの運が下がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dd50",
+  "jp": "%sの運が上がった！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32dd70",
+  "jp": "%sがアンデッドから回復！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 31
+ },
+ {
+  "id": "exe:32dd90",
+  "jp": "%sが封印された！",
+  "en": "",
+  "box": "exe_SkillActionProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32de00",
+  "jp": "装備を解除します",
+  "en": "",
+  "box": "exe_SkillInfoWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:32e0e0",
+  "jp": "装備を解除します",
+  "en": "",
+  "box": "exe_StaMainProc",
+  "max": 23
+ },
+ {
+  "id": "exe:32e4c0",
+  "jp": "神代學園高等学校２年生。#n両親が海外転勤に行っているため#n妹の誄と二人暮し。",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:32e520",
+  "jp": "深淵と呼ばれる組織のメンバー。#n同じ組織の御堂篤と三島鏡子の#nまとめ役。",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:32e570",
+  "jp": "同情心から、任務の邪魔をしない#nことを前提として、力になりたい#nと思っているが少し足手纏いに感#nじている節もあるようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32e5f0",
+  "jp": "一緒に戦う内に心身ともに強い人#n間だと認め始めている。また、と#nもに戦うことをやりやすく感じ#nているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32e660",
+  "jp": "一緒に戦ううちに信用にたる人物#nだと判断し、全幅の信頼をおいて#nいる。二人がいればこの状況を打#n破できると考えているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32e6e0",
+  "jp": "一緒に戦ううちに互いに高めあえ#nる、今まで周りにいなかったタイ#nプだと思うようになった。そんな#n友人の出現を心から喜んでいる。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32e770",
+  "jp": "色んな試練を共に乗り越えた過程#nで、尊敬できる稀な友人だと思っ#nているようだ。きっと、この友情#nはこれからも続いていくだろう。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32e800",
+  "jp": "深淵と呼ばれる組織のメンバー。#n同じ組織の日本円とは犬猿の仲。#n熱くなりやすい性格な上純情。",
+  "en": "",
+  "box": "exe_data",
+  "max": 95
+ },
+ {
+  "id": "exe:32e860",
+  "jp": "巻き込まれた事から暴走しがちに#n見え危なっかしいと感じている。#n後輩の様に思いできるだけ手助け#nしてやろうと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32e8f0",
+  "jp": "この事態に強い責任を感じ、また#n申し訳なく思っている。この状況#nを打破するためなら何でも協力し#nようと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32e970",
+  "jp": "一緒に行動するうちに気が合う仲#n間だと思っている。今まで周りに#nそういう友がいなかっただけに大#n切にしたいと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32ea00",
+  "jp": "一緒に行動するうちに単なる友情#nではなく、どんな事でも二人なら#nば乗り越えられるような友情を感#nじているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32ea80",
+  "jp": "試練を乗り越えるたびにかけがえ#nのない唯一無二の親友という気持#nちを強めている。この友情はこの#n先も続くだろう。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32eb00",
+  "jp": "深淵と呼ばれる組織のメンバー。#nルックスと自称豊満なバストが#n自慢の深淵のお色気担当。#n男の子に見境ない性格らしい。",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32eb80",
+  "jp": "偶然出会ったとはいえ、一連の流#nれから運命的な繋がりを感じてい#nる。何か特別な感情が芽生える予#n感を一方的に感じているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32ec10",
+  "jp": "可愛い弟のように感じ何かあれば#n守ろう、常に味方であろうと考え#nている。どちらかといえば母性的#nな感情を持っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32ec90",
+  "jp": "ふとしたきっかけから弟から一人#nの男性として意識しはじめたよう#nだ。鏡子自身も困惑しているらし#nい。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:32ed00",
+  "jp": "偶然の出会いから続いている関係#nに運命の出会いとの確信を持って#nいる。この戦いが終わったらアプ#nローチしようと考えている模様。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32ed90",
+  "jp": "優しく強い理想の男性として、完#n全に心を奪われ、虜となっている#n状態だ。望めばすぐにでも特別な#n関係に発展するだろう。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32ee10",
+  "jp": "深淵と呼ばれる組織のメンバー。#n三日月の双子の姉で、#nいつも行動を共にしている。#nかなりの毒吐き。",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:32ee80",
+  "jp": "三日月以外の存在に関心がないよ#nうだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 47
+ },
+ {
+  "id": "exe:32eeb0",
+  "jp": "今はまだ、三日月以外の存在に関#n心が無いようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 55
+ },
+ {
+  "id": "exe:32eef0",
+  "jp": "色々な手助けに恩を感じ始めてい#nるようだが、比べるとまだまだ自#n分の作る人形たちのほうが好きな#nようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32ef60",
+  "jp": "吃吃のラーメンと同じ位には好感#nを持ってくれているらしいが、態#n度はあまり変わらない。便利な財#n布だと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32efe0",
+  "jp": "気風のよさに痺れているようで心#nなしか纏わり付かれている気がす#nる。満月としてはこのまま一生つ#nいていってもいいと思っている。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32f070",
+  "jp": "深淵と呼ばれる組織のメンバー。#n満月の双子の弟で、#nいつも行動を共にしている。#n姉同様、かなりの毒吐き。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32f0e0",
+  "jp": "満月以外の存在に関心が無いよう#nだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:32f110",
+  "jp": "今はまだ、満月の事以外はあまり#n関心が無いようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 55
+ },
+ {
+  "id": "exe:32f150",
+  "jp": "満月を手助けしていることに恩を#n感じ始めているようだが、比べる#nとまだまだ満月のほうが好きなよ#nうだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32f1c0",
+  "jp": "吃吃のラーメンと同じ位には好感#nを持ってくれているらしいが、態#n度はあまり変わらない。満月に害#nがあったら容赦しないそうだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f240",
+  "jp": "すっかり心を許す満月の様子を見#nて、自分がもしもいなくなっとし#nたら満月の面倒を見ることを頼み#nたいと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f2c0",
+  "jp": "妖魔狩人と呼ばれる妖魔関連の#n事件を専門に扱う探偵。#nその性格は豪快且つ豪胆。#n闇の世界では有名な人物らしい。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32f330",
+  "jp": "自分の若い頃と重ね、懐かしく見#nている。深淵メンバーとあわせ#n若さゆえに希望と過信に溢れそれ#nゆえ危なっかしいと感じている。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f3b0",
+  "jp": "まだ荒削りながらも隠れた能力を#n感じ取り、先人の責任として自分#nの手で一人前の男に鍛えてやろう#nと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32f430",
+  "jp": "出会ったときよりも成長し、骨の#nあるナイス・ガイになりつつある#nと思っているようだ。成長を何よ#nりも楽しく感じているらしい。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f4b0",
+  "jp": "能力的に安定し背中とはいえない#nまでも一部を預けてもいいと感じ#n自分の後継として一人前の妖魔狩#n人にしたいと考えているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32f540",
+  "jp": "能力的にも性格的にも今後自分の#n背中を預けるに足る妖魔狩人にな#nる可能性を確信している。この関#n係はこの先も続くかもしれない。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32f5d0",
+  "jp": "奥ゆかしき日本古来の女子となる#nべく神代女学校に通う女子生徒。#n良妻賢母を目指して勉学と#n家事を手伝う日々を送っていた。",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f650",
+  "jp": "深淵と呼ばれる組織のメンバー。#n独逸出身で、尊敬するファウスト#nと共に、日本に渡ってきた。#n良と聖のまとめ役をしている。",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32f6d0",
+  "jp": "妖魔に追われていた印象が強いた#nめか日本古来の貞淑な淑女で、守#nらなければならないか弱い存在だ#nと思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32f750",
+  "jp": "戦闘での活躍からかジャンヌ・ダ#nルクの再来のような凛々しい女性#nだと感じている。またモダンな大#n正の女性とも思っているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32f7e0",
+  "jp": "祖国に眠る大切な妹とそっくりだ#nと感じている。慈しむべき存在で#nあり家族のような愛情を持って接#nすべき存在のように感じている。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32f870",
+  "jp": "妹ではなく、一人の女性として大#n切な存在だと思いはじめているよ#nうだ。この関係は特別なものにな#nりつつある。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:32f8e0",
+  "jp": "命を賭けても護りたい、他の誰に#nも代えられない特別な女性だと思#nいはじめている。この関係はずっ#nと続くだろう。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32f960",
+  "jp": "深淵と呼ばれる組織のメンバー。#n人見知りが激しく、初対面の#n人間には顔を見せない。",
+  "en": "",
+  "box": "exe_data",
+  "max": 87
+ },
+ {
+  "id": "exe:32f9c0",
+  "jp": "二人の関係は………………………#n………………………………………#n………………………………………#n……………特筆する事は無い。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32fa40",
+  "jp": "二人の関係は………………………#n……………………少し距離が縮ん#nだようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:32fa90",
+  "jp": "二人の関係は………………………#n深淵の仲間だと認#nめてくれているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:32fae0",
+  "jp": "神聖にて侵すべからず存在だと感#nじている。また、母のような愛情#nを求めているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 87
+ },
+ {
+  "id": "exe:32fb40",
+  "jp": "彼にとってのオルレアンの乙女で#nあり、完全で絶対の存在となって#nいるようだ。忠誠を誓い、永遠の#n従者となることを望んでいる。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32fbc0",
+  "jp": "深淵と呼ばれる組織のメンバー。#n不良っぽい態度で悪ぶっている。#n幼少の頃ファウストに拾われた。",
+  "en": "",
+  "box": "exe_data",
+  "max": 95
+ },
+ {
+  "id": "exe:32fc20",
+  "jp": "単なるファウストの玩具であり、#n非力で、それなのにファウストに#n眼をかけられていることに対して#n憎しみすら感じているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32fca0",
+  "jp": "思っている以上に自分の意思を持#nつ、気の強いじゃじゃ馬だと思っ#nているようだ。中々面白い奴だと#n思って楽しんでいる様子。",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32fd20",
+  "jp": "少しずつ心を許し、信用しはじめ#nている。欠けてはならない大切な#n仲間だと感じ始めているようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:32fd90",
+  "jp": "危なっかしく、眼を離すことがで#nきないとは本人の弁。護りたいと#n思い始めているがその感情が何か#n聖にはわかっていない。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32fe10",
+  "jp": "聖にとっては、彼が欲してやまな#nかった”家族”を感じさせる存在#nであり、彼の空虚な心を埋めるこ#nとのできる唯一の存在のようだ。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:32fea0",
+  "jp": "同じ神代學園高等学校２年生。#n好奇心が大盛で、噂話が大好き。#n最近噂の検証にハマっている。#nかなりのトラブルメーカー。",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:32ff20",
+  "jp": "喧嘩も今までしてきたがだからこ#nそお互いにかけがえのない存在で#nあり永遠の友情で結ばれている。#nお義兄さんと呼ぶ日を夢見る。#n",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:32ffa0",
+  "jp": "素手",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:32ffa8",
+  "jp": "ルビカンテ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:32ffc0",
+  "jp": "#Scale[0.7]ファルファレッロ",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:32ffe0",
+  "jp": "#Scale[0.7]グラフィアカーネ",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:330000",
+  "jp": "チリアット",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330010",
+  "jp": "#Scale[0.7]ドラギニャッツォ",
+  "en": "",
+  "box": "exe_Tim2GetPictureHeader",
+  "max": 31
+ },
+ {
+  "id": "exe:330030",
+  "jp": "リビコッコ",
+  "en": "",
+  "box": "exe_AD_BthFormat",
+  "max": 15
+ },
+ {
+  "id": "exe:330040",
+  "jp": "カニャッツォ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330050",
+  "jp": "カルカブリーナ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330060",
+  "jp": "アリキーノ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330070",
+  "jp": "#Scale[0.7]スカルミリオーネ",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:330090",
+  "jp": "バルバリッチャ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300a0",
+  "jp": "マラコーダ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300b0",
+  "jp": "コキュートス",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300c0",
+  "jp": "カイーナ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300d0",
+  "jp": "アンテノーラ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300e0",
+  "jp": "トロメア",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3300f0",
+  "jp": "ジュデッカ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330100",
+  "jp": "ルチフェロ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330110",
+  "jp": "ルチフェロⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330120",
+  "jp": "ルチフェロⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330130",
+  "jp": "ルチフェロⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330140",
+  "jp": "ルチフェロⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330150",
+  "jp": "ルチフェロⅥ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330160",
+  "jp": "ルチフェロⅦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330170",
+  "jp": "ルチフェロ・Ｆ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330180",
+  "jp": "赤き炎の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330190",
+  "jp": "赤き血の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301a0",
+  "jp": "蒼き炎の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301b0",
+  "jp": "紅き炎の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301c0",
+  "jp": "紅蓮の炎の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301d0",
+  "jp": "断罪の炎の剣",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301e0",
+  "jp": "断罪の炎の剣Ⅱ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3301f0",
+  "jp": "断罪の炎の剣Ⅲ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330200",
+  "jp": "断罪の炎の剣Ⅳ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330210",
+  "jp": "断罪の炎の剣Ⅴ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330220",
+  "jp": "断罪の炎の剣Ⅵ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330230",
+  "jp": "断罪の炎の剣Ⅶ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330240",
+  "jp": "断罪の炎の剣Ｆ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330250",
+  "jp": "鉛のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330260",
+  "jp": "銀のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330270",
+  "jp": "金のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330280",
+  "jp": "妖精のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330290",
+  "jp": "天使のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302a0",
+  "jp": "天使のダーツⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302b0",
+  "jp": "天使のダーツⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302c0",
+  "jp": "天使のダーツⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302d0",
+  "jp": "天使のダーツⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302e0",
+  "jp": "天使のダーツⅥ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3302f0",
+  "jp": "天使のダーツⅦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330300",
+  "jp": "天使のダーツＦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330310",
+  "jp": "神滅のダーツ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330320",
+  "jp": "風のポダルゲ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330330",
+  "jp": "風のケライノー",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330340",
+  "jp": "風のオキュペテ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330350",
+  "jp": "風のアエロー",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330360",
+  "jp": "風のアルピエ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330370",
+  "jp": "風のアルピエⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330380",
+  "jp": "風のアルピエⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330390",
+  "jp": "風のアルピエⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303a0",
+  "jp": "風のアルピエⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303b0",
+  "jp": "風のアルピエⅥ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303c0",
+  "jp": "風のアルピエⅦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303d0",
+  "jp": "風のアルピエＦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303e0",
+  "jp": "ハルピュイア",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3303f0",
+  "jp": "地のラドン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330400",
+  "jp": "地のヒュドラ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330410",
+  "jp": "地のマンティコア",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330428",
+  "jp": "地のオルトロス",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330438",
+  "jp": "地のケルベロス",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330450",
+  "jp": "地のケルベロスⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330470",
+  "jp": "地のケルベロスⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330490",
+  "jp": "地のケルベロスⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3304b0",
+  "jp": "地のケルベロスⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3304d0",
+  "jp": "地のケルベロスⅦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3304f0",
+  "jp": "地のケルベロスＦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330508",
+  "jp": "冥王ハーデス",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330518",
+  "jp": "鋼鉄のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330528",
+  "jp": "赤銅のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330538",
+  "jp": "白銀のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330548",
+  "jp": "黄金のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330558",
+  "jp": "ミスリルカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330568",
+  "jp": "戦士のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330578",
+  "jp": "戦士のカロンⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330588",
+  "jp": "戦士のカロンⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330598",
+  "jp": "戦士のカロンⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3305a8",
+  "jp": "戦士のカロンⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3305b8",
+  "jp": "戦士のカロンⅥ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3305d0",
+  "jp": "戦士のカロン・Ｆ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3305e8",
+  "jp": "死神のカロン",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3305f8",
+  "jp": "トリッシュ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330608",
+  "jp": "ビーチェ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330618",
+  "jp": "プルガトリオ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330628",
+  "jp": "トリニティ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330638",
+  "jp": "ベアトリヰチェ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330650",
+  "jp": "ベアトリヰチェⅡ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330670",
+  "jp": "ベアトリヰチェⅢ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330690",
+  "jp": "ベアトリヰチェⅣ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3306b0",
+  "jp": "ベアトリヰチェⅤ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3306d0",
+  "jp": "ベアトリヰチェⅥ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3306f0",
+  "jp": "ベアトリヰチェⅦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330710",
+  "jp": "ベアトリヰチェＦ",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330730",
+  "jp": "アニマ＆アニムス",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330748",
+  "jp": "漆黒",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330750",
+  "jp": "黒渦",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330758",
+  "jp": "災禍",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330760",
+  "jp": "贖罪",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330768",
+  "jp": "永劫回帰",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330778",
+  "jp": "永劫回帰Ⅱ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330788",
+  "jp": "永劫回帰Ⅲ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330798",
+  "jp": "永劫回帰Ⅳ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307a8",
+  "jp": "永劫回帰Ⅴ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307b8",
+  "jp": "永劫回帰Ⅵ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307c8",
+  "jp": "永劫回帰Ⅶ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307d8",
+  "jp": "永劫回帰・終焉",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307e8",
+  "jp": "六道輪廻",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3307f8",
+  "jp": "梓弓",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330800",
+  "jp": "梓弓・地",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330810",
+  "jp": "梓弓・天",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330820",
+  "jp": "梓弓・覇軍",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330830",
+  "jp": "梓弓・神威",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330840",
+  "jp": "梓弓・神威【弐】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330860",
+  "jp": "梓弓・神威【参】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330880",
+  "jp": "梓弓・神威【肆】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3308a0",
+  "jp": "梓弓・神威【伍】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3308c0",
+  "jp": "梓弓・神威【陸】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:3308e0",
+  "jp": "梓弓・神威【漆】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330900",
+  "jp": "梓弓・神威【極】",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:330918",
+  "jp": "梓弓・崩天",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330928",
+  "jp": "那摩蔵",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330930",
+  "jp": "日本刀・牙",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330940",
+  "jp": "日本刀・破魔",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330950",
+  "jp": "残影刀・蝕",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330960",
+  "jp": "永劫の闇",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330970",
+  "jp": "永劫の闇【弐】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330980",
+  "jp": "永劫の闇【参】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330990",
+  "jp": "永劫の闇【肆】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309a0",
+  "jp": "永劫の闇【伍】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309b0",
+  "jp": "永劫の闇【陸】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309c0",
+  "jp": "永劫の闇【漆】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309d0",
+  "jp": "永劫の闇【極】",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309e0",
+  "jp": "妖刀・奈落天",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:3309f0",
+  "jp": "素手・２ｎｄ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a00",
+  "jp": "素手・３ｒｄ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a10",
+  "jp": "素手・４ｔｈ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a20",
+  "jp": "素手・５ｔｈ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a30",
+  "jp": "素手・６ｔｈ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a40",
+  "jp": "素手・Ｆ",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a50",
+  "jp": "漢の拳",
+  "en": "",
+  "box": "exe_data",
+  "max": 7
+ },
+ {
+  "id": "exe:330a58",
+  "jp": "漢の拳・地",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a68",
+  "jp": "漢の拳・天",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a78",
+  "jp": "漢の拳・達",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a88",
+  "jp": "漢の拳・極",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330a98",
+  "jp": "神の鉄槌",
+  "en": "",
+  "box": "exe_data",
+  "max": 15
+ },
+ {
+  "id": "exe:330ca0",
+  "jp": "#Scale[0.9]はずす",
+  "en": "",
+  "box": "exe_StaEquipWinUpdate",
+  "max": 23
+ },
+ {
+  "id": "exe:330dd8",
+  "jp": "無し",
+  "en": "",
+  "box": "exe_StaAcceWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:331070",
+  "jp": "#Scale[0.9]ストーンヘンジ",
+  "en": "",
+  "box": "exe_StoneMainProc",
+  "max": 31
+ },
+ {
+  "id": "exe:331130",
+  "jp": "#Scale[0.8]%s を#n取得しました。",
+  "en": "",
+  "box": "exe_StoneMainProc",
+  "max": 39
+ },
+ {
+  "id": "exe:331180",
+  "jp": "#Scale[0.8]スキルがいっぱいです#n入れ替えてください",
+  "en": "",
+  "box": "exe_StoneMainProc",
+  "max": 55
+ },
+ {
+  "id": "exe:3313e0",
+  "jp": "取得に必要なカルマポイント:%d#n",
+  "en": "",
+  "box": "exe_StoneKarmaMWinMake",
+  "max": 31
+ },
+ {
+  "id": "exe:331400",
+  "jp": "未取得",
+  "en": "",
+  "box": "exe_StoneKarmaMWinMake",
+  "max": 7
+ },
+ {
+  "id": "exe:331408",
+  "jp": "取得済み",
+  "en": "",
+  "box": "exe_StoneKarmaMWinMake",
+  "max": 15
+ },
+ {
+  "id": "exe:331418",
+  "jp": "再取得可能",
+  "en": "",
+  "box": "exe_StoneKarmaMWinMake",
+  "max": 15
+ },
+ {
+  "id": "exe:332e60",
+  "jp": "タイトルへ戻ります#n よろしいですか？",
+  "en": "",
+  "box": "exe_Mode_NameInputProc",
+  "max": 39
+ },
+ {
+  "id": "exe:332f30",
+  "jp": "好感度",
+  "en": "",
+  "box": "exe_Mode_ResultInit",
+  "max": 7
+ },
+ {
+  "id": "exe:3339a0",
+  "jp": "#Pos[0,0]表示設定",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:3339c0",
+  "jp": "#Pos[150,215]戻る",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:3339e0",
+  "jp": "#Pos[0,45]連続再生",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333a00",
+  "jp": "#Pos[150,45]ＯＦＦ",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333a20",
+  "jp": "#Pos[280,45]全部",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333a40",
+  "jp": "#Pos[150,80]項目別",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333a60",
+  "jp": "#Pos[0,135]ループ",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333a80",
+  "jp": "#Pos[150,135]ＯＦＦ",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333aa0",
+  "jp": "#Pos[280,135]ＯＮ",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 23
+ },
+ {
+  "id": "exe:333ac0",
+  "jp": "#Pos[0,215]決定",
+  "en": "",
+  "box": "exe_AD_CgOptMainMake",
+  "max": 15
+ },
+ {
+  "id": "exe:333ad0",
+  "jp": "連続再生を設定します。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333af0",
+  "jp": "ループを設定します。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333b10",
+  "jp": "設定を終えます。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333b28",
+  "jp": "戻ります。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 15
+ },
+ {
+  "id": "exe:333b40",
+  "jp": "連続再生を行いません。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333b60",
+  "jp": "全てのキャラを連続再生します。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 31
+ },
+ {
+  "id": "exe:333b80",
+  "jp": "一人のキャラを連続再生します。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 31
+ },
+ {
+  "id": "exe:333ba0",
+  "jp": "ループを行いません。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333bc0",
+  "jp": "ループを行います。",
+  "en": "",
+  "box": "exe_AD_CgOptInfoTxtSet",
+  "max": 23
+ },
+ {
+  "id": "exe:333d38",
+  "jp": " 巻き戻し",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 15
+ },
+ {
+  "id": "exe:333d50",
+  "jp": "シーン再生を終了しますか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 31
+ },
+ {
+  "id": "exe:333d70",
+  "jp": " コメントを終了しますか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 31
+ },
+ {
+  "id": "exe:333db0",
+  "jp": "#Scale[0.9]タイトルへ戻ります#n よろしいですか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 55
+ },
+ {
+  "id": "exe:333e60",
+  "jp": "#Scale[0.8] クイックロードできる#n  データがありません",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 55
+ },
+ {
+  "id": "exe:333ea0",
+  "jp": " クイックロード",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 15
+ },
+ {
+  "id": "exe:334000",
+  "jp": "神代学園幻光録",
+  "en": "",
+  "box": "exe_McWriteIconSysFile",
+  "max": 15
+ },
+ {
+  "id": "exe:334040",
+  "jp": "なにも表示しない",
+  "en": "",
+  "box": "exe_data",
+  "max": 23
+ },
+ {
+  "id": "exe:334060",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）がスロット１に差さって#nいません。ロードをしないで終了します。#nよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:3340f0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）が初期化されていません。#nロードをしないで終了します。よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:334170",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）に空き容量がありません。#nセーブをするには%sＫＢ以上の空き容量が必要です。#nセーブをしないで戻ります。よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 175
+ },
+ {
+  "id": "exe:334220",
+  "jp": "メモリーカード（ＰＳ２）の認識中にエラーが発生しました。もう1度メモリーカードのチェックを行います。",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:334290",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]データセーブ中にメモリーカード（ＰＳ２）が抜かれ#nました。正しくセーブできていないかもしれません。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:334330",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]データのロードに失敗しました。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 87
+ },
+ {
+  "id": "exe:334390",
+  "jp": "メモリーカード(PS2)のファイルアクセスに失敗しました",
+  "en": "",
+  "box": "exe_data",
+  "max": 55
+ },
+ {
+  "id": "exe:3343d0",
+  "jp": "ヘッダーデータが破損していたため、読み込みに失敗",
+  "en": "",
+  "box": "exe_data",
+  "max": 55
+ },
+ {
+  "id": "exe:334410",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]データのロードに失敗しました。#nデータが破損しているかもしれません。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:334490",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]初期化中にメモリーカード（ＰＳ２）が抜かれました。#n正しく初期化できていないかもしれません。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 143
+ },
+ {
+  "id": "exe:334520",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]残念ながらアンフォーマット中にメモリーカードが抜かれました。",
+  "en": "",
+  "box": "exe_data",
+  "max": 95
+ },
+ {
+  "id": "exe:334580",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータの削除に失敗しました。#n正しく削除できなかったかもしれません。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:334600",
+  "jp": "メモリーカード(PS2)のアクセスに失敗しました",
+  "en": "",
+  "box": "exe_data",
+  "max": 47
+ },
+ {
+  "id": "exe:334630",
+  "jp": "ゲームデータが破損しています。このデータを削除して新しいゲームデータを作成しますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 87
+ },
+ {
+  "id": "exe:3346c0",
+  "jp": "プログラムエラー。ゲームデータが既に存在しています。ゲームデータがある場合は、ディレクトリの作成を行わないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:334740",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータ作成中に、メモリーカード（ＰＳ２）が#n抜かれました。ゲームデータが正しく書き込まれてい#nないかもしれません。処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 175
+ },
+ {
+  "id": "exe:3347f0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータ削除中に、メモリーカード（ＰＳ２）が#n抜かれました。ゲームデータが正しく削除できていな#nいかもしれません。処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 167
+ },
+ {
+  "id": "exe:3348a0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]初期化中です。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:334920",
+  "jp": "ファイルを書き込んでいます",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334940",
+  "jp": "ファイルを読み込んでいます",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334960",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）をチェックしています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:334a00",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]アンフォーマット中です。メモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないで下さい！",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:334a80",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータを作成しています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:334b10",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータ作成中です。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないで下さい。",
+  "en": "",
+  "box": "exe_data",
+  "max": 127
+ },
+ {
+  "id": "exe:334b90",
+  "jp": "ファイルのヘッダを読み込み中",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334bb0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータをロードしています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:334c40",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータを削除していま1す。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないで下さい。",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:334cd0",
+  "jp": "ゲームデータの存在チェック中",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334cf0",
+  "jp": "全セーブデータの有無を取得中",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334d10",
+  "jp": "１つのセーブデータの存在有無の取得中",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:334d40",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータを削除しています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:334dd0",
+  "jp": "ファイル書き込みを終了しました",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334df0",
+  "jp": "ファイル読み込みが終了しました",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:334e10",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]初期化が終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:334e80",
+  "jp": "メモリーカード(PS2)を検出しました",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:334eb0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]アンフォーマットが終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:334f20",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータの作成が終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:334f90",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータの作成が終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:335000",
+  "jp": "ファイルのヘッダを読み込み終了",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:335020",
+  "jp": "ファイルの実データを読み込み終了",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:335050",
+  "jp": "セーブデータを読み込み終了",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:335070",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータの削除が終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:3350e0",
+  "jp": "ゲームデータの存在チェック終了",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:335100",
+  "jp": "全セーブデータの有無の取得完了",
+  "en": "",
+  "box": "exe_data",
+  "max": 31
+ },
+ {
+  "id": "exe:335120",
+  "jp": "１つのセーブデータの存在有無の取得完了",
+  "en": "",
+  "box": "exe_data",
+  "max": 39
+ },
+ {
+  "id": "exe:335150",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータの削除が終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:3351c0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]不正な処理が行われたので戻ります。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:335230",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータが見つかりませんでした。#nロードをしないで終了します。よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:3352b0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）が初期化されていません。#n初期化してよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:335320",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータが見つかりませんでした。#nゲームデータを作成してもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 111
+ },
+ {
+  "id": "exe:335390",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブするファイルを選択してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 71
+ },
+ {
+  "id": "exe:3353e0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ロードするファイルを選択してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 71
+ },
+ {
+  "id": "exe:335430",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]削除するファイルを選択してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 71
+ },
+ {
+  "id": "exe:335480",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブをしないで戻ります。よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:3354d0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ロードをしないで戻ります。よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:335520",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）がスロット１に差さって#nいません。セーブをしないで終了します。#nよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 135
+ },
+ {
+  "id": "exe:3355b0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータを新規作成してもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:335600",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータを上書きしてもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:335650",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータをロードしてもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:3356a0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブデータを削除してもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 71
+ },
+ {
+  "id": "exe:335810",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）の空き容量が足りません。#nセーブをするには%sＫＢ以上の空き容量が必要です。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:3358b0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータが破損しています。#nロードを終了してよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 95
+ },
+ {
+  "id": "exe:335910",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]ゲームデータが破損しています。#nゲームデータを削除してもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 103
+ },
+ {
+  "id": "exe:335980",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）の空き容量がありません。#nセーブをするには%sＫＢ以上の空き容量が必要です。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:335a20",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）がスロット１に差さって#nいません。セーブするには%sＫＢ以上の空き容量が#n必要です。このままだとセーブできませんが、#nよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 191
+ },
+ {
+  "id": "exe:335ae0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）の空き容量がありません。#nセーブするには%sＫＢ以上の空き容量が必要です。#nこのままだとセーブできませんが、よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 183
+ },
+ {
+  "id": "exe:335ba0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）の空き容量が足りません。#nセーブするには%sＫＢ以上の空き容量が必要です。#nこのままだとセーブできませんが、よろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 183
+ },
+ {
+  "id": "exe:335c60",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータをロードしています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 143
+ },
+ {
+  "id": "exe:335cf0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータのロードに失敗しました。#nデータが破損しているかもしれません。#nこのままゲームを進めてもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:335d90",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータをセーブしてもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 79
+ },
+ {
+  "id": "exe:335de0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータをセーブしています。#nメモリーカード（ＰＳ２）を抜いたり、#n電源を切ったりしないでください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 143
+ },
+ {
+  "id": "exe:335e70",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータのセーブが終了しました。#n#Color[1]○#Color[0]ボタンを押してください。",
+  "en": "",
+  "box": "exe_data",
+  "max": 119
+ },
+ {
+  "id": "exe:335ef0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータのセーブ中に、#nメモリーカード（ＰＳ２）が抜かれました。#nデータが正しく書き込まれていないかもしれません。#n処理を続けますか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 175
+ },
+ {
+  "id": "exe:335fa0",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ２）がスロット１に差さって#nいません。システムデータをセーブせずに#n先に進んでもよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 151
+ },
+ {
+  "id": "exe:336040",
+  "jp": "#Scale[0.76]#Speed[0]#Color[0]システムデータをセーブしないで先に進んでも#nよろしいですか？",
+  "en": "",
+  "box": "exe_data",
+  "max": 95
+ },
+ {
+  "id": "exe:336140",
+  "jp": "新規作成",
+  "en": "",
+  "box": "exe_mcsDrawFrameTitleWindow",
+  "max": 15
+ },
+ {
+  "id": "exe:336180",
+  "jp": "破損ファイル",
+  "en": "",
+  "box": "exe_mcsDrawFrameTitleWindow",
+  "max": 15
+ },
+ {
+  "id": "exe:336190",
+  "jp": "てやてや",
+  "en": "",
+  "box": "exe_mcsDrawFrameTitleWindow",
+  "max": 15
+ },
+ {
+  "id": "exe:3361b8",
+  "jp": "とら",
+  "en": "",
+  "box": "exe_mcsPutHeaderDataWindow",
+  "max": 7
+ },
+ {
+  "id": "exe:3361e0",
+  "jp": "#Pos[%d,%d]%02d#Pos[%d,%d]年",
+  "en": "",
+  "box": "exe_mcsSetHeaderData",
+  "max": 31
+ },
+ {
+  "id": "exe:336200",
+  "jp": "#Pos[%d,%d]%02d#Pos[%d,%d]月",
+  "en": "",
+  "box": "exe_mcsSetHeaderData",
+  "max": 31
+ },
+ {
+  "id": "exe:336220",
+  "jp": "#Pos[%d,%d]%02d#Pos[%d,%d]日",
+  "en": "",
+  "box": "exe_mcsSetHeaderData",
+  "max": 31
+ },
+ {
+  "id": "exe:336780",
+  "jp": "%sが鑑賞できるようになりました",
+  "en": "",
+  "box": "exe_STCM2_cglib_movie_set",
+  "max": 31
+ }
+]
