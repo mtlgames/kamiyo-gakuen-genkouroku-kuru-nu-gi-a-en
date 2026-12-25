@@ -2,14 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 1. Research and recon (not started). No build yet.
-- **Done:** phase 0, setup: repo wiring, emulator, BIOS, guard hook, boot route (2026-12-26). The headless emulator
-  boots the original disc to the title, and Start reaches the game there. Keyboard input in the windowed PCSX2
-  (`tools/pcsx2/`) was not tried: the session was unattended.
-- **Next:** recon. It is a PS2 DVD (not PSP): read `references/platform-ps2.md`. From the disc listing only, nothing
-  opened yet: `/SLPM_550.65` is the executable; `/UNION/*.UNI` (SCRIPT, SYSTEM, SUB, ETC, CHARA, BACK) look like the
-  data archives, `SCRIPT.UNI` (4.9 MB) the likely script; `/PSS/*.PSS` and `/LOGO/*.PSS` are movies (opening, four
-  endings, logos); `*.VBG` voice, BGM and sound effects. The title menu is already English; the memory card notice at
-  boot is Japanese text in a box; the title logo is vertical Japanese art.
+- **Phase:** 2. Debug tool (not started). No build yet.
+- **Done:** phase 0 setup; phase 1 recon (2026-12-26): `docs/re/` (disc, text, font, graphics). Tools: `tools/uni2.py`
+  (archives), `tools/art2.py` (images), `tools/font.py`, `tools/dwarf1.py` and `tools/fdis.py` (the executable has
+  debug symbols). Unpacked data goes under `work/disc/` and `work/uni/` (gitignored; recreate with `iso9660.py x` or
+  by reading the ISO, then `uni2.py unpack`).
+- **Next:** phase 2. Lead: `SCRIPT.UNI` id 101 is a leftover debug menu (システムデバック: start scenario, choose chapter);
+  find how to enter it (export names, the ELF's script loader, `DebugSkip*` functions) and warp with Lua.
+- **Notes for later phases:** no official English title and no earlier English patch found (web search, 2026-12-26).
+  Ending movies have Japanese credit rolls to redo (D3). Several SYSTEM textures look like leftovers of Will o' Wisp:
+  prove on screen before redrawing.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.
