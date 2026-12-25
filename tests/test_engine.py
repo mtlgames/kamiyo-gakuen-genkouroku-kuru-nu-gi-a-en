@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import build  # noqa: E402
 import disc  # noqa: E402
+import dwarf1  # noqa: E402
 import engine  # noqa: E402
 import font  # noqa: E402
 import textio  # noqa: E402
@@ -20,6 +21,10 @@ needs_rom = pytest.mark.skipif(not build.ORIGINAL.is_file() or not engine.ARMIPS
 @pytest.fixture(scope="module")
 def elf():
     return disc.read(build.ORIGINAL, build.EXECUTABLE)
+
+
+def word(data, va):
+    return struct.unpack_from("<I", data, engine.file_offset(va))[0]
 
 
 def string_at(data, va):
@@ -84,6 +89,29 @@ def test_the_patch_stays_inside_the_segment_and_out_of_the_original_code(elf):
     assert engine.CAVE[1] <= font.FONT_VA + max(
         struct.unpack_from("<BBHI", elf, engine.file_offset(font.FONT_VA) + font.Font(elf).info + i * 8)[3]
         for i in range(7119)) + font.Font(elf).bitmaps + 138
+
+
+@needs_rom
+def test_every_full_name_is_printed_given_name_first(elf):
+    """No call is left that hands sprintf a "%s %s" name format directly."""
+    patched, _info = engine.patch(elf, {}, [])
+    formats = {at - 0x80 + 0x100000 for at in (elf.find(b"\0" + f + b"%s %s\0") + 1 for f in
+               (b"", b"#Scale[0.85]", b"#Color[3]", b"#Scale[0.9]"))}
+    calls = {"old": 0, "new": 0}
+    for low, high, _name, _unit in dwarf1.functions(elf):
+        for pc in range(low, high, 4):
+            if word(elf, pc) != (3 << 26 | 0x129768 >> 2):
+                continue
+            lui, passed = 0, None
+            for at in range(max(low, pc - 0x50), pc + 8, 4):
+                w = word(elf, at)
+                if w >> 16 == 0x3C05:  # lui a1
+                    lui = (w & 0xFFFF) << 16
+                elif w >> 16 == 0x24A5:  # addiu a1, a1
+                    passed = lui + (w & 0xFFFF) - ((w & 0x8000) << 1)
+            if passed in formats:
+                calls["old" if word(patched, pc) == word(elf, pc) else "new"] += 1
+    assert calls == {"old": 0, "new": 22}
 
 
 @needs_rom

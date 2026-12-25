@@ -2,14 +2,14 @@
  {
   "id": "115:0041d8",
   "jp": "#Scale[1.4]　　　　―　翌　日　―",
-  "en": "",
+  "en": "#Scale[1.4]                 The Next Day",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "115:004500",
   "jp": "#Scale[1.4]　　　―　数　日　後　―",
-  "en": "",
+  "en": "#Scale[1.4]              A Few Days Later",
   "box": "dialogue",
   "speaker": ""
  },

@@ -46,6 +46,15 @@ def test_wide_long_and_extra_lines_are_caught(entries, table):
     assert "24 bytes" in check(speaker, table, "i" * 24)[0]
 
 
+def test_full_names_fit_the_status_window(entries, table):
+    party = {}
+    for e in entries:
+        if e["box"] in ("SCRIPT50_surname", "SCRIPT50_given") and e.get("en"):
+            party.setdefault(e["id"].split(":")[1], []).append(e["en"])
+    assert {who: names for who, names in party.items()
+            if engine.text_px(table, engine.encode(" ".join(names))) > 196.5} == {}  # "LV" starts 157 pixels on, at 0.80
+
+
 def test_a_name_counts_inside_a_battle_message(entries, table):
     by_id = {e["id"]: e for e in entries}
     attack = by_id["exe:32ba00"]

@@ -1,0 +1,6 @@
+# Text that stays Japanese: "id reason", or "FILE:* reason" for a whole script file (tools/batches.py).
+# Only file 101 jumps to 102, only the debug menu's own files jump to 101 and 124, and the retail game never calls 101
+# (docs/re/text.md, "Files no player reaches").
+101:* debug menu, never called by the retail game
+102:* test file with the opening of another game (Will o' Wisp), reached only from the debug menu
+124:* map debug menu, reached only from the debug menu

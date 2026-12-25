@@ -2,14 +2,14 @@
  {
   "id": "110:0041d8",
   "jp": "#Scale[1.4]　　　　―　翌　日　―",
-  "en": "",
+  "en": "#Scale[1.4]                 The Next Day",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:004500",
   "jp": "#Scale[1.4]　　　―　数　日　後　―",
-  "en": "",
+  "en": "#Scale[1.4]              A Few Days Later",
   "box": "dialogue",
   "speaker": ""
  },
@@ -743,1040 +743,1040 @@
  {
   "id": "110:00e1bc",
   "jp": "「気持ちは分かるつもりだよ」",
-  "en": "",
+  "en": "“I believe I understand how you feel.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00e4b8",
   "jp": "「君は随分印象とは違い、\n　好戦的な性格なのかな」",
-  "en": "",
+  "en": "“You’re not at all what you seem. Could it be that\nyou have a taste for battle?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00e6bc",
   "jp": "「……すまない。そうだよな。\n　僕がそんなことをいえる立場ではない」",
-  "en": "",
+  "en": "“...Forgive me. You’re quite right. I’m in no\nposition to say such a thing.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00e8d0",
   "jp": "「ごめんよ……」",
-  "en": "",
+  "en": "“I’m so sorry...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00e9cc",
   "jp": "「君が考えているような楽しいことは\n　何もないと思うよ」",
-  "en": "",
+  "en": "“I’m afraid there’s none of the fun you’re imagining\nto be had here.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00ebc4",
   "jp": "「とにかく、\n　君はマサク・マヴデヰルにいないのに、\n　妖魔に対抗しうる力を持っている……」",
-  "en": "",
+  "en": "“In any case, you’ve never belonged to Masak\nMavdil, and yet you have the power to stand\nagainst yoma...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00ed14",
   "jp": "「だから君はこのマサク・マヴデヰルの\n　一員となり……\n　妖魔と戦う使命を持っていると思う」",
-  "en": "",
+  "en": "“And so I believe it’s your mission to become one of\nus here at Masak Mavdil... and to fight the yoma.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00ee44",
   "jp": "「……！！」",
-  "en": "",
+  "en": "“...!!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:00eeec",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00ef90",
   "jp": "「君の恐怖も戸惑いも……わかるつもりだ。\n　それでも僕は、\n　君にお願いしなければならない」",
-  "en": "",
+  "en": "“Your fear, your confusion... I\nbelieve I understand them. Even so,\nthere is something I must ask of you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00f0e4",
   "jp": "「マサク・マヴデヰルの一員となり\n　妖魔と戦って欲しい、と」",
-  "en": "",
+  "en": "“Join Masak Mavdil, and fight the yoma with us.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00f18c",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00f4b4",
   "jp": "妖魔とは",
-  "en": "",
+  "en": "What are yoma?",
   "box": "choice"
  },
  {
   "id": "110:00f4f8",
   "jp": "マサク・マヴデヰルとは",
-  "en": "",
+  "en": "What is Masak Mavdil?",
   "box": "choice"
  },
  {
   "id": "110:00f548",
   "jp": "どうして私？",
-  "en": "",
+  "en": "Why me?",
   "box": "choice"
  },
  {
   "id": "110:00f590",
   "jp": "特に聞くことはない",
-  "en": "",
+  "en": "I have no questions",
   "box": "choice"
  },
  {
   "id": "110:00fb80",
   "jp": "「妖魔とは、闇より出づる力……」",
-  "en": "",
+  "en": "“Yoma are a power that comes\nforth from the darkness...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00fc3c",
   "jp": "「と言われているが、\n　正直な所僕にもよく分からない」",
-  "en": "",
+  "en": "“Or so they say. To be honest,\nI don’t really know myself.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00fd3c",
   "jp": "「それを解明するのも、\n　マサク・マヴデヰルの目的なんだ」",
-  "en": "",
+  "en": "“Solving that riddle is another of\nMasak Mavdil’s aims, you see.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00fe3c",
   "jp": "「ただ……これだけはわかっている」",
-  "en": "",
+  "en": "“Still... this much we do know.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00fef8",
   "jp": "「妖魔は人間に良くない影響を及ぼす。\n　妖魔は滅されるべき存在ということだ」",
-  "en": "",
+  "en": "“Yoma are a harmful influence on human beings.\nThey are things that must be destroyed.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:00ffe8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0101c0",
   "jp": "「マサク・マヴデヰルとは、\n　昨日も言ったように陰陽寮を、\n　我らがファウストが再建したもの……」",
-  "en": "",
+  "en": "“Masak Mavdil is, as I told you yesterday, the old\nOnmyo Bureau, rebuilt by our own Faust...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010314",
   "jp": "「……再建では言葉が合わないな。日本古来の\n　陰陽道を研究する設備などをそのまま譲り\n　受け、全く別のものを研究している……」",
-  "en": "",
+  "en": "“...No, ‘rebuilt’ isn’t the word. We took over its\nfacilities for studying Japan’s ancient onmyodo, but\nour research is something else entirely...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010540",
   "jp": "「もちろん費用などは、\n　政府から捻出されている」",
-  "en": "",
+  "en": "“The funds, of course, are\nsqueezed out of the government.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010638",
   "jp": "「日本政府としても”妖魔”がはびこる事態は\n　避けたいみたいだからね」",
-  "en": "",
+  "en": "“It seems the Japanese government would also\nrather not have ‘yoma’ running rampant.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0107fc",
   "jp": "「こんな所……だろうか」",
-  "en": "",
+  "en": "“That’s about the size of it... I think.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01088c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01090c",
   "jp": "（随分難しい言葉を知っているのね……）",
-  "en": "",
+  "en": "(What awfully difficult words he knows...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:010b00",
   "jp": "「正直なところ、僕たちにも全く分からない」",
-  "en": "",
+  "en": "“To be honest, we haven’t the faintest idea either.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010bc4",
   "jp": "「力は生まれた瞬間から持っていて、\n　皆それを磨かされる」",
-  "en": "",
+  "en": "“We have our power from the moment we’re born,\nand every one of us is made to hone it.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010cc4",
   "jp": "「君は異分子だ。それはつまり……」",
-  "en": "",
+  "en": "“You’re the odd one out. And that would mean...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010e38",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:010eb8",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:010f38",
   "jp": "（余り聞かないほうがよさそうね……）",
-  "en": "",
+  "en": "(Perhaps I had better not ask too much...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0111e4",
   "jp": "「そうか……」",
-  "en": "",
+  "en": "“I see...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:011268",
   "jp": "（子犬の様な目は止して欲しい）",
-  "en": "",
+  "en": "(I do wish he would stop looking\nat me like a lost puppy.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:011564",
   "jp": "「それではファウストの所へ案内しよう。\n　良いかな」",
-  "en": "",
+  "en": "“Then let me take you to Faust. Is that all right?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0117c8",
   "jp": "「……ノイン。此方が？」",
-  "en": "",
+  "en": "“...Neun. Is this the one?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:011a74",
   "jp": "「ええ、そうです。\n　”力”を持ち、妖魔を倒せし淑女」",
-  "en": "",
+  "en": "“Yes, this is she. The lady who has the ‘power’, and\nwho struck down a yoma.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:011b74",
   "jp": "「そうですか。有難う。\n　この可憐な女性がそんなに凛々しく……」",
-  "en": "",
+  "en": "“Is that so? Thank you. To think that so lovely a\nlady could be so gallant...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:011c80",
   "jp": "「……初めまして。お嬢さん」",
-  "en": "",
+  "en": "“...How do you do, young lady?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:011cdc",
   "jp": "このお方……",
-  "en": "",
+  "en": "This gentleman...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:011d28",
   "jp": "すごく綺麗な人だわ",
-  "en": "",
+  "en": "How very beautiful he is",
   "box": "choice"
  },
  {
   "id": "110:011d74",
   "jp": "すごく……不思議な方だわ",
-  "en": "",
+  "en": "How very... mysterious he is",
   "box": "choice"
  },
  {
   "id": "110:012170",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:012218",
   "jp": "「お名前を伺ってもよろしいですか」",
-  "en": "",
+  "en": "“Might I ask your name?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0124fc",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:012698",
   "jp": "「#Name[4]。名前はお伝えしてあるが……\n　もう一度君から……」",
-  "en": "",
+  "en": "“#Name[4]. I have already told him your name,\nbut... perhaps once more, from you...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0127ec",
   "jp": "「君から名前を名乗るのが良いだろう」",
-  "en": "",
+  "en": "“I think it would be best if you\ngave him your name yourself.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:012be0",
   "jp": "「お初にお目にかかります……\n　#Name[4]と申します。\n　以後お見知りおきを……」",
-  "en": "",
+  "en": "“I am honored to meet you... My name is #Name[4].\nI hope you will think kindly of me...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:012d28",
   "jp": "「ノインから話は聞いております……\n　妖魔に襲われた、と。\n　お痛わしいことです……」",
-  "en": "",
+  "en": "“Neun has told me about you... You\nwere attacked by a yoma, he says.\nHow dreadful it must have been...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:012e4c",
   "jp": "「”妖魔”……」",
-  "en": "",
+  "en": "“A ‘yoma’...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0132a4",
   "jp": "「おや……話に聞いていた以上に\n　勇敢な方のようですね」",
-  "en": "",
+  "en": "“Oh? It seems you are braver\nstill than I had been told.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0134ec",
   "jp": "「私を怒っても仕様のないことです……\n　こればかりは」",
-  "en": "",
+  "en": "“Being angry with me will change nothing, I fear...\nNot in this matter.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:013678",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0137a8",
   "jp": "「これは頼もしい味方が増えそうですね」",
-  "en": "",
+  "en": "“Well, now. It seems we are to gain a most\ndependable ally.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0139a0",
   "jp": "「貴女は力を持っている」",
-  "en": "",
+  "en": "“You possess a power.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:013a58",
   "jp": "「その力は、天からの授かり物。\n　世の為に使わなくてはなりません」",
-  "en": "",
+  "en": "“That power is a gift from heaven. It must be used\nfor the good of the world.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:013b3c",
   "jp": "「……！！」",
-  "en": "",
+  "en": "“...!!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:013be4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:013d48",
   "jp": "「可哀想に。怖いでしょう？\n　貴女の気持ちはわかります。\n　けれど、どうか私たちと戦ってください」",
-  "en": "",
+  "en": "“Poor child. You must be frightened.\nI understand how you feel. And yet I\nbeg of you, fight alongside us.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:013ea4",
   "jp": "「貴女にこんな事を頼む。\n　それはとても辛い事です……\n　どうか、心中お察し下さい」",
-  "en": "",
+  "en": "“To ask such a thing of you is most\npainful to me... Please, I hope you\nwill understand what is in my heart.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:013f94",
   "jp": "……",
-  "en": "",
+  "en": "...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0142bc",
   "jp": "妖魔とは",
-  "en": "",
+  "en": "What are yoma?",
   "box": "choice"
  },
  {
   "id": "110:014300",
   "jp": "マサク・マヴデヰルとは",
-  "en": "",
+  "en": "What is Masak Mavdil?",
   "box": "choice"
  },
  {
   "id": "110:014350",
   "jp": "どうして私",
-  "en": "",
+  "en": "Why me?",
   "box": "choice"
  },
  {
   "id": "110:014394",
   "jp": "特に聞くことはない",
-  "en": "",
+  "en": "I have no questions",
   "box": "choice"
  },
  {
   "id": "110:01498c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:014a34",
   "jp": "「強力なエクトプラズム、\n　それを喚起する何らかの力」",
-  "en": "",
+  "en": "“A potent ectoplasm, and some\npower that calls it forth.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:014b38",
   "jp": "「……そう認識されているのですよ」",
-  "en": "",
+  "en": "“...That is how they are understood, you see.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:014bd0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:014c50",
   "jp": "（？）",
-  "en": "",
+  "en": "(?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:014ee4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:014f8c",
   "jp": "「最初の希望であり、最後の希望……\n　それを導く終着点」",
-  "en": "",
+  "en": "“The first hope, and the last hope... The final\ndestination that guides it.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015090",
   "jp": "「……そのように考えているのですよ」",
-  "en": "",
+  "en": "“...That is how I think of it, you see.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:01512c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0151ac",
   "jp": "（？）",
-  "en": "",
+  "en": "(?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:015440",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0154e8",
   "jp": "「貴方は何らかの可能性を秘めている」",
-  "en": "",
+  "en": "“Some manner of possibility\nlies hidden within you.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0155ac",
   "jp": "「それを私たちは探らねばなりません」",
-  "en": "",
+  "en": "“And we must discover what it is.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015648",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:015824",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:0158a4",
   "jp": "（……よくわからなかったわ）",
-  "en": "",
+  "en": "(...I’m not at all sure I understood that.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:015b4c",
   "jp": "「#Name[4]。\n　ようこそ、マサク・マヴデヰルへ」",
-  "en": "",
+  "en": "“#Name[4]. Welcome to Masak Mavdil.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015be8",
   "jp": "拒否権は与えられていないようだ。\n何よりも、この目の前の男性が\n歓迎の笑みを浮かべている。",
-  "en": "",
+  "en": "It seemed she had not been granted the right to\nrefuse. Above all, the man before her was wearing a\nsmile of welcome.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015cdc",
   "jp": "それは何らかの磁力を以て\n#Name[4]を惹きつけて、無視できなかった。",
-  "en": "",
+  "en": "By some magnetic force it drew #Name[4] in, and\nshe could not ignore it.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015dc4",
   "jp": "（……）",
-  "en": "",
+  "en": "(...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:015e6c",
   "jp": "「貴方の働きに期待していますよ」",
-  "en": "",
+  "en": "“I look forward to seeing what you can do.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "110:015fe0",
   "jp": "来た時と同じ様に優雅に立ち去っていく\nファウスト……",
-  "en": "",
+  "en": "Faust took his leave as gracefully as he had come...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:016080",
   "jp": "まるで世界の全ての美という美が\n集まったかのような……",
-  "en": "",
+  "en": "It was as if every beauty in all the world had been\ngathered into one...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:016120",
   "jp": "これが美というものだろうか。",
-  "en": "",
+  "en": "Was this, then, what beauty was?",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:0162ac",
   "jp": "「フフッ」",
-  "en": "",
+  "en": "“Heh heh.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:016350",
   "jp": "「初めて彼に会った者は\n　皆そうして魂を奪われる」",
-  "en": "",
+  "en": "“Everyone who meets him for the first time has their\nsoul stolen away just like that.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:016424",
   "jp": "（確かに……。\n　半ば騙された様に連れてこられたのに、\n　不思議と怒りが湧かないわ）",
-  "en": "",
+  "en": "(It’s true... I was all but tricked into\ncoming here, and yet, strangely enough,\nI don’t feel the least bit angry.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01656c",
   "jp": "「よし、君が魅了されている間に\n　他の仲間を紹介しておこう」",
-  "en": "",
+  "en": "“Right! While you’re still under his spell, let me\nintroduce you to the others.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01664c",
   "jp": "（これが魂が魅了されている状態なの\n　かしら……）",
-  "en": "",
+  "en": "(So is this what it is to have one’s\nsoul bewitched, I wonder...?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:016ef0",
   "jp": "「……リョウ、リョウ！」",
-  "en": "",
+  "en": "“...Ryo! Ryo!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:016fa4",
   "jp": "「おかしいな、\n　いつもならこの辺りにいるんだが……」",
-  "en": "",
+  "en": "“That’s odd. He’s usually\nsomewhere around here...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0170d4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:017154",
   "jp": "「……？」",
-  "en": "",
+  "en": "“...?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:017244",
   "jp": "誰かが樹の影から此方を覗いている……\nどこかで見た事がある光景だ。",
-  "en": "",
+  "en": "Someone was peeking at them from behind a tree...\nIt was a sight she had seen somewhere before.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:0173a8",
   "jp": "そう思っていると相手はにやーっと笑った。",
-  "en": "",
+  "en": "Just as she was thinking so, the stranger broke into\na great, slow grin.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:01746c",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "110:0174ec",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0176ac",
   "jp": "「リョウ、こんな処にいたんだな」",
-  "en": "",
+  "en": "“Ryo, so this is where you were.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:017768",
   "jp": "「#Name[4]、紹介するよ。この子がリョウ」",
-  "en": "",
+  "en": "“#Name[4], let me introduce you. This is Ryo.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0177d0",
   "jp": "紹介されるも樹の間から出てこない。\nどうやらよっぽどシャイなようだ……",
-  "en": "",
+  "en": "Even when introduced, he would not\ncome out from among the trees. He\nwas, it seemed, dreadfully shy...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:017990",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:017aec",
   "jp": "「……#Name[4]、すまない。\n　リョウは悪い子ではないのだが\n　少々人見知りで……」",
-  "en": "",
+  "en": "“...I’m sorry, #Name[4]. Ryo isn’t a bad boy, he’s\njust a little timid around strangers...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:017ce4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:017e40",
   "jp": "「あっ……！\n　あのリョウが微笑んでいる……！！\n　き、奇跡だ！！」",
-  "en": "",
+  "en": "“Ah...! Ryo is smiling... Our\nRyo!! It’s a, a miracle!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:017f78",
   "jp": "「この子が初対面の相手に、ここまでの\n　笑顔を見せるのは奇跡だ……！！」",
-  "en": "",
+  "en": "“For him to smile like that at someone he’s only just\nmet is a miracle...!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:018088",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:018108",
   "jp": "（……何だかとても複雑な気持ちだわ）",
-  "en": "",
+  "en": "(...Somehow I have very mixed feelings about this.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01816c",
   "jp": "（なんて挨拶しようかしら）",
-  "en": "",
+  "en": "(How ought I to greet him, I wonder?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0185a4",
   "jp": "「……！！」",
-  "en": "",
+  "en": "“...!!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:018628",
   "jp": "（ぱあッと花が咲くような笑顔を見せたわ）",
-  "en": "",
+  "en": "(Oh! He smiled like a flower bursting into bloom.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0186c8",
   "jp": "（こんな表現を殿方に使うのはおかしい\n　けれど、そうとしか表現できないわ）",
-  "en": "",
+  "en": "(It’s an odd way to speak of a gentleman, but I\ncan’t think how else to describe it.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:018934",
   "jp": "「……！！！！」",
-  "en": "",
+  "en": "“...!!!!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:018a10",
   "jp": "（半身だけ見えていた体を隠して仕舞ったわ）",
-  "en": "",
+  "en": "(I could see half of him before, and now he has\nhidden that as well.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:018ab0",
   "jp": "（どうやら失敗したみたいね）",
-  "en": "",
+  "en": "(It would seem I’ve made a blunder.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:018ca8",
   "jp": "「あ、あの……僕も……わかります」",
-  "en": "",
+  "en": "“U-Um... I... I know how that feels, too...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:018d94",
   "jp": "（おずおずと顔を出してそれだけいうと\n　また引っ込んで仕舞った）",
-  "en": "",
+  "en": "(He timidly put his head out, said only that, and\ndrew back in again.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:018e78",
   "jp": "（どうやら相当恥ずかしがり屋の様。）",
-  "en": "",
+  "en": "(He must be terribly bashful.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:018f14",
   "jp": "（……何だか可愛く見えるから不思議だわ）",
-  "en": "",
+  "en": "(...And yet, strangely, I find it rather sweet.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:0190dc",
   "jp": "「……！！」",
-  "en": "",
+  "en": "“...!!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:019160",
   "jp": "（ニッコリと笑顔を見せたわ）",
-  "en": "",
+  "en": "(He gave me a beaming smile!)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:019248",
   "jp": "（アラ、でもすぐに隠れて……）",
-  "en": "",
+  "en": "(Oh, but now he’s gone straight back into hiding...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:019384",
   "jp": "（アラアラ、\n　ちらちらとこちらを伺っているわ）",
-  "en": "",
+  "en": "(My, my. He keeps stealing little glances at me.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01958c",
   "jp": "「どうやら、\n　君のことを気に入ったみたいだね」",
-  "en": "",
+  "en": "“It looks as if he’s taken a liking to you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:0196b0",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01980c",
   "jp": "「さあ、もう大丈夫だろう。\n　リョウは君の顔を覚えたぞ」",
-  "en": "",
+  "en": "“There, that should do it.\nRyo knows your face now.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01990c",
   "jp": "「リョウは本当に優れた術者だ。\n　特に索敵能力はずば抜けている。\n　君の助けになってくれるだろう」",
-  "en": "",
+  "en": "“Ryo is a truly gifted adept. At sensing the enemy,\nabove all, he’s in a class of his own. He’ll be a\ngreat help to you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:019b60",
   "jp": "「さて。\n　もう一人会って貰いたい人がいるんだ」",
-  "en": "",
+  "en": "“Now, then. There’s one more\nperson I’d like you to meet.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:019d34",
   "jp": "「そろそろ、行こうか」",
-  "en": "",
+  "en": "“Shall we be on our way?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:019f6c",
   "jp": "「……リョウ、何をしている」",
-  "en": "",
+  "en": "“...Ryo, what are you doing?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01a0a8",
   "jp": "（ノインが声をかけた場所に殿方がいる）",
-  "en": "",
+  "en": "(There is a gentleman over\nwhere Neun was calling.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01a144",
   "jp": "（でも此方を見たまま、\n　樹の影から出ようともしていないわ）",
-  "en": "",
+  "en": "(But he only looks this way, and makes no move to\ncome out from behind the tree.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01a248",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:01a2c8",
   "jp": "（歓迎されていないようね……）",
-  "en": "",
+  "en": "(It seems I’m not welcome here...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01a438",
   "jp": "「リョウ、紹介する。新しい仲間だ」",
-  "en": "",
+  "en": "“Ryo, let me introduce you.\nThis is our new companion.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01a498",
   "jp": "紹介されるも木の間から出てこない。\nどうやらよっぽどシャイなようだ……",
-  "en": "",
+  "en": "Even when introduced, he would not\ncome out from among the trees. He\nwas, it seemed, dreadfully shy...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01a5a4",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:01a700",
   "jp": "「リョウは本当に優れた術者なのだが、\n　少々人見知りが激しいのがタマにキズだ」",
-  "en": "",
+  "en": "“Ryo is a truly gifted adept. His one flaw is that\nhe’s more than a little timid around strangers.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01a818",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "110:01a898",
   "jp": "「……」",
-  "en": "",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "110:01a93c",
   "jp": "「おや、此方も少々シャイなようだな……\n　これは仲良くなるのに時間がかかりそうだ」",
-  "en": "",
+  "en": "“Oh dear, this one’s a little shy too, it seems... It\nmay be a while before you two are friends.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "110:01af30",
   "jp": "「……ッ！」",
-  "en": "",
+  "en": "“...!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "110:01b084",
   "jp": "「おっと、……ヒジリ？」",
-  "en": "",
+  "en": "“Oh, steady now... Hijiri?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

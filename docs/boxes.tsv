@@ -28,7 +28,7 @@ battle_log	px	415	work/qa/shots/boxes/battle_log.png	bytes=95 over=46 btl_log; e
 battle_prompt	px	185	work/qa/shots/boxes/battle_escape.png	escape_win
 battle_yesno	px	80	work/qa/shots/boxes/battle_escape.png	escape_yes, escape_no
 bonus	px	270	work/qa/shots/boxes/bonus.png	lines=9 result_exwin at 0.9: a label and number above each gauge
-SCRIPT50_surname	px	85	work/qa/shots/boxes/status.png	sta_name_win: surname, space and given name in 185 pixels
+SCRIPT50_surname	px	110	work/qa/shots/boxes/status.png	sta_name_win: given name, space and surname in 196 pixels together at 0.80 (tests/test_textboxes.py)
 SCRIPT50_given	px	100	work/qa/shots/boxes/status.png	sta_name_win: see SCRIPT50_surname
 SCRIPT51_name	px	225	work/qa/shots/boxes/battle_skill.png	btlsub_swin at 0.9 (cost at the right), sta_skill_win at 0.70
 SCRIPT51_desc	px	365	work/qa/shots/boxes/battle_skill.png	lines=2 over=4btlsub_win_i at 0.8

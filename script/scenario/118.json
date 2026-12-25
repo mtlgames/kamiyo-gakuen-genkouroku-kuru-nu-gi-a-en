@@ -2,14 +2,14 @@
  {
   "id": "118:0041d8",
   "jp": "#Scale[1.4]　　　　―　翌　日　―",
-  "en": "",
+  "en": "#Scale[1.4]                 The Next Day",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "118:004500",
   "jp": "#Scale[1.4]　　　―　数　日　後　―",
-  "en": "",
+  "en": "#Scale[1.4]              A Few Days Later",
   "box": "dialogue",
   "speaker": ""
  },
@@ -797,7 +797,7 @@
  {
   "id": "118:010acc",
   "jp": "「…………\n　ポイントセヴンを廻っている時に、\n　チラッと後姿が見えたのです」",
-  "en": "",
+  "en": "“...While we were making our\nrounds of the Seven Points, I caught\na glimpse of someone from behind.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },

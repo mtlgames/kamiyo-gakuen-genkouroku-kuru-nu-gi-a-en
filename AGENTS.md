@@ -26,6 +26,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Subagents: dispatch the agent types (translator, reviewer, visual-qa, playtester, graphics) shipped by the plugin as `translate-retro-game:<type>` (Claude Code), `.codex/agents/` (Codex) or `.opencode/agents/` (opencode), never general-purpose: their short tool list cuts each agent's start-up context from ~43k to ~9k tokens.
 - The user's decisions, with the options and reasons: `docs/decisions.md`. Read it before asking the user anything; add each new ruling there the same session.
 - Player bug reports: GitHub issues (`gh issue list --label bug`). Copy the attached save into `work/states/`, reproduce in the emulator, fix, commit with `Fixes #N`, and update `docs/status.md`.
+- At most 4 PCSX2 at once, over everything you run in parallel (about 1.1 GB each; 10 exhausted the PC's memory). `explore.py` and `regen.py` enforce it each; do not run them side by side, and pass `--jobs 4` or less to the skill's scripts.
 - Route buttons are PS2 names (`circle`, `cross`, `start`, ...). Start skips the opening movie; without it the title comes only after the whole movie.
 
 ## Status

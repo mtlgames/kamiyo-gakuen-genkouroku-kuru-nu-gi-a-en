@@ -2,2499 +2,2499 @@
  {
   "id": "SCRIPT/50:000:surname",
   "jp": "司摩",
-  "en": "",
+  "en": "Shima",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:000:given",
   "jp": "始",
-  "en": "",
+  "en": "Hajime",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:001:surname",
   "jp": "日本",
-  "en": "",
+  "en": "Hinomoto",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:001:given",
   "jp": "円",
-  "en": "",
+  "en": "Madoka",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:002:surname",
   "jp": "御堂",
-  "en": "",
+  "en": "Mido",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:002:given",
   "jp": "篤",
-  "en": "",
+  "en": "Atsushi",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:003:surname",
   "jp": "三島",
-  "en": "",
+  "en": "Mishima",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:003:given",
   "jp": "鏡子",
-  "en": "",
+  "en": "Kyoko",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:004:surname",
   "jp": "夜空",
-  "en": "",
+  "en": "Yozora",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:004:given",
   "jp": "満月",
-  "en": "",
+  "en": "Michiru",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:005:surname",
   "jp": "夜空",
-  "en": "",
+  "en": "Yozora",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:005:given",
   "jp": "三日月",
-  "en": "",
+  "en": "Kakeru",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:006:surname",
   "jp": "宝生",
-  "en": "",
+  "en": "Hosho",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:006:given",
   "jp": "凱",
-  "en": "",
+  "en": "Gai",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:007:surname",
   "jp": "岡野",
-  "en": "",
+  "en": "Okano",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:007:given",
   "jp": "陽子",
-  "en": "",
+  "en": "Yoko",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:008:surname",
   "jp": "ノイン",
-  "en": "",
+  "en": "Schulz",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:008:given",
   "jp": "シュルツ",
-  "en": "",
+  "en": "Neun",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:009:surname",
   "jp": "不破",
-  "en": "",
+  "en": "Fuwa",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:009:given",
   "jp": "良",
-  "en": "",
+  "en": "Ryo",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:010:surname",
   "jp": "聖",
-  "en": "",
+  "en": "Hijiri",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:010:given",
   "jp": "恭介",
-  "en": "",
+  "en": "Kyosuke",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/50:011:surname",
   "jp": "望月",
-  "en": "",
+  "en": "Mochizuki",
   "box": "SCRIPT50_surname",
   "max": 31
  },
  {
   "id": "SCRIPT/50:011:given",
   "jp": "航",
-  "en": "",
+  "en": "Wataru",
   "box": "SCRIPT50_given",
   "max": 31
  },
  {
   "id": "SCRIPT/51:000:name",
   "jp": "フィール",
-  "en": "",
+  "en": "Fiel",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:000:desc",
   "jp": "聖なる光が対象を包み込み、#nＨＰが少量回復する。",
-  "en": "",
+  "en": "Holy light surrounds the target,#nrestoring a little HP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:001:name",
   "jp": "ユフィール",
-  "en": "",
+  "en": "Eufiel",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:001:desc",
   "jp": "聖なる光が対象を包み込み、#nＨＰが大幅に回復する。",
-  "en": "",
+  "en": "Holy light surrounds the target,#nrestoring a lot of HP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:002:name",
   "jp": "フィールズ",
-  "en": "",
+  "en": "Fiels",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:002:desc",
   "jp": "聖なる光が複数の対象を包み#n複数のＨＰを小量回復する。",
-  "en": "",
+  "en": "Holy light surrounds several#ntargets, restoring a little HP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:003:name",
   "jp": "ユフィールズ",
-  "en": "",
+  "en": "Eufiels",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:003:desc",
   "jp": "聖なる光が複数の対象を包み#n込み、複数のＨＰを回復する。",
-  "en": "",
+  "en": "Holy light surrounds several#ntargets, restoring their HP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:004:name",
   "jp": "ストラス",
-  "en": "",
+  "en": "Stolas",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:004:desc",
   "jp": "解放の魔術によって#n味方の状態異常を回復する。",
-  "en": "",
+  "en": "Sorcery of release. Cures an#nally’s status ailments.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:005:name",
   "jp": "フォラス",
-  "en": "",
+  "en": "Foras",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:005:desc",
   "jp": "天使の聖なる羽を召還して#n戦闘不能を回復する。",
-  "en": "",
+  "en": "Summons an angel’s holy feather#nto revive a fallen ally.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:006:name",
   "jp": "ファン",
-  "en": "",
+  "en": "Phan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:006:desc",
   "jp": "火属性下級魔法。#n対象に小さな爆発が起きる。",
-  "en": "",
+  "en": "Lesser Fire magic. Sets off a#nsmall explosion.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:007:name",
   "jp": "ザファン",
-  "en": "",
+  "en": "Zaphan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:007:desc",
   "jp": "火属性中級魔法。#n対象に複数回の爆発が起きる。",
-  "en": "",
+  "en": "Medium Fire magic. Sets off a#nstring of explosions.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:008:name",
   "jp": "グザファン",
-  "en": "",
+  "en": "Xaphan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:008:desc",
   "jp": "火属性上級魔法。#n強烈な爆発が複数回起きる。",
-  "en": "",
+  "en": "Greater Fire magic. Sets off a#nstring of fierce explosions.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:009:name",
   "jp": "アゼル",
-  "en": "",
+  "en": "Azel",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:009:desc",
   "jp": "水属性下級魔法。#n対象が水球に包まれる。",
-  "en": "",
+  "en": "Lesser Water magic. Traps the#ntarget in a sphere of water.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:010:name",
   "jp": "アザエル",
-  "en": "",
+  "en": "Azael",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:010:desc",
   "jp": "水属性中級魔法。#n強烈な水しぶきが当たる。",
-  "en": "",
+  "en": "Medium Water magic. Strikes#nwith a fierce spray.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:011:name",
   "jp": "アザゼル",
-  "en": "",
+  "en": "Azazel",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:011:desc",
   "jp": "水属性上級魔法。#n大量の水しぶきが当たる。",
-  "en": "",
+  "en": "Greater Water magic. Strikes with#na massive spray.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:012:name",
   "jp": "ベヒーモス",
-  "en": "",
+  "en": "Behem",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:012:desc",
   "jp": "土属性下級魔法。#n対象に巨石が落ちてくる。",
-  "en": "",
+  "en": "Lesser Earth magic. Drops a#nboulder on the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:013:name",
   "jp": "ベヘモット",
-  "en": "",
+  "en": "Behemot",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:013:desc",
   "jp": "土属性中級魔法。#n数個の巨石が落ちてくる。",
-  "en": "",
+  "en": "Medium Earth magic. Drops#nseveral boulders.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:014:name",
   "jp": "ベヘモス",
-  "en": "",
+  "en": "Behemoth",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:014:desc",
   "jp": "土属性上級魔法。#n対象に巨石の雨が降る。",
-  "en": "",
+  "en": "Greater Earth magic. Rains#nboulders on the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:015:name",
   "jp": "ロタン",
-  "en": "",
+  "en": "Lotan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:015:desc",
   "jp": "木属性下級魔法。#n対象がつむじ風に包まれる。",
-  "en": "",
+  "en": "Lesser Wood magic. Wraps the#ntarget in a whirlwind.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:016:name",
   "jp": "リタン",
-  "en": "",
+  "en": "Litan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:016:desc",
   "jp": "木属性中級魔法。#n対象が強い風に包まれる。",
-  "en": "",
+  "en": "Medium Wood magic. Wraps the#ntarget in a strong gale.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:017:name",
   "jp": "レヴィアタン",
-  "en": "",
+  "en": "Leviathan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:017:desc",
   "jp": "木属性上級魔法。#n対象がかまいたちに包まれる。",
-  "en": "",
+  "en": "Greater Wood magic. Wraps the#ntarget in slashing winds.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:018:name",
   "jp": "アスモデ",
-  "en": "",
+  "en": "Asmode",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:018:desc",
   "jp": "金属性下級魔法。#n対象に小さな雷が落ちる。",
-  "en": "",
+  "en": "Lesser Metal magic. Drops a#nsmall thunderbolt.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:019:name",
   "jp": "アスモダイ",
-  "en": "",
+  "en": "Asmodai",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:019:desc",
   "jp": "金属性中級魔法。#n対象に雷が数個落ちてくる。",
-  "en": "",
+  "en": "Medium Metal magic. Drops#nseveral thunderbolts.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:020:name",
   "jp": "アスモデウス",
-  "en": "",
+  "en": "Asmodeus",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:020:desc",
   "jp": "金属性上級魔法。#n対象に強力な雷を落とす。",
-  "en": "",
+  "en": "Greater Metal magic. Drops a#nmighty thunderbolt.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:021:name",
   "jp": "ベルゼブル",
-  "en": "",
+  "en": "Beelzebul",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:021:desc",
   "jp": "無属性中級魔法。#n重力の玉が、対象を飲み込む。",
-  "en": "",
+  "en": "Medium non-elemental magic. A#ngravity orb swallows the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:022:name",
   "jp": "ベルゼビュート",
-  "en": "",
+  "en": "Belzebuth",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:022:desc",
   "jp": "無属性上級魔法。#n複数の重力の玉に包まれる。",
-  "en": "",
+  "en": "Greater non-elemental magic.#nGravity orbs surround the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:023:name",
   "jp": "インフェルノ",
-  "en": "",
+  "en": "Inferno",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:023:desc",
   "jp": "火属性最上級魔法。#n全てを巨大な炎で包み込む。",
-  "en": "",
+  "en": "Supreme Fire magic. Wraps#neverything in giant flames.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:024:name",
   "jp": "神罰",
-  "en": "",
+  "en": "Divine Punishment",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:024:desc",
   "jp": "水属性最上級魔法。#n巨大な波に飲み込まれる。",
-  "en": "",
+  "en": "Supreme Water magic. A giant#nwave swallows all.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:025:name",
   "jp": "大厄災",
-  "en": "",
+  "en": "Great Calamity",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:025:desc",
   "jp": "土属性最上級魔法。#n巨大な砂嵐が発生する。",
-  "en": "",
+  "en": "Supreme Earth magic. Raises a#ngiant sandstorm.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:026:name",
   "jp": "暗黒の種",
-  "en": "",
+  "en": "Seed of Darkness",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:026:desc",
   "jp": "木属性最上級魔法。#n闇の種が砕け、黒い竜巻を起こす",
-  "en": "",
+  "en": "Supreme Wood magic. A dark#nseed bursts into a black tornado.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:027:name",
   "jp": "審判",
-  "en": "",
+  "en": "Judgment",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:027:desc",
   "jp": "金属性最上級魔法。#n周囲に幾つもの落雷が発生する。",
-  "en": "",
+  "en": "Supreme Metal magic. Lightning#nstrikes all around.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:028:name",
   "jp": "原初の闇",
-  "en": "",
+  "en": "Primordial Darkness",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:028:desc",
   "jp": "無属性最上級魔法。#n周囲を漆黒の闇が覆い尽くす。",
-  "en": "",
+  "en": "Supreme non-elemental magic.#nPitch darkness covers everything.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:029:name",
   "jp": "お仕置き",
-  "en": "",
+  "en": "Chastisement",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:029:desc",
   "jp": "すばやい２連撃を繰り出す。",
-  "en": "",
+  "en": "Lashes out with two quick strikes.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:030:name",
   "jp": "死刑執行",
-  "en": "",
+  "en": "Execution",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:030:desc",
   "jp": "強力な一撃を繰り出す。",
-  "en": "",
+  "en": "Delivers one powerful blow.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:031:name",
   "jp": "神の悪意",
-  "en": "",
+  "en": "Malice of God",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:031:desc",
   "jp": "精神を汚染する霧を発生させ#nＭＰへ強力なダメージを与える。",
-  "en": "",
+  "en": "A mind-tainting mist deals heavy#ndamage to MP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:032:name",
   "jp": "コンティン",
-  "en": "",
+  "en": "Contin",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:032:desc",
   "jp": "精神を冒す霧を発生させ#nＭＰへダメージを与える。",
-  "en": "",
+  "en": "A mist that gnaws at the mind#ndeals damage to MP.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:033:name",
   "jp": "アナーヒド",
-  "en": "",
+  "en": "Anahid",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:033:desc",
   "jp": "天使の祝福により#n全ステータスが上昇する。",
-  "en": "",
+  "en": "An angel’s blessing#nraises every stat.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:034:name",
   "jp": "イズン",
-  "en": "",
+  "en": "Idunn",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:034:desc",
   "jp": "火の精霊が対象に#n爆発的な力の加護を与える。",
-  "en": "",
+  "en": "A fire spirit grants the target#nexplosive strength.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:035:name",
   "jp": "オアンネス",
-  "en": "",
+  "en": "Oannes",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:035:desc",
   "jp": "知恵の雫が落ちてきて#n対象の魔力を増幅させる。",
-  "en": "",
+  "en": "A drop of wisdom falls and#namplifies the target’s magic.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:036:name",
   "jp": "オハン",
-  "en": "",
+  "en": "Ochain",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:036:desc",
   "jp": "加護の盾を魔力で紡ぎだし#n対象の防御力を上昇させる。",
-  "en": "",
+  "en": "Weaves a shield out of magic to#nraise the target’s defense.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:037:name",
   "jp": "ジイラ",
-  "en": "",
+  "en": "Jiira",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:037:desc",
   "jp": "幸運の星を呼び寄せ#n対象の運を上昇させる。",
-  "en": "",
+  "en": "Calls down a lucky star to raise#nthe target’s luck.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:038:name",
   "jp": "テイレシアス",
-  "en": "",
+  "en": "Tiresias",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:038:desc",
   "jp": "変化の呪文により#n対象の属性を無属性にする。",
-  "en": "",
+  "en": "A spell of change. Makes the#ntarget non-elemental.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:039:name",
   "jp": "テイレ",
-  "en": "",
+  "en": "Tires",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:039:desc",
   "jp": "変化の呪文により#n対象の属性を無属性にする。",
-  "en": "",
+  "en": "A spell of change. Makes the#ntarget non-elemental.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:040:name",
   "jp": "ボーティス",
-  "en": "",
+  "en": "Botis",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:040:desc",
   "jp": "毒の霧が噴出し、#n対象を毒状態にする。",
-  "en": "",
+  "en": "A toxic mist gushes out and#npoisons the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:041:name",
   "jp": "死臭",
-  "en": "",
+  "en": "Stench of Death",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:041:desc",
   "jp": "毒の霧が周りに充満して#n全対象を毒状態へする。",
-  "en": "",
+  "en": "A toxic mist fills the area and#npoisons all targets.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:042:name",
   "jp": "シャクス",
-  "en": "",
+  "en": "Shax",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:042:desc",
   "jp": "対象に怪しいガスを吹き付けて#n対象を麻痺状態にする。",
-  "en": "",
+  "en": "Sprays the target with a strange#ngas that paralyzes.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:043:name",
   "jp": "地獄怨嗟",
-  "en": "",
+  "en": "Hell’s Lament",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:043:desc",
   "jp": "対象に麻痺ガスを流して#n周囲の対象を麻痺状態にする。",
-  "en": "",
+  "en": "Lets loose a numbing gas that#nparalyzes all targets.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:044:name",
   "jp": "ファリー",
-  "en": "",
+  "en": "Fari",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:044:desc",
   "jp": "封印の魔方陣が出現し#n対象を封印状態にする。",
-  "en": "",
+  "en": "A magic circle appears and seals#nthe target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:045:name",
   "jp": "ファリドゥーン",
-  "en": "",
+  "en": "Faridun",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:045:desc",
   "jp": "幾つもの封印の魔方陣が出現し#n全ての対象を封印状態にする。",
-  "en": "",
+  "en": "A host of magic circles appears#nand seals all targets.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:046:name",
   "jp": "ネビル",
-  "en": "",
+  "en": "Nebir",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:046:desc",
   "jp": "空からゾンビパウダーが降り#n対象をアンデット状態にする。",
-  "en": "",
+  "en": "Zombie powder falls from above,#nmaking the target undead.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:047:name",
   "jp": "ネビロス",
-  "en": "",
+  "en": "Nebiros",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:047:desc",
   "jp": "ゾンビパウダーを散布し#n全対象をアンデット化する。",
-  "en": "",
+  "en": "Scatters zombie powder that#nmakes all targets undead.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:048:name",
   "jp": "オーレ",
-  "en": "",
+  "en": "Ole",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:048:desc",
   "jp": "睡眠の魔法水を召還して#n対象を睡眠状態にする。",
-  "en": "",
+  "en": "Summons magic sleeping water to#nput the target to sleep.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:049:name",
   "jp": "オーレルゲイエ",
-  "en": "",
+  "en": "Ole Lukoie",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:049:desc",
   "jp": "睡眠の魔法水が全ての対象に#nあたり、睡眠状態へとする。",
-  "en": "",
+  "en": "Magic sleeping water falls on all#ntargets, putting them to sleep.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:050:name",
   "jp": "闇の一滴",
-  "en": "",
+  "en": "Drop of Darkness",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:050:desc",
   "jp": "闇の水が辺りに染み渡り#n全対象を全状態異常にする。",
-  "en": "",
+  "en": "Dark water seeps out, giving all#ntargets every status ailment.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:051:name",
   "jp": "アモン",
-  "en": "",
+  "en": "Amon",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:051:desc",
   "jp": "対象から全ての希望を奪い去り#n全ステータスを減少させる。",
-  "en": "",
+  "en": "Robs the target of all hope,#nlowering every stat.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:052:name",
   "jp": "レライエ",
-  "en": "",
+  "en": "Leraje",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:052:desc",
   "jp": "対象の腕力を下げて#n攻撃力を低下させる。",
-  "en": "",
+  "en": "Weakens the target’s arms,#nlowering attack.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:053:name",
   "jp": "ビフロンズ",
-  "en": "",
+  "en": "Bifrons",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:053:desc",
   "jp": "対象の知性を下げて#n魔力を低下させる。",
-  "en": "",
+  "en": "Dulls the target’s#nmind, lowering magic.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:054:name",
   "jp": "アンドラス",
-  "en": "",
+  "en": "Andras",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:054:desc",
   "jp": "対象の守備を下げて#n防御力を低下させる。",
-  "en": "",
+  "en": "Breaks the target’s guard,#nlowering defense.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:055:name",
   "jp": "ベリス",
-  "en": "",
+  "en": "Berith",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:055:desc",
   "jp": "対象の運勢を奪い取り#n運を低下させる。",
-  "en": "",
+  "en": "Steals the target’s fortune,#nlowering luck.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:056:name",
   "jp": "エワズ・ロタン",
-  "en": "",
+  "en": "Ehwaz Lotan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:056:desc",
   "jp": "変化の呪文により#n対象の属性を木属性にする。",
-  "en": "",
+  "en": "A spell of change. Changes the#ntarget’s element to Wood.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:057:name",
   "jp": "エワズ・ファン",
-  "en": "",
+  "en": "Ehwaz Phan",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:057:desc",
   "jp": "変化の呪文により#n対象の属性を火属性にする。",
-  "en": "",
+  "en": "A spell of change. Changes the#ntarget’s element to Fire.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:058:name",
   "jp": "エワズ・ベヘモス",
-  "en": "",
+  "en": "Ehwaz Behemoth",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:058:desc",
   "jp": "変化の呪文により#n対象の属性を土属性にする。",
-  "en": "",
+  "en": "A spell of change. Changes the#ntarget’s element to Earth.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:059:name",
   "jp": "エワズ・アスモデ",
-  "en": "",
+  "en": "Ehwaz Asmode",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:059:desc",
   "jp": "変化の呪文により#n対象の属性を金属性にする。",
-  "en": "",
+  "en": "A spell of change. Changes the#ntarget’s element to Metal.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:060:name",
   "jp": "エワズ・アゼル",
-  "en": "",
+  "en": "Ehwaz Azel",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:060:desc",
   "jp": "変化の呪文により#n対象の属性を水属性にする。",
-  "en": "",
+  "en": "A spell of change. Changes the#ntarget’s element to Water.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:061:name",
   "jp": "シームルグ",
-  "en": "",
+  "en": "Simurgh",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:061:desc",
   "jp": "異常ステータスリセットにする。",
-  "en": "",
+  "en": "Resets altered stats.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/51:062:name",
   "jp": "カオスウォーズ",
-  "en": "",
+  "en": "Chaos Wars",
   "box": "SCRIPT51_name",
   "max": 31
  },
  {
   "id": "SCRIPT/51:062:desc",
   "jp": "全てを暗黒の渦で包み込み#n恐怖の底へ落とす。",
-  "en": "",
+  "en": "Wraps everything in a dark#nvortex and casts it into terror.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/52:000:name",
   "jp": "強軟膏",
-  "en": "",
+  "en": "Strong Salve",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:000:desc",
   "jp": "傷の侵食を防ぐ、強力な軟膏。#n味方のＨＰが１００回復する",
-  "en": "",
+  "en": "A potent salve that keeps wounds#nclean. Restores 100 HP to an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:001:name",
   "jp": "傷仙膏",
-  "en": "",
+  "en": "Hermit’s Salve",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:001:desc",
   "jp": "仙人が使用したと言われる軟膏。#n味方のＨＰが２５０回復する。",
-  "en": "",
+  "en": "The salve of mountain hermits.#nRestores 250 HP to an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:002:name",
   "jp": "傷玉膏",
-  "en": "",
+  "en": "Jade Salve",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:002:desc",
   "jp": "高位の仙人のみ使用を許された#n軟膏。味方のＨＰが全快する。",
-  "en": "",
+  "en": "Only the highest hermits may use#nthis. Fully restores an ally’s HP.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:003:name",
   "jp": "天使の涙",
-  "en": "",
+  "en": "Angel’s Tears",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:003:desc",
   "jp": "天から与えられた清らかな水。味#n方全体のＨＰを１００回復する。",
-  "en": "",
+  "en": "Pure water bestowed by heaven.#nRestores 100 HP to all allies.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:004:name",
   "jp": "女神の涙",
-  "en": "",
+  "en": "Goddess’s Tears",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:004:desc",
   "jp": "女神の聖遺物と称された聖水。味#n方全体のＨＰを２５０回復する。",
-  "en": "",
+  "en": "Holy water, a goddess’s relic.#nRestores 250 HP to all allies.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:005:name",
   "jp": "マナドロップ",
-  "en": "",
+  "en": "Mana Drop",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:005:desc",
   "jp": "マナを凝縮して作った魔法の飴。#n味方のＭＰが１００回復する。",
-  "en": "",
+  "en": "A candy of condensed mana.#nRestores 100 MP to an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:006:name",
   "jp": "ハオマドロップ",
-  "en": "",
+  "en": "Haoma Drop",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:006:desc",
   "jp": "ハオマを練り合わせて作った飴。#n味方のＭＰが２５０回復する。",
-  "en": "",
+  "en": "A candy kneaded with haoma.#nRestores 250 MP to an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:007:name",
   "jp": "ネクタードロップ",
-  "en": "",
+  "en": "Nectar Drop",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:007:desc",
   "jp": "ネクタル酒を合わせて作られた#n飴。味方のＭＰが全快する。",
-  "en": "",
+  "en": "A candy blended with nectar#nwine. Fully restores an ally’s MP.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:008:name",
   "jp": "毒蛇の血清",
-  "en": "",
+  "en": "Viper Serum",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:008:desc",
   "jp": "猛毒蛇の毒から造られた血清剤。#nポイズンを解除する。",
-  "en": "",
+  "en": "A serum made from deadly snake#nvenom. Cures poison.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:009:name",
   "jp": "カミツレの花弁",
-  "en": "",
+  "en": "Chamomile Petals",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:009:desc",
   "jp": "抗痙攣作用を持った花の花弁。#nマヒを解除する。",
-  "en": "",
+  "en": "Petals of a flower that calms#nspasms. Cures paralysis.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:010:name",
   "jp": "反魂の勾玉",
-  "en": "",
+  "en": "Soul-Call Magatama",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:010:desc",
   "jp": "魂を浄化する祈りが込められた#n勾玉。アンデットを解除する。",
-  "en": "",
+  "en": "A jewel filled with soul-cleansing#nprayer. Cures undeath.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:011:name",
   "jp": "解放の小鍵",
-  "en": "",
+  "en": "Lesser Key of Release",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:011:desc",
   "jp": "解呪の魔法がかけられた鍵。#n封印を解除する。",
-  "en": "",
+  "en": "A key enchanted to break curses.#nRemoves a seal.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:012:name",
   "jp": "目覚ましベル",
-  "en": "",
+  "en": "Wake-Up Bell",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:012:desc",
   "jp": "どんな爆睡も解消する魔法の鈴。#n睡眠を解除する。",
-  "en": "",
+  "en": "A magic bell that ends the#ndeepest slumber. Cures sleep.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:013:name",
   "jp": "万能薬",
-  "en": "",
+  "en": "Panacea",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:013:desc",
   "jp": "市販されている万能薬。#n味方の全状態異常が回復する。",
-  "en": "",
+  "en": "An over-the-counter cure-all.#nCures all of an ally’s ailments.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:014:name",
   "jp": "ヘルメスの万能薬",
-  "en": "",
+  "en": "Hermes’ Panacea",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:014:desc",
   "jp": "医神ヘルメスの名がついた薬。#n味方全体の状態異常が全回復する。",
-  "en": "",
+  "en": "Named for the god Hermes.#nCures all allies’ ailments.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:015:name",
   "jp": "黄金のスカラベ",
-  "en": "",
+  "en": "Golden Scarab",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:015:desc",
   "jp": "蘇生の力を持った純金のスカラ#nベ。味方の戦闘不能が回復する。",
-  "en": "",
+  "en": "A pure gold scarab with the#npower of rebirth. Revives an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:016:name",
   "jp": "ケーンの石",
-  "en": "",
+  "en": "Kenaz Stone",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:016:desc",
   "jp": "炎のルーン文字が刻まれた石。#n敵単体にファンの効果。",
-  "en": "",
+  "en": "A stone carved with the fire rune.#nCasts Phan on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:017:name",
   "jp": "魔法の宝貝",
-  "en": "",
+  "en": "Magic Cowrie",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:017:desc",
   "jp": "水を引き寄せると言われる宝貝#n敵単体にアゼルの効果。",
-  "en": "",
+  "en": "A shell said to draw in water.#nCasts Azel on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:018:name",
   "jp": "隕石の破片",
-  "en": "",
+  "en": "Meteorite Shard",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:018:desc",
   "jp": "宇宙から飛来した隕石の破片。#n敵単体にベビーモスの効果。",
-  "en": "",
+  "en": "A shard of a rock from space.#nCasts Behem on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:019:name",
   "jp": "ヤドリギの枝",
-  "en": "",
+  "en": "Mistletoe Branch",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:019:desc",
   "jp": "魔力のこもったヤドリギの枝。#n敵単体にロタンの効果。",
-  "en": "",
+  "en": "A mistletoe branch full of magic.#nCasts Lotan on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:020:name",
   "jp": "アケロン金貨",
-  "en": "",
+  "en": "Acheron Gold Coin",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:020:desc",
   "jp": "三途の川の渡し賃といわれる#n金貨。敵単体にアスモデの効果。",
-  "en": "",
+  "en": "Fare for the River Sanzu.#nCasts Asmode on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:021:name",
   "jp": "スルトの剣",
-  "en": "",
+  "en": "Surt’s Sword",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:021:desc",
   "jp": "炎の巨人の魔剣……のレプリカ。#n敵単体にザファンの効果。",
-  "en": "",
+  "en": "The fire giant’s sword (replica).#nCasts Zaphan on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:022:name",
   "jp": "トライデント",
-  "en": "",
+  "en": "Trident",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:022:desc",
   "jp": "海神の槍……のレプリカ。#n敵単体にアザエルの効果。",
-  "en": "",
+  "en": "The sea god’s spear (replica).#nCasts Azael on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:023:name",
   "jp": "ミョルニル",
-  "en": "",
+  "en": "Mjolnir",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:023:desc",
   "jp": "北欧の雷神の槌……のレプリカ。#n敵単体にベヘモットの効果。",
-  "en": "",
+  "en": "The thunder god’s hammer#n(replica). Behemot on one foe.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:024:name",
   "jp": "ミストルティン",
-  "en": "",
+  "en": "Mistilteinn",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:024:desc",
   "jp": "ヤドリギからできた魔杖……の#nレプリカ。敵単体にリタンの効果。",
-  "en": "",
+  "en": "The mistletoe wand (replica).#nCasts Litan on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:025:name",
   "jp": "ゼウスの雷霆",
-  "en": "",
+  "en": "Zeus’s Thunderbolt",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:025:desc",
   "jp": "ゼウス神の宝杓……のレプリカ#n敵単体にアスモダイの効果。",
-  "en": "",
+  "en": "Zeus’s scepter (replica). Casts#nAsmodai on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/52:026:name",
   "jp": "ハルモニアの贈り物",
-  "en": "",
+  "en": "Gift of Harmonia",
   "box": "SCRIPT52_name",
   "max": 31
  },
  {
   "id": "SCRIPT/52:026:desc",
   "jp": "売却用アイテム。何故か微かに#n傷を癒してもくれる謎の一品。",
-  "en": "",
+  "en": "An item to sell. Oddly enough, it#neven heals wounds slightly.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
  {
   "id": "SCRIPT/53:000:name",
   "jp": "インプ",
-  "en": "",
+  "en": "Imp",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:001:name",
   "jp": "ガーゴイル",
-  "en": "",
+  "en": "Gargoyle",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:002:name",
   "jp": "タキシム",
-  "en": "",
+  "en": "Taxim",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:003:name",
   "jp": "仮死魔霊子",
-  "en": "",
+  "en": "Reiko Kashima",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:004:name",
   "jp": "首なしライダー",
-  "en": "",
+  "en": "Headless Rider",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:005:name",
   "jp": "グール",
-  "en": "",
+  "en": "Ghoul",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:006:name",
   "jp": "ワイドスペクター",
-  "en": "",
+  "en": "Wide Specter",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:007:name",
   "jp": "魔女",
-  "en": "",
+  "en": "Witch",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:008:name",
   "jp": "花ちゃん",
-  "en": "",
+  "en": "Hana-chan",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:009:name",
   "jp": "三つ子の魂",
-  "en": "",
+  "en": "Triplet Souls",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:010:name",
   "jp": "一本ダタラ",
-  "en": "",
+  "en": "Ippon-datara",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:011:name",
   "jp": "火車",
-  "en": "",
+  "en": "Kasha",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:012:name",
   "jp": "ガシャ髑髏",
-  "en": "",
+  "en": "Gashadokuro",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:013:name",
   "jp": "懸衣翁",
-  "en": "",
+  "en": "Ken’eo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:014:name",
   "jp": "河童",
-  "en": "",
+  "en": "Kappa",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:015:name",
   "jp": "朧車",
-  "en": "",
+  "en": "Oboroguruma",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:016:name",
   "jp": "狐火",
-  "en": "",
+  "en": "Kitsunebi",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:017:name",
   "jp": "女郎蜘蛛",
-  "en": "",
+  "en": "Jorogumo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:018:name",
   "jp": "奪衣婆",
-  "en": "",
+  "en": "Datsueba",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:019:name",
   "jp": "黄泉醜女",
-  "en": "",
+  "en": "Yomotsu-shikome",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:020:name",
   "jp": "ルビカンテ",
-  "en": "",
+  "en": "Rubicante",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:021:name",
   "jp": "ファルファレッロ",
-  "en": "",
+  "en": "Farfarello",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:022:name",
   "jp": "グラッフィアカーネ",
-  "en": "",
+  "en": "Graffiacane",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:023:name",
   "jp": "チリアット",
-  "en": "",
+  "en": "Ciriatto",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:024:name",
   "jp": "ドラギニャッツォ",
-  "en": "",
+  "en": "Draghignazzo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:025:name",
   "jp": "リビコッコ",
-  "en": "",
+  "en": "Libicocco",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:026:name",
   "jp": "カニャッツォ",
-  "en": "",
+  "en": "Cagnazzo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:027:name",
   "jp": "カルカブリーナ",
-  "en": "",
+  "en": "Calcabrina",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:028:name",
   "jp": "アリキーノ",
-  "en": "",
+  "en": "Alichino",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:029:name",
   "jp": "スカルミリオーネ",
-  "en": "",
+  "en": "Scarmiglione",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:030:name",
   "jp": "バルバリッチャ",
-  "en": "",
+  "en": "Barbariccia",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:031:name",
   "jp": "マラコーダ",
-  "en": "",
+  "en": "Malacoda",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:032:name",
   "jp": "九藤",
-  "en": "",
+  "en": "Kudo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:033:name",
   "jp": "ミノス",
-  "en": "",
+  "en": "Minos",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:034:name",
   "jp": "八雷神",
-  "en": "",
+  "en": "Yakusa Ikazuchi",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:035:name",
   "jp": "黄泉津大神",
-  "en": "",
+  "en": "Yomotsu-Okami",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:036:name",
   "jp": "九藤",
-  "en": "",
+  "en": "Kudo",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:037:name",
   "jp": "プルートゥー",
-  "en": "",
+  "en": "Pluto",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:038:name",
   "jp": "エウリノーム",
-  "en": "",
+  "en": "Eurynome",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:039:name",
   "jp": "エレシュキガル",
-  "en": "",
+  "en": "Ereshkigal",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:040:name",
   "jp": "サマエル",
-  "en": "",
+  "en": "Samael",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:041:name",
   "jp": "ネメシス",
-  "en": "",
+  "en": "Nemesis",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/53:042:name",
   "jp": "リッチ",
-  "en": "",
+  "en": "Lich",
   "box": "SCRIPT53_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:000:name",
   "jp": "灯火のウジャト",
-  "en": "",
+  "en": "Lamplight Wedjat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:000:desc",
   "jp": "火属性攻撃で受ける#nダメージが３０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Fire#nattacks by 30%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:001:name",
   "jp": "雨水のウジャト",
-  "en": "",
+  "en": "Rainwater Wedjat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:001:desc",
   "jp": "水属性攻撃で受ける#nダメージが３０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Water#nattacks by 30%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:002:name",
   "jp": "砂のウジャト",
-  "en": "",
+  "en": "Sand Wedjat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:002:desc",
   "jp": "土属性攻撃で受ける#nダメージが３０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Earth#nattacks by 30%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:003:name",
   "jp": "草原のウジャト",
-  "en": "",
+  "en": "Meadow Wedjat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:003:desc",
   "jp": "木属性攻撃で受ける#nダメージが３０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Wood#nattacks by 30%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:004:name",
   "jp": "鋼のウジャト",
-  "en": "",
+  "en": "Steel Wedjat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:004:desc",
   "jp": "金属性攻撃で受ける#nダメージが３０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Metal#nattacks by 30%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:005:name",
   "jp": "火炎のペンタグラム",
-  "en": "",
+  "en": "Blaze Pentagram",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:005:desc",
   "jp": "火属性攻撃で受ける#nダメージが５０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Fire#nattacks by 50%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:006:name",
   "jp": "流水のペンタグラム",
-  "en": "",
+  "en": "Stream Pentagram",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:006:desc",
   "jp": "水属性攻撃で受ける#nダメージが５０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Water#nattacks by 50%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:007:name",
   "jp": "大地のペンタグラム",
-  "en": "",
+  "en": "Earth Pentagram",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:007:desc",
   "jp": "土属性攻撃で受ける#nダメージが５０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Earth#nattacks by 50%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:008:name",
   "jp": "樹木のペンタグラム",
-  "en": "",
+  "en": "Tree Pentagram",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:008:desc",
   "jp": "木属性攻撃で受ける#nダメージが５０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Wood#nattacks by 50%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:009:name",
   "jp": "銀のペンタグラム",
-  "en": "",
+  "en": "Silver Pentagram",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:009:desc",
   "jp": "金属性攻撃で受ける#nダメージが５０％減少する。",
-  "en": "",
+  "en": "Reduces damage from Metal#nattacks by 50%.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:010:name",
   "jp": "獄炎のルーン石",
-  "en": "",
+  "en": "Hellfire Runestone",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:010:desc",
   "jp": "火属性攻撃を無効化する。",
-  "en": "",
+  "en": "Nullifies Fire attacks.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:011:name",
   "jp": "極光のルーン石",
-  "en": "",
+  "en": "Aurora Runestone",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:011:desc",
   "jp": "水属性攻撃を無効化する。",
-  "en": "",
+  "en": "Nullifies Water attacks.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:012:name",
   "jp": "琥珀のルーン石",
-  "en": "",
+  "en": "Amber Runestone",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:012:desc",
   "jp": "土属性攻撃を無効化する。",
-  "en": "",
+  "en": "Nullifies Earth attacks.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:013:name",
   "jp": "世界樹のルーン石",
-  "en": "",
+  "en": "World Tree Runestone",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:013:desc",
   "jp": "木属性攻撃を無効化する。",
-  "en": "",
+  "en": "Nullifies Wood attacks.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:014:name",
   "jp": "黄金のルーン石",
-  "en": "",
+  "en": "Golden Runestone",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:014:desc",
   "jp": "金属性攻撃を無効化する。",
-  "en": "",
+  "en": "Nullifies Metal attacks.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:015:name",
   "jp": "ウェスタの指輪",
-  "en": "",
+  "en": "Vesta’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:015:desc",
   "jp": "防をＵＰする。",
-  "en": "",
+  "en": "Raises DEF.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:016:name",
   "jp": "ネプトスの指輪",
-  "en": "",
+  "en": "Neptune’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:016:desc",
   "jp": "運をＵＰする。",
-  "en": "",
+  "en": "Raises LUK.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:017:name",
   "jp": "メルクスの指輪",
-  "en": "",
+  "en": "Mercury’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:017:desc",
   "jp": "魔をＵＰする。",
-  "en": "",
+  "en": "Raises MAG.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:018:name",
   "jp": "ウルカスの指輪",
-  "en": "",
+  "en": "Vulcan’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:018:desc",
   "jp": "力をＵＰする。",
-  "en": "",
+  "en": "Raises STR.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:019:name",
   "jp": "ケレスの指輪",
-  "en": "",
+  "en": "Ceres’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:019:desc",
   "jp": "ＭＰをＵＰする。",
-  "en": "",
+  "en": "Raises MP.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:020:name",
   "jp": "ディアナの指輪",
-  "en": "",
+  "en": "Diana’s Ring",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:020:desc",
   "jp": "ＨＰをＵＰする。",
-  "en": "",
+  "en": "Raises HP.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:021:name",
   "jp": "マルスのバングル",
-  "en": "",
+  "en": "Mars’s Bangle",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:021:desc",
   "jp": "力と防をＵＰする。",
-  "en": "",
+  "en": "Raises STR and DEF.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:022:name",
   "jp": "ウェヌスのバングル",
-  "en": "",
+  "en": "Venus’s Bangle",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:022:desc",
   "jp": "運と魔をＵＰする。",
-  "en": "",
+  "en": "Raises LUK and MAG.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:023:name",
   "jp": "アポロのバングル",
-  "en": "",
+  "en": "Apollo’s Bangle",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:023:desc",
   "jp": "ＨＰと力をＵＰする。",
-  "en": "",
+  "en": "Raises HP and STR.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:024:name",
   "jp": "ミネルウァのバングル",
-  "en": "",
+  "en": "Minerva’s Bangle",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:024:desc",
   "jp": "ＭＰと魔をＵＰする。",
-  "en": "",
+  "en": "Raises MP and MAG.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:025:name",
   "jp": "ユノのラリエット",
-  "en": "",
+  "en": "Juno’s Lariat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:025:desc",
   "jp": "ＨＰ・力・魔をＵＰする。",
-  "en": "",
+  "en": "Raises HP, STR and MAG.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:026:name",
   "jp": "ユピテルのラリエット",
-  "en": "",
+  "en": "Jupiter’s Lariat",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:026:desc",
   "jp": "ＭＰ・防・運をＵＰする。",
-  "en": "",
+  "en": "Raises MP, DEF and LUK.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:027:name",
   "jp": "プルートのアンクル",
-  "en": "",
+  "en": "Pluto’s Anklet",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:027:desc",
   "jp": "ＨＰを大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises HP.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:028:name",
   "jp": "プロセナのアンクル",
-  "en": "",
+  "en": "Proserpina’s Anklet",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:028:desc",
   "jp": "ＭＰを大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises MP.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:029:name",
   "jp": "アスカロン",
-  "en": "",
+  "en": "Ascalon",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:029:desc",
   "jp": "力を大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises STR.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:030:name",
   "jp": "ガエボルグ",
-  "en": "",
+  "en": "Gae Bolg",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:030:desc",
   "jp": "魔を大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises MAG.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:031:name",
   "jp": "カルンウェナン",
-  "en": "",
+  "en": "Carnwennan",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:031:desc",
   "jp": "防を大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises DEF.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/54:032:name",
   "jp": "クロケア・モルス",
-  "en": "",
+  "en": "Crocea Mors",
   "box": "SCRIPT54_name",
   "max": 31
  },
  {
   "id": "SCRIPT/54:032:desc",
   "jp": "運を大幅にＵＰする。",
-  "en": "",
+  "en": "Greatly raises LUK.",
   "box": "SCRIPT54_desc",
   "max": 49
  },
  {
   "id": "SCRIPT/56:000:name",
   "jp": "お色気攻撃！",
-  "en": "",
+  "en": "Sex Appeal Attack!",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:000:desc",
   "jp": "鏡子とミチルの強烈な（？）色気#nで金属性攻撃！",
-  "en": "",
+  "en": "Kyoko and Michiru’s stunning (?)#ncharms make a Metal attack!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:001:name",
   "jp": "偉大なる深淵",
-  "en": "",
+  "en": "The Great Abyss",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:001:desc",
   "jp": "現マサク・マヴディルのメンバー#nによる強烈な一撃！",
-  "en": "",
+  "en": "A fierce blow from the present#nmembers of Masak Mavdil!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:002:name",
   "jp": "星食の掩蔽",
-  "en": "",
+  "en": "Stellar Occultation",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:002:desc",
   "jp": "ミチルが全員からＨＰを吸い取り#nちゃっかり回復する土属性の技",
-  "en": "",
+  "en": "Michiru drains everyone’s HP and#nslyly heals. Earth technique.",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:003:name",
   "jp": "双月",
-  "en": "",
+  "en": "Twin Moons",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:003:desc",
   "jp": "双子の絶妙のコンビネーションで#n攻撃！",
-  "en": "",
+  "en": "The twins attack in perfect#ncombination!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:004:name",
   "jp": "ロックオブファイヤー",
-  "en": "",
+  "en": "Rock of Fire",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:004:desc",
   "jp": "熱いビートに急きたてられるまま#n放つ、火属性の攻撃！",
-  "en": "",
+  "en": "A Fire attack, unleashed to the#ndrive of a red-hot beat!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:005:name",
   "jp": "友情パワー",
-  "en": "",
+  "en": "Friendship Power",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:005:desc",
   "jp": "固く結ばれた二人の厚い友情が放#nつ木属性の必殺技！",
-  "en": "",
+  "en": "A Wood finisher born of the firm#nbond between two friends!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:006:name",
   "jp": "真・友情パワー",
-  "en": "",
+  "en": "True Friendship Power",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:006:desc",
   "jp": "固く結ばれた友情にマドカが加わ#nり更に力を生む火属性の必殺技！",
-  "en": "",
+  "en": "Madoka joins the bond for an#neven mightier Fire finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:007:name",
   "jp": "皇帝龍",
-  "en": "",
+  "en": "Emperor Dragon",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:007:desc",
   "jp": "一見不仲の二人が力を合わせ更な#nる被害を生む火属性の必殺技！",
-  "en": "",
+  "en": "Two seeming enemies unite for a#nmore ruinous Fire finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:008:name",
   "jp": "疾走する光線",
-  "en": "",
+  "en": "Rushing Ray of Light",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:008:desc",
   "jp": "長年コンビを組んできた二人が光#nとなり味方全員を回復する！",
-  "en": "",
+  "en": "Two longtime partners become#nlight itself and heal every ally!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:009:name",
   "jp": "魅惑的殺人",
-  "en": "",
+  "en": "Captivating Murder",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:009:desc",
   "jp": "鏡子の色気に敵が眼を奪われてい#nる間に攻撃する金属性必殺技！",
-  "en": "",
+  "en": "A Metal finisher that strikes while#nthe foe ogles Kyoko’s charms!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:010:name",
   "jp": "儀仗の月",
-  "en": "",
+  "en": "Moon’s Honor Guard",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:010:desc",
   "jp": "脇に控える家臣としてミチカケが#n力を振るい強力な攻撃を行う！",
-  "en": "",
+  "en": "The twins strike hard, like#nretainers at their lord’s side!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:011:name",
   "jp": "殺戮の月",
-  "en": "",
+  "en": "Moon of Slaughter",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:011:desc",
   "jp": "ミチカケと宝生が放つ月すらも#n赤く染まる木属性の必殺技！",
-  "en": "",
+  "en": "The twins and Hosho dye even#nthe moon red. Wood finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:012:name",
   "jp": "妖魔狩人への道！",
-  "en": "",
+  "en": "Road to Yoma Hunter!",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:012:desc",
   "jp": "宝生に憧れるマドカとアツシが見#n様見真似で放つ火属性の必殺技！",
-  "en": "",
+  "en": "Madoka and Atsushi copy their#nidol Hosho in a Fire finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:013:name",
   "jp": "月輪月薙",
-  "en": "",
+  "en": "Full Moon Reaper",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:013:desc",
   "jp": "宝生の思惑により発動される、極#n上の香りを放つ木属性の必殺技！",
-  "en": "",
+  "en": "A sweet-scented Wood finisher,#nsprung by Hosho’s scheming!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:014:name",
   "jp": "不浄の蒼",
-  "en": "",
+  "en": "Unclean Azure",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:014:desc",
   "jp": "清きと穢れがあわさり発動される#n水属性の必殺技！",
-  "en": "",
+  "en": "A Water finisher set off when the#npure and the defiled become one!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:015:name",
   "jp": "瑣末の朱",
-  "en": "",
+  "en": "Trifling Vermilion",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:015:desc",
   "jp": "所詮この世は浮世…博打を楽しむ#nごとく発動される木属性必殺技！",
-  "en": "",
+  "en": "Life is a fleeting dream... A#nWood finisher and a gamble!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:016:name",
   "jp": "双黒の果",
-  "en": "",
+  "en": "End of the Twin Blacks",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:016:desc",
   "jp": "慈しみあう者により発動される必#n殺技…二人の未来にある物とは？",
-  "en": "",
+  "en": "A finisher by two who cherish#neach other... What awaits them?",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:017:name",
   "jp": "雲霞の獄",
-  "en": "",
+  "en": "Prison of Dense Mist",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:017:desc",
   "jp": "新生マサク・マヴディルによって#n放たれる木属性の必殺技！",
-  "en": "",
+  "en": "A Wood finisher unleashed by the#nnewborn Masak Mavdil!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:018:name",
   "jp": "必中の呪",
-  "en": "",
+  "en": "Unerring Curse",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:018:desc",
   "jp": "ヒジリとリョウが協力（？）し放#nつ木属性の超必殺技！",
-  "en": "",
+  "en": "A super Wood finisher by Hijiri#nand Ryo working together (?)!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:019:name",
   "jp": "赤き生贄",
-  "en": "",
+  "en": "Crimson Sacrifice",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:019:desc",
   "jp": "マサク・マヴディルの三人が力を#nあわせて発動する必殺技！",
-  "en": "",
+  "en": "A finisher combining the strength#nof Masak Mavdil’s three!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:020:name",
   "jp": "空蝉の沙汰",
-  "en": "",
+  "en": "Cicada Shell’s Verdict",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:020:desc",
   "jp": "ノインがリョウのサポートをして#n放たれる火属性の超必殺技！",
-  "en": "",
+  "en": "A super Fire finisher Ryo#nunleashes with Neun’s support!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
  {
   "id": "SCRIPT/56:021:name",
   "jp": "浮雲",
-  "en": "",
+  "en": "Drifting Clouds",
   "box": "SCRIPT56_name",
   "max": 31
  },
  {
   "id": "SCRIPT/56:021:desc",
   "jp": "世を諦観するノインとヒジリによ#nって放たれる必殺技！",
-  "en": "",
+  "en": "A finisher by Neun and Hijiri, two#nresigned to the world!",
   "box": "SCRIPT56_desc",
   "max": 79
  }

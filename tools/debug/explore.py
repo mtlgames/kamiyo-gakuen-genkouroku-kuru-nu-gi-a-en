@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
-JOBS = 10
+JOBS = 4  # owner's limit: each PCSX2 takes about 1.1 GB, and 10 at once exhausted the PC's memory. Do not raise
 PROOFS = ROOT / "work/qa/shots/boxes"
 
 

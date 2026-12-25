@@ -2,127 +2,127 @@
  {
   "id": "000:003ffc",
   "jp": "司摩",
-  "en": "",
+  "en": "Shima",
   "box": "default_name"
  },
  {
   "id": "000:00403c",
   "jp": "始",
-  "en": "",
+  "en": "Hajime",
   "box": "default_name"
  },
  {
   "id": "000:004078",
   "jp": "岡野",
-  "en": "",
+  "en": "Okano",
   "box": "default_name"
  },
  {
   "id": "000:0040b8",
   "jp": "陽子",
-  "en": "",
+  "en": "Yoko",
   "box": "default_name"
  },
  {
   "id": "006:0023e8",
   "jp": "科学通り",
-  "en": "",
+  "en": "Science Street",
   "box": "place"
  },
  {
   "id": "006:0024c0",
   "jp": "神代學園",
-  "en": "",
+  "en": "#Scale[0.9]Kamiyo Academy",
   "box": "place"
  },
  {
   "id": "006:002584",
   "jp": "影縫坂",
-  "en": "",
+  "en": "#Scale[0.8]Shadowstitch Slope",
   "box": "place"
  },
  {
   "id": "006:002644",
   "jp": "電話ボックス",
-  "en": "",
+  "en": "Phone Booth",
   "box": "place"
  },
  {
   "id": "006:002720",
   "jp": "サークル＆ワッフル",
-  "en": "",
+  "en": "Circle & Waffle",
   "box": "place"
  },
  {
   "id": "006:0027ec",
   "jp": "吃吃",
-  "en": "",
+  "en": "Kitsukitsu",
   "box": "place"
  },
  {
   "id": "006:0028c0",
   "jp": "ノイズネット",
-  "en": "",
+  "en": "NoiseNet",
   "box": "place"
  },
  {
   "id": "006:0029b0",
   "jp": "トウキョウ塔",
-  "en": "",
+  "en": "Tokyo Tower",
   "box": "place"
  },
  {
   "id": "006:002aa0",
   "jp": "赤池公園",
-  "en": "",
+  "en": "Akaike Park",
   "box": "place"
  },
  {
   "id": "006:002b64",
   "jp": "ストーンヘンジ",
-  "en": "",
+  "en": "Stonehenge",
   "box": "place"
  },
  {
   "id": "006:002c54",
   "jp": "ポイント・１",
-  "en": "",
+  "en": "Point 1",
   "box": "place"
  },
  {
   "id": "006:002d44",
   "jp": "ポイント・２",
-  "en": "",
+  "en": "Point 2",
   "box": "place"
  },
  {
   "id": "006:002e34",
   "jp": "ポイント・３",
-  "en": "",
+  "en": "Point 3",
   "box": "place"
  },
  {
   "id": "006:002f24",
   "jp": "ポイント・４",
-  "en": "",
+  "en": "Point 4",
   "box": "place"
  },
  {
   "id": "006:003014",
   "jp": "ポイント・５",
-  "en": "",
+  "en": "Point 5",
   "box": "place"
  },
  {
   "id": "006:003104",
   "jp": "ポイント・６",
-  "en": "",
+  "en": "Point 6",
   "box": "place"
  },
  {
   "id": "006:0031f4",
   "jp": "ポイント・７",
-  "en": "",
+  "en": "Point 7",
   "box": "place"
  },
  {
@@ -134,403 +134,403 @@
  {
   "id": "006:005900",
   "jp": "文明通り",
-  "en": "",
+  "en": "#Scale[0.85]Civilization Street",
   "box": "place"
  },
  {
   "id": "006:0059d8",
   "jp": "神代女学校",
-  "en": "",
+  "en": "#Scale[0.75]Kamiyo Girls’ School",
   "box": "place"
  },
  {
   "id": "006:005b5c",
   "jp": "公衆電話",
-  "en": "",
+  "en": "#Scale[0.9]Public Telephone",
   "box": "place"
  },
  {
   "id": "006:005c34",
   "jp": "甘味処",
-  "en": "",
+  "en": "Sweets Parlor",
   "box": "place"
  },
  {
   "id": "006:005cf4",
   "jp": "越三",
-  "en": "",
+  "en": "Koshimitsu",
   "box": "place"
  },
  {
   "id": "006:005dc8",
   "jp": "マサク本部",
-  "en": "",
+  "en": "#Scale[0.75]Masak Headquarters",
   "box": "place"
  },
  {
   "id": "006:005fa4",
   "jp": "赤池",
-  "en": "",
+  "en": "Akaike Pond",
   "box": "place"
  },
  {
   "id": "006:006064",
   "jp": "テアトル",
-  "en": "",
+  "en": "Theatre",
   "box": "place"
  },
  {
   "id": "102:005bb0",
   "jp": "？？？",
-  "en": "",
+  "en": "???",
   "box": "speaker"
  },
  {
   "id": "102:0063c8",
   "jp": "エミリー",
-  "en": "",
+  "en": "Emily",
   "box": "speaker"
  },
  {
   "id": "102:00cb5c",
   "jp": "ジョゼフ",
-  "en": "",
+  "en": "Joseph",
   "box": "speaker"
  },
  {
   "id": "103:004ce4",
   "jp": "月の使者",
-  "en": "",
+  "en": "Messenger of the Moon",
   "box": "speaker"
  },
  {
   "id": "103:004de4",
   "jp": "日の使者",
-  "en": "",
+  "en": "Messenger of the Sun",
   "box": "speaker"
  },
  {
   "id": "103:005c14",
   "jp": "航",
-  "en": "",
+  "en": "Wataru",
   "box": "speaker"
  },
  {
   "id": "103:0075b0",
   "jp": "誄",
-  "en": "",
+  "en": "Rui",
   "box": "speaker"
  },
  {
   "id": "103:008c74",
   "jp": "保護者Ａ",
-  "en": "",
+  "en": "Parent A",
   "box": "speaker"
  },
  {
   "id": "103:00c62c",
   "jp": "店員",
-  "en": "",
+  "en": "Clerk",
   "box": "speaker"
  },
  {
   "id": "103:01af38",
   "jp": "タカシマ氏",
-  "en": "",
+  "en": "Mr. Takashima",
   "box": "speaker"
  },
  {
   "id": "103:0204bc",
   "jp": "サカモト君",
-  "en": "",
+  "en": "Sakamoto-kun",
   "box": "speaker"
  },
  {
   "id": "104:00ab58",
   "jp": "吃吃店主",
-  "en": "",
+  "en": "Kitsukitsu Owner",
   "box": "speaker"
  },
  {
   "id": "104:01330c",
   "jp": "鏡子",
-  "en": "",
+  "en": "Kyoko",
   "box": "speaker"
  },
  {
   "id": "104:013dc0",
   "jp": "アツシ",
-  "en": "",
+  "en": "Atsushi",
   "box": "speaker"
  },
  {
   "id": "104:01ae0c",
   "jp": "妖魔",
-  "en": "",
+  "en": "Yoma",
   "box": "speaker"
  },
  {
   "id": "104:01b504",
   "jp": "妖魔Ａ",
-  "en": "",
+  "en": "Yoma A",
   "box": "speaker"
  },
  {
   "id": "104:01b6e0",
   "jp": "妖魔Ｂ",
-  "en": "",
+  "en": "Yoma B",
   "box": "speaker"
  },
  {
   "id": "104:01b85c",
   "jp": "妖魔Ｃ",
-  "en": "",
+  "en": "Yoma C",
   "box": "speaker"
  },
  {
   "id": "105:01a664",
   "jp": "二人",
-  "en": "",
+  "en": "Both",
   "box": "speaker"
  },
  {
   "id": "106:005f14",
   "jp": "生徒Ａ",
-  "en": "",
+  "en": "Student A",
   "box": "speaker"
  },
  {
   "id": "106:005fd8",
   "jp": "生徒Ｂ",
-  "en": "",
+  "en": "Student B",
   "box": "speaker"
  },
  {
   "id": "106:00ddcc",
   "jp": "九藤",
-  "en": "",
+  "en": "Kudo",
   "box": "speaker"
  },
  {
   "id": "106:010fd0",
   "jp": "電話",
-  "en": "",
+  "en": "Telephone",
   "box": "speaker"
  },
  {
   "id": "107:004bb8",
   "jp": "先生",
-  "en": "",
+  "en": "Teacher",
   "box": "speaker"
  },
  {
   "id": "107:00a9c0",
   "jp": "店主",
-  "en": "",
+  "en": "Shopkeeper",
   "box": "speaker"
  },
  {
   "id": "107:0297c0",
   "jp": "ミチル",
-  "en": "",
+  "en": "Michiru",
   "box": "speaker"
  },
  {
   "id": "107:02986c",
   "jp": "カケル",
-  "en": "",
+  "en": "Kakeru",
   "box": "speaker"
  },
  {
   "id": "107:029ebc",
   "jp": "ミチカケ",
-  "en": "",
+  "en": "Michiru & Kakeru",
   "box": "speaker"
  },
  {
   "id": "108:004e18",
   "jp": "マドカ",
-  "en": "",
+  "en": "Madoka",
   "box": "speaker"
  },
  {
   "id": "108:032a04",
   "jp": "ムコウ島君",
-  "en": "",
+  "en": "Mukojima-kun",
   "box": "speaker"
  },
  {
   "id": "109:005c2c",
   "jp": "梅子",
-  "en": "",
+  "en": "Umeko",
   "box": "speaker"
  },
  {
   "id": "109:005de0",
   "jp": "松子",
-  "en": "",
+  "en": "Matsuko",
   "box": "speaker"
  },
  {
   "id": "109:01a168",
   "jp": "ノイン",
-  "en": "",
+  "en": "Neun",
   "box": "speaker"
  },
  {
   "id": "110:011790",
   "jp": "ファウスト",
-  "en": "",
+  "en": "Faust",
   "box": "speaker"
  },
  {
   "id": "110:01795c",
   "jp": "リョウ",
-  "en": "",
+  "en": "Ryo",
   "box": "speaker"
  },
  {
   "id": "110:01aefc",
   "jp": "ヒジリ",
-  "en": "",
+  "en": "Hijiri",
   "box": "speaker"
  },
  {
   "id": "110:01f948",
   "jp": "犬",
-  "en": "",
+  "en": "Dog",
   "box": "speaker"
  },
  {
   "id": "111:0096c0",
   "jp": "古道具屋－－。",
-  "en": "",
+  "en": "The curio shop—",
   "box": "speaker"
  },
  {
   "id": "111:009e38",
   "jp": "テアトル－－。",
-  "en": "",
+  "en": "The theatre—",
   "box": "speaker"
  },
  {
   "id": "111:00e5f8",
   "jp": "主婦Ａ",
-  "en": "",
+  "en": "Housewife A",
   "box": "speaker"
  },
  {
   "id": "111:00f178",
   "jp": "主婦Ｂ",
-  "en": "",
+  "en": "Housewife B",
   "box": "speaker"
  },
  {
   "id": "111:01431c",
   "jp": "犬？",
-  "en": "",
+  "en": "Dog?",
   "box": "speaker"
  },
  {
   "id": "111:01442c",
   "jp": "妖魔？",
-  "en": "",
+  "en": "Yoma?",
   "box": "speaker"
  },
  {
   "id": "112:004e08",
   "jp": "通行人",
-  "en": "",
+  "en": "Passerby",
   "box": "speaker"
  },
  {
   "id": "115:00bac8",
   "jp": "女郎蜘蛛",
-  "en": "",
+  "en": "Jorogumo",
   "box": "speaker"
  },
  {
   "id": "117:007690",
   "jp": "伯爵",
-  "en": "",
+  "en": "The Count",
   "box": "speaker"
  },
  {
   "id": "117:028694",
   "jp": "ジャック",
-  "en": "",
+  "en": "Jack",
   "box": "speaker"
  },
  {
   "id": "117:0349c4",
   "jp": "男",
-  "en": "",
+  "en": "Man",
   "box": "speaker"
  },
  {
   "id": "117:042bbc",
   "jp": "妖魔狩人",
-  "en": "",
+  "en": "Yoma Hunter",
   "box": "speaker"
  },
  {
   "id": "117:0445d4",
   "jp": "宝生",
-  "en": "",
+  "en": "Hosho",
   "box": "speaker"
  },
  {
   "id": "119:024c20",
   "jp": "プルートゥ",
-  "en": "",
+  "en": "Pluto",
   "box": "speaker"
  },
  {
   "id": "120:00d554",
   "jp": "看護婦",
-  "en": "",
+  "en": "Nurse",
   "box": "speaker"
  },
  {
   "id": "121:0290e8",
   "jp": "三人",
-  "en": "",
+  "en": "All Three",
   "box": "speaker"
  },
  {
   "id": "121:02d85c",
   "jp": "全員で",
-  "en": "",
+  "en": "Everyone",
   "box": "speaker"
  },
  {
   "id": "122:005568",
   "jp": "新聞屋",
-  "en": "",
+  "en": "Newsboy",
   "box": "speaker"
  },
  {
   "id": "122:011e58",
   "jp": "ネメシス",
-  "en": "",
+  "en": "Nemesis",
   "box": "speaker"
  },
  {
   "id": "126:012684",
   "jp": "サマエル",
-  "en": "",
+  "en": "Samael",
   "box": "speaker"
  },
  {
   "id": "127:0187e0",
   "jp": "ノイン？",
-  "en": "",
+  "en": "Neun?",
   "box": "speaker"
  },
  {
   "id": "128:00b8f8",
   "jp": "脱衣婆",
-  "en": "",
+  "en": "Datsueba",
   "box": "speaker"
  }
 ]

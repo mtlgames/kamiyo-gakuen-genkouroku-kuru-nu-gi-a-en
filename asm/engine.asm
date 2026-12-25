@@ -63,13 +63,38 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x1a9d2c :: jal DisplayLength
 .org 0x20fa74 :: jal DisplayLength      ; mcsDrawFrameTitleWindow
 
+; --- Every sprintf(buf, "%s %s", surname, given): given name first (Western order)
+.org 0x1c2008 :: jal GivenNameFirst     ; StaItemUseWinUpdate
+.org 0x1c21c0 :: jal GivenNameFirst     ; StaItemUseWinMake
+.org 0x1c2dbc :: jal GivenNameFirst     ; StaNameAffWinUpdate
+.org 0x1c2ea4 :: jal GivenNameFirst     ; StaNameAffWinMake
+.org 0x1c4948 :: jal GivenNameFirst     ; StaNameWinUpdate
+.org 0x1c4988 :: jal GivenNameFirst
+.org 0x1c4ae8 :: jal GivenNameFirst     ; StaNameWinMake
+.org 0x1c4b28 :: jal GivenNameFirst
+.org 0x1c4ce8 :: jal GivenNameFirst     ; StaNameStaWinMake
+.org 0x1c4d28 :: jal GivenNameFirst
+.org 0x1c6e5c :: jal GivenNameFirst     ; StaPlayerNameWinUpdate
+.org 0x1c6ed4 :: jal GivenNameFirst
+.org 0x1c6f38 :: jal GivenNameFirst
+.org 0x1c6fb4 :: jal GivenNameFirst
+.org 0x1c7018 :: jal GivenNameFirst
+.org 0x1c707c :: jal GivenNameFirst
+.org 0x1c7420 :: jal GivenNameFirst     ; StaPlayerNameWinMake
+.org 0x1c9960 :: jal GivenNameFirst     ; StoneMainProc
+.org 0x1c9d9c :: jal GivenNameFirst
+.org 0x1ca0bc :: jal GivenNameFirst
+.org 0x1cb324 :: jal GivenNameFirst
+.org 0x1cb410 :: jal GivenNameFirst
+
 ; --- Name entry: one-byte letters typed straight from the grid (no popup), at most NAME_BYTES letters and NAME_WIDTH
 ; pixels. The buffer is at NAME_BUFFER, its length in bytes at NAME_COUNT (it counted two-byte characters).
 .definelabel NAME_BUFFER, 0x130e8e2
 .definelabel NAME_COUNT, 0x130e8f0
 NAME_BYTES equ 10
 NAME_WIDTH equ 100
-.org 0x1cd8d4 :: j NameType :: nop      ; AD_TextInputProc, circle on a grid cell; v1 = the cell's line
+.org 0x330da0 :: .asciiz "#Scale[0.80]%s %s"   ; sta_name_win's full name, was 0.85: 196 pixels of name before "LV"
+.org 0x1cd8d4 :: j NameType :: nop     ; AD_TextInputProc, circle on a grid cell; v1 = the cell's line
 .org 0x1cd9b4 :: nop                    ; delete button: cut at buffer + count, not count * 2
 .org 0x1cdac0 :: nop                    ; cross
 .org 0x1cef50 :: addiu a2, zero, 14     ; AD_TextInputSet: clear the whole buffer
@@ -200,6 +225,12 @@ RunEnd:
 @@done:
         j       0x1e68a0
         move    v0, zero
+
+GivenNameFirst:                         ; sprintf with its third and fourth argument swapped
+        move    at, a2
+        move    a2, a3
+        j       0x129768
+        move    a3, at
 
 MeasureSingle:                          ; s0 = the character; leaves its unscaled width in f0
         lbu     v0, 0(s0)
