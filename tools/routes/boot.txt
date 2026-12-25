@@ -1,0 +1,23 @@
+# Cold boot to the title menu (NEW GAME / CONTINUE / OPTIONS / ALBUM), cursor on NEW GAME.
+# Start skips the memory card notice, the Idea Factory logo and the opening movie; on the title it does nothing.
+1000 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+400 -
