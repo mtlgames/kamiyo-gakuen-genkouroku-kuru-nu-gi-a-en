@@ -5,6 +5,14 @@
 226f30	ui	セーブ
 226f50	ui	ロード
 226f70	ui	戻る
+227640	ui	#Scale[0.85]力　
+227660	ui	#Scale[0.85]魔　
+227680	ui	#Scale[0.85]防　
+2276a0	ui	#Scale[0.85]運　
+2276c0	ui	#Scale[0.85]力　
+2276e0	ui	#Scale[0.85]魔　
+227700	ui	#Scale[0.85]防　
+227720	ui	#Scale[0.85]運　
 227960	ui	#Scale[0.9]はずす
 227ab0	namepal	あいうえお
 227abb	namepal	かきくけこ
@@ -13,13 +21,21 @@
 227adc	namepal	なにぬねの
 227ae7	namepal	はひふへほ
 227af2	namepal	まみむめも
+227afd	namepal	や　ゆ　よ
 227b08	namepal	らりるれろ
+227b13	namepal	わ　を　ん
+227b1e	namepal	英　数　記
+227b29	namepal	　　　　　
 227b44	namepal	あぁアァ
 227bbc	namepal	汕
 227bc8	namepal	いぃイィゐヰ
+227c4c	namepal	うぅウゥヴ　
 227cd0	namepal	えぇエェゑヱ
 227d54	namepal	おぉオォ
+227dd8	namepal	かがカガヵ　
 227e5c	namepal	きぎキギ
+227ee0	namepal	くぐクグ々　
+227f64	namepal	けげケゲヶ　
 227fe8	namepal	こごコゴ
 22806c	namepal	さざサザ
 2280f0	namepal	しじシジ
@@ -82,12 +98,16 @@
 32a6d0	ui	戻る
 32a6d8	ui	戻ります
 32a6e8	ui	音楽
+32a6f0	ui	小　　　　　　　大
 32a710	ui	音楽の音量を設定します
 32a728	ui	効果音
 32a730	ui	効果音の音量を設定します
 32a750	ui	音声
 32a760	ui	音声の音量を設定します
 32a7a0	ui	強制スキップ
+32a7b0	ui	　速度　　　遅　　　　　　　　　速#n
+32a7d8	ui	　解除
+32a7e0	engine	　　#Color[%d]%s
 32a7f8	ui	選択
 32a800	ui	%s後も%sを継続します
 32a818	ui	選択肢
@@ -191,6 +211,7 @@
 32bfb0	cmp	エウノリーム
 32bfc0	cmp	エレシュキガル
 32c0a0	ui	#Scale[0.9]ボーナス %d #n攻  %d#n#n魔  %d#n#n防
+32c0f0	ui	#Scale[0.8]　  終了します#n　　はい　　　　いいえ
 32c1a0	ui	逃走しますか？
 32c1b0	ui	はい
 32c1b8	ui	いいえ
@@ -270,7 +291,10 @@
 32cee0	debug	そのステータスはすでに設定されています
 32cf10	debug	なんかおかしいぜ？
 32d230	cmp	サークル＆ワッフル
+32d250	ui	#Scale[0.8]サークル#n　　　＆ワッフル
 32d278	cmp	ストーンヘンジ
+32d290	ui	#Scale[0.8]　ストーン#n　　　ヘンジ
+32d3a0	ui	#Scale[0.8]　　　入りますか？#n　　はい　　　　いいえ
 32d3e0	debug	非表示設定じゃない拠点を表示するように言われたよ・・・
 32d420	debug	非表示拠点を非表示にはできないぜ・・・
 32d450	debug	接続限界を超えた接続情報があります
@@ -284,12 +308,20 @@
 32d5c8	ui	取得失敗#n
 32d650	ui	次へ
 32d678	ui	時間切れ#n
+32d688	engine	　
 32d690	ui	→
 32d6a0	debug	設定済みの選択肢です AD_AdvSelectTextSet
+32d6d0	debug	番号：%d　内容：%s
+32d6e8	engine	　%s
 32d700	ui	#Scale[0.9]買う#n売る#n店を出る
 32d730	ui	#Scale[0.9]アクセサリー#nアイテム
 32d7c0	debug	準備完了、描画開始！
 32d7e0	debug	命令がないらしい！
+32d830	ui	#Scale[0.9]　　　　　買う#n何を買いますか？
+32d860	ui	#Scale[0.9]　　　　　売る#n何を売りますか？
+32d890	ui	#Scale[0.9]　　　　　買う#nいくつ買いますか？
+32d8c0	ui	#Scale[0.9]　　　　　売る#nいくつ売りますか？
+32d8f0	debug	ターゲット番号　-1
 32d920	ui	%sは%dのダメージ！
 32d940	ui	%sはHPが%d回復！
 32d958	ui	%sのHPは%d／%d
@@ -550,9 +582,13 @@
 330a78	ui	漢の拳・達
 330a88	ui	漢の拳・極
 330a98	ui	神の鉄槌
+330ae0	ui	#Scale[0.8]アイテムを捨てますか？#n　　はい　　　　いいえ
+330b20	ui	#Scale[0.8]アイテムを整頓しますか？#n　　はい　　　　いいえ
 330ca0	ui	#Scale[0.9]はずす
 330dd8	ui	無し
+330e80	ui	#Scale[0.85]属性　　　弱点 / 　　耐性
 331070	ui	#Scale[0.9]ストーンヘンジ
+3310e0	ui	#Scale[0.8]スキルを取得します#n よろしいですか？#nはい　　　　　いいえ
 331130	ui	#Scale[0.8]%s を#n取得しました。
 331180	ui	#Scale[0.8]スキルがいっぱいです#n入れ替えてください
 3313e0	ui	取得に必要なカルマポイント:%d#n
@@ -562,6 +598,8 @@
 331460	namepal	#Pos[0,3]＿＿＿
 331500	debug	#Scale[0.6]%d／6#n%d／8
 331960	debug	adv_deberrorテスト①
+3319e0	debug	削除#n　しますか？
+331a00	debug	画面モードを変更します#n　　よろしいですか？
 331a30	debug	準備完了、描画開始！
 331a50	debug	読み込み中・・・
 331a70	debug	IDがおかしいか、乗せ命令来てません
@@ -597,6 +635,7 @@
 3320e8	engine	９
 3320f0	engine	＋
 3320f8	engine	－
+332100	engine	　
 332290	debug	ヘッダー読込が二度行われてます
 3322b0	debug	ファイル情報取得
 3322d0	debug	ファイルヘッダー取得
@@ -621,7 +660,9 @@
 332db8	debug	名前入力系
 332e50	namepal	#Pos[0,0]＿＿＿
 332e60	ui	タイトルへ戻ります#n よろしいですか？
+332e90	ui	 名前入力を完了します#n　 よろしいですか？
 332f30	ui	好感度
+332f60	debug	無い背景をボーナスに登録未遂　
 332f80	debug	コンプ画像を二つ以上登録未遂 
 332fa0	debug	ボーナス画像登録数限界です 
 333920	debug	コメント登録欄いっぱい。多すぎる
@@ -644,10 +685,14 @@
 333b80	ui	一人のキャラを連続再生します。
 333ba0	ui	ループを行いません。
 333bc0	ui	ループを行います。
+333cf0	ui	#Scale[0.8] この場面へ巻き戻します#n　　よろしいですか？
 333d38	ui	 巻き戻し
 333d50	ui	シーン再生を終了しますか？
 333d70	ui	 コメントを終了しますか？
+333d90	ui	　 再生を終了しますか？
 333db0	ui	#Scale[0.9]タイトルへ戻ります#n よろしいですか？
+333df0	ui	#Scale[0.8]　 クイックセーブしました
+333e20	ui	#Scale[0.8] クイックロードをします#n 　 よろしいですか？
 333e60	ui	#Scale[0.8] クイックロードできる#n  データがありません
 333ea0	ui	 クイックロード
 333fc0	debug	前回と別のMCです\n
@@ -733,6 +778,7 @@
 335fa0	ui	#Scale[0.76]#Speed[0]#Color[0]メモリーカード（ＰＳ
 336040	ui	#Scale[0.76]#Speed[0]#Color[0]システムデータをセー
 336140	ui	新規作成
+336150	ui	ＮＯ　ＤＡＴＡ
 336180	ui	破損ファイル
 336190	ui	てやてや
 3361b8	ui	とら
@@ -743,6 +789,8 @@
 336340	debug	未登録なカットイン名です 
 336390	debug	バッチの限界を超えました
 3363b0	debug	 バッチ限界数 
+3363c0	debug	テキストの文字数が多すぎです　行:%d　文字数：%d 文字
+336400	debug	テキストの行数が多すぎです　行:%d
 3364e8	debug	バッチ 
 336610	debug	 バッチ 
 336670	debug	表情名が不正です 

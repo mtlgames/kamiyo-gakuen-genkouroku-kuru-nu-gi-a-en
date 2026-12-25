@@ -151,7 +151,7 @@ def show(raw):
     s = raw.rstrip(b"\0")
     try:
         t = s.decode("cp932")
-        if t and t.isprintable():
+        if t and t.replace("\u3000", "").isprintable():
             return repr(t)
     except UnicodeDecodeError:
         pass

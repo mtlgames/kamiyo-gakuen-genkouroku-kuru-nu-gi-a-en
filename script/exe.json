@@ -28,6 +28,62 @@
   "max": 7
  },
  {
+  "id": "exe:227640",
+  "jp": "#Scale[0.85]力　",
+  "en": "",
+  "box": "exe_StaStatusNameWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:227660",
+  "jp": "#Scale[0.85]魔　",
+  "en": "",
+  "box": "exe_StaStatusNameWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:227680",
+  "jp": "#Scale[0.85]防　",
+  "en": "",
+  "box": "exe_StaStatusNameWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:2276a0",
+  "jp": "#Scale[0.85]運　",
+  "en": "",
+  "box": "exe_StaStatusNameWinMake",
+  "max": 23
+ },
+ {
+  "id": "exe:2276c0",
+  "jp": "#Scale[0.85]力　",
+  "en": "",
+  "box": "exe_StaStatusNameWinUpdate",
+  "max": 23
+ },
+ {
+  "id": "exe:2276e0",
+  "jp": "#Scale[0.85]魔　",
+  "en": "",
+  "box": "exe_StaStatusNameWinUpdate",
+  "max": 23
+ },
+ {
+  "id": "exe:227700",
+  "jp": "#Scale[0.85]防　",
+  "en": "",
+  "box": "exe_StaStatusNameWinUpdate",
+  "max": 23
+ },
+ {
+  "id": "exe:227720",
+  "jp": "#Scale[0.85]運　",
+  "en": "",
+  "box": "exe_StaStatusNameWinUpdate",
+  "max": 23
+ },
+ {
   "id": "exe:227960",
   "jp": "#Scale[0.9]はずす",
   "en": "",
@@ -84,6 +140,13 @@
   "max": 7
  },
  {
+  "id": "exe:32a6f0",
+  "jp": "小　　　　　　　大",
+  "en": "",
+  "box": "exe_AD_OptSoundTxtSet",
+  "max": 23
+ },
+ {
   "id": "exe:32a710",
   "jp": "音楽の音量を設定します",
   "en": "",
@@ -124,6 +187,20 @@
   "en": "",
   "box": "exe_AD_OptSkipTxtSet",
   "max": 15
+ },
+ {
+  "id": "exe:32a7b0",
+  "jp": "　速度　　　遅　　　　　　　　　速#n",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 39
+ },
+ {
+  "id": "exe:32a7d8",
+  "jp": "　解除",
+  "en": "",
+  "box": "exe_AD_OptSkipTxtSet",
+  "max": 7
  },
  {
   "id": "exe:32a7f8",
@@ -694,6 +771,13 @@
   "max": 63
  },
  {
+  "id": "exe:32c0f0",
+  "jp": "#Scale[0.8]　\t\t終了します#n　　はい　　　　いいえ",
+  "en": "",
+  "box": "exe_BtlYesNoWinMake",
+  "max": 55
+ },
+ {
   "id": "exe:32c1a0",
   "jp": "逃走しますか？",
   "en": "",
@@ -1052,12 +1136,33 @@
   "notes": "the code compares this name: English must match the same name in the tables"
  },
  {
+  "id": "exe:32d250",
+  "jp": "#Scale[0.8]サークル#n　　　＆ワッフル",
+  "en": "",
+  "box": "exe_MapPointSelectWinMake",
+  "max": 39
+ },
+ {
   "id": "exe:32d278",
   "jp": "ストーンヘンジ",
   "en": "",
   "box": "exe_MapPointSelectWinMake",
   "max": 15,
   "notes": "the code compares this name: English must match the same name in the tables"
+ },
+ {
+  "id": "exe:32d290",
+  "jp": "#Scale[0.8]　ストーン#n　　　ヘンジ",
+  "en": "",
+  "box": "exe_MapPointSelectWinMake",
+  "max": 39
+ },
+ {
+  "id": "exe:32d3a0",
+  "jp": "#Scale[0.8]　　　入りますか？#n　　はい　　　　いいえ",
+  "en": "",
+  "box": "exe_MapCheckProc",
+  "max": 55
  },
  {
   "id": "exe:32d598",
@@ -1135,6 +1240,34 @@
   "en": "",
   "box": "exe_ShopMainProc",
   "max": 39
+ },
+ {
+  "id": "exe:32d830",
+  "jp": "#Scale[0.9]　　　　　買う#n何を買いますか？",
+  "en": "",
+  "box": "exe_ShopLeftUpWinMake",
+  "max": 47
+ },
+ {
+  "id": "exe:32d860",
+  "jp": "#Scale[0.9]　　　　　売る#n何を売りますか？",
+  "en": "",
+  "box": "exe_ShopLeftUpWinMake",
+  "max": 47
+ },
+ {
+  "id": "exe:32d890",
+  "jp": "#Scale[0.9]　　　　　買う#nいくつ買いますか？",
+  "en": "",
+  "box": "exe_ShopLeftUpWinUpdate",
+  "max": 47
+ },
+ {
+  "id": "exe:32d8c0",
+  "jp": "#Scale[0.9]　　　　　売る#nいくつ売りますか？",
+  "en": "",
+  "box": "exe_ShopLeftUpWinUpdate",
+  "max": 47
  },
  {
   "id": "exe:32d920",
@@ -2901,6 +3034,20 @@
   "max": 15
  },
  {
+  "id": "exe:330ae0",
+  "jp": "#Scale[0.8]アイテムを捨てますか？#n　　はい　　　　いいえ",
+  "en": "",
+  "box": "exe_StaYesnoWinMake",
+  "max": 63
+ },
+ {
+  "id": "exe:330b20",
+  "jp": "#Scale[0.8]アイテムを整頓しますか？#n　　はい　　　　いいえ",
+  "en": "",
+  "box": "exe_StaYesnoWinMake",
+  "max": 63
+ },
+ {
   "id": "exe:330ca0",
   "jp": "#Scale[0.9]はずす",
   "en": "",
@@ -2915,11 +3062,25 @@
   "max": 7
  },
  {
+  "id": "exe:330e80",
+  "jp": "#Scale[0.85]属性　　　弱点 / 　　耐性",
+  "en": "",
+  "box": "exe_StaTypeWinMake",
+  "max": 39
+ },
+ {
   "id": "exe:331070",
   "jp": "#Scale[0.9]ストーンヘンジ",
   "en": "",
   "box": "exe_StoneMainProc",
   "max": 31
+ },
+ {
+  "id": "exe:3310e0",
+  "jp": "#Scale[0.8]スキルを取得します#n よろしいですか？#nはい　　　　　いいえ",
+  "en": "",
+  "box": "exe_StoneMainProc",
+  "max": 71
  },
  {
   "id": "exe:331130",
@@ -2969,6 +3130,13 @@
   "en": "",
   "box": "exe_Mode_NameInputProc",
   "max": 39
+ },
+ {
+  "id": "exe:332e90",
+  "jp": " 名前入力を完了します#n　 よろしいですか？",
+  "en": "",
+  "box": "exe_Mode_NameInputProc",
+  "max": 47
  },
  {
   "id": "exe:332f30",
@@ -3111,6 +3279,13 @@
   "max": 23
  },
  {
+  "id": "exe:333cf0",
+  "jp": "#Scale[0.8] この場面へ巻き戻します#n　　よろしいですか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 63
+ },
+ {
   "id": "exe:333d38",
   "jp": " 巻き戻し",
   "en": "",
@@ -3132,11 +3307,32 @@
   "max": 31
  },
  {
+  "id": "exe:333d90",
+  "jp": "　 再生を終了しますか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 23
+ },
+ {
   "id": "exe:333db0",
   "jp": "#Scale[0.9]タイトルへ戻ります#n よろしいですか？",
   "en": "",
   "box": "exe_AD_AdvSubProc",
   "max": 55
+ },
+ {
+  "id": "exe:333df0",
+  "jp": "#Scale[0.8]　 クイックセーブしました",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 39
+ },
+ {
+  "id": "exe:333e20",
+  "jp": "#Scale[0.8] クイックロードをします#n 　 よろしいですか？",
+  "en": "",
+  "box": "exe_AD_AdvSubProc",
+  "max": 63
  },
  {
   "id": "exe:333e60",
@@ -3694,6 +3890,13 @@
  {
   "id": "exe:336140",
   "jp": "新規作成",
+  "en": "",
+  "box": "exe_mcsDrawFrameTitleWindow",
+  "max": 15
+ },
+ {
+  "id": "exe:336150",
+  "jp": "ＮＯ　ＤＡＴＡ",
   "en": "",
   "box": "exe_mcsDrawFrameTitleWindow",
   "max": 15

@@ -8,6 +8,7 @@ import struct
 import build
 import disc
 import dwarf1
+import engine
 import stcm2
 import uni2
 
@@ -202,7 +203,7 @@ def elf_strings(elf, refs=None):
         ref = refs.get(va, set())
         n = jp_count(text)
         if (elf[at - 1] or not n or any("｡" <= c <= "ﾟ" for c in text)
-                or not all(c.isprintable() or c in "\n\r\t" for c in text)
+                or not all(c.isprintable() or c in "\n\r\t\u3000" for c in text)  # isprintable: no for U+3000
                 or (not ref and (n < 2 or not any(low <= va < high for low, high in ELF_STRING_AREAS)))
                 or (n < 2 and len(text) > 1 and not re.search(r"[#%]", text))):
             continue
@@ -248,8 +249,17 @@ def extract(files, classes):
     return {**extract_stcm2(files), **extract_tables(files), **extract_elf(files, classes)}
 
 
-def insert(files, docs):
-    """{key: new bytes} for every file whose text the entries cover (changed or not)."""
+def encoded(entry):
+    """The entry's bytes: English in the build's encoding, or the original Japanese."""
+    return engine.encode(entry["en"]) if entry.get("en") else entry["jp"].encode("cp932")
+
+
+def insert(files, docs, english_engine=False):
+    """{key: new bytes} for every file whose text the entries cover (changed or not).
+
+    With english_engine the executable also gets the text engine patch (tools/engine.py). Then a string may outgrow its
+    slot (it is moved) and so may a table description (the field holds #T[n], which shows long text n)."""
+    long_texts, moved = [], {}
     entries = [e for doc in docs.values() for e in doc]
     by_id = {e["id"]: e for e in entries}
     unique = {(e["box"], e["jp"]): e for e in docs.get("names.json", [])}
@@ -263,14 +273,14 @@ def insert(files, docs):
         for off, _speaker, lines in stcm2_boxes(data):
             e = by_id.get(f"{num:03d}:{off:06x}")
             if e:
-                edits[off] = [line.encode("cp932") for line in english(e).split("\n")]
+                edits[off] = encoded(e).split(b"\n")
         for off, op, s in stcm2_strings(data):
             box = BOX_OF[op]
             if box == "dialogue":
                 continue
             e = unique.get((box, decode(s))) if box in UNIQUE else by_id.get(f"{num:03d}:{off:06x}")
             if e:
-                edits[off] = [english(e).encode("cp932")]
+                edits[off] = [encoded(e)]
         out[key] = stcm2.build(data, edits)
 
     for key in TABLES:
@@ -279,7 +289,10 @@ def insert(files, docs):
             e = by_id.get(ident)
             if not e:
                 continue
-            s = english(e).encode("cp932")
+            s = encoded(e)
+            if len(s) >= width and english_engine and ident.endswith(":desc"):
+                long_texts.append(s)
+                s = b"#T[%d]" % (len(long_texts) - 1)
             if len(s) >= width:
                 raise ValueError(f"{ident}: {len(s)} bytes, the field takes {width - 1}")
             if s != files[key][off:off + width].split(b"\0")[0]:
@@ -290,11 +303,17 @@ def insert(files, docs):
     for e in docs.get("exe.json", []):
         va = int(e["id"].split(":")[1], 16)
         off, slot = va - ELF_BASE + ELF_FILE_OFFSET, elf_slot(files["ELF"], va)
-        s = english(e).encode("cp932")
+        s = encoded(e)
         if len(s) > slot:
-            raise ValueError(f"{e['id']}: {len(s)} bytes, the slot takes {slot} (relocation is not written yet)")
+            if not english_engine:
+                raise ValueError(f"{e['id']}: {len(s)} bytes, the slot takes {slot}")
+            moved[va] = s
+            continue
         old = files["ELF"][off:off + slot]
         if s != old.split(b"\0")[0]:
             elf[off:off + slot] = s.ljust(slot, b"\0")
     out["ELF"] = bytes(elf)
+    if english_engine:
+        out["ELF"], info = engine.patch(out["ELF"], moved, long_texts)
+        print(f"engine: {len(moved)} strings moved, {len(long_texts)} long texts, {info['free']} bytes free")
     return out

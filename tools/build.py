@@ -7,6 +7,7 @@ Every archive goes through unpack and pack, and every touched file through disc.
 0 on success; with --identity, only when the rebuilt image is byte-identical to the dump."""
 import argparse
 import hashlib
+import json
 import sys
 from pathlib import Path
 
@@ -27,20 +28,33 @@ def sha1(path):
         return hashlib.file_digest(f, "sha1").hexdigest()
 
 
-def files(edit=True):
-    """{disc path: new bytes} for everything the build writes."""
-    out = {EXECUTABLE: disc.read(ORIGINAL, EXECUTABLE)}
-    for name in ARCHIVES:
-        path = f"/UNION/{name}.UNI"
-        items = uni2.unpack(disc.read(ORIGINAL, path))
-        out[path] = uni2.pack(items)  # later phases edit `items` here when `edit` is true
+def read_script():
+    """{"scenario/103.json": entries, ...}: every text entry in script/."""
+    folder = ROOT / "script"
+    return {p.relative_to(folder).as_posix(): json.loads(p.read_text(encoding="utf-8"))
+            for p in sorted(folder.rglob("*.json"))}
+
+
+def files(edit=True, docs=None):
+    """{disc path: new bytes} for everything the build writes. docs: text entries (default: script/)."""
+    import textio  # it imports this module
+    executable = disc.read(ORIGINAL, EXECUTABLE)
+    archives = {name: uni2.unpack(disc.read(ORIGINAL, f"/UNION/{name}.UNI")) for name in ARCHIVES}
+    new = {}
+    if edit:
+        text = {"ELF": executable, **{f"{name}/{ident}": data for name in textio.ARCHIVES
+                                      for ident, data in archives[name]}}
+        new = textio.insert(text, docs or read_script(), english_engine=True)
+    out = {EXECUTABLE: new.get("ELF", executable)}
+    for name, items in archives.items():
+        out[f"/UNION/{name}.UNI"] = uni2.pack([(ident, new.get(f"{name}/{ident}", data)) for ident, data in items])
     return out
 
 
-def build(out, edit=True):
+def build(out, edit=True, docs=None):
     check_rom.check()
     out.parent.mkdir(parents=True, exist_ok=True)
-    moved = disc.patch(ORIGINAL, out, files(edit))
+    moved = disc.patch(ORIGINAL, out, files(edit, docs))
     for path, lba in moved.items():
         print(f"moved {path} to sector {lba}")
     return out

@@ -66,7 +66,8 @@ def strings_in(files):
             except UnicodeDecodeError:
                 continue
             kana = sum(1 for c in text if "ぁ" <= c <= "ヺ")
-            if kana >= 2 and not any("｡" <= c <= "ﾟ" for c in text) and text.isprintable():
+            if (kana >= 2 and not any("｡" <= c <= "ﾟ" for c in text)
+                    and all(c.isprintable() or c in "\n\r\t\u3000" for c in text)):
                 yield key, m.start(), text
 
 
