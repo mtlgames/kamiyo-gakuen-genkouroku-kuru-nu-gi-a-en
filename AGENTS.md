@@ -6,6 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py`        -> build/kuru_nu_gi_a_en.iso (written in phase 3; checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds rebuilds and emulator runs)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kuru_nu_gi_a_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
+- Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); one scene: `emu.py <iso> --script tools/debug/warp.lua --var "SCENE='shop'"` (`docs/re/debug.md`)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9; patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)

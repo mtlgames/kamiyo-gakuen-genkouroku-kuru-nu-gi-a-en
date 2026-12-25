@@ -1,0 +1,23 @@
+# Cold boot through the title to NEW GAME (cursor default); warp.lua picks where it starts.
+1000 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+96 -
+4 start
+400 -
+8 circle

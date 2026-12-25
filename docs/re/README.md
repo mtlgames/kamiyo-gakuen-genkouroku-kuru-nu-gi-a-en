@@ -14,5 +14,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|---|
 | disc.md | disc layout, UNI2 archives, executable symbols, room to grow | verified / UDF question open |
 | text.md | Shift-JIS, STCM2 script format, tables, executable strings, pointers | partly guessed (relocation) |
+| debug.md | warps, scene list, debug menu, string viewer | verified |
 | font.md | the 2bpp proportional font in the executable | rendered; not yet proven on screen |
 | graphics.md | ART2 format, survey of text in images and movies | format verified; screen use unproven |
