@@ -15,8 +15,21 @@ PS2 DVD, single-layer ISO (SLPM-55065). **Verified** by listing and unpacking.
 Header: `"UNI2"`, u32 version 0x10000, u32 count, u32 TOC sector (1), u32 data start sector (2). TOC entries are 16
 bytes: u32 id, u32 sector (from data start), u32 sector count, u32 byte size. Sectors are 0x800 bytes.
 
+All UNI2 archives are regular (entries in id order, back to back, zero padding, TOC sectors = `ceil(count*16/2048)`),
+so `uni2.pack(uni2.unpack(x)) == x` (**verified**: `tests/test_identity.py`).
+
+## File systems (**verified**)
+
+The disc is a UDF bridge: ISO9660 (PVD at sector 16) and UDF 1.02 (anchors at 256 and the last sector, partition
+start 268, one file entry with one short extent per file). UDF names differ (`/union/script.uni`,
+`ZERO_DAMMY1.DAT`), so `tools/disc.py` pairs the two by extent, and `disc.patch` updates both.
+
+**The game reads ISO9660**: with all eight archives moved, their old sectors zeroed and the UDF entries left pointing
+at them, title, status screen, chapters 1-1 and 7-1 all ran (phase 3 probe).
+
 ## Free space and growth
 
-About 196 MB of padding files (`DUMMY.DAT`, `ZERO_D~*.DAT`) and no size limit short of DVD-5. The ELF opens archives by
-path (`cdrom0:\UNION\SCRIPT.UNI`) and holds no u32 copy of the SCRIPT, BACK, SYSTEM, ETC or OP.PSS start sectors
-(**verified** by search), so a grown archive can likely move. Whether it reads ISO9660 or UDF is open (phase 3).
+Sectors 506465-602299 (196 MB) are the four padding files: `ZERO_D~3/1/2.DAT` (the character '0' in CRLF lines) and
+`DUMMY.DAT`. The executable never names them and holds no u32 copy of the SCRIPT, BACK, SYSTEM, ETC or OP.PSS start
+sectors (**verified** by search). `disc.patch` keeps a file in place while it fits its sectors and else moves it there,
+so the image keeps its size. The padding files' own directory entries are left as they were (the extents overlap).

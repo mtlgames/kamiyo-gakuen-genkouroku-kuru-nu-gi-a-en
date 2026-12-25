@@ -21,6 +21,27 @@ def entries(data):
     return out
 
 
+def pack(items):
+    """[(id, bytes)] in TOC order -> a UNI2 archive: TOC at sector 1, then each entry on its own sectors."""
+    def pad(data):
+        return data + b"\0" * (-len(data) % SECTOR)
+
+    start = 1 + (len(items) * 16 + SECTOR - 1) // SECTOR
+    toc, body, sector = [], [], 0
+    for ident, data in items:
+        n = (len(data) + SECTOR - 1) // SECTOR
+        toc.append(struct.pack("<4I", ident, sector, n, len(data)))
+        body.append(pad(data))
+        sector += n
+    head = pad(struct.pack("<4s4I", b"UNI2", 0x10000, len(items), 1, start))
+    return b"".join([head, pad(b"".join(toc)), *body])
+
+
+def unpack(data):
+    """[(id, bytes)]: what pack() takes."""
+    return [(ident, data[off:off + size]) for ident, off, size in entries(data)]
+
+
 def main(argv):
     with open(argv[1], "rb") as f:
         data = f.read()

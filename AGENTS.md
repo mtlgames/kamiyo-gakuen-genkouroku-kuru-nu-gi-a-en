@@ -3,7 +3,7 @@
 Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: read the SKILL.md in the folder that `python tools/skill.py` prints). Read it before ROM, text or QA work.
 
 ## Commands (run from repo root, in a POSIX shell)
-- Build:    `python -X utf8 tools/build.py`        -> build/kuru_nu_gi_a_en.iso (written in phase 3; checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`        -> build/kuru_nu_gi_a_en.iso (checks the dump against `rom.sha1` first; `--identity`: no-edit rebuild compared with the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds rebuilds and emulator runs)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kuru_nu_gi_a_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); one scene: `emu.py <iso> --script tools/debug/warp.lua --var "SCENE='shop'"` (`docs/re/debug.md`)

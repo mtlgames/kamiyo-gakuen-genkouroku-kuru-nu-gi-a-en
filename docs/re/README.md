@@ -12,7 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| disc.md | disc layout, UNI2 archives, executable symbols, room to grow | verified / UDF question open |
+| disc.md | disc layout, UNI2 archives, ISO9660 + UDF, executable symbols, room to grow | verified |
 | text.md | Shift-JIS, STCM2 script format, tables, executable strings, pointers | partly guessed (relocation) |
 | debug.md | warps, scene list, debug menu, string viewer | verified |
 | font.md | the 2bpp proportional font in the executable | rendered; not yet proven on screen |
