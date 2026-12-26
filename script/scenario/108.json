@@ -155,7 +155,7 @@
  {
   "id": "108:0064cc",
   "jp": "「ちょっとくらい楽しんだっていいじゃない？\n　だってトウキョウよ！\n　花の都、ト・ウ・キョ・ウ！」",
-  "en": "“What’s wrong with having a teensy bit of fun? This\nis Tokyo, after all! The glittering capital, To-ky-o!”",
+  "en": "“What’s wrong with having a teensy\nbit of fun? This is Tokyo, after all!\nThe glittering capital, T-O-K-Y-O!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2637,7 +2637,7 @@
  {
   "id": "108:0290b8",
   "jp": "「もう何処にも安全な場所なんて\n　ないんじゃないの？」",
-  "en": "“But isn’t everywhere dangerous now? There’s no\nsafe place left!”",
+  "en": "“Safe places? I’ll bet there are none left!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -3253,7 +3253,7 @@
  {
   "id": "108:03350c",
   "jp": "ムコウ島君とは神代町の知る人ぞ知る、\n有名な幽霊である。",
-  "en": "Mukojima-kun was a famous ghost, known to those\nin the know in Kamiyo Town.",
+  "en": "In Kamiyo Town, Mukojima-kun was a famous\nghost, at least among those in the know.",
   "box": "dialogue",
   "speaker": ""
  },

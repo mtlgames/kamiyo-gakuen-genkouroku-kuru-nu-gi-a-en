@@ -12,6 +12,7 @@ report.
 - The speaker tag is only the portrait on screen; a line without 「」 or （ ） is narration.
 - Branches follow one another: the replies to a choice or a feeling contradict each other, a scene repeated with another partner is an
   alternative route. The game's own plot holes and repeated scenes stay as the Japanese has them.
+- Space: a dialogue box holds 3 lines of about 50 letters, a title (tag TITLE) about 28 letters. Suggest only what fits.
 - The synopsis is for you: a reveal is given away only if the English says more than the Japanese line does.
 
 ## Judge, across the whole chapter

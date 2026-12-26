@@ -574,7 +574,7 @@
  {
   "id": "107:00edf4",
   "jp": "坂道を、足元から伸びる影を引きずりながら\n登る。この光景から”影縫坂”という\n名称になった。",
-  "en": "You climb the slope dragging the shadow that\nstretches from your feet. That sight gave\n“Shadowstitch Slope” its name.",
+  "en": "As we climbed the slope, our long shadows trailed\nbehind us. That sight was how “Shadowstitch\nSlope” got its name.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1549,7 +1549,7 @@
  {
   "id": "107:01b4b4",
   "jp": "「ああ、きっと手がかりはある……\n　君に提供する事が出来ると思う」",
-  "en": "“Yes, I’m sure there are clues to be found... and I\nbelieve I can provide you with them.”",
+  "en": "“Oh, I’m sure there are clues... and I think I can\ngive you a few.”",
   "box": "dialogue",
   "speaker": "九藤"
  },

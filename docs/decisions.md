@@ -19,3 +19,5 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D9 | 2026-12-26 | Release and visibility | - | Never run `gh release create` or change the repo's visibility; stop at a built and verified zip. |
 | D10 | 2026-12-26 | Painted signs in the backgrounds | leave as scenery, translate | Translate every legible one (D5): the phase-1 survey left it open, and the owner asked for all text drawn as graphics. |
 | D11 | 2026-12-26 | Review agent from phase 6's story pass on (chapters 16-22) | - | `codex` with its own default model: the harness now names it, which replaces D8. |
+| D12 | 2026-12-26 | Lettering baked into redrawn pictures and movies | the game's own glyphs, an open font | Open fonts only (`docs/fonts.md`), from the phase 6 review: the default is Quattrocento Bold, the closest match to the game's letters. The engine still draws its own text with the game's font. |
+| D13 | 2026-12-26 | What counts as reviewed | verdicts written by hand after late edits, a check of the wording | Only the wording the reviewer saw (`tools/review.py check`, part of `tools/phase6_check.py`). A finding that is not followed gets its reason in `docs/rulings.tsv`. |

@@ -219,7 +219,7 @@
  {
   "id": "127:0076c4",
   "jp": "タカシマ氏に心の中で礼を言うと、\nその場をあとにした。",
-  "en": "I thanked Mr. Takashima in my\nheart, and left that place behind.",
+  "en": "I silently thanked Mr. Takashima and headed off.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -819,7 +819,7 @@
  {
   "id": "127:00ec34",
   "jp": "「その逆上しやすい性格。調査済みです」",
-  "en": "“That quick temper of yours.\nThat, too, is in my research.”",
+  "en": "“That quick temper of yours...\nMy research covered that, too.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1301,7 +1301,7 @@
  {
   "id": "127:014438",
   "jp": "「私の言いなりの代理巫女。\n　そしてその験……これさえあれば”門”を\n　開くには必要十分でしょう」",
-  "en": "“A substitute miko who does my every bidding. And\nthat Sign of yours... With these, I have all I need to\nopen the ‘gate.’”",
+  "en": "“A substitute miko who obeys my every command.\nAnd that Sign of yours... With these, I have all I\nneed to open the ‘gate.’”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

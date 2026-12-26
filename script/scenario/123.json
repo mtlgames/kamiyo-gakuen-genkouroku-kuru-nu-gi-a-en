@@ -23,7 +23,7 @@
  {
   "id": "123:004d04",
   "jp": "神代町に古くからある、謎の巨石群だ……\n一説には宇宙との交信施設とも古代日本の\n祭事場の跡とも言われているが、",
-  "en": "Mysterious megaliths, in Kamiyo Town since long\nago... Some said they were for contacting outer\nspace, others a ritual site of ancient Japan,",
+  "en": "Kamiyo Town’s ancient, mysterious stones... Some\nsaid they were for contacting outer space, others\nthat they marked an old ritual site,",
   "box": "dialogue",
   "speaker": ""
  },
@@ -303,7 +303,7 @@
  {
   "id": "123:009af8",
   "jp": "神代町巨石群－－。\n神代町に古くからある、謎の巨石群だ……",
-  "en": "The Kamiyo Megaliths—\nMysterious megaliths, in Kamiyo Town since long\nago...",
+  "en": "The Kamiyo Megaliths—\nThese mysterious stones had stood in Kamiyo Town\nsince time immemorial...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -609,7 +609,7 @@
  {
   "id": "123:00ef24",
   "jp": "「ちょっと。変なこと言わないでくれる？」",
-  "en": "“Hey. Would you not say creepy things like that?”",
+  "en": "“Hey, would you quit saying\ncreepy things like that?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },

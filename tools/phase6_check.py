@@ -1,9 +1,10 @@
 """Phase 6 is done: python -X utf8 tools/phase6_check.py exits 0 only when
 
 - every Japanese entry has English that passes the text checks (batches.py lint);
+- all of that English was reviewed in the wording it has now, with no Critical or Important finding open (review.py check);
 - every chapter has a current story-pass verdict, ok or fixed (work/qa/story/, not in git: remake it with
-  batches.py chapters, qa_gate.py init, review.py story);
-- docs/graphics.tsv and the redraw code agree (tests/test_graphics.py)."""
+  batches.py chapters, qa_gate.py init, review.py story, review.py verdicts);
+- docs/graphics.tsv and the redraw code agree, and the redraws use only listed open fonts (tests/test_graphics.py)."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -15,6 +16,7 @@ from skill import SKILL  # noqa: E402
 
 STORY = "work/qa/story"
 PARTS = (["tools/batches.py", "lint"],
+         ["tools/review.py", "check"],
          [f"{SKILL}/scripts/qa_gate.py", "check", f"{STORY}/manifest.tsv", f"{STORY}/verdicts"],
          ["-m", "pytest", "-q", "tests/test_graphics.py"])
 

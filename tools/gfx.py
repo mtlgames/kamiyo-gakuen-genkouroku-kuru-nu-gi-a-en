@@ -18,11 +18,10 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
-import font as gamefont  # noqa: E402
 
 BARLOW = "barlow-condensed/BarlowCondensed-SemiBold.ttf"
 CINZEL = "cinzel/Cinzel-wght.ttf"
-GAME = "game"       # the English letters of the game's own font
+SERIF = "quattrocento/Quattrocento-Bold.ttf"    # nearest open font to the game's own letters, which may not be baked into new art
 SCALE = 8           # text is drawn this much larger, then reduced
 WHITE, BLACK = (255, 255, 255), (0, 0, 0)
 
@@ -83,47 +82,15 @@ def encode(data, new):
 
 # --- lettering --------------------------------------------------------------------------------------------------
 
-@functools.lru_cache(maxsize=1)
-def game_letters():
-    import build
-    import disc
-    return gamefont.Font(disc.read(build.ORIGINAL, build.EXECUTABLE))
-
-
-def without_specks(glyph):
-    """The game's I has stray pixels beside it."""
-    a = np.asarray(glyph).copy()
-    count, labels, stats, _ = cv2.connectedComponentsWithStats((a > 0).astype(np.uint8), connectivity=8)
-    for n in range(1, count):
-        if stats[n, cv2.CC_STAT_AREA] < 4:
-            a[labels == n] = 0
-    return Image.fromarray(a)
-
-
 def lettering(text, face, size, weight=None):
     """Coverage of one line of text as an L image, SCALE times its final size and cropped sideways to the ink. Every
     line of the same face and size has the same height, so labels side by side share a baseline."""
-    if face == GAME:
-        letters = game_letters()
-        glyphs = [without_specks(letters.image(letters.index(code))[1]) for code in gamefont.codes(text)]
-        line = Image.new("L", (sum(g.width + 8 for g in glyphs), max(g.height for g in glyphs)))
-        x = 0
-        for glyph in glyphs:        # the font's own cells are nearly monospaced: set the letters by their ink
-            ink = glyph.getbbox()
-            if ink:
-                line.paste(glyph.crop((ink[0], 0, ink[2], glyph.height)), (x, 0))
-                x += ink[2] - ink[0] + 2
-            else:
-                x += 6
-        factor = size * SCALE / line.height
-        line = line.resize((round(line.width * factor), round(line.height * factor)), Image.LANCZOS)
-    else:
-        ttf = ImageFont.truetype(str(ROOT / "fonts" / face), size * SCALE)
-        if weight:
-            ttf.set_variation_by_axes([weight])
-        ascent, descent = ttf.getmetrics()
-        line = Image.new("L", (int(ttf.getlength(text)) + 4 * SCALE, ascent + descent))
-        ImageDraw.Draw(line).text((2 * SCALE, 0), text, font=ttf, fill=255)
+    ttf = ImageFont.truetype(str(ROOT / "fonts" / face), size * SCALE)
+    if weight:
+        ttf.set_variation_by_axes([weight])
+    ascent, descent = ttf.getmetrics()
+    line = Image.new("L", (int(ttf.getlength(text)) + 4 * SCALE, ascent + descent))
+    ImageDraw.Draw(line).text((2 * SCALE, 0), text, font=ttf, fill=255)
     left, _, right, _ = line.getbbox()
     return line.crop((left, 0, right, line.height))
 
@@ -143,7 +110,7 @@ def gradient(size, colours):
     return Image.fromarray(np.repeat(rows[:, None], width, axis=1).round().astype(np.uint8), "RGB")
 
 
-def put(img, text, box, face=GAME, size=16, fill=WHITE, edge=None, edge_width=1.0, glow=None, glow_width=2.0,
+def put(img, text, box, face=SERIF,size=16, fill=WHITE, edge=None, edge_width=1.0, glow=None, glow_width=2.0,
         glow_strength=1.0, align="centre", weight=None, spacing=1.0, widen=1.0, angle=0, dy=0, inset=0):
     """Draw text into box (x, y, w, h) of an RGBA image. fill: a colour, or a list for a vertical blend. A line wider
     than the box is squeezed to fit it; \\n starts a new line, spacing is the line step in line heights."""
@@ -254,9 +221,11 @@ def field_menu(img):
 def shop_heads(img):
     """ETC_00112: column heads and price heads of the shop, beside the game's own English ones."""
     erase(img, (64, 48, 144, 16), (0, 64, 160, 16))
-    for text, box in (("ITEM", (64, 48, 64, 16)), ("USED / HELD", (129, 48, 78, 16)), ("PRICE", (0, 64, 80, 16)),
-                      ("SALE PRICE", (80, 64, 80, 16))):
+    for text, box in (("ITEM", (64, 48, 64, 16)), ("PRICE", (0, 64, 80, 16)), ("SALE PRICE", (80, 64, 80, 16))):
         put(img, text, box, **BLUE_LABEL)
+    # the buy lists draw both words, the sell lists only what lies right of x = 172
+    for text, box in (("EQUIPPED /", (128, 48, 44, 16)), ("HELD", (173, 48, 35, 16))):
+        put(img, text, box, **BLUE_LABEL | dict(face=BARLOW, weight=None, size=13))
 
 
 def name_buttons(img):
@@ -472,7 +441,6 @@ def redraw_all(find, names=None):
     """{name: new image file} for every recipe; find(name) gives the original file. Threads: the drawing is mostly
     inside Pillow and OpenCV."""
     names = list(names or recipes())
-    game_letters()      # loaded once, before the threads want it
     with concurrent.futures.ThreadPoolExecutor(6) as pool:
         return dict(zip(names, pool.map(lambda name: redraw(name, find(name)), names)))
 

@@ -11,6 +11,7 @@ import bisect
 import concurrent.futures
 import functools
 import hashlib
+import inspect
 import os
 import pickle
 import subprocess
@@ -180,12 +181,19 @@ def draw_over(yuv, layer, strength=1.0):
 def credit_layer(rows, height):
     """rows: (table row, x, y)."""
     layer = Layer(height)
-    names = [gfx.lettering(row["en2"], gfx.GAME, 18).width / gfx.SCALE for row, _, _ in rows if row["en2"] != "-"]
+    def width(text):
+        return gfx.lettering(text, gfx.SERIF, 18).width / gfx.SCALE
+    names = [width(row["en2"]) for row, _, _ in rows if row["en2"] != "-"]
     second = min(SECOND, WIDTH - 10 - rows[0][1] - max(names, default=0))      # nearer when the card stands far right
     for row, x, y in rows:
         two = row["en2"] != "-"
-        if row["en"] != "-":
-            layer.put(row["en"], x, y, width=round(second) - 12 if two else None)
+        room = round(second) - 12 if two else None
+        role = [row["en"]] if row["en"] != "-" else []
+        if two and " / " in row["en"] and width(row["en"]) > room * 1.05:     # too long to squeeze: two lines
+            first, _, last = row["en"].partition(" / ")
+            role = [first + " /", last]
+        for n, part in enumerate(role):
+            layer.put(part, x, y + n * 22, width=room)
         if two:
             layer.put(row["en2"], x + second, y)
     return layer.finish()
@@ -564,9 +572,13 @@ def size_of(groups, n, pics):
 
 
 def digest(name, data):
+    """Of all a movie is made from; of gfx.py only the lettering, so an edit to a menu picture encodes no movie again."""
     h = hashlib.sha1(data)
-    for path in ("tools/movies.py", "tools/gfx.py", "gfx/credits.tsv", "gfx/cards.tsv"):
+    for path in ("tools/movies.py", "gfx/credits.tsv", "gfx/cards.tsv", f"fonts/{gfx.SERIF}", f"fonts/{gfx.CINZEL}"):
         h.update((ROOT / path).read_bytes())
+    for part in (gfx.lettering, gfx.grow, gfx.gradient, gfx.put, gfx.over, gfx.spread):
+        h.update(inspect.getsource(part).encode())
+    h.update(repr((gfx.SERIF, gfx.CINZEL, gfx.SCALE)).encode())
     return h.hexdigest()
 
 

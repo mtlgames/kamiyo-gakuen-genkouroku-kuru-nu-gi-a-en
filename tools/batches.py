@@ -14,6 +14,8 @@
                                                           script/keep_jp.txt line "id reason" (the one-command check)
     python -X utf8 tools/batches.py pairs bNNN ... --out FILE [--lang2 FIELD]   reviewer pairs file, +-2 context lines;
                                                           --lang2 also lists each entry's FIELD (the existing translation)
+    python -X utf8 tools/batches.py rest [--size 180]     the same for all English no line review saw as it is now:
+                                                          work/review/rNNN.txt, then `review.py lines rNNN ...`
     python -X utf8 tools/batches.py chapters [--synopsis docs/synopsis.md] [--out work/qa/story/chapters]
                                                           one story-pass file per chapter, in story order
     python -X utf8 tools/batches.py fit "text" [--box GROUP | --id ID]   width per line against that box's limit;
@@ -563,7 +565,10 @@ def check_all(entries, terms, strict):
         bad += [f"keep_jp.txt: {r[0]}: no reason" for r in rows if len(r) == 1 and not r[0].startswith("#")]
         bad += [f"{i}: no English (if meant, add `{i} <reason>` to script/keep_jp.txt)" for i, e in entries.items()
                 if needs_english(e) and not kept(i, keep)]
-    print(f"{len(entries)} entries, {len(bad)} problems")
+    english, keep = sum(bool(e.get("en")) for e in entries.values()), keep_jp()
+    japanese = sum(not e.get("en") and kept(i, keep) for i, e in entries.items())
+    print(f"{len(entries)} entries: {english} in English, {japanese} kept in Japanese (keep_jp.txt), "
+          f"{len(entries) - english - japanese} without English; {len(bad)} problems")
     print("\n".join(bad[:200]))
     return 1 if bad else 0
 
@@ -606,6 +611,43 @@ def pairs(names, out, lang2=None):
     for b in names:
         want |= {r[0] for r in read_tsv(TL / f"{b}.tsv")}
         new.update(read_out(b))
+    return write_pairs(want, new, out, lang2)
+
+
+def finished(report):
+    return report.is_file() and "### Assessment" in report.read_text(encoding="utf-8", errors="replace")
+
+
+def reviewed_lines():
+    """{key: digests of the English its line reviews saw}, from the pairs files whose report is finished."""
+    seen = {}
+    for path in (ROOT / "work/review").glob("*.txt.hashes"):
+        if finished(path.with_name(path.name.replace(".txt.hashes", ".md"))):
+            for key, digest_ in read_tsv(path):
+                seen.setdefault(key, set()).add(digest_)
+    return seen
+
+
+def unreviewed(entries):
+    """Keys whose English no line review saw. An entry of a chapter needs one line review of any version: its later
+    edits are the story review's (review.py check compares the chapter texts); any other needs one of this version."""
+    seen, staged = reviewed_lines(), {entry_key(e) for _, es in story(ROOT / "docs/synopsis.md") for e in es}
+    return [k for k, e in entries.items() if e.get("en", "").strip()
+            and not (k in seen and (k in staged or digest(e["en"]) in seen[k]))]
+
+
+def rest(size):
+    """Pairs files work/review/rNNN.txt, numbered on, for everything unreviewed() lists; prints their names."""
+    left = unreviewed(index())
+    n = max((int(p.stem[1:]) for p in (ROOT / "work/review").glob("r[0-9][0-9][0-9].txt")), default=0)
+    for at in range(0, len(left), size):
+        n += 1
+        write_pairs(set(left[at:at + size]), {}, ROOT / f"work/review/r{n:03d}.txt")
+    print(f"{len(left)} entries no line review has seen as they are now")
+    return 0
+
+
+def write_pairs(want, new, out, lang2=None):
     text, entries_by_key = [], {}
     for path, _, entries in docs():
         keys = [entry_key(e) for e in entries]
@@ -617,7 +659,7 @@ def pairs(names, out, lang2=None):
             if j and n != show[j - 1] + 1:
                 text.append("   ...")
             e, k = entries[n], keys[n]
-            who = e.get("speaker", "") if e.get("box") == "dialogue" else e.get("box", "").upper()
+            who = e.get("speaker", "") if e.get("box") == "dialogue" else f"{e.get('box', '').upper()} {limit_label(e)}"
             jp = e["jp"].replace("\n", "\\n")
             text.append(f"{'>>' if k in want else '  '} {k} | {who} | {jp}")
             text.append(f"   {new.get(k) or shown(e)}")
@@ -634,20 +676,26 @@ def pairs(names, out, lang2=None):
     return 0
 
 
-def chapters(synopsis, out):
-    """One file per chapter for the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
-    out.mkdir(parents=True, exist_ok=True)
-    placed, written = set(), set()
+def chapter_texts(synopsis):
+    """{file name: text} of the story pass, `>> id | speaker | JP` / EN in story order (story() maps them)."""
+    texts = {}
     for n, (name, entries) in enumerate(story(synopsis), 1):
         slug = re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_") or "chapter"
-        path = out / f"{n:02d}_{slug}.txt"
         rows = []
         for e in entries:
             who, jp = e.get("speaker", "") if e["box"] == "dialogue" else e["box"].upper(), e["jp"].replace("\n", "")
             rows.append(f">> {entry_key(e)} | {who} | {jp}\n   {shown(e)}\n")
-        path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
-        placed |= {entry_key(e) for e in entries}
-        written.add(path.name)
+        texts[f"{n:02d}_{slug}.txt"] = "".join(rows) + f"## END - {len(rows)} entries\n"
+    return texts
+
+
+def chapters(synopsis, out):
+    """One file per chapter for the story pass."""
+    out.mkdir(parents=True, exist_ok=True)
+    written = chapter_texts(synopsis)
+    for name, text in written.items():
+        (out / name).write_text(text, encoding="utf-8", newline="\n")
+    placed = {entry_key(e) for _, entries in story(synopsis) for e in entries}
     keep = keep_jp()  # names, tables and executable strings belong to no chapter
     lost = [k for k, e in index().items() if e["box"] in ("dialogue", "choice", "title") and k not in placed
             and not kept(k, keep)]
@@ -725,6 +773,8 @@ def main(argv):
         return fit(" ".join(args), box, key)
     if cmd == "chapters":
         return chapters(ROOT / opt(args, "--synopsis", "docs/synopsis.md"), ROOT / opt(args, "--out", "work/qa/story/chapters"))
+    if cmd == "rest":
+        return rest(int(opt(args, "--size", 180)))
     if cmd == "pairs":
         out, lang2 = opt(args, "--out"), opt(args, "--lang2")
         if not out or not args:

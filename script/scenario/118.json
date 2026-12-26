@@ -22,7 +22,7 @@
  {
   "id": "118:004dfc",
   "jp": "未来からと名乗った電話の相手……。\n相手に詳細を問い質そうと何度か掛けなおして\nみるもののその場所に繋がる事は無かった……",
-  "en": "The voice on the telephone had claimed to be from\nthe future... They rang back several times for\ndetails, but it would not connect to that place...",
+  "en": "The voice on the telephone had claimed to be from\nthe future... They rang back several times to learn\nmore, but never reached that place again...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1252,7 +1252,7 @@
  {
   "id": "118:015e98",
   "jp": "しかし何かが違う……\n明確には言えないが、\nどこかが違っているように感じる。",
-  "en": "And yet something was different... She could not\nsay clearly what it was, but somewhere, something\nseemed changed.",
+  "en": "And yet something was different... She could not\nsay quite what it was, but there was something\ndifferent about him.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1453,7 +1453,7 @@
  {
   "id": "118:019260",
   "jp": "「オーケー、分かったよ。\n　お前と俺は最早相容れないって訳だ」",
-  "en": "“Okay, I get it. So you and I\ncan’t be together anymore.”",
+  "en": "“Okay, I get it. So it’s you against me now.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1474,7 +1474,7 @@
  {
   "id": "118:01975c",
   "jp": "「これ以上アイツの名前を騙るなら許さん」",
-  "en": "“Go on usin’ his name any\nlonger, and I won’t let ya off.”",
+  "en": "“Use his name one more time\nand you’ll answer to me!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1880,7 +1880,7 @@
  {
   "id": "118:01d97c",
   "jp": "「俺らでトウキョウを、\n　この時代を守るって決めたんだろ？」",
-  "en": "“We made up our minds, didn’t we?\nWe’re the ones who’re gonna protect\nTokyo. Protect this age of ours.”",
+  "en": "“We said we’d protect Tokyo ourselves, didn’t we?\nProtect this era.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1914,7 +1914,7 @@
  {
   "id": "118:01eb7c",
   "jp": "「あぁ、\n　しかし俺らがやれる事は限られている。\n　今できる事をこなすしかないんだ」",
-  "en": "“Yeah. But there’s only so much we can do. All we\ncan do is get through what’s in front of us now.”",
+  "en": "“Yeah. But there’s only so much we can do. Let’s\ndeal with what’s in front of us.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2208,7 +2208,7 @@
  {
   "id": "118:025c70",
   "jp": "「ヤベェよ、ヤベェのが来る！」",
-  "en": "“Oh crap, somethin’ real nasty’s comin’!”",
+  "en": "“This is bad! Somethin’ real bad’s comin’!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },

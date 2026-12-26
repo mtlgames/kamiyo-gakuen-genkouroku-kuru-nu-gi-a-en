@@ -149,7 +149,7 @@
  {
   "id": "exe:32a6f0",
   "jp": "小　　　　　　　大",
-  "en": "Low　Loud",
+  "en": "Low　High",
   "box": "exe_AD_OptSoundTxtSet",
   "max": 23
  },
@@ -857,7 +857,7 @@
  {
   "id": "exe:32c760",
   "jp": "神代町の由来が掲載されいる。#n下巻は最近図書館に入書された。",
-  "en": "The origins of Kamiyo Town. The#nlibrary lately got volume two.",
+  "en": "The origins of Kamiyo Town. The#nlibrary just got volume two.",
   "box": "exe_data",
   "max": 63
  },
@@ -885,7 +885,7 @@
  {
   "id": "exe:32c800",
   "jp": "誄が心配して#n渡してくれたお守り。",
-  "en": "A charm Rui gave#nyou out of worry.",
+  "en": "Rui was worried about you, so#nshe gave you this charm.",
   "box": "exe_data",
   "max": 39
  },
@@ -983,7 +983,7 @@
  {
   "id": "exe:32c970",
   "jp": "流行の最先端の名曲「トワイライ#nト・ショウ」の観劇チケット。",
-  "en": "A ticket to the most modern of#nhits, “Twilight Show.”",
+  "en": "A ticket to the hottest musical hit,#n‘Twilight Show.’",
   "box": "exe_data",
   "max": 63
  },
@@ -1587,7 +1587,7 @@
  {
   "id": "exe:32e6e0",
   "jp": "一緒に戦ううちに互いに高めあえ#nる、今まで周りにいなかったタイ#nプだと思うようになった。そんな#n友人の出現を心から喜んでいる。#n",
-  "en": "He has come to see you as#nsomeone he grows stronger#nwith, a kind of friend he#nnever had before. He is#ntruly glad to have met you.#n",
+  "en": "He has never had a friend#nlike you before, someone#nwho brings out the best in#nhim as he does in you. He is#ntruly glad to have met you.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1608,7 +1608,7 @@
  {
   "id": "exe:32e860",
   "jp": "巻き込まれた事から暴走しがちに#n見え危なっかしいと感じている。#n後輩の様に思いできるだけ手助け#nしてやろうと思っているようだ。#n",
-  "en": "You were dragged into this, and#nhe worries that you act rashly. He#nsees you as a junior and means to#nhelp you out as best he can.#n",
+  "en": "He worries that being dragged#ninto this has made you reckless.#nHe sees you as a younger#nteammate and wants to help#nhowever he can.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1622,7 +1622,7 @@
  {
   "id": "exe:32e970",
   "jp": "一緒に行動するうちに気が合う仲#n間だと思っている。今まで周りに#nそういう友がいなかっただけに大#n切にしたいと思っているようだ。#n",
-  "en": "The more you do together,#nthe better you get along.#nHe never had such a friend#naround him before, so he#nwants to treasure you.#n",
+  "en": "The more time you spend#ntogether, the more he feels you#ntwo hit it off. He has never had a#nfriend like you and wants to#ncherish that friendship.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1643,21 +1643,21 @@
  {
   "id": "exe:32eb00",
   "jp": "深淵と呼ばれる組織のメンバー。#nルックスと自称豊満なバストが#n自慢の深淵のお色気担当。#n男の子に見境ない性格らしい。",
-  "en": "A member of the organization#ncalled the Abyss, and its#nself-styled sex appeal, proud of#nher looks and ample bust. No boy#nis safe from her.",
+  "en": "The resident bombshell of the#nAbyss. She is proud of her looks#nand what she calls her ample#nbust. No boy is safe from her.",
   "box": "exe_data",
   "max": 119
  },
  {
   "id": "exe:32eb80",
   "jp": "偶然出会ったとはいえ、一連の流#nれから運命的な繋がりを感じてい#nる。何か特別な感情が芽生える予#n感を一方的に感じているようだ。#n",
-  "en": "You met by chance, yet she#nsenses the hand of fate in all of#nit. She has a one-sided hunch that#nsomething special may bloom.#n",
+  "en": "You met by chance, yet she#nsenses the hand of fate in it all.#nShe has a feeling something#nspecial may blossom, though she#nalone seems to think so.#n",
   "box": "exe_data",
   "max": 135
  },
  {
   "id": "exe:32ec10",
   "jp": "可愛い弟のように感じ何かあれば#n守ろう、常に味方であろうと考え#nている。どちらかといえば母性的#nな感情を持っているようだ。#n",
-  "en": "She thinks of you as a cute little#nbrother, to be protected and#nalways sided with. Her feelings#nare, if anything, motherly.#n",
+  "en": "She sees you as a sweet little#nbrother and wants to protect you#nand always be on your side. Her#nfeelings seem almost motherly.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1678,7 +1678,7 @@
  {
   "id": "exe:32ed90",
   "jp": "優しく強い理想の男性として、完#n全に心を奪われ、虜となっている#n状態だ。望めばすぐにでも特別な#n関係に発展するだろう。#n",
-  "en": "You are her ideal man, strong#nand kind, and you have#nstolen her heart completely.#nSay the word and you could#nbe something special.#n",
+  "en": "You are her ideal man, strong#nand kind, and you have#nstolen her heart completely.#nSay the word and the two of#nyou could be a couple.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1720,7 +1720,7 @@
  {
   "id": "exe:32efe0",
   "jp": "気風のよさに痺れているようで心#nなしか纏わり付かれている気がす#nる。満月としてはこのまま一生つ#nいていってもいいと思っている。#n",
-  "en": "Your generosity has her#nsmitten, and she seems to#ncling to you somehow. She#nwould not mind following#nyou for the rest of her life.#n",
+  "en": "Your generosity has her#nsmitten. Is it your imagination,#nor is she always at your heels?#nShe would gladly follow you#nfor the rest of her life.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1776,7 +1776,7 @@
  {
   "id": "exe:32f330",
   "jp": "自分の若い頃と重ね、懐かしく見#nている。深淵メンバーとあわせ#n若さゆえに希望と過信に溢れそれ#nゆえ危なっかしいと感じている。#n",
-  "en": "You remind him fondly of his#nown youth. Like the Abyss#nmembers, he finds you all#nhope and overconfidence,#nand so a bit reckless.#n",
+  "en": "You bring back fond memories of#nhis youth. He worries that you#nand the Abyss members are#nyoung, full of hope and far too#nsure of yourselves.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1797,14 +1797,14 @@
  {
   "id": "exe:32f4b0",
   "jp": "能力的に安定し背中とはいえない#nまでも一部を預けてもいいと感じ#n自分の後継として一人前の妖魔狩#n人にしたいと考えているようだ。#n",
-  "en": "Your skills are steady, and#nhe could trust you with part#nof his back, if not all of it.#nHe wants to make you his#nheir as a Yoma Hunter.#n",
+  "en": "He can count on you to do your#npart, though he can’t yet trust you#nto watch his back. He wants to#ntrain you to succeed him as a#nYoma Hunter.#n",
   "box": "exe_data",
   "max": 135
  },
  {
   "id": "exe:32f540",
   "jp": "能力的にも性格的にも今後自分の#n背中を預けるに足る妖魔狩人にな#nる可能性を確信している。この関#n係はこの先も続くかもしれない。#n",
-  "en": "He is certain you can become a#nYoma Hunter he can trust with his#nback, in skill and in character.#nThis bond may well last.#n",
+  "en": "He is sure you have the skill and#ncharacter to become a Yoma#nHunter he can trust to watch his#nback. This bond may well last.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1839,7 +1839,7 @@
  {
   "id": "exe:32f7e0",
   "jp": "祖国に眠る大切な妹とそっくりだ#nと感じている。慈しむべき存在で#nあり家族のような愛情を持って接#nすべき存在のように感じている。#n",
-  "en": "You are just like his dear sister,#nwho sleeps in his homeland. He#nfeels he should cherish you with#nthe love of family.#n",
+  "en": "To him, you are just like his dear#nyounger sister, who lies at rest in#nhis homeland. He feels he should#ncherish you as family.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1909,7 +1909,7 @@
  {
   "id": "exe:32fc20",
   "jp": "単なるファウストの玩具であり、#n非力で、それなのにファウストに#n眼をかけられていることに対して#n憎しみすら感じているようだ。#n",
-  "en": "To him you are just Faust’s#nplaything, a weakling, and#nyet Faust has his eye on#nyou. He seems to feel#nsomething close to hatred.#n",
+  "en": "To him you are merely Faust’s#nplaything. That Faust should#nfavor a weakling like you seems#nto fill him with outright hatred.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -2756,7 +2756,7 @@
  {
   "id": "exe:3307d8",
   "jp": "永劫回帰・終焉",
-  "en": "Eternal Return F",
+  "en": "#Scale[0.7]Eternal Return: End",
   "box": "exe_data",
   "max": 15
  },
@@ -2791,14 +2791,14 @@
  {
   "id": "exe:330820",
   "jp": "梓弓・覇軍",
-  "en": "#Scale[0.7]Azusa Bow: Victor",
+  "en": "#Scale[0.7]Azusa Bow: Legion",
   "box": "exe_data",
   "max": 15
  },
  {
   "id": "exe:330830",
   "jp": "梓弓・神威",
-  "en": "#Scale[0.7]Azusa Bow: Kamui",
+  "en": "Azusa Kamui",
   "box": "exe_data",
   "max": 15
  },
@@ -2861,7 +2861,7 @@
  {
   "id": "exe:330928",
   "jp": "那摩蔵",
-  "en": "Namakura",
+  "en": "Dull Blade",
   "box": "exe_data",
   "max": 7
  },
@@ -2945,7 +2945,7 @@
  {
   "id": "exe:3309e0",
   "jp": "妖刀・奈落天",
-  "en": "#Scale[0.7]Naraku the Cursed",
+  "en": "#Scale[0.7]Cursed Narakuten",
   "box": "exe_data",
   "max": 15
  },
@@ -3232,7 +3232,7 @@
  {
   "id": "exe:333b10",
   "jp": "設定を終えます。",
-  "en": "Finish the settings.",
+  "en": "Finish setup.",
   "box": "exe_AD_CgOptInfoTxtSet",
   "max": 23
  },
@@ -3260,7 +3260,7 @@
  {
   "id": "exe:333b80",
   "jp": "一人のキャラを連続再生します。",
-  "en": "Show one character in turn.",
+  "en": "Play a slideshow of one character’s images.",
   "box": "exe_AD_CgOptInfoTxtSet",
   "max": 31
  },
@@ -3309,7 +3309,7 @@
  {
   "id": "exe:333d90",
   "jp": "　 再生を終了しますか？",
-  "en": "　 Stop the playback?",
+  "en": "　 Stop playback?",
   "box": "exe_AD_AdvSubProc",
   "max": 23
  },
@@ -3561,14 +3561,14 @@
  {
   "id": "exe:334cf0",
   "jp": "全セーブデータの有無を取得中",
-  "en": "Checking all save data.",
+  "en": "Checking for save files.",
   "box": "exe_data",
   "max": 31
  },
  {
   "id": "exe:334d10",
   "jp": "１つのセーブデータの存在有無の取得中",
-  "en": "Checking for one save data file.",
+  "en": "Checking for a save file.",
   "box": "exe_data",
   "max": 39
  },
@@ -3666,14 +3666,14 @@
  {
   "id": "exe:335100",
   "jp": "全セーブデータの有無の取得完了",
-  "en": "Finished checking all save data.",
+  "en": "Finished checking for save files.",
   "box": "exe_data",
   "max": 31
  },
  {
   "id": "exe:335120",
   "jp": "１つのセーブデータの存在有無の取得完了",
-  "en": "Finished checking for one save data file.",
+  "en": "Finished checking for a save file.",
   "box": "exe_data",
   "max": 39
  },
@@ -3687,7 +3687,7 @@
  {
   "id": "exe:3351c0",
   "jp": "#Scale[0.76]#Speed[0]#Color[0]不正な処理が行われたので戻ります。#n#Color[1]○#Color[0]ボタンを押してください。",
-  "en": "#Scale[0.76]#Speed[0]#Color[0]An invalid operation was made. Going back.#nPress the #Color[1]○#Color[0] button.",
+  "en": "#Scale[0.76]#Speed[0]#Color[0]Invalid operation. Going back.#nPress the #Color[1]○#Color[0] button.",
   "box": "exe_data",
   "max": 111
  },
@@ -3736,14 +3736,14 @@
  {
   "id": "exe:335480",
   "jp": "#Scale[0.76]#Speed[0]#Color[0]セーブをしないで戻ります。よろしいですか？",
-  "en": "#Scale[0.76]#Speed[0]#Color[0]Go back without saving. Is this all right?",
+  "en": "#Scale[0.76]#Speed[0]#Color[0]Go back without saving?",
   "box": "exe_data",
   "max": 79
  },
  {
   "id": "exe:3354d0",
   "jp": "#Scale[0.76]#Speed[0]#Color[0]ロードをしないで戻ります。よろしいですか？",
-  "en": "#Scale[0.76]#Speed[0]#Color[0]Go back without loading. Is this all right?",
+  "en": "#Scale[0.76]#Speed[0]#Color[0]Go back without loading?",
   "box": "exe_data",
   "max": 79
  },
@@ -3932,7 +3932,7 @@
  {
   "id": "exe:336780",
   "jp": "%sが鑑賞できるようになりました",
-  "en": "%s: now viewable.",
+  "en": "%s unlocked!",
   "box": "exe_STCM2_cglib_movie_set",
   "max": 31
  }

@@ -1154,7 +1154,7 @@
  {
   "id": "112:014b80",
   "jp": "この異常な雰囲気、\n過度な羞恥がそうさせたのだろうか……",
-  "en": "Had the strange atmosphere brought it on, or had\nshe been so very mortified...?",
+  "en": "Could the strange atmosphere, her utter\nmortification, have made it darken so...?",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1434,7 +1434,7 @@
  {
   "id": "112:018130",
   "jp": "「……フン。お前に話す事でもネェが、」",
-  "en": "“...Hmph. Not that it’s anythin’ to tell you, but...”",
+  "en": "“...Hmph. Ain’t any of your business, but...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

@@ -807,7 +807,7 @@
  {
   "id": "113:00f890",
   "jp": "「嫌、いいのさ。言わなかった僕が悪い。\n　それに妹の話を出したのは僕からさ」",
-  "en": "“No, it’s all right. It’s my fault for not telling you.\nBesides, I was the one who brought her up.”",
+  "en": "“No, it’s all right. It’s my fault for not telling you.\nBesides, I was the one who mentioned her.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1940,7 +1940,7 @@
  {
   "id": "113:01dce0",
   "jp": "「本当に僕は駄目だと思うよ」",
-  "en": "“I really am no good at all, I think.”",
+  "en": "“I suppose I really am a bad brother.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3870,7 +3870,7 @@
  {
   "id": "113:037f94",
   "jp": "「”貴方には”\n　悲しい思いをさせてしまうでしょう」",
-  "en": "“‘To you’, I fear, I shall bring sorrow.”",
+  "en": "“I fear it is ‘you’ to whom I shall bring sorrow.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

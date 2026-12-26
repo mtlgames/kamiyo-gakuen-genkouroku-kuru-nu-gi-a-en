@@ -513,7 +513,7 @@
  {
   "id": "SCRIPT/51:024:desc",
   "jp": "水属性最上級魔法。#n巨大な波に飲み込まれる。",
-  "en": "Supreme Water magic. A giant#nwave swallows all.",
+  "en": "Supreme Water magic. Engulfs#nthe target in a giant wave.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -765,7 +765,7 @@
  {
   "id": "SCRIPT/51:042:desc",
   "jp": "対象に怪しいガスを吹き付けて#n対象を麻痺状態にする。",
-  "en": "Sprays the target with a strange#ngas that paralyzes.",
+  "en": "Sprays the target with a strange#nparalytic gas.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -779,7 +779,7 @@
  {
   "id": "SCRIPT/51:043:desc",
   "jp": "対象に麻痺ガスを流して#n周囲の対象を麻痺状態にする。",
-  "en": "Lets loose a numbing gas that#nparalyzes all targets.",
+  "en": "Directs numbing gas at the target#nto paralyze those nearby.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "SCRIPT/51:061:desc",
   "jp": "異常ステータスリセットにする。",
-  "en": "Resets altered stats.",
+  "en": "Clears status ailments.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -1045,7 +1045,7 @@
  {
   "id": "SCRIPT/51:062:desc",
   "jp": "全てを暗黒の渦で包み込み#n恐怖の底へ落とす。",
-  "en": "Wraps everything in a dark#nvortex and casts it into terror.",
+  "en": "A dark vortex engulfs all and#nplunges them into terror.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -1059,7 +1059,7 @@
  {
   "id": "SCRIPT/52:000:desc",
   "jp": "傷の侵食を防ぐ、強力な軟膏。#n味方のＨＰが１００回復する",
-  "en": "A potent salve that keeps wounds#nclean. Restores 100 HP to an ally.",
+  "en": "Prevents wounds from festering.#nRestores 100 HP to an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
@@ -1087,7 +1087,7 @@
  {
   "id": "SCRIPT/52:002:desc",
   "jp": "高位の仙人のみ使用を許された#n軟膏。味方のＨＰが全快する。",
-  "en": "Only the highest hermits may use#nthis. Fully restores an ally’s HP.",
+  "en": "For high-ranking hermits only.#nFully restores an ally’s HP.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
@@ -1255,7 +1255,7 @@
  {
   "id": "SCRIPT/52:014:desc",
   "jp": "医神ヘルメスの名がついた薬。#n味方全体の状態異常が全回復する。",
-  "en": "Named for the god Hermes.#nCures all allies’ ailments.",
+  "en": "Named for Hermes, god of#nhealing. Cures all allies’ ailments.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
@@ -1381,7 +1381,7 @@
  {
   "id": "SCRIPT/52:023:desc",
   "jp": "北欧の雷神の槌……のレプリカ。#n敵単体にベヘモットの効果。",
-  "en": "The thunder god’s hammer#n(replica). Behemot on one foe.",
+  "en": "Thor’s hammer (replica). Casts#nBehemot on one enemy.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
@@ -2200,7 +2200,7 @@
  {
   "id": "SCRIPT/56:000:desc",
   "jp": "鏡子とミチルの強烈な（？）色気#nで金属性攻撃！",
-  "en": "Kyoko and Michiru’s stunning (?)#ncharms make a Metal attack!",
+  "en": "A Metal attack fueled by Kyoko#nand Michiru’s potent (?) charms!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2228,7 +2228,7 @@
  {
   "id": "SCRIPT/56:002:desc",
   "jp": "ミチルが全員からＨＰを吸い取り#nちゃっかり回復する土属性の技",
-  "en": "Michiru drains everyone’s HP and#nslyly heals. Earth technique.",
+  "en": "Earth move. Michiru slyly drains#neveryone’s HP to heal herself!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2242,7 +2242,7 @@
  {
   "id": "SCRIPT/56:003:desc",
   "jp": "双子の絶妙のコンビネーションで#n攻撃！",
-  "en": "The twins attack in perfect#ncombination!",
+  "en": "The twins attack in perfect sync!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2284,7 +2284,7 @@
  {
   "id": "SCRIPT/56:006:desc",
   "jp": "固く結ばれた友情にマドカが加わ#nり更に力を生む火属性の必殺技！",
-  "en": "Madoka joins the bond for an#neven mightier Fire finisher!",
+  "en": "Madoka joins the pair for an even#nstronger Fire finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2298,7 +2298,7 @@
  {
   "id": "SCRIPT/56:007:desc",
   "jp": "一見不仲の二人が力を合わせ更な#nる被害を生む火属性の必殺技！",
-  "en": "Two seeming enemies unite for a#nmore ruinous Fire finisher!",
+  "en": "Seeming rivals unite for even#nmore mayhem! Fire finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2410,7 +2410,7 @@
  {
   "id": "SCRIPT/56:015:desc",
   "jp": "所詮この世は浮世…博打を楽しむ#nごとく発動される木属性必殺技！",
-  "en": "Life is a fleeting dream... A#nWood finisher and a gamble!",
+  "en": "Life is fleeting... A Wood finisher#nfor the thrill of a bet!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2438,7 +2438,7 @@
  {
   "id": "SCRIPT/56:017:desc",
   "jp": "新生マサク・マヴディルによって#n放たれる木属性の必殺技！",
-  "en": "A Wood finisher unleashed by the#nnewborn Masak Mavdil!",
+  "en": "A Wood finisher unleashed by the#nreborn Masak Mavdil!",
   "box": "SCRIPT56_desc",
   "max": 79
  },
@@ -2494,7 +2494,7 @@
  {
   "id": "SCRIPT/56:021:desc",
   "jp": "世を諦観するノインとヒジリによ#nって放たれる必殺技！",
-  "en": "A finisher by Neun and Hijiri, two#nresigned to the world!",
+  "en": "A finisher by Neun and Hijiri,#nwho take the world as it is!",
   "box": "SCRIPT56_desc",
   "max": 79
  }

@@ -905,7 +905,7 @@
  {
   "id": "109:00f26c",
   "jp": "「#Name[3]さんは寄り道などなさらないわね？\n　松子さんはああ仰るけど」",
-  "en": "“#Name[3]-san, you wouldn’t dawdle on the way\nhome, would you? Whatever Matsuko-san may say.”",
+  "en": "“#Name[3]-san, you wouldn’t stop off\nanywhere on your way home, would\nyou? Whatever Matsuko-san may say.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -1714,7 +1714,7 @@
  {
   "id": "109:019ca4",
   "jp": "「君の戦う姿は非常に凛々しい」",
-  "en": "“You are a most gallant sight when you fight.”",
+  "en": "“You cut a most gallant figure in battle.”",
   "box": "dialogue",
   "speaker": "？？？"
  },

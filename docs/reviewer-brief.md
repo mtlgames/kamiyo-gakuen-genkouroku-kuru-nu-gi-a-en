@@ -14,6 +14,10 @@ encoding, width, glossary spellings, honorifics after names and quote marks: jud
 - `"..."` for speech of only dots, straight quotes, `--`; a name replaced by a pronoun; Hepburn without macrons.
 - Lines are limited to about 150 letters, so a reasonable tightening is fine. Jokes may be adapted.
 - Titles use the published English title of the book they quote.
+- Files `exe.json`, `names.json`, `tables.json` hold menus, battle messages, item and skill tables and name tags. Their tag is the kind of
+  text and its limit (letters x lines): a suggestion must fit it. `#n` breaks a line, `%d` and `%s` are filled in by the game and keep the
+  Japanese order. STR MAG DEF LUK and a date with `/` are fixed by the space on screen. Judge these for accuracy (what a skill or item does,
+  who does what to whom, what a prompt asks) and for one name per thing: a skill, item or menu named in a message as it is in its table.
 
 ## Judge
 - Accuracy: mistranslation, omission, addition, wrong speaker or addressee, reversed meaning, wrong subject (Japanese drops it). Quote the

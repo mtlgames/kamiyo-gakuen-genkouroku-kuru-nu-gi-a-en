@@ -370,7 +370,7 @@
  {
   "id": "119:009c88",
   "jp": "「ここにあるのはその残骸でしかない」",
-  "en": "“What is left here is no more than its remains.”",
+  "en": "“All that lies before us now is its tattered remains.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -495,14 +495,14 @@
  {
   "id": "119:00d758",
   "jp": "「驚かずとも、\n　闇に生きる者にとってファウスト率いる」",
-  "en": "“There is no need for surprise. Among those who\nlive in the dark, the organization led by Faust...”",
+  "en": "“There is no need for surprise. Who\namong those that live in the dark does\nnot know Faust’s organization...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "119:00d858",
   "jp": "「マサク・マルヴィルを知らぬ者など\n　いないでしょう」",
-  "en": "“...Masak Mavdil. Surely there is not a soul who has\nnot heard of it.”",
+  "en": "“...Masak Mavdil?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1395,7 +1395,7 @@
  {
   "id": "119:019ae8",
   "jp": "「まぁ、これも全て推測の域を\n　出ないんだけどね」",
-  "en": "“Well, and even that much is\nnothing more than guesswork.”",
+  "en": "“Well, even that’s just a guess, mind you.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1701,7 +1701,7 @@
  {
   "id": "119:01e498",
   "jp": "その時、二人の手が光を帯び始める。\n誰もが何かを感じ口を噤む。",
-  "en": "Just then, their hands began to glow. Everyone\nsensed something, and fell silent.",
+  "en": "Just then, the hands of the fugeki and\nthe miko began to glow. Everyone\nsensed something and fell silent.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1771,14 +1771,14 @@
  {
   "id": "119:01f248",
   "jp": "「…………ひょっとして、\n　あの時と同様では……\n　ないやもしれません」",
-  "en": "“...Perhaps this may... not\nbe the same as that time.”",
+  "en": "“...Then again... mayhap this time is different.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "119:01f440",
   "jp": "「ないやも……ってお前どっちだよ」",
-  "en": "“‘May not be’...? Hey, which is it?”",
+  "en": "“‘Mayhap’...? Hey, which is it?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1792,7 +1792,7 @@
  {
   "id": "119:01f704",
   "jp": "今、ここに二神が再びまみえる＿＿。\n時を超越し、物質を超越した世界。\nそう、ここは神々の深淵……",
-  "en": "Here and now, two gods met once more. A world\nbeyond time, a world beyond matter. Yes, this was\nthe abyss of the gods...",
+  "en": "Here and now, two gods met once more—A world\nbeyond time, a world beyond matter. Yes, this was\nthe Abyss of the gods...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2616,7 +2616,7 @@
  {
   "id": "119:02b61c",
   "jp": "「ええ、この演目に来ないはずはありません。\n　赤姫、……いや、女武道かな。荒事師、\n　若衆方。こちらの役者は揃った」",
-  "en": "“Yes. He would never miss this play. The princess in\nred... no, the lady warrior. The aragoto strongman,\nthe fair youth. Our cast is complete.”",
+  "en": "“Yes. He would never miss this play. The princess in\nred... no, the lady warrior. The swaggering aragoto\nactor, the fair youth. All are here.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2637,7 +2637,7 @@
  {
   "id": "119:02bb6c",
   "jp": "「……。オイ、誰が荒事師だ？」",
-  "en": "“...Oi, who’re ya callin’ an aragoto strongman?”",
+  "en": "“...Oi, who’re ya callin’ an aragoto actor?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3868,7 +3868,7 @@
  {
   "id": "119:03b0b0",
   "jp": "「フフ……それにしても運命とは異なもの。\n　何百年も捜し求めた、一対の欠けた理由が、\n　こんなところで明かされようとは」",
-  "en": "“Heh... Still, fate is a curious thing. To think that\nthe reason half of the pair was missing, which I\nsought for centuries, should be revealed here.”",
+  "en": "“Heh... How curious a thing fate is. For centuries I\nhave sought to know why one of the pair was\nmissing. To think I should find my answer here.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -3882,7 +3882,7 @@
  {
   "id": "119:03b490",
   "jp": "「つまり。\n　巫女と巫覡、片方しか出なかった理由に\n　ついてだ」",
-  "en": "“In other words, the reason why, of the miko and\nthe fugeki, only one ever appeared.”",
+  "en": "“In other words, why only one of the two, the miko\nor the fugeki, appeared in any given age.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },

@@ -2,7 +2,7 @@ files	status	text	screen or reason
 ETC_00105	redrawn	ステータス 装備 アイテム 相性値 使う 整頓 捨てる 貴重品	field menu
 ETC_00107	redrawn	喜 怒 哀 楽	feelings wheel
 ETC_00109	redrawn	封	status icon: a padlock
-ETC_00112	redrawn	アイテム 装備 所持 購入金額 売却金額	shop column heads
+ETC_00112	redrawn	アイテム 装備 所持 購入金額 売却金額	shop column heads (装備 / 所持 is EQUIPPED / HELD)
 ETC_00115	redrawn	名前入力 姓 名 決定 削除 初期 戻る	name entry buttons (the sheet's 名前入力 heading is never drawn: the screen's heading is in ETC_00205 and 00208)
 ETC_00117	redrawn	セーブ ロード オプション タイトルへ 戻る	system bar in the story
 ETC_00120	redrawn	オート 強制スキップ 既読スキップ 音声再生	marks on the message window and the backlog

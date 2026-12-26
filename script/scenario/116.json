@@ -211,7 +211,7 @@
  {
   "id": "116:0071d4",
   "jp": "「……大丈夫でしょう、きっと」",
-  "en": "“...It will be all right. Most likely.”",
+  "en": "“...It will be all right. I’m sure of it.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -895,7 +895,7 @@
  {
   "id": "116:012b30",
   "jp": "何処にそんな体力を残していたのか\n判らないほどの素早さで私に\n掴みかかろうとした。",
-  "en": "It lunged to seize me, so swiftly that I could not\nthink where it had been keeping such strength.",
+  "en": "It lunged to seize me so swiftly that I wondered how\nit could have had such strength left.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1420,7 +1420,7 @@
  {
   "id": "116:018388",
   "jp": "「悲劇は時に\n　喜劇となりうる可能性を秘める」",
-  "en": "“A tragedy holds within it the possibility that it\nmay, at times, become a comedy.”",
+  "en": "“Even a tragedy may, at times, become a comedy.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

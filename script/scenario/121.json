@@ -797,7 +797,7 @@
  {
   "id": "121:0111e4",
   "jp": "「ばーか」",
-  "en": "“Oh, shut up.”",
+  "en": "“You dooope.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -811,7 +811,7 @@
  {
   "id": "121:011a34",
   "jp": "「花に宿りし精霊よ。美しき薔薇は秘事。\n　あらゆる事象をその花片（ベール）に隠す」",
-  "en": "“O spirit that dwells within the flower. The beautiful\nrose is a secret, hiding every phenomenon beneath\nthe veil of its petals.”",
+  "en": "“O spirit that dwells within the flower.\nThe beautiful rose is a secret, hiding all\nthings beneath the veil of its petals.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -2207,7 +2207,7 @@
  {
   "id": "121:024be4",
   "jp": "「#Name[1]は、俺らの大切な友人だ。\n　絶対に返してくれよ！」",
-  "en": "“#Name[1] is a dear friend of ours. Make sure you\nbring him back to us!”",
+  "en": "“#Name[1]’s our friend. He means a lot to us.\nPromise you’ll bring him home, no matter what!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },

@@ -382,7 +382,7 @@
  {
   "id": "110:00939c",
   "jp": "近代化されてから定められた休日の今日は、\n生徒の姿は見当たらない。皆、家で良妻賢母と\nなるべく母の手伝いをしているのだろうか。",
-  "en": "Today was a holiday of the new age, and no pupils\nwere in sight. Were they all at home helping, to\nbecome good wives and wise mothers?",
+  "en": "On this holiday of the new age, no pupils were in\nsight. Were they all home helping their mothers,\nlearning to be good wives and wise mothers?",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1496,7 +1496,7 @@
  {
   "id": "110:017aec",
   "jp": "「……#Name[4]、すまない。\n　リョウは悪い子ではないのだが\n　少々人見知りで……」",
-  "en": "“...I’m sorry, #Name[4]. Ryo isn’t a bad boy, he’s\njust a little timid around strangers...”",
+  "en": "“...I’m sorry, #Name[4]. Ryo isn’t a bad boy. He’s\njust a little timid around strangers...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1664,7 +1664,7 @@
  {
   "id": "110:01990c",
   "jp": "「リョウは本当に優れた術者だ。\n　特に索敵能力はずば抜けている。\n　君の助けになってくれるだろう」",
-  "en": "“Ryo is a truly gifted adept. At sensing the enemy,\nabove all, he’s in a class of his own. He’ll be a\ngreat help to you.”",
+  "en": "“Ryo is a truly gifted adept. He’s in a class of his\nown when it comes to sensing the enemy. He’ll be a\ngreat help to you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

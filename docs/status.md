@@ -20,14 +20,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
   keyboard, the boot fix that an edited executable needs, and wider stack buffers for menu text (`tools/frames.py`: long
   English lists crashed the game). `tools/marker.py` shows every string's id; all 54 scenes boot on it.
   `docs/boxes.tsv` has 51 measured boxes; `tools/textboxes.py` is the width gate.
-  Phase 6 translation (2026-12-26): all 9,651 entries in English, line reviews and up to five story-review rounds by
-  the review agent applied (reports and verdicts in `work/qa/story/`, not in git; the last wording fixes were not
-  reviewed again). `tools/batches.py lint|fix|chapters`, `tools/review.py`. Text in pictures: `docs/graphics.tsv` lists
-  every picture and what was done; `tools/gfx.py` and `tools/signs.py` redraw them, `tools/movies.py` makes the
+  Phase 6 translation (2026-12-26): of 9,651 entries 9,333 are in English, 317 stay Japanese (debug and test files no
+  player reaches, `script/keep_jp.txt`) and 1 is a blank place name (`006:0032e4`). Text in pictures: `docs/graphics.tsv`
+  lists every picture and what was done; `tools/gfx.py` and `tools/signs.py` redraw them, `tools/movies.py` makes the
   opening's song card and the endings' credits. `tools/phase6_check.py` is the phase's check.
+  Phase 6 after its outside review (2026-12-26): every English line has been reviewed in the wording it has now, the
+  1,061 menu, table and name lines that had been left out included; all 22 chapters are `ok` (reports and the texts
+  they judged in `work/qa/story/reports/`, not in git). Redraws and credits use open fonts only (D12).
+- **After any script edit:** `batches.py lint`, `batches.py chapters`, `batches.py rest`, `review.py lines rNNN` and
+  `review.py story` (only what changed runs, about 5 minutes), `review.py findings --minor`, then `qa_gate.py init
+  work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"` and `review.py verdicts`. Findings not followed go
+  in `docs/rulings.tsv`.
 - **Next:** phase 7: the build puts everything in already (`tools/build.py`). Make the one-command check cover the built
-  image (writes only where allowed) and tick off what it finds; there is no `docs/polish.md` because every reviewer
-  suggestion was applied or ruled out. Text limits to keep when editing:
+  image (writes only where allowed) and tick off what it finds. `docs/polish.md` holds the Minor findings of the last
+  review round: fix or waive all of them in one go, then review the edited chapters once more as above. Text limits to
+  keep when editing:
   - `#n` breaks lines in tables and executable strings, `\n` in dialogue. `#Name[n]` is at most 100 pixels.
   - Battle messages: the widest member or enemy name plus the message must fit 415 pixels, so keep both short.
   - 力 魔 防 運 have room for about three letters (STR, MAG, DEF, LUK: the battle messages already use these).
@@ -35,14 +42,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - The player's name: up to 10 letters.
 - **Notes for later phases:** no official English title and no earlier English patch found (web search, 2026-12-26).
   `0x334000` (the save's name in the console's browser) needs full-width Shift-JIS. Finished movies are kept in
-  `build/movies/`; any edit to `tools/movies.py`, `tools/gfx.py` or the credit tables in `gfx/` makes the next build
-  encode all five again (the two Taisho endings side by side took six minutes), so do not edit those while a build runs.
+  `build/movies/`; any edit to `tools/movies.py`, the lettering functions of `tools/gfx.py` or the credit tables in
+  `gfx/` makes the next build encode all five again (about ten minutes), so do not edit those while a build runs.
 - **Regenerating phase 5's proof shots** (`work/qa/shots/boxes/`, not in git; the check needs them):
-  `python -X utf8 tools/marker.py`, then `tools/debug/regen.py --rom build/marker.iso --out work/marker --jobs 10`, then
+  `python -X utf8 tools/marker.py`, then `tools/debug/regen.py --rom build/marker.iso --out work/marker` (4 at once), then
   `tools/debug/explore.py tools/debug/boxes.json`. `tools/debug/stress.json` looks at the `--fill 2` and `--torture` builds.
 - **Look at in phase 8:** where the endings' Japanese credits were painted out, faint smudges remain in places (the red
   moon's edge in the modern endings, clouds and fan in the Taisho ones). Of the English build only title, name entry,
-  shop, map menu and two endings have been seen in the emulator so far.
+  shop, status, item menu, map menu, battle and two endings have been seen in the emulator so far.
 - **Not built yet:** a save editor (`tools/debug/save.py`); phase 8's stress saves need one, or RAM pokes in warp.lua
   (`RICH=1` fills the party, items and skills). The string viewer covers dialogue lines only.
 - **Open bugs:** none known. Seen once, not explained: on 2026-12-26 the emulator quit in `name_entry` on the marker
