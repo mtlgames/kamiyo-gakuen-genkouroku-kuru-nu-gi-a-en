@@ -18,6 +18,14 @@ patch and hangs on black. `asm/engine.asm` gives `initMedia` a static 64-byte al
 - `#` starts a code only before a letter; `engine.encode` sends a real `#` as 0xA7. The font had ¥ on `\` and nothing
   on `` ` ``: both have new glyphs.
 - Draw-flag table 0x229ce0: 0xFF = advance without drawing.
+- **Advances are rounded per character** (**verified**, `engine.advance`): a one-byte glyph moves the pen
+  `trunc(half_width * scale * 0.5 + 0.5)` pixels, a two-byte one `trunc(25 * scale)`. A width check that adds
+  fractions first undercounts. The space is 14 half pixels (15 drew as 8 px and pushed 223 rows past 560).
+- The scale: window factor (1.0; op_game .949, op_skip .899, memory card frame 1.25) times the string's `#Scale`.
+  `textlog` runs write it to `drawscale.tsv`; `docs/boxes.tsv` has it as `scale=` per group.
+- Full player names (two names of up to 100 px) don't fit most windows: `FitName` (asm) measures them and, only when
+  too wide, prints them at a smaller `#Scale`, setting the window's scale back behind (line pitch follows the scale).
+  Budgets: 155 px before "LV" (status), 182 px beside the HP column (item use), affinity and Stonehenge.
 - `#T[n]` (ours) prints long text n, for strings that don't fit their field.
 - Font windows: 0x13d0560, 64 entries of 0x118 bytes: u16 used, name +2, x +0x2c, y +0x30, text x +0x34, text y +0x38,
   w +0x40, h +0x44 (floats). `TEXTLOG=1` in `warp.lua` logs them.

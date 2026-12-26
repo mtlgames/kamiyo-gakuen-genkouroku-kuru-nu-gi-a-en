@@ -85,7 +85,7 @@
  {
   "id": "106:005a58",
   "jp": "「いや、うん、まあ楽しい事ではあるんだけど\n　よ、そんなに無邪気に喜ばれると、俺もどう\n　切り出して良いかわかんねェよ……」",
-  "en": "“Uh, yeah, I mean, it’s good news and\nall, but when you’re grinning at me like\nthat, I dunno how to bring it up...”",
+  "en": "“Uh, yeah, I mean, it’s good news and\nall, but when you’re grinning at me\nlike that, I dunno how to bring it up...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -631,7 +631,7 @@
  {
   "id": "106:00bcb8",
   "jp": "………。\nこういう時はどうしたらいいか分からない。\nとりあえず、二人に暖かい視線を送った。",
-  "en": "... I had no idea what to do at a time\nlike this. So for now, I just watched\nthe two of them with a smile.",
+  "en": "... I had no idea what to do at a time like this. So\nfor now, I just watched the two of them with a smile.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -791,7 +791,7 @@
  {
   "id": "106:00d9ec",
   "jp": "「ふーっ。なんとかなったな。\n　さっきのは一体何だったんだ？」",
-  "en": "“Phew. Looks like we pulled through. What on\nearth were those things just now?”",
+  "en": "“Phew. Looks like we pulled through. What on earth\nwere those things just now?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -943,7 +943,7 @@
  {
   "id": "106:00f69c",
   "jp": "そして、映画のワンシーンの様に手を\n振りながら去って行く。そのキザっぽい\n仕草が、サマになっている。",
-  "en": "Then he walked off with a wave, like a\nscene out of a movie. It was a showy\ngesture, but on him it looked good.",
+  "en": "Then he walked off with a wave, like\na scene out of a movie. It was a showy\ngesture, but on him it looked good.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1935,7 +1935,7 @@
  {
   "id": "106:01b998",
   "jp": "先を話そうとした鏡子をアツシは\n手で制すると辺りを窺った。",
-  "en": "Kyoko was about to go on, but Atsushi raised a\nhand to stop her and scanned our surroundings.",
+  "en": "Kyoko was about to go on, but Atsushi raised a hand\nto stop her and scanned our surroundings.",
   "box": "dialogue",
   "speaker": ""
  },

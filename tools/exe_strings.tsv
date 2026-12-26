@@ -281,7 +281,7 @@
 32cc40	ui	%sが%sを使った！
 32cca0	ui	%sが魅了から回復！
 32cd00	debug	リスト更新
-32cd10	debug%sに%sを使ったよ
+32cd10	debug	%sに%sを使ったよ
 32cd28	debug	リスト更新なし
 32cd40	debug	使う必要ないよ！
 32cd90	ui	#Scale[0.8]貴重品は持ってません

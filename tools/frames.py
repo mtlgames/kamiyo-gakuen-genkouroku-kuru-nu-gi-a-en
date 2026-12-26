@@ -9,7 +9,7 @@ import struct
 BASE = 0xFFF80  # file offset = va - BASE
 
 # {function: (name, bytes added, offsets where a text buffer ends)}
-NAMES_6, NAMES_8, INFO, LOG, DESC, NAME = 0x100, 0x80, 0x100, 0x60, 0x60, 0x40
+NAMES_6, NAMES_8, INFO, LOG, DESC, NAME, PARTY = 0x100, 0x80, 0x100, 0x60, 0x60, 0x40, 0x100
 GROW = {
     # six names in a battle window (80 bytes)
     0x1B2720: ("SkillWinMake", NAMES_6, (0x100,)), 0x1B2470: ("SkillWinUpdate", NAMES_6, (0x60,)),
@@ -46,7 +46,8 @@ GROW = {
     0x1C7210: ("StaPlayerNameWinMake", NAME, (0x100,)), 0x1C6D90: ("StaPlayerNameWinUpdate", NAME, (0xD0,)),
     0x1C5790: ("StaSkillNameWinMake", NAME, (0x100,)), 0x1C52A0: ("StaSkillNameWinUpdate", NAME, (0x120,)),
     0x1C17D0: ("StaYesnoWinMake", NAME, (0x110,)),
-    0x1C20E0: ("StaItemUseWinMake", NAME, (0x1B0,)), 0x1C1F30: ("StaItemUseWinUpdate", NAME, (0x1C0,)),
+    # six names with the #Scale codes FitName adds to the wide ones
+    0x1C20E0: ("StaItemUseWinMake", PARTY, (0x1B0,)), 0x1C1F30: ("StaItemUseWinUpdate", PARTY, (0x1C0,)),
 }
 SP = 29
 LOADS_AND_STORES = {*range(0x1A, 0x1C), 0x1E, 0x1F, *range(0x20, 0x2F), 0x31, 0x35, 0x36, 0x37, 0x39, 0x3D, 0x3E, 0x3F}

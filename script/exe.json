@@ -885,7 +885,7 @@
  {
   "id": "exe:32c800",
   "jp": "誄が心配して#n渡してくれたお守り。",
-  "en": "Rui was worried about you, so#nshe gave you this charm.",
+  "en": "Rui was worried about you, so she#ngave you this charm.",
   "box": "exe_data",
   "max": 39
  },
@@ -1566,7 +1566,7 @@
  {
   "id": "exe:32e570",
   "jp": "同情心から、任務の邪魔をしない#nことを前提として、力になりたい#nと思っているが少し足手纏いに感#nじている節もあるようだ。#n",
-  "en": "Out of sympathy he wants to#nhelp, as long as you stay out#nof the way of the mission.#nHe also seems to find you#nsomething of a burden.#n",
+  "en": "Out of sympathy he wants to help,#nas long as you stay out of the way#nof the mission. He also seems to#nfind you something of a burden.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1615,7 +1615,7 @@
  {
   "id": "exe:32e8f0",
   "jp": "この事態に強い責任を感じ、また#n申し訳なく思っている。この状況#nを打破するためなら何でも協力し#nようと思っているようだ。#n",
-  "en": "He feels deeply responsible for all#nthis, and sorry too. He seems#nready to do anything to help you#nget through it.#n",
+  "en": "He feels deeply responsible for#nall this, and sorry too. He seems#nready to do anything to help you#nget through it.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1629,7 +1629,7 @@
  {
   "id": "exe:32ea00",
   "jp": "一緒に行動するうちに単なる友情#nではなく、どんな事でも二人なら#nば乗り越えられるような友情を感#nじているようだ。#n",
-  "en": "It is more than simple friendship#nnow. He feels that the two of you#ncould overcome anything at all,#nas long as you are together.#n",
+  "en": "It is more than simple friendship#nnow. He feels that the two of you#ncould overcome anything at all, as#nlong as you are together.#n",
   "box": "exe_data",
   "max": 119
  },
@@ -1643,14 +1643,14 @@
  {
   "id": "exe:32eb00",
   "jp": "深淵と呼ばれる組織のメンバー。#nルックスと自称豊満なバストが#n自慢の深淵のお色気担当。#n男の子に見境ない性格らしい。",
-  "en": "The resident bombshell of the#nAbyss. She is proud of her looks#nand what she calls her ample#nbust. No boy is safe from her.",
+  "en": "The resident bombshell of the#nAbyss. She is proud of her looks#nand what she calls her ample bust.#nNo boy is safe from her.",
   "box": "exe_data",
   "max": 119
  },
  {
   "id": "exe:32eb80",
   "jp": "偶然出会ったとはいえ、一連の流#nれから運命的な繋がりを感じてい#nる。何か特別な感情が芽生える予#n感を一方的に感じているようだ。#n",
-  "en": "You met by chance, yet she#nsenses the hand of fate in it all.#nShe has a feeling something#nspecial may blossom, though she#nalone seems to think so.#n",
+  "en": "You met by chance, yet she senses#nthe hand of fate in it all. She has#na feeling something special may#nblossom, though she alone seems#nto think so.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1678,7 +1678,7 @@
  {
   "id": "exe:32ed90",
   "jp": "優しく強い理想の男性として、完#n全に心を奪われ、虜となっている#n状態だ。望めばすぐにでも特別な#n関係に発展するだろう。#n",
-  "en": "You are her ideal man, strong#nand kind, and you have#nstolen her heart completely.#nSay the word and the two of#nyou could be a couple.#n",
+  "en": "You are her ideal man, strong#nand kind, and you have stolen#nher heart completely. Say the#nword and the two of you could#nbe a couple.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1727,7 +1727,7 @@
  {
   "id": "exe:32f070",
   "jp": "深淵と呼ばれる組織のメンバー。#n満月の双子の弟で、#nいつも行動を共にしている。#n姉同様、かなりの毒吐き。",
-  "en": "A member of the organization#ncalled the Abyss. Michiru’s#nyounger twin brother, and always#nat her side. Every bit as#nvenomous as his sister.",
+  "en": "A member of the organization#ncalled the Abyss. Michiru’s#nyounger twin brother, and always#nat her side. Every bit as venomous#nas his sister.",
   "box": "exe_data",
   "max": 111
  },
@@ -1762,7 +1762,7 @@
  {
   "id": "exe:32f240",
   "jp": "すっかり心を許す満月の様子を見#nて、自分がもしもいなくなっとし#nたら満月の面倒を見ることを頼み#nたいと思っているようだ。#n",
-  "en": "He sees how completely#nMichiru trusts you, and wants#nto ask you to look after her#nif he should ever be gone.#n",
+  "en": "He sees how completely#nMichiru trusts you, and wants#nto ask you to look after her if#nhe should ever be gone.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1776,7 +1776,7 @@
  {
   "id": "exe:32f330",
   "jp": "自分の若い頃と重ね、懐かしく見#nている。深淵メンバーとあわせ#n若さゆえに希望と過信に溢れそれ#nゆえ危なっかしいと感じている。#n",
-  "en": "You bring back fond memories of#nhis youth. He worries that you#nand the Abyss members are#nyoung, full of hope and far too#nsure of yourselves.#n",
+  "en": "You bring back fond memories of#nhis youth. He worries that you and#nthe Abyss members are young, full#nof hope and far too sure of#nyourselves.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1811,7 +1811,7 @@
  {
   "id": "exe:32f5d0",
   "jp": "奥ゆかしき日本古来の女子となる#nべく神代女学校に通う女子生徒。#n良妻賢母を目指して勉学と#n家事を手伝う日々を送っていた。",
-  "en": "A student of Kamiyo Girls’#nSchool, where girls become#nproper ladies of Japan. She#nstudied and kept house to be a#ngood wife and wise mother.",
+  "en": "A student of Kamiyo Girls’#nSchool, where girls become proper#nladies of Japan. She studied and#nkept house to be a good wife and#nwise mother.",
   "box": "exe_data",
   "max": 127
  },
@@ -1832,7 +1832,7 @@
  {
   "id": "exe:32f750",
   "jp": "戦闘での活躍からかジャンヌ・ダ#nルクの再来のような凛々しい女性#nだと感じている。またモダンな大#n正の女性とも思っているようだ。#n",
-  "en": "In battle he finds you as gallant#nas Joan of Arc reborn. He also#nseems to think of you as a#nmodern woman of Taisho.#n",
+  "en": "In battle he finds you as gallant#nas Joan of Arc reborn. He also#nseems to think of you as a modern#nwoman of Taisho.#n",
   "box": "exe_data",
   "max": 135
  },
@@ -1909,7 +1909,7 @@
  {
   "id": "exe:32fc20",
   "jp": "単なるファウストの玩具であり、#n非力で、それなのにファウストに#n眼をかけられていることに対して#n憎しみすら感じているようだ。#n",
-  "en": "To him you are merely Faust’s#nplaything. That Faust should#nfavor a weakling like you seems#nto fill him with outright hatred.#n",
+  "en": "To him you are merely Faust’s#nplaything. That Faust should favor#na weakling like you seems to fill#nhim with outright hatred.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1930,7 +1930,7 @@
  {
   "id": "exe:32fd90",
   "jp": "危なっかしく、眼を離すことがで#nきないとは本人の弁。護りたいと#n思い始めているがその感情が何か#n聖にはわかっていない。#n",
-  "en": "You are so reckless he can’t take#nhis eyes off you, or so he says.#nHe wants to protect you, but#ndoesn’t know what that feeling is.#n",
+  "en": "You are so reckless he can’t take#nhis eyes off you, or so he says. He#nwants to protect you, but doesn’t#nknow what that feeling is.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1944,7 +1944,7 @@
  {
   "id": "exe:32fea0",
   "jp": "同じ神代學園高等学校２年生。#n好奇心が大盛で、噂話が大好き。#n最近噂の検証にハマっている。#nかなりのトラブルメーカー。",
-  "en": "Also a second-year at Kamiyo#nAcademy. Brimming with#ncuriosity and mad about rumors,#nhe is hooked on verifying them. A#nborn troublemaker.",
+  "en": "Also a second-year at Kamiyo#nAcademy. Brimming with curiosity#nand mad about rumors, he is#nhooked on verifying them. A born#ntroublemaker.",
   "box": "exe_data",
   "max": 119
  },
@@ -2840,7 +2840,7 @@
  {
   "id": "exe:3308e0",
   "jp": "梓弓・神威【漆】",
-  "en": "Azusa Kamui VII",
+  "en": "#Scale[0.8]Azusa Kamui VII",
   "box": "exe_data",
   "max": 23
  },

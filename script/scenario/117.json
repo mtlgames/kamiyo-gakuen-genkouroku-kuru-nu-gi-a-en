@@ -435,7 +435,7 @@
  {
   "id": "117:00aa04",
   "jp": "「死体など絵に描いたものだと、\n　まだ判らないのか？」",
-  "en": "“Do you still not understand that a corpse is no\nmore than a painted picture?”",
+  "en": "“Do you still not understand that a corpse is no more\nthan a painted picture?”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -638,7 +638,7 @@
  {
   "id": "117:00d6a0",
   "jp": "「伯爵は、#Name[2]の手を\n　取り戻すおつもりですか？」",
-  "en": "“Count, do you mean to get\n#Name[2]’s hand back?”",
+  "en": "“Count, do you mean to get #Name[2]’s hand back?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -841,7 +841,7 @@
  {
   "id": "117:010284",
   "jp": "「へぇ～。\n　伯爵は随分と、ファウストについて\n　お詳しいのですね」",
-  "en": "“Oh myyy. You know an awful lot about Faust,\ndon’t you, Count?”",
+  "en": "“Oh myyy. You know an awful lot\nabout Faust, don’t you, Count?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -932,7 +932,7 @@
  {
   "id": "117:011d48",
   "jp": "「神代町に７つの陣の基点を創った」",
-  "en": "“I have created the seven base points of the circle\nin Kamiyo Town.”",
+  "en": "“I have created the seven base points\nof the circle in Kamiyo Town.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -946,7 +946,7 @@
  {
   "id": "117:011f10",
   "jp": "「そして、エネルギーは神代町の中心、\n　トウキョウ塔へと蓄えられるだろう」",
-  "en": "“The energy will then gather at the center of\nKamiyo Town, in Tokyo Tower.”",
+  "en": "“The energy will then gather at the center of Kamiyo\nTown, in Tokyo Tower.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1336,7 +1336,7 @@
  {
   "id": "117:01b24c",
   "jp": "「あれ、本当だ。妖魔退治でもしてやっか！」",
-  "en": "“Hey, you’re right. Wanna\ndo a little yoma huntin’?”",
+  "en": "“Hey, you’re right. Wanna do a little yoma huntin’?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "117:02506c",
   "jp": "二人の恨みがましい声がいつまでも\n聞こえていたような気がした……。",
-  "en": "It felt as if we could hear their resentful voices for\na long, long time...",
+  "en": "It felt as if we could hear their resentful voices for a\nlong, long time...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2452,7 +2452,7 @@
  {
   "id": "117:02e5d8",
   "jp": "「オジさん。\n　私、オジさんが、またお店をやれる様に、\n　いっぱい悪いヤツを倒すよ」",
-  "en": "“Mister. I’m gonna beat up lots and lots of bad\nguys, so you can open your shop again.”",
+  "en": "“Mister. I’m gonna beat up lots and lots of bad guys,\nso you can open your shop again.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2599,7 +2599,7 @@
  {
   "id": "117:0301bc",
   "jp": "妖魔達は料理について真剣に\n議論をしている。どうやら長い事、\n論議がなされている様だ。",
-  "en": "The yoma were having a serious debate\nabout cooking. By the look of it, they\nhad been at it for quite a while.",
+  "en": "The yoma were having a serious\ndebate about cooking. By the look of\nit, they had been at it for quite a while.",
   "box": "dialogue",
   "speaker": "妖魔Ｂ"
  },
@@ -2844,7 +2844,7 @@
  {
   "id": "117:0340dc",
   "jp": "「そうだ、ゴミ箱に戻った方がいい」",
-  "en": "“Yeah, you’re better off\ngoin’ back in the trash bin.”",
+  "en": "“Yeah, you’re better off goin’ back in the trash bin.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3166,7 +3166,7 @@
  {
   "id": "117:038124",
   "jp": "名残惜しいがいつまでも\nここにいるわけにはいかない……",
-  "en": "I hated to leave, but we\ncouldn’t stay here forever...",
+  "en": "I hated to leave, but we couldn’t stay here forever...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -3299,7 +3299,7 @@
  {
   "id": "117:0399f4",
   "jp": "「違う。止めないさ。\n　だけど、一番辛いのはお前じゃない。\n　#Name[2]だ」",
-  "en": "“No. I won’t stop you. But you’re not the one\nhurting the most. #Name[2] is.”",
+  "en": "“No. I won’t stop you. But you’re not the one hurting\nthe most. #Name[2] is.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -3612,7 +3612,7 @@
  {
   "id": "117:03e638",
   "jp": "「しどい、\n　それじゃただの研究じゃないですか……」",
-  "en": "“That’s meeean. You’re just\nusin’ me for research...”",
+  "en": "“That’s meeean. You’re just usin’ me for research...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3787,7 +3787,7 @@
  {
   "id": "117:041374",
   "jp": "そして、強固だった歪みの一部が障壁を\n崩壊へと導いた。\n衝撃と共に、外から凄い風圧が入ってくる。",
-  "en": "Then part of that once-solid distortion gave way\nand brought the whole wall down. With the shock, a\ntremendous blast of wind rushed in from outside.",
+  "en": "Then part of that once-solid distortion gave way and\nbrought the whole wall down. With the shock, a\ntremendous blast of wind rushed in from outside.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3892,7 +3892,7 @@
  {
   "id": "117:042da0",
   "jp": "「ふん、調子に乗らんことだ」",
-  "en": "“Hmph. You would do well\nnot to get carried away.”",
+  "en": "“Hmph. You would do well not to get carried away.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -4186,21 +4186,21 @@
  {
   "id": "117:047670",
   "jp": "「でも日数が合わない気がする……？」",
-  "en": "“But the number of days\ndoesn’t seem to add up...?”",
+  "en": "“But the number of days doesn’t seem to add up...?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "117:0477e0",
   "jp": "「さて、ではこの辺りでご飯にしようと\n　思うんだけど、いいかな？」",
-  "en": "“Well then, I’m thinking we grab a bite around\nhere. That all right with you?”",
+  "en": "“Well then, I’m thinking we grab a bite around here.\nThat all right with you?”",
   "box": "dialogue",
   "speaker": "宝生"
  },
  {
   "id": "117:047890",
   "jp": "この状況でよく食欲なんて湧くな……\nそうつっこむよりも先に賞賛の声が\n聞こえる。",
-  "en": "How could anyone work up an appetite in a\nsituation like this...? Before I could say so, I heard\ncries of admiration.",
+  "en": "How could anyone work up an appetite\nin a situation like this...? Before I could\nsay so, I heard cries of admiration.",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -4478,7 +4478,7 @@
  {
   "id": "117:04bed8",
   "jp": "「ふふん、少なくともあんたに\n　言われるよりかはマシよ」",
-  "en": "“Hee hee. It’s better than taking\nthem from you, at least.”",
+  "en": "“Hee hee. It’s better than\ntaking them from you, at least.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -4639,7 +4639,7 @@
  {
   "id": "117:04d6ec",
   "jp": "その拳が当たるすれすれでひらりと……\n消える。妖魔の腕は、空を切り、そして……",
-  "en": "and a hair’s breadth from the yoma’s fist, he\nslipped away... vanished. The yoma’s arm cut\nthrough empty air, and then...",
+  "en": "and a hair’s breadth from the yoma’s fist, he slipped\naway... vanished. The yoma’s arm cut through\nempty air, and then...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4674,7 +4674,7 @@
  {
   "id": "117:04dd98",
   "jp": "宝生の戦い方は圧倒的で、完璧だ。\n一部の隙もなく、芸術的ですらある。",
-  "en": "Hosho was unstoppable. He never left\na single opening. Watching him fight\nwas like watching a work of art.",
+  "en": "Hosho was unstoppable. He never\nleft a single opening. Watching him\nfight was like watching a work of art.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4702,7 +4702,7 @@
  {
   "id": "117:04e12c",
   "jp": "これが、妖魔狩人……。\n一部の狂いもない劇に妖魔はただただ\n命を散らす……",
-  "en": "So this was the Yoma Hunter... In a play without\nthe slightest slip, the yoma could only perish...",
+  "en": "So this was the Yoma Hunter... In a play without the\nslightest slip, the yoma could only perish...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -5446,7 +5446,7 @@
  {
   "id": "117:05c434",
   "jp": "「あぁ、どうやら、この時代では無い様だ。\n　また大正に連絡して、\n　どうにかしてもらおう」",
-  "en": "“Yeah, and it doesn’t seem to be from this era.\nLet’s contact the Taisho era again and have them\ndo something about it.”",
+  "en": "“Yeah, and it doesn’t seem to be from this era. Let’s\ncontact the Taisho era again and have them do\nsomething about it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },

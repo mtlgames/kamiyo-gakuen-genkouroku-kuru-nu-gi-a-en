@@ -447,7 +447,7 @@
  {
   "id": "126:00d734",
   "jp": "「イテテ、おーい、#Name[2]！\n　早く出発するぜ！」",
-  "en": "“Ow, ow! Heeey, #Name[2]!\nLet’s get goin’ already!”",
+  "en": "“Ow, ow! Heeey, #Name[2]! Let’s get goin’ already!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -580,7 +580,7 @@
  {
   "id": "126:00f2d8",
   "jp": "皆が探している事を告げると\nミチルは首を振った。",
-  "en": "When I told her that everyone was looking for\nthem, Michiru shook her head.",
+  "en": "When I told her that everyone was looking for them,\nMichiru shook her head.",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -698,7 +698,7 @@
  {
   "id": "126:010a00",
   "jp": "「……くやしいけどわたしは弱い。\n　三日月がいないことに耐えられない」",
-  "en": "“...I hate it, but I’m weak. I can’t bear it without\nthe real Kakeru.”",
+  "en": "“...I hate it, but I’m weak. I can’t\nbear it without the real Kakeru.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -838,7 +838,7 @@
  {
   "id": "126:012fec",
   "jp": "「グオォォォ。\n　人の力がよもやここまでとは……」",
-  "en": "“Groooar... That the power of\nman should reach as far as this...”",
+  "en": "“Groooar... That the power of man\nshould reach as far as this...”",
   "box": "dialogue",
   "speaker": "サマエル"
  },
@@ -950,7 +950,7 @@
  {
   "id": "126:014b48",
   "jp": "「否。\n　時にデヴィルは、真実を語ることがある。\n　軽視する訳にもいくまい」",
-  "en": "“Nay. There are times when a devil speaks the\ntruth. We can hardly make light of it.”",
+  "en": "“Nay. There are times when a devil speaks the truth.\nWe can hardly make light of it.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1139,7 +1139,7 @@
  {
   "id": "126:017cfc",
   "jp": "「あたかも其処に、ファウストが立つのが、\n　分かっていたよう様だな」",
-  "en": "“It is quite as though someone had known that\nFaust would stand in that very spot.”",
+  "en": "“It is quite as though someone had known that Faust\nwould stand in that very spot.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1258,7 +1258,7 @@
  {
   "id": "126:01938c",
   "jp": "「この話は、真しやかに伝われし伝説……。\n　この闇の世界に生きる者で、\n　知らぬ者などいない」",
-  "en": "“The tale is a legend, passed down as though it\nwere the truth... Among those who live in this world\nof darkness, there is none who does not know it.”",
+  "en": "“The tale is a legend, passed down as though it were\nthe truth... Among those who live in this world of\ndarkness, there is none who does not know it.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },

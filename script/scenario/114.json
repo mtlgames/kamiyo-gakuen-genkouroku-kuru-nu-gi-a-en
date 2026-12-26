@@ -155,7 +155,7 @@
  {
   "id": "114:005aac",
   "jp": "「魔力の高い者が”巫覡”の代わりが\n　出来る……そう知ったとしたら貴方は\n　どうしますか？」",
-  "en": "“One of great magical power can stand in for the\n‘fugeki’... If you were to learn that this was so,\nwhat would you do?”",
+  "en": "“One of great magical power can stand\nin for the ‘fugeki’... If you were to learn\nthat this was so, what would you do?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -400,7 +400,7 @@
  {
   "id": "114:00945c",
   "jp": "人の気配がまるでない。ふとヒジリの\n目線の先を見ると、草臥れたぬいぐるみ\nが落ちている……。",
-  "en": "There was no sign of a living soul.\nFollowing Hijiri’s gaze, she saw a worn-out\nstuffed toy lying on the ground...",
+  "en": "There was no sign of a living soul.\nFollowing Hijiri’s gaze, she saw a\nworn-out stuffed toy lying on the ground...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -470,7 +470,7 @@
  {
   "id": "114:009fe4",
   "jp": "ここでいつも遊んでいた子供達は\n皆家で息を潜めているのだろう……。\n……妖魔はいないようだ。",
-  "en": "The children who were always playing here must all\nbe at home, holding their breath. ...There seemed\nto be no yoma here.",
+  "en": "The children who were always playing here must all\nbe at home, holding their breath. ...There seemed to\nbe no yoma here.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -712,7 +712,7 @@
  {
   "id": "114:00ca50",
   "jp": "今やこの場所しか心休まらず、\n状況は悪くなる一方だった。",
-  "en": "By now this was the only place where they could\nfeel at ease, and matters were only growing worse.",
+  "en": "By now this was the only place where they could feel\nat ease, and matters were only growing worse.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -768,7 +768,7 @@
  {
   "id": "114:00d5a0",
   "jp": "「楽しいと思う日々は急激に\n　影を潜める……そう、まるで\n　太陽が突然隠れるみたいに」",
-  "en": "“Happy days slip into the shadows\nall at once... Yes, just as if the sun\nhad suddenly gone into hiding.”",
+  "en": "“Happy days slip into the shadows all at once... Yes,\njust as if the sun had suddenly gone into hiding.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1089,7 +1089,7 @@
  {
   "id": "114:01296c",
   "jp": "「明日は長丁場になる……\n　そして激しい戦いになる」",
-  "en": "“Tomorrow will be a long day...\nand a fierce battle, too.”",
+  "en": "“Tomorrow will be a long\nday... and a fierce battle, too.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1453,7 +1453,7 @@
  {
   "id": "114:017b0c",
   "jp": "ノインの後ろからファウストが現れる……\n人形のような綺麗な顔は艶然と微笑み、\n苦渋の表情を作るノインとはまるで正反対。",
-  "en": "Faust appeared from behind Neun... His face,\nlovely as a doll’s, wore a bewitching smile, the very\nopposite of Neun’s look of anguish.",
+  "en": "Faust appeared from behind Neun... His face, lovely\nas a doll’s, wore a bewitching smile, the very\nopposite of Neun’s look of anguish.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2242,7 +2242,7 @@
  {
   "id": "114:01ef98",
   "jp": "「この件が片付いたら、\n　しばらくこの国を離れるとしよう」",
-  "en": "“Once this affair is settled, let\nus leave this country for a time.”",
+  "en": "“Once this affair is settled, let us\nleave this country for a time.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -2444,7 +2444,7 @@
  {
   "id": "114:0217d4",
   "jp": "「兎に角、このマップを見たまえ、\n　ここが五芒星になっているだろう」",
-  "en": "“At any rate, look at this map. You see how it\nmakes a pentagram here?”",
+  "en": "“At any rate, look at this map. You see how it makes\na pentagram here?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

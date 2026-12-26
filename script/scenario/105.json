@@ -246,7 +246,7 @@
  {
   "id": "105:0077fc",
   "jp": "「君は今日は英語が当たっているな」",
-  "en": "“You are due to be called on\nin English today, are you not?”",
+  "en": "“You are due to be called on in\nEnglish today, are you not?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -365,7 +365,7 @@
  {
   "id": "105:00a000",
   "jp": "「こりゃ、話しが済まないと、\n　帰してもらえなさそうだ」",
-  "en": "“Doesn’t look like they’ll let us go\nhome till we’ve had this talk.”",
+  "en": "“Doesn’t look like they’ll let us\ngo home till we’ve had this talk.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -554,7 +554,7 @@
  {
   "id": "105:00e294",
   "jp": "「では、\n　包み隠さず洗いざらい話してもらおうか」",
-  "en": "“Now then, let us have the whole story, with\nnothing left out.”",
+  "en": "“Now then, let us have the whole\nstory, with nothing left out.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -568,7 +568,7 @@
  {
   "id": "105:00e4f8",
   "jp": "「えぇっと、まず駅前の電話ボックスが、\n　真夜中２時に鳴るって噂、聞いた事ある？」",
-  "en": "“Uhh, so, first off, have you heard\nthe rumor that the phone booth by\nthe station rings at 2 in the morning?”",
+  "en": "“Uhh, so, first off, have you heard\nthe rumor that the phone booth by the\nstation rings at 2 in the morning?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -846,7 +846,7 @@
  {
   "id": "105:0117e4",
   "jp": "「笑いがこみ上げてくるよな。あははは」",
-  "en": "“...the more the laughter wells\nup, does it not? Ahaha!”",
+  "en": "“...the more the laughter\nwells up, does it not? Ahaha!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1667,7 +1667,7 @@
  {
   "id": "105:01d104",
   "jp": "夕日に照らされ長く影が伸びる……",
-  "en": "In the light of the setting sun, the shadows\nstretched long...",
+  "en": "In the light of the setting sun,\nthe shadows stretched long...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1945,7 +1945,7 @@
  {
   "id": "105:01fee8",
   "jp": "「お兄ちゃんはいつも\n　誄の気持ちを分かってくれるのね」",
-  "en": "“You always understand how Rui\nfeels, don’t you, Onii-chan?”",
+  "en": "“You always understand how\nRui feels, don’t you, Onii-chan?”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1980,7 +1980,7 @@
  {
   "id": "105:020834",
   "jp": "そう言う誄を染める夕日は、\nまるで血の色のようで\n何かゾっとさせられた感じだった……",
-  "en": "As Rui spoke, the light of the setting sun that\nbathed her was the color of blood. Somehow, it sent\na chill through me...",
+  "en": "As Rui spoke, the light of the setting sun\nthat bathed her was the color of blood.\nSomehow, it sent a chill through me...",
   "box": "dialogue",
   "speaker": "誄"
  },

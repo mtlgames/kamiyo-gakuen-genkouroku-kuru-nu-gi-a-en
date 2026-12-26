@@ -22,14 +22,14 @@
  {
   "id": "120:0048d4",
   "jp": "カミヨリを完全に封印して戻った世界は、\n以前と変わらない平和な神代町だった。",
-  "en": "Kamiyori had been sealed completely, and the\nworld they came back to was the same peaceful\nKamiyo Town as ever.",
+  "en": "Kamiyori had been sealed completely,\nand the world they came back to was the\nsame peaceful Kamiyo Town as ever.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00498c",
   "jp": "あんなにいた妖魔もその存在を闇へと還し、\nその形（なり）を潜めている。",
-  "en": "All the countless yoma had returned to the\ndarkness, and not a trace of them was to be seen.",
+  "en": "All the countless yoma had returned to the darkness,\nand not a trace of them was to be seen.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -127,7 +127,7 @@
  {
   "id": "120:005b0c",
   "jp": "「しかし、貴方のおかげで、カミヨリは\n　永遠の終焉を迎える事が出来た」",
-  "en": "“But thanks to you, Kamiyori has been brought to\nan end for all eternity.”",
+  "en": "“But thanks to you, Kamiyori has been brought to an\nend for all eternity.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -407,7 +407,7 @@
  {
   "id": "120:009cdc",
   "jp": "「えっと、俺は御堂篤。\n　#Name[2]の大親友！」",
-  "en": "“Uh, I’m Atsushi Mido.\n#Name[2]’s very best friend!”",
+  "en": "“Uh, I’m Atsushi Mido. #Name[2]’s very best friend!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -735,14 +735,14 @@
  {
   "id": "120:00db28",
   "jp": "……いつの間にかウトウトとして。\n仕舞った様だ。\n病院の時計の鐘の音が六ツを叩く",
-  "en": "...Before she knew it, she seemed to have dozed\noff. The chimes of the hospital clock struck six.",
+  "en": "...Before she knew it, she seemed to have dozed off.\nThe chimes of the hospital clock struck six.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "120:00dc90",
   "jp": "今日も日が落ちる……\n心地よい闇へ微睡んでゆく………",
-  "en": "Today, too, the sun was going down... She\ndrowsed, sinking into a pleasant darkness...",
+  "en": "Today, too, the sun was going down... She drowsed,\nsinking into a pleasant darkness...",
   "box": "dialogue",
   "speaker": ""
  },

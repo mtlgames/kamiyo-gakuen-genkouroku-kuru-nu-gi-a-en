@@ -29,7 +29,7 @@
  {
   "id": "119:004ed0",
   "jp": "「全てのポイントめぐり”霊珠”を配置、\n　日本円ただ今帰還しました！」",
-  "en": "“We’ve made the rounds of every\nPoint and placed the ‘spirit orbs.’\nMadoka Hinomoto, reporting back!”",
+  "en": "“We’ve made the rounds of every Point and placed\nthe ‘spirit orbs.’ Madoka Hinomoto, reporting back!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -239,14 +239,14 @@
  {
   "id": "119:007dac",
   "jp": "「貴方は相変わらず面白い人だ。\n　佐伯博士、お願いをしていた事は\n　全て整っている様ですね」",
-  "en": "“You are as amusing as ever. Dr.\nSaeki, it would seem that everything\nI asked of you is in readiness.”",
+  "en": "“You are as amusing as ever. Dr. Saeki, it would\nseem that everything I asked of you is in readiness.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "119:007efc",
   "jp": "「ファウストの頼みを断る言葉など、\n　この世には存在しない」",
-  "en": "“Words with which to refuse a request from Faust\ndo not exist in this world.”",
+  "en": "“Words with which to refuse a request from Faust do\nnot exist in this world.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -363,7 +363,7 @@
  {
   "id": "119:009b30",
   "jp": "「……私の書いた台本（リブレット）は、\n　遠くの昔に出演者によって、破り棄てられ\n　てしまった」",
-  "en": "“...The libretto I wrote was torn up and thrown\naway by its own players, long, long ago.”",
+  "en": "“...The libretto I wrote was torn up and thrown away\nby its own players, long, long ago.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -710,7 +710,7 @@
  {
   "id": "119:00fec0",
   "jp": "「人間は言葉を獲得し、\n　名づけることによってその”モノ”を手に\n　入れる事になる……記号学の基本だ」",
-  "en": "“Humans acquired language, and\nby naming a ‘thing,’ they come to\npossess it... That’s basic semiotics.”",
+  "en": "“Humans acquired language, and by\nnaming a ‘thing,’ they come to\npossess it... That’s basic semiotics.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -794,14 +794,14 @@
  {
   "id": "119:0118a4",
   "jp": "「クク……\n　でも、まだ終わらせてはいません。\n　アンコールがまだあります」",
-  "en": "“Heh heh... But I have not brought the curtain\ndown just yet. There is still an encore.”",
+  "en": "“Heh heh... But I have not brought the curtain down\njust yet. There is still an encore.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "119:0119e4",
   "jp": "「”ここ”で”巫女”を使う事は\n　重要では無い……\n　すべては時間稼ぎ……」",
-  "en": "“Using the ‘miko’ ‘here’ is of no importance... It\nwas all to buy time...”",
+  "en": "“Using the ‘miko’ ‘here’ is of no importance... It was\nall to buy time...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -941,7 +941,7 @@
  {
   "id": "119:012fe0",
   "jp": "「貴方の腕が戻った、妹御も生きている。\n　そして共に戦ってきた仲間がいる……\n　それでよいではないですか」",
-  "en": "“Your arm is restored, and your sister lives. And\nyou have companions who fought at your side... Is\nthat not enough?”",
+  "en": "“Your arm is restored, and your sister\nlives. And you have companions who\nfought at your side... Is that not enough?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -969,7 +969,7 @@
  {
   "id": "119:013464",
   "jp": "「そう、\n　九藤は今空間のひずみを作り、現代と\n　過去をそこに集約させようとしている」",
-  "en": "“Yes. Kudo is now creating a distortion in space,\nand means to draw the present and the past\ntogether there.”",
+  "en": "“Yes. Kudo is now creating a distortion\nin space, and means to draw the\npresent and the past together there.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1088,7 +1088,7 @@
  {
   "id": "119:01502c",
   "jp": "「もしそれでも万が一出来なかったら……\n　自分で餌を取れない子は……\n　永くは生きられないでしょう」",
-  "en": "“And if by some chance they still should\nfail... A fledgling that cannot catch its\nown food... will not live long.”",
+  "en": "“And if by some chance they still\nshould fail... A fledgling that cannot\ncatch its own food... will not live long.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1102,14 +1102,14 @@
  {
   "id": "119:015284",
   "jp": "「いいえ、佐伯博士。それは違います。\n　私は全てを愛していますよ」",
-  "en": "“No, Dr. Saeki. You are\nmistaken. I love all things.”",
+  "en": "“No, Dr. Saeki. You are mistaken. I love all things.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "119:015394",
   "jp": "「ただ、小よりも、情よりも。\n　大を取ってしまうだけです」",
-  "en": "“It is only that, over the small, and over sentiment,\nI choose the greater good.”",
+  "en": "“It is only that, over the small, and over sentiment, I\nchoose the greater good.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1283,7 +1283,7 @@
  {
   "id": "119:018110",
   "jp": "「……そして、長い間そろわなかった験と\n　共に、２つの時代のマサク・マヴデヰルも\n　顔を会わせた様です」",
-  "en": "“...And along with the Signs, so long kept apart, it\nseems the Masak Mavdil of two ages have come\nface to face as well.”",
+  "en": "“...And along with the Signs, so long kept apart, it\nseems the Masak Mavdil of two ages have come face\nto face as well.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1339,7 +1339,7 @@
  {
   "id": "119:018f2c",
   "jp": "「どうやら、ファウストへの解釈が\n　俺たちとは違う様だ」",
-  "en": "“It seems your take on Faust\nisn’t the same as ours.”",
+  "en": "“It seems your take on Faust isn’t the same as ours.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "119:01b0cc",
   "jp": "「よっしゃ、そういうことなら俺達が\n　九藤をやるぜ、アイツには借りがある」",
-  "en": "“All right! In that case, we’ll take Kudo. We’ve got\na score to settle with that guy.”",
+  "en": "“All right! In that case, we’ll take Kudo. We’ve got a\nscore to settle with that guy.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1918,7 +1918,7 @@
  {
   "id": "119:0204f8",
   "jp": "（だからカミヨリには二神が必要で、\n　それは男女一対でなければならない……）",
-  "en": "(That is why Kamiyori needs two gods, and why\nthey must be a pair, a man and a woman...)",
+  "en": "(That is why Kamiyori needs two gods, and why they\nmust be a pair, a man and a woman...)",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -1995,7 +1995,7 @@
  {
   "id": "119:0212a0",
   "jp": "「憎いお前と顔を遇わせるのも、\n　黄泉が原因ならば、この一度で完全に\n　この路を塞ぐのみ」",
-  "en": "“If it is Yomi’s doing that I must look upon your\nhateful face, then with this one meeting we have\nbut to close this path forever.”",
+  "en": "“If it is Yomi’s doing that I must look upon your\nhateful face, then with this one meeting we have but\nto close this path forever.”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
@@ -2009,7 +2009,7 @@
  {
   "id": "119:0214f0",
   "jp": "「日に照らされる女（ひと）よ。\n　この決戦で全てに決着を……」",
-  "en": "“Lady lit by the Sun. With this decisive battle, let\nall be settled...”",
+  "en": "“Lady lit by the Sun. With this\ndecisive battle, let all be settled...”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -2393,7 +2393,7 @@
  {
   "id": "119:026fe4",
   "jp": "「あぁ、一思いにケリをつけるのが、\n　優しさなんだろうな」",
-  "en": "“Yeah. I guess the kind thing\nto do is end it swiftly.”",
+  "en": "“Yeah. I guess the kind thing to do is end it swiftly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2588,7 +2588,7 @@
  {
   "id": "119:02b178",
   "jp": "しかし、\nこの場の誰もが感じているのだ……。\nその”敵”が誰であるかを。",
-  "en": "And yet every one of them there could feel it...\nThey knew who that “enemy” was.",
+  "en": "And yet every one of them there could feel it... They\nknew who that “enemy” was.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2903,7 +2903,7 @@
  {
   "id": "119:030140",
   "jp": "あの穴……あの穴の奥は、\n妖魔が生まれるだけではなく、\n死んでから帰る場所だとしたら。",
-  "en": "That hole... What if the depths of that hole were\nnot only where yoma were born, but also the place\nthey went back to when they died?",
+  "en": "That hole... What if the depths of that hole were not\nonly where yoma were born, but also the place they\nwent back to when they died?",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3267,7 +3267,7 @@
  {
   "id": "119:033cec",
   "jp": "それは笑顔に変わり、\n困った顔になり、\n今まで出会った中で見せた様々な表情となる。",
-  "en": "It broke into a smile, then turned to a troubled\nlook, then became each of the many faces he had\nshown her since they met.",
+  "en": "It broke into a smile, then turned to a troubled look,\nthen became each of the many faces he had shown\nher since they met.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3316,7 +3316,7 @@
  {
   "id": "119:034188",
   "jp": "迷っている暇も、悩んでいる暇もない。\n救うなら今で、\n救えるのは自分だけ――",
-  "en": "There was no time for doubt, and no time for worry.\nIf he was to be saved, it must be now, and she\nalone could do it—",
+  "en": "There was no time for doubt, and no\ntime for worry. If he was to be saved, it\nmust be now, and she alone could do it—",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3463,7 +3463,7 @@
  {
   "id": "119:0359d0",
   "jp": "「行きましょう！\n　ノインを取り返します……私はノインを\n　信じる！　人の子の力を信じる！」",
-  "en": "“Let us go! We are taking Neun\nback... I believe in Neun! I believe\nin the power of the children of men!”",
+  "en": "“Let us go! We are taking Neun\nback... I believe in Neun! I believe in\nthe power of the children of men!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3665,7 +3665,7 @@
  {
   "id": "119:03925c",
   "jp": "舞台の幕の\n降りるときは近い……\n誰もがそれを感じている……",
-  "en": "The curtain would soon come down upon the\nstage... Every one of them could feel it...",
+  "en": "The curtain would soon come down upon the stage...\nEvery one of them could feel it...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3679,14 +3679,14 @@
  {
   "id": "119:03947c",
   "jp": "「しかし、それ故に我々が生まれ、\n　御の達も生まれた」",
-  "en": "“And yet, because of that longing we were born,\nand you were born as well.”",
+  "en": "“And yet, because of that longing we were born, and\nyou were born as well.”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
  {
   "id": "119:039580",
   "jp": "「我らが姉弟の血を受け継ぐ人よ、\n　御の達もまた想いの因果律の中にある」",
-  "en": "“O humans who inherit our blood, the blood of\nsister and brother, you too are bound by the heart’s\nlaw of cause and effect.”",
+  "en": "“O humans who inherit our blood, the blood of sister\nand brother, you too are bound by the heart’s law of\ncause and effect.”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
@@ -3756,7 +3756,7 @@
  {
   "id": "119:039dd4",
   "jp": "酷く懐かしい、古ぼけたその本を\nマドカが拾い上げた……",
-  "en": "Madoka picked up the worn old book. The sight of\nit brought back so much...",
+  "en": "Madoka picked up the worn old book. The sight of it\nbrought back so much...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3833,7 +3833,7 @@
  {
   "id": "119:03a9c4",
   "jp": "「お、おい！　何か凄いものが\n　出てきたみたいだけどよ」",
-  "en": "“H-Hey! Looks like somethin’\ncrazy just showed up.”",
+  "en": "“H-Hey! Looks like somethin’ crazy just showed up.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3861,7 +3861,7 @@
  {
   "id": "119:03ae94",
   "jp": "「人の運命とは一滴の雫のような物。\n　しかし、多くの人の体に伝う\n　一滴一滴に運命が宿り、大河となる」",
-  "en": "“A person’s fate is like a single drop. Yet fate\ndwells in each drop flowing through so many\nbodies, and together they become a great river.”",
+  "en": "“A person’s fate is like a single drop. Yet fate dwells\nin each drop flowing through so many bodies, and\ntogether they become a great river.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -3889,7 +3889,7 @@
  {
   "id": "119:03b5c8",
   "jp": "「そう。長年捜し求めたものを、\n　思いがけない場所で手に入れる。\n　それもまた運命なのです」",
-  "en": "“Yes. That which one has sought for\nmany long years is found in a place\none never expected. That, too, is fate.”",
+  "en": "“Yes. That which one has sought for\nmany long years is found in a place one\nnever expected. That, too, is fate.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

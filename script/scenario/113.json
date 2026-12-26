@@ -128,7 +128,7 @@
  {
   "id": "113:0069f8",
   "jp": "昼間女性で賑わっているこの店も\n今は明かりを落としている。",
-  "en": "By day it bustled with ladies, but now this shop,\ntoo, had put out its lights.",
+  "en": "By day it bustled with ladies, but now this shop, too,\nhad put out its lights.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -212,7 +212,7 @@
  {
   "id": "113:007834",
   "jp": "血の色と同じであることからこの名がついた。\n暗闇の中に赤い水が浮かび上がっているのは\n不気味だ。",
-  "en": "It took its name from the color of its water, the\nsame as blood. Red water, looming up out of the\ndarkness, was an eerie sight.",
+  "en": "It took its name from the color of its water, the same\nas blood. Red water, looming up out of the\ndarkness, was an eerie sight.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -226,7 +226,7 @@
  {
   "id": "113:007a44",
   "jp": "血の色と同じであることからこの名がついた。\n暗闇の中に赤い水が浮かび上がっているのは\n不気味だ。",
-  "en": "It took its name from the color of its water, the\nsame as blood. Red water, looming up out of the\ndarkness, was an eerie sight.",
+  "en": "It took its name from the color of its water, the same\nas blood. Red water, looming up out of the\ndarkness, was an eerie sight.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -310,7 +310,7 @@
  {
   "id": "113:0090d4",
   "jp": "帰りにミルクホオルやカフエに寄って、\nラジオやら蓄音機やらに耳を澄ませている。",
-  "en": "stopped in at milk halls and cafés on\ntheir way home, listening intently to\nthe radios and gramophones.",
+  "en": "stopped in at milk halls and cafés\non their way home, listening intently\nto the radios and gramophones.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -324,7 +324,7 @@
  {
   "id": "113:0093a0",
   "jp": "「これからは僕もヒットチャートに気を配ろう\n　……おっと」",
-  "en": "“From now on I’ll keep an eye on the hit charts,\ntoo. ...Whoops.”",
+  "en": "“From now on I’ll keep an eye on\nthe hit charts, too. ...Whoops.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -366,7 +366,7 @@
  {
   "id": "113:009a28",
   "jp": "「フフ、こう見えても結構頑丈ですのよ」",
-  "en": "“Haha. I may not look it,\nbut I’m really rather sturdy.”",
+  "en": "“Haha. I may not look it, but\nI’m really rather sturdy.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -681,7 +681,7 @@
  {
   "id": "113:00e5d0",
   "jp": "「しかしな……\n　君だって妙齢の淑女な訳なのだから、\n　こんな場所を通るのは良くない」",
-  "en": "“Even so... You’re a young lady\nnow, after all. It isn’t good for you\nto come through a place like this.”",
+  "en": "“Even so... You’re a young lady now, after all. It\nisn’t good for you to come through a place like this.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1099,7 +1099,7 @@
  {
   "id": "113:01242c",
   "jp": "「嘘付くなよ、\n　俺に報告してきたじゃあねェか」",
-  "en": "“Don’t gimme that. You’re the one who came\nrunnin’ to tell me!”",
+  "en": "“Don’t gimme that. You’re the\none who came runnin’ to tell me!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1113,7 +1113,7 @@
  {
   "id": "113:012684",
   "jp": "「俺は、お前みたいに育ちがいい\n　坊っちゃんじゃあねェからな、\n　覗きだってやっちまうんだぜ」",
-  "en": "“I ain’t some well-bred young master like you, see.\nI ain’t above a bit of peepin’.”",
+  "en": "“I ain’t some well-bred young master like you, see. I\nain’t above a bit of peepin’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1412,7 +1412,7 @@
  {
   "id": "113:016ca4",
   "jp": "「何故断るのです？　何故その全てを、\n　愛で満たそうとしないのです？」",
-  "en": "“Why do you refuse? Why will you not let all of it\nbe filled with love?”",
+  "en": "“Why do you refuse? Why will you not let all of it be\nfilled with love?”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1599,7 +1599,7 @@
  {
   "id": "113:019c4c",
   "jp": "帰りにミルクホオルやカフエに寄って、\nラジオやら蓄音機やらに耳を澄ませている。",
-  "en": "stopped in at milk halls and cafés on\ntheir way home, listening intently to\nthe radios and gramophones.",
+  "en": "stopped in at milk halls and cafés\non their way home, listening intently\nto the radios and gramophones.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1613,7 +1613,7 @@
  {
   "id": "113:019f18",
   "jp": "「これからは僕もヒットチャートに気を配ろう\n　……おっと」",
-  "en": "“From now on I’ll keep an eye on the hit charts,\ntoo. ...Whoops.”",
+  "en": "“From now on I’ll keep an eye on\nthe hit charts, too. ...Whoops.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1655,7 +1655,7 @@
  {
   "id": "113:01a5a0",
   "jp": "「フフ、こう見えても結構頑丈ですのよ」",
-  "en": "“Haha. I may not look it,\nbut I’m really rather sturdy.”",
+  "en": "“Haha. I may not look it, but\nI’m really rather sturdy.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -2010,7 +2010,7 @@
  {
   "id": "113:01f180",
   "jp": "「君も意外と好き物だな」",
-  "en": "“You have rather curious\ntastes yourself, don’t you.”",
+  "en": "“You have rather curious tastes yourself, don’t you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2260,7 +2260,7 @@
  {
   "id": "113:02262c",
   "jp": "「大丈夫よ、聖君なら弟としか思われないわ」",
-  "en": "“It’s quite all right. With you, Hijiri-kun, they’ll\nonly take you for my little brother.”",
+  "en": "“It’s quite all right. With you, Hijiri-kun, they’ll only\ntake you for my little brother.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -2447,7 +2447,7 @@
  {
   "id": "113:025068",
   "jp": "「……確かに僕は人畜無害でしょうよ。\n　でも、普通そんなことを本人を前にして\n　言うでしょうか」",
-  "en": "“...I dare say I am harmless. But does one\nordinarily say such a thing to the person’s face?”",
+  "en": "“...I dare say I am harmless. But does one ordinarily\nsay such a thing to the person’s face?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2531,14 +2531,14 @@
  {
   "id": "113:025d9c",
   "jp": "（あれからリョウさんは、本当に車で来たり、\n　電柱に隠れてたり……）",
-  "en": "(And after that, Ryo-san really did come by car,\nand hid behind telegraph poles...)",
+  "en": "(And after that, Ryo-san really did come by car, and\nhid behind telegraph poles...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "113:025e84",
   "jp": "（余計目立っている事に、\n　本人は気付いているのかしら）",
-  "en": "(I wonder whether he realizes that it only makes\nhim stand out all the more.)",
+  "en": "(I wonder whether he realizes that it only makes him\nstand out all the more.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -2915,7 +2915,7 @@
  {
   "id": "113:02a5e4",
   "jp": "「その前に……君たちには\n　真実を告げなければならないと、\n　僕は思う」",
-  "en": "“Before it does... I feel I\nmust tell all of you the truth.”",
+  "en": "“Before it does... I feel I must\ntell all of you the truth.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2983,7 +2983,7 @@
  {
   "id": "113:02b278",
   "jp": "「神依りとは神代町に百年に一度起こるもので\n　そのとき現世と幽界の世界が近くなり、\n　その境界が曖昧になる」",
-  "en": "“Kamiyori comes to Kamiyo Town once in a\nhundred years. The world of the living and the\nhidden world draw close, and the border blurs.”",
+  "en": "“Kamiyori comes to Kamiyo Town once in a hundred\nyears. The world of the living and the hidden world\ndraw close, and the border blurs.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3032,7 +3032,7 @@
  {
   "id": "113:02b960",
   "jp": "……誰にも知られること無く、\nこの町だけで百年に一度行われてきた儀式……",
-  "en": "...Unknown to anyone, in this town\nalone, once in every hundred years,\nthe rite had been carried out...",
+  "en": "...Unknown to anyone, in this town alone, once in\nevery hundred years, the rite had been carried out...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3074,7 +3074,7 @@
  {
   "id": "113:02c338",
   "jp": "「”巫女と巫覡”……儀式はこの二人が\n　揃わなければ行えない」",
-  "en": "“‘The miko and the fugeki’... Unless the two of\nthem are together, the rite can’t be performed.”",
+  "en": "“‘The miko and the fugeki’... Unless the two of them\nare together, the rite can’t be performed.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3268,7 +3268,7 @@
  {
   "id": "113:02f2d4",
   "jp": "「不老不死に憧れるかい？\n　君もまだまだ子供だな」",
-  "en": "“Do you long to be ageless and undying? You’re\nstill such a child.”",
+  "en": "“Do you long to be ageless and\nundying? You’re still such a child.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3289,7 +3289,7 @@
  {
   "id": "113:02f734",
   "jp": "「そのファンタスティックな謎に、\n　裏世界中が狂喜していた」",
-  "en": "“The entire secret world went wild with joy over\nthat fantastic riddle.”",
+  "en": "“The entire secret world went wild with joy over that\nfantastic riddle.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3919,7 +3919,7 @@
  {
   "id": "113:0386b0",
   "jp": "（そう、それはファウストが\n　長く生きている事を思い出したから）",
-  "en": "(Yes, because they reminded me that Faust has\nlived for so very long.)",
+  "en": "(Yes, because they reminded me that Faust has lived\nfor so very long.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

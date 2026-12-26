@@ -185,9 +185,19 @@ if TEXTLOG or PRINT then
     end
   end
   local out, seen = assert(io.open(OUT .. "textlog.tsv", "wb")), {}
+  -- The scale each window draws at (the call's times the window's own): textboxes.py needs it to round like the game.
+  local scales, drawn, current = assert(io.open(OUT .. "drawscale.tsv", "wb")), {}, "?"
+  L.on_exec(0x1e5e48, function() -- MkFontPrint, just after it stored the x scale at gp - 0x7018
+    local row = string.format("%s\t%.3f", current, float((pcsx2.get_reg("gp") - 0x7018) & 0x1ffffff))
+    if drawn[row] then return end
+    drawn[row] = true
+    scales:write(row .. "\n")
+    scales:flush()
+  end)
   L.on_exec(FONT_PRINT, function()
     local name_at, text_at = pcsx2.get_reg("a0") & 0x1ffffff, pcsx2.get_reg("a1") & 0x1ffffff
     local name = cstring(name_at, 32)
+    current = name
     if forced[name] then
       for k = 1, #forced[name] do pcsx2.write8(SCRATCH + 0x1000 + k - 1, forced[name]:byte(k)) end
       pcsx2.write8(SCRATCH + 0x1000 + #forced[name], 0)

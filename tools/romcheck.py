@@ -1,13 +1,23 @@
-"""romcheck.py: the built disc differs from the dump only where the translation writes, and holds all of it.
+"""romcheck.py: the built disc is what the translation makes of the dump, and nothing else.
 
     python -X utf8 tools/romcheck.py [ISO]      (default: build/kuru_nu_gi_a_en.iso; build it first)
+    python -X utf8 tools/romcheck.py --sites    rewrite asm/sites.tsv after a reviewed change to asm/engine.asm
 
-Disc: a sector that differs from the dump belongs to a changed file (old or new place), the padding area, or one of
-those files' directory records and UDF file entries. Only the executable, the archives and the redrawn movies change.
-Archives: SCRIPT and SUB entries with text, and the pictures tools/gfx.py redraws (each of them must differ); a table
-changes only inside its text fields. Executable: only inside the engine's patch sites, the widened functions, the font,
-the text slots and the references of moved strings. Text: every string in the image is the English of script/.
-Exit code 0 when all of that holds, else 1."""
+Exit code 0 when all of this holds, else 1:
+- disc: a sector that differs from the dump belongs to a changed file (old or new place), the padding area, or one of
+  those files' directory records and UDF file entries;
+- same: the executable and every archive entry are byte for byte what tools/build.py makes from the dump and script/
+  now (pictures included), and every movie is the recorded output of an encode from the current inputs;
+- text, read back from the image without the inserter: every text box, string, table field and executable string is
+  the English of script/; every reference to a moved string leads to it; every call, label and export of a script
+  file leads to the same instruction as in the dump;
+- executable writes: nothing changes outside the exact bytes each patch writes; asm/engine.asm writes only the sites of
+  asm/sites.tsv, over the recorded original bytes, and no jump of the game lands inside one; widened functions change
+  only stack offsets;
+- Japanese: whatever still decodes as Japanese in script strings, tables and the executable's string areas has a
+  reason of its own (script/keep_jp.txt, tools/exe_strings.tsv, tools/jp_accepted.tsv), and no code or data points at
+  the original of a moved string."""
+import hashlib
 import re
 import struct
 import sys
@@ -23,10 +33,17 @@ import font  # noqa: E402
 import frames  # noqa: E402
 import gfx  # noqa: E402
 import movies  # noqa: E402
+import stcm2  # noqa: E402
 import textio  # noqa: E402
 import uni2  # noqa: E402
 
-ORG_WINDOW = 64  # bytes a `.org` patch in asm/engine.asm may write; the longest is 13 instructions
+SITES = ROOT / "asm/sites.tsv"
+ACCEPTED = ROOT / "tools/jp_accepted.tsv"
+KEEP = ROOT / "script/keep_jp.txt"
+CLASSES = ROOT / "tools/exe_strings.tsv"
+# Classes of tools/exe_strings.tsv that stay Japanese: never shown, digits and signs, the name entry palette.
+STAYS = ("debug", "engine", "namepal")
+LONG = re.compile(rb"#T\[(\d+)\]")
 
 
 def changed_runs(a, b, step=64):
@@ -93,17 +110,99 @@ def check_disc(iso):
     return bad
 
 
-def check_tables(key, old, new):
-    fields = [(off, off + width) for _, _, off, width in textio.table_fields(key, old)]
+# --- the image against a fresh build -----------------------------------------------------------------------------
+
+def check_same(path, want, got):
+    """The file in the image against the one the build makes now: an archive entry by entry."""
+    if want == got:
+        return []
+    if not path.endswith(".UNI"):
+        return [f"{path}: not what the build makes from script/ now"]
+    name = path.rsplit("/", 1)[1][:-4]
+    a, b = uni2.unpack(want), uni2.unpack(got)
+    if [i for i, _ in a] != [i for i, _ in b]:
+        return [f"{name}: the list of entries changed"]
+    return [f"{name}/{i}: not what the build makes (picture or text damaged, stale or missing)"
+            for (i, x), (_, y) in zip(a, b) if x != y] or [f"{path}: the archive's layout differs"]
+
+
+def check_movie(name, source, built, mark):
+    """built is the recorded output of a successful encode of source with the current inputs. mark: the text of
+    build/movies/NAME.sha1, or None."""
+    if built == source:
+        return [f"{name}.PSS: the original movie, without the English"]
+    if mark is None or len(mark.split()) != 2:
+        return [f"{name}.PSS: no record of an encode (build again)"]
+    inputs, output = mark.split()
+    if inputs != movies.digest(name, source):
+        return [f"{name}.PSS: encoded from other inputs than the current ones (build again)"]
+    if hashlib.sha1(built).hexdigest() != output:
+        return [f"{name}.PSS: not the movie the encoder wrote"]
+    return []
+
+
+# --- the text, read back -----------------------------------------------------------------------------------------
+
+def check_table(key, old, new, by_id, long_text):
+    """Every field of the table says what script/ says; nothing else of it changes. long_text(n): what #T[n] shows."""
+    fields = textio.table_fields(key, old)
     if len(old) != len(new):
         return [f"{key}: size changed"]
-    return [f"{key}: bytes {s:#x}-{e:#x} changed outside a text field"
-            for s, e in outside(changed_runs(old, new), fields)]
+    spans = [(off, off + width) for _, _, off, width in fields]
+    bad = [f"{key}: bytes {s:#x}-{e:#x} changed outside a text field" for s, e in outside(changed_runs(old, new), spans)]
+    for ident, _box, off, width in fields:
+        entry = by_id.get(ident)
+        got = new[off:off + width].split(b"\0")[0]
+        if not entry:
+            if new[off:off + width] != old[off:off + width]:
+                bad.append(f"{ident}: changed, but script/ has no entry for it")
+            continue
+        if m := LONG.fullmatch(got):
+            got = long_text(int(m[1]))
+        if got != textio.encoded(entry):
+            bad.append(f"{ident}: the image does not hold the English")
+    return bad
+
+
+def boxed(data):
+    """An STCM2 file with each text box as one instruction and every offset as an instruction number: equal for two
+    files that differ in their text only. ValueError: a call, label or export leads nowhere."""
+    exports, insns = stcm2.parse(data)
+    items, index = [], {}  # [off, is_call, op, params, blocks]
+    for off, is_call, op, params, blocks in insns:
+        box = op == stcm2.DIALOGUE and not is_call and blocks
+        if not (box and items and items[-1][2] == stcm2.DIALOGUE and not items[-1][1] and items[-1][4]):
+            index[off] = len(items)
+            items.append([off, is_call, op, params, blocks])
+
+    def number(off):
+        if off not in index:
+            raise ValueError(f"a jump or export leads to {off:#x}, which is no instruction")
+        return index[off]
+
+    out = []
+    for off, is_call, op, params, blocks in items:
+        start = off + 16 + 12 * len(params)
+        end = start + sum(16 + (len(raw) + 3) // 4 * 4 for _, raw in blocks)
+        ps = tuple(("label", number(b), c) if a == stcm2.LABEL_PARAM else
+                   ("data", c) if blocks and start <= a < end else (a, b, c) for a, b, c in params)
+        if op in textio.BOX_OF and not is_call:
+            data_blocks = len(blocks) if op != stcm2.DIALOGUE else bool(blocks)
+        else:
+            data_blocks = tuple(raw for _, raw in blocks)
+        out.append((is_call, number(op) if is_call else op, ps, data_blocks))
+    return out, {number(off): label for off, label in exports.items()}
 
 
 def check_script_file(key, old, new, by_id, unique):
-    """The built STCM2 file says what script/ says, box for box and string for string."""
-    num, bad = int(key.split("/")[1]), []
+    """The built STCM2 file has the dump's code and says what script/ says, box for box and string for string."""
+    num = int(key.split("/")[1])
+    try:
+        if boxed(old) != boxed(new):
+            return [f"{key}: the code, a jump destination or an export differs from the dump's"]
+    except (ValueError, KeyError, struct.error) as err:
+        return [f"{key}: {err}"]
+    bad = []
 
     def want(entry, raw):
         return textio.encoded(entry) if entry else raw
@@ -126,85 +225,327 @@ def check_script_file(key, old, new, by_id, unique):
     return bad
 
 
-def check_archives(iso, docs):
-    entries = [e for doc in docs.values() for e in doc]
-    by_id = {e["id"]: e for e in entries}
-    unique = {(e["box"], e["jp"]): e for e in docs.get("names.json", [])}
-    redrawn = set(gfx.recipes())
-    bad = []
-    for name in build.ARCHIVES:
-        old = uni2.unpack(disc.read(build.ORIGINAL, f"/UNION/{name}.UNI"))
-        new = uni2.unpack(disc.read(iso, f"/UNION/{name}.UNI"))
-        if [i for i, _ in old] != [i for i, _ in new]:
-            bad.append(f"{name}: the list of entries changed")
-            continue
-        for (ident, a), (_, b) in zip(old, new):
-            key, picture = f"{name}/{ident}", f"{name}_{ident:05d}"
-            if picture in redrawn:
-                if a == b:
-                    bad.append(f"{picture}: not redrawn in the image")
-            elif key in textio.TABLES:
-                bad += check_tables(key, a, b)
-            elif name == "SCRIPT" and textio.is_stcm2(a):
-                bad += check_script_file(key, a, b, by_id, unique)
-            elif a != b:
-                bad.append(f"{key}: changed, but holds no translated text or picture")
-    return bad
+def string_at(elf, va):
+    at = engine.file_offset(va)
+    if not engine.FILE_OFFSET <= at < engine.FILE_OFFSET + engine.SEGMENT:
+        return None
+    return elf[at:elf.index(b"\0", at)]
 
 
-def exe_ranges(old, docs):
-    """File-offset ranges the build may write in the executable."""
-    at = engine.file_offset
-    out = []
-    asm = (ROOT / "asm/engine.asm").read_text(encoding="utf-8")
-    for va in re.findall(r"^\.org (0x[0-9a-f]+)", asm, re.M):
-        out.append((at(int(va, 16)), at(int(va, 16)) + ORG_WINDOW))
-    bounds = {low: high for low, high, _n, _u in dwarf1.functions(old)}
-    out += [(at(low), at(bounds[low])) for low in frames.GROW]
-    fnt = font.Font(old)
-    out.append((fnt.pos + 4, fnt.pos + 6))
-    out += [(fnt.pos + fnt.info + fnt.index(code) * 8, fnt.pos + fnt.info + fnt.index(code) * 8 + 8)
-            for code in (engine.EXTRA.get(c, ord(c) & 0xFF) for c in engine.new_glyphs(fnt))]
-    out.append((at(engine.CAVE[0]), at(engine.CAVE[1])))
-    out.append((at(engine.DRAW_FLAGS), at(engine.DRAW_FLAGS) + 256))
-    out.append(tuple(map(at, engine.PADDED_NUMBERS)))
-    out.append((at(engine.KEY_STRINGS), at(engine.KEY_STRINGS) + 12 * 11))
-    out.append((at(engine.KEY_POPUPS), at(engine.KEY_POPUPS) + 60))
-    moved = []
-    for e in docs.get("exe.json", []):
+def readers(new, ref):
+    """The address the built executable's reference reads: ref as engine.reference_sites gives it."""
+    if ref[0] == "word":
+        return struct.unpack_from("<I", new, engine.file_offset(ref[1]))[0]
+    high, = struct.unpack_from("<H", new, engine.file_offset(ref[1]))
+    low, = struct.unpack_from("<h", new, engine.file_offset(ref[2]))
+    return ((high << 16) + low) & 0xFFFFFFFF
+
+
+def moved_entries(old, entries):
+    """{va: entry} for the executable strings that outgrew their slot."""
+    out = {}
+    for e in entries:
         va = int(e["id"].split(":")[1], 16)
-        slot = textio.elf_slot(old, va)
-        out.append((at(va), at(va) + slot))
-        if len(textio.encoded(e)) > slot:
-            moved.append(va)
-    for refs in engine.reference_sites(old, moved).values():
-        for ref in refs:
-            out += [(at(va), at(va) + 4) for va in ref[1:]]
+        if len(textio.encoded(e)) > textio.elf_slot(old, va):
+            out[va] = e
     return out
 
 
-def check_executable(iso, docs):
-    old, new = disc.read(build.ORIGINAL, build.EXECUTABLE), disc.read(iso, build.EXECUTABLE)
-    if len(old) != len(new):
-        return ["the executable's size changed"]
-    bad = [f"executable: bytes {s:#x}-{e:#x} changed outside the allowed ranges"
-           for s, e in outside(changed_runs(old, new), exe_ranges(old, docs))]
-    for e in docs.get("exe.json", []):
+def check_strings(old, new, entries):
+    """Every executable string is read as script/ says: in its slot, or through every reference to where it moved."""
+    bad = []
+    moved = moved_entries(old, entries)
+    sites = engine.reference_sites(old, list(moved))
+    for e in entries:
         va = int(e["id"].split(":")[1], 16)
         raw = textio.encoded(e)
-        if len(raw) <= textio.elf_slot(old, va):
-            found = new[engine.file_offset(va):].split(b"\0", 1)[0] == raw
-        else:
-            found = raw + b"\0" in new[engine.file_offset(engine.CAVE[0]):engine.file_offset(engine.CAVE[1])]
-        if not found:
-            bad.append(f"{e['id']}: the image does not hold the English")
+        if va not in moved:
+            slot = textio.elf_slot(old, va)
+            at = engine.file_offset(va)
+            if raw != textio.decode(old[at:at + slot].split(b"\0")[0]).encode("cp932") \
+                    and new[at:at + slot] != raw.ljust(slot, b"\0"):
+                bad.append(f"{e['id']}: the image does not hold the English")
+            continue
+        if not sites[va]:
+            bad.append(f"{e['id']}: moved, but nothing refers to it")
+        for ref in sites[va]:
+            to = readers(new, ref)
+            if not engine.CAVE[0] <= to < engine.CAVE[1] or string_at(new, to) != raw:
+                bad.append(f"{e['id']}: the reference at {ref[-1]:#x} does not lead to the English")
     return bad
 
 
+# --- what the executable may change ------------------------------------------------------------------------------
+
+def original_sha(elf, low, high):
+    return hashlib.sha1(elf[engine.file_offset(low):engine.file_offset(high)]).hexdigest()[:16]
+
+
+def read_sites():
+    out = []
+    for line in SITES.read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            va, size, sha = line.split("\t")
+            out.append((int(va, 16), int(size), sha))
+    return out
+
+
+def asm_sites(old):
+    """[(start va, end va)] asm/engine.asm writes outside the free space."""
+    return [(low, high) for low, high in engine.asm_writes(old)
+            if not engine.CAVE[0] <= low < high <= engine.CAVE[1]]
+
+
+def check_sites(old, sites):
+    """The assembly writes exactly the recorded sites, over the recorded bytes."""
+    want = {(va, va + size): sha for va, size, sha in read_sites()}
+    bad = [f"asm writes {low:#x}-{high:#x}, not a site of asm/sites.tsv" for low, high in sites if (low, high) not in want]
+    bad += [f"asm/sites.tsv lists {low:#x}-{high:#x}, which the assembly does not write"
+            for low, high in want if (low, high) not in sites]
+    return bad + [f"the original bytes at {low:#x}-{high:#x} are not the recorded ones"
+                  for (low, high), sha in want.items() if original_sha(old, low, high) != sha]
+
+
+def jump_target(pc, word):
+    """Where the branch or jump at pc leads, or None."""
+    op, rs, rt = word >> 26, word >> 21 & 31, word >> 16 & 31
+    if op in (2, 3):
+        return (pc & 0xF0000000) | (word & 0x3FFFFFF) << 2
+    if op in (4, 5, 6, 7, 20, 21, 22, 23) or (op == 1 and rt in (0, 1, 2, 3, 16, 17, 18, 19)) \
+            or (op == 17 and rs == 8):
+        return pc + 4 + ((word & 0xFFFF) - ((word & 0x8000) << 1)) * 4
+    return None
+
+
+def check_targets(old, sites):
+    """No jump, branch or data pointer of the game leads into the middle of a patched run of code."""
+    functions = dwarf1.functions(old)
+    code = [(low, high) for low, high, _n, _u in functions]
+    inner = {}
+    for low, high in sites:
+        if any(a <= low < b for a, b in code):
+            inner.update({va: low for va in range(low + 4, high, 4)})
+    bad = []
+    patched = {va for low, high in sites for va in range(low, high, 4)}
+    for low, high in code:
+        for pc in range(low, high, 4):
+            to = jump_target(pc, struct.unpack_from("<I", old, engine.file_offset(pc))[0])
+            if to in inner and pc not in patched:
+                bad.append(f"the jump at {pc:#x} leads to {to:#x}, inside the patch at {inner[to]:#x}")
+    end = max(high for _low, high in code)
+    for off in range(engine.file_offset(end), engine.FILE_OFFSET + engine.SEGMENT, 4):
+        to = struct.unpack_from("<I", old, off)[0]
+        if to in inner:
+            bad.append(f"the pointer at {off - engine.FILE_OFFSET + engine.BASE:#x} leads into the patch at "
+                       f"{inner[to]:#x}")
+    return bad
+
+
+def writes(old, entries, sites):
+    """([(start, end, who)] file-offset ranges the build may write, [what is wrong with a widened function])."""
+    at = engine.file_offset
+    out = [(at(low), at(high), "asm") for low, high in sites]
+    bad = []
+    grown = frames.grow(old, dwarf1.functions(old))
+    for low, high in changed_runs(old, grown):
+        for pos in range(low - (low - at(engine.BASE)) % 4, high, 4):
+            a, b = struct.unpack_from("<I", old, pos)[0], struct.unpack_from("<I", grown, pos)[0]
+            if a == b:
+                continue
+            if (a ^ b) >> 16 or a >> 21 & 31 != frames.SP:
+                bad.append(f"frames.py changes more than a stack offset at {pos - at(engine.BASE) + engine.BASE:#x}")
+            out.append((pos, pos + 2, "frames"))
+    fnt = font.Font(old)
+    out.append((fnt.pos + 4, fnt.pos + 6, "font"))
+    for ch in engine.new_glyphs(fnt):
+        info = fnt.pos + fnt.info + fnt.index(engine.EXTRA.get(ch, ord(ch) & 0xFF)) * 8
+        out.append((info, info + 8, "font"))
+    out.append((at(engine.CAVE[0]), at(engine.CAVE[1]), "free space"))
+    out += [(at(engine.DRAW_FLAGS) + c, at(engine.DRAW_FLAGS) + c + 1, "draw flags") for c in engine.UNDRAWN]
+    out += [(i, i + 1, "number padding") for i in range(*map(at, engine.PADDED_NUMBERS)) if old[i] == 0x20]
+    out.append((at(engine.KEY_STRINGS), at(engine.KEY_STRINGS) + 12 * 11, "name keys"))
+    out.append((at(engine.KEY_POPUPS), at(engine.KEY_POPUPS) + 60, "name popups"))
+    moved = moved_entries(old, entries)
+    for e in entries:
+        va = int(e["id"].split(":")[1], 16)
+        if va not in moved:
+            out.append((at(va), at(va) + textio.elf_slot(old, va), f"string {e['id']}"))
+    for refs in engine.reference_sites(old, list(moved)).values():
+        for ref in refs:
+            size = 4 if ref[0] == "word" else 2
+            out += [(at(va), at(va) + size, "reference") for va in ref[1:]]
+    return sorted(set(out)), bad
+
+
+def check_writes(old, new, entries, sites):
+    if len(old) != len(new):
+        return ["the executable's size changed"]
+    ranges, bad = writes(old, entries, sites)
+    for (a, b, who), (c, d, other) in zip(ranges, ranges[1:]):
+        if c < b and who != other:
+            bad.append(f"{who} and {other} both write {c:#x}-{min(b, d):#x}")
+    return bad + [f"executable: bytes {s:#x}-{e:#x} changed outside the allowed ranges"
+                  for s, e in outside(changed_runs(old, new), [(a, b) for a, b, _ in ranges])]
+
+
+# --- Japanese left -----------------------------------------------------------------------------------------------
+
+def japanese(text):
+    """Kana, kanji or full-width characters: one is enough."""
+    return any("\u3040" <= c <= "\u30ff" or "\u4e00" <= c <= "\u9fff" or "\uff01" <= c <= "\uff5e" for c in text)
+
+
+def readings(raw):
+    """The Japanese that raw reads as, from either byte phase."""
+    for skip in (0, 1):
+        try:
+            text = raw[skip:].decode("cp932")
+        except UnicodeDecodeError:
+            continue
+        if japanese(text) and all(c.isprintable() or c in "\n\r\t\u3000" for c in text) \
+                and not any("\uff61" <= c <= "\uff9f" for c in text):
+            yield skip, text
+
+
+def kept_scripts():
+    return {line.split()[0] for line in KEEP.read_text(encoding="utf-8").splitlines()
+            if line.strip() and not line.startswith("#") and len(line.split()) > 1}
+
+
+def japanese_in_script(key, data, kept):
+    num = int(key.split("/")[1])
+    bad = []
+    for off, is_call, op, _params, blocks in stcm2.parse(data)[1]:
+        for _, raw in blocks:
+            s = raw.split(b"\0")[0]
+            if len(raw) != (len(s) // 4 + 1) * 4 or (not is_call and op in textio.NOT_SHOWN):
+                continue  # not a string; a variable's name
+            for _skip, text in readings(s):
+                if f"{num}:*" not in kept and f"{num:03d}:{off:06x}" not in kept:
+                    bad.append(f"{num:03d}:{off:06x}: Japanese left: {text}")
+                break
+    return bad
+
+
+def japanese_in_table(key, data):
+    return [f"{ident}: Japanese left" for ident, _box, off, width in textio.table_fields(key, data)
+            if any(readings(data[off:off + width].split(b"\0")[0]))]
+
+
+def read_accepted():
+    """{(va, phase): reason} of tools/jp_accepted.tsv."""
+    out = {}
+    for line in ACCEPTED.read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            va, phase, _text, reason = line.split("\t")
+            out[int(va, 16), int(phase)] = reason
+    return out
+
+
+def elf_japanese(elf):
+    """(va of the NUL-terminated run, phase, text) for every run of the string areas that reads as Japanese."""
+    for low, high in textio.ELF_STRING_AREAS:
+        pos = engine.file_offset(low)
+        for chunk in elf[pos:engine.file_offset(high)].split(b"\0"):
+            va, pos = pos - engine.FILE_OFFSET + engine.BASE, pos + len(chunk) + 1
+            for skip, text in readings(chunk):
+                yield va, skip, text
+
+
+def japanese_in_elf(old, new, entries, classes, accepted):
+    """A Japanese run stays only for a reason of its own. The original of a translated string stays only where it
+    moved away and nothing in the built executable points at it any more. A data word that now holds the address of
+    a moved string is one of check_strings' references, not text."""
+    english = {int(e["id"][4:], 16) for e in entries if e.get("en")}
+    refs = textio.elf_refs(new)
+    redirected = {ref[1] for sites in engine.reference_sites(old, list(moved_entries(old, entries))).values()
+                  for ref in sites if ref[0] == "word"}
+    bad = []
+    for va, skip, text in elf_japanese(new):
+        cls = classes.get(va)
+        if cls in STAYS or va & ~3 in redirected:
+            continue
+        if cls in textio.ELF_CLASSES_IN_SCRIPT:
+            if va in english and va not in refs:
+                continue
+            bad.append(f"exe:{va:06x}: Japanese still read: {text}")
+            continue
+        start = engine.file_offset(va)
+        end = old.index(b"\0", start)
+        if (va, skip) in accepted and new[start:end + 1] == old[start:end + 1]:
+            continue
+        bad.append(f"{va:#x} phase {skip}: Japanese with no reason in {ACCEPTED.name}: {text}")
+    return bad
+
+
+# --- all of it ----------------------------------------------------------------------------------------------------
+
+def check_text(old, new, docs, symbols):
+    """old, new: textio.game_files() of the dump and of the image."""
+    entries = [e for doc in docs.values() for e in doc]
+    by_id = {e["id"]: e for e in entries}
+    unique = {(e["box"], e["jp"]): e for e in docs.get("names.json", [])}
+    exe, elf, kept = docs.get("exe.json", []), new["ELF"], kept_scripts()
+
+    def long_text(n):
+        at = engine.file_offset(symbols["longtext"]) + n * 4
+        return string_at(elf, struct.unpack_from("<I", elf, at)[0])
+
+    bad = []
+    for key, data in old.items():
+        if key.startswith("SCRIPT/") and textio.is_stcm2(data):
+            bad += check_script_file(key, data, new[key], by_id, unique)
+            if not any(b.startswith(f"{key}:") for b in bad):
+                bad += japanese_in_script(key, new[key], kept)
+    for key in textio.TABLES:
+        bad += check_table(key, old[key], new[key], by_id, long_text)
+        bad += japanese_in_table(key, new[key])
+    for key in textio.UNUSED_TABLES:  # placeholder tables no screen reads: textio.UNUSED_TABLES
+        if new[key] != old[key]:
+            bad.append(f"{key}: a placeholder table changed")
+    bad += check_strings(old["ELF"], elf, exe)
+    bad += japanese_in_elf(old["ELF"], elf, exe, textio.read_classes(CLASSES), read_accepted())
+    return bad
+
+
+def check_executable(old, new, docs):
+    sites = asm_sites(old)
+    return (check_sites(old, sites) + check_targets(old, sites)
+            + check_writes(old, new, docs.get("exe.json", []), sites))
+
+
+def write_sites(old):
+    rows = [f"{low:#x}\t{high - low}\t{original_sha(old, low, high)}" for low, high in asm_sites(old)]
+    SITES.write_text("# The runs of the executable asm/engine.asm writes: va, bytes, SHA-1 (16 digits) of what the "
+                     "dump holds there.\n# tools/romcheck.py --sites rewrites this; read the diff before committing it."
+                     "\n" + "".join(r + "\n" for r in rows), encoding="utf-8", newline="\n")
+    print(f"{len(rows)} sites")
+
+
 def main():
+    old_elf = disc.read(build.ORIGINAL, build.EXECUTABLE)
+    if "--sites" in sys.argv:
+        write_sites(old_elf)
+        return 0
     iso = Path(sys.argv[1]) if len(sys.argv) > 1 else build.OUTPUT
     docs = build.read_script()
-    bad = check_disc(iso) + check_archives(iso, docs) + check_executable(iso, docs)
+    bad = check_disc(iso)
+    built = build.files(docs=docs)
+    for path, want in built.items():
+        bad += check_same(path, want, disc.read(iso, path))
+    for archive in sorted({name.split("_")[0] for name in gfx.recipes()}):
+        was = dict(uni2.unpack(disc.read(build.ORIGINAL, f"/UNION/{archive}.UNI")))
+        now = dict(uni2.unpack(built[f"/UNION/{archive}.UNI"]))
+        bad += [f"{name}: the redraw leaves the original picture" for name in gfx.recipes()
+                if name.split("_")[0] == archive and was[int(name.split("_")[1])] == now[int(name.split("_")[1])]]
+    for name in movies.SCREENS:
+        source = disc.read(build.ORIGINAL, f"/PSS/{name}.PSS")
+        mark = movies.OUT / f"{name}.sha1"
+        bad += check_movie(name, source, disc.read(iso, f"/PSS/{name}.PSS"),
+                           mark.read_text() if mark.is_file() else None)
+    new = textio.game_files(iso)
+    bad += check_text(textio.game_files(), new, docs, engine.symbols(old_elf))
+    bad += check_executable(old_elf, new["ELF"], docs)
     print(f"{iso.name}: {len(bad)} problems")
     print("\n".join(bad[:60]))
     return 1 if bad else 0

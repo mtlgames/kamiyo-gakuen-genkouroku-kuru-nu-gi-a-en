@@ -317,7 +317,7 @@
  {
   "id": "SCRIPT/51:010:desc",
   "jp": "水属性中級魔法。#n強烈な水しぶきが当たる。",
-  "en": "Medium Water magic. Strikes#nwith a fierce spray.",
+  "en": "Medium Water magic. Strikes with#na fierce spray.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -429,7 +429,7 @@
  {
   "id": "SCRIPT/51:018:desc",
   "jp": "金属性下級魔法。#n対象に小さな雷が落ちる。",
-  "en": "Lesser Metal magic. Drops a#nsmall thunderbolt.",
+  "en": "Lesser Metal magic. Drops a small#nthunderbolt.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -793,7 +793,7 @@
  {
   "id": "SCRIPT/51:044:desc",
   "jp": "封印の魔方陣が出現し#n対象を封印状態にする。",
-  "en": "A magic circle appears and seals#nthe target.",
+  "en": "A magic circle appears#nand seals the target.",
   "box": "SCRIPT51_desc",
   "max": 79
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "SCRIPT/52:015:desc",
   "jp": "蘇生の力を持った純金のスカラ#nベ。味方の戦闘不能が回復する。",
-  "en": "A pure gold scarab with the#npower of rebirth. Revives an ally.",
+  "en": "A pure gold scarab with the power#nof rebirth. Revives an ally.",
   "box": "SCRIPT52_desc",
   "max": 99
  },
@@ -2354,7 +2354,7 @@
  {
   "id": "SCRIPT/56:011:desc",
   "jp": "ミチカケと宝生が放つ月すらも#n赤く染まる木属性の必殺技！",
-  "en": "The twins and Hosho dye even#nthe moon red. Wood finisher!",
+  "en": "The twins and Hosho dye even the#nmoon red. Wood finisher!",
   "box": "SCRIPT56_desc",
   "max": 79
  },

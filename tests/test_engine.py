@@ -59,8 +59,17 @@ def test_strings_copied_into_a_fixed_buffer_are_never_moved(elf):
 
 def test_text_width_skips_codes():
     table = [10] * 256
-    assert engine.text_px(table, b"#Scale[0.8]ab") == 20
+    assert engine.text_px(table, b"#Scale[0.8]ab") == 16
     assert engine.text_px(table, "\u3042b".encode("cp932")) == 35
+
+
+def test_every_character_is_rounded_on_its_own_as_the_renderer_does():
+    table = [7.5] * 256
+    assert engine.text_px(table, b"ab") == 16          # 7.5 rounds up, twice
+    assert engine.text_px(table, b"ab", 0.9) == 14     # 6.75 + 0.5, cut
+    assert engine.text_px(table, "\u3042\u3042".encode("cp932"), 0.9) == 44  # 22.49..: the game's own code only cuts
+    table = [10] * 256
+    assert engine.text_px(table, b"a", 0.9) == 9 and engine.text_px(table, b"a#Scale[0.5]a", 0.9) == 14
 
 
 @needs_rom

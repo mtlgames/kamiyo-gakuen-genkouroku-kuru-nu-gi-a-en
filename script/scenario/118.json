@@ -344,7 +344,7 @@
  {
   "id": "118:0096a0",
   "jp": "#Name[4]、ヒジリ、リョウの\n武器レベルが上昇しました。",
-  "en": "#Name[4]’s, Hijiri’s and\nRyo’s weapon levels went up.",
+  "en": "#Name[4]’s, Hijiri’s and Ryo’s\nweapon levels went up.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -414,7 +414,7 @@
  {
   "id": "118:009ff8",
   "jp": "「封印は不完全、妖魔は再び出現している」",
-  "en": "“The seal is incomplete, and the yoma are\nappearing once again.”",
+  "en": "“The seal is incomplete, and the\nyoma are appearing once again.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -797,7 +797,7 @@
  {
   "id": "118:010acc",
   "jp": "「…………\n　ポイントセヴンを廻っている時に、\n　チラッと後姿が見えたのです」",
-  "en": "“...While we were making our\nrounds of the Seven Points, I caught\na glimpse of someone from behind.”",
+  "en": "“...While we were making our rounds of the Seven\nPoints, I caught a glimpse of someone from behind.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1245,7 +1245,7 @@
  {
   "id": "118:015df4",
   "jp": "見慣れたはずのノインの姿。\n聞きなれたはずのノインの声。",
-  "en": "Neun’s figure, which ought to have\nbeen so familiar. Neun’s voice, which\nought to have been so familiar.",
+  "en": "Neun’s figure, which ought to have been so familiar.\nNeun’s voice, which ought to have been so familiar.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1364,7 +1364,7 @@
  {
   "id": "118:017ec4",
   "jp": "「やれやれ。\n　君達が何を言っているのか分からないよ」",
-  "en": "“Good grief. I have no idea what\nyou two are talking about.”",
+  "en": "“Good grief. I have no idea\nwhat you two are talking about.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1907,7 +1907,7 @@
  {
   "id": "118:01e924",
   "jp": "「まずいわね～。\n　思っていた以上に状況はシビアだわ……」",
-  "en": "“Oh dear... Things are even\nworse than I thought...”",
+  "en": "“Oh dear... Things are even worse than I thought...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1977,14 +1977,14 @@
  {
   "id": "118:0218fc",
   "jp": "大正時代のマサク・マヴディルに頼み\n障害を取り除いてもらう事で\nポイントセブンの最終地点に辿り着いた。",
-  "en": "Masak Mavdil in the Taisho era had\ncleared the way as they’d asked. Now\nthey’d reached the last of the Seven Points.",
+  "en": "Masak Mavdil in the Taisho era had cleared\nthe way as they’d asked. Now they’d\nreached the last of the Seven Points.",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "118:0219f8",
   "jp": "しかし妖魔も何かを察しているのか\n瘴気は濃くなる一方だ。いつ妖魔が\n襲い掛かってくるかわからない……",
-  "en": "Maybe the yoma sensed something, too. The\nmiasma kept getting thicker. There was no telling\nwhen they might attack...",
+  "en": "Maybe the yoma sensed something, too.\nThe miasma kept getting thicker. There\nwas no telling when they might attack...",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2040,7 +2040,7 @@
  {
   "id": "118:022dbc",
   "jp": "皆ぼろぼろの体で#Name[2]に\n口々に声を掛ける……",
-  "en": "Battered and worn to the bone, they all called out\nto #Name[2], one after another...",
+  "en": "Battered and worn to the bone, they all called out to\n#Name[2], one after another...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2082,7 +2082,7 @@
  {
   "id": "118:0236b8",
   "jp": "「チッ！　伯爵、やってくれたわね……」",
-  "en": "“Tch! The Count really\npulled one on us this time...”",
+  "en": "“Tch! The Count really pulled one on us this time...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },

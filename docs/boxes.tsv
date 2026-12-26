@@ -7,49 +7,49 @@ speaker	px	400	work/qa/shots/boxes/dialogue.png	bytes=23 speaker; the frame grow
 choice	px	560	work/qa/shots/boxes/choice.png	bytes=54 select0-3
 backlog	px	540	work/qa/shots/boxes/backlog.png	save0-n; emotion wheel and time-out lines, same window as the dialogue log
 place	px	170	work/qa/shots/boxes/place.png	bytes=43 over=4 (サークル＆ワッフル and ストーンヘンジ, which the code redraws from place_split) map_selectname (180 wide); map_pointname has 225
-place_split	px	205	work/qa/shots/boxes/place.png	lines=2 bytes=25 map_selectname at 0.8: the two long names on two lines
-title	px	340	work/qa/shots/boxes/title.png	bytes=48 _MCS_FRAME_WINDOW: a save file's chapter title, centred by its byte count, drawn at 0.94 up to the frame at x=576
-card_date	px	28	work/qa/shots/boxes/title.png	_MCS_HEADER_WINDOW at 0.70: 22 pixels between the numbers of the date
-card_message	px	600	work/qa/shots/boxes/card_message.png	lines=4 over=7 (error messages the original lets run off the screen) _MCS_MESSAGE_WINDOW at 0.76
+place_split	px	205	work/qa/shots/boxes/place.png	scale=0.8 lines=2 bytes=25 map_selectname at 0.8: the two long names on two lines
+title	px	340	work/qa/shots/boxes/title.png	scale=0.95 bytes=48 _MCS_FRAME_WINDOW: a save file's chapter title, centred by its byte count, drawn at 0.94 up to the frame at x=576
+card_date	px	28	work/qa/shots/boxes/title.png	scale=0.7 _MCS_HEADER_WINDOW at 0.70: 22 pixels between the numbers of the date
+card_message	px	600	work/qa/shots/boxes/card_message.png	lines=4 over=6 (error messages the original lets run off the screen) _MCS_MESSAGE_WINDOW at 0.76
 default_name	px	100	work/qa/shots/boxes/name_entry.png	bytes=10 name0, name1
 prompt	px	420	work/qa/shots/boxes/prompt.png	lines=2 check; the window grows with the text
 prompt_yesno	px	95	work/qa/shots/boxes/prompt.png	win0, win1
 option_menu	px	220	work/qa/shots/boxes/option_menu.png	op_main; also the unused album options
-option_info	px	560	work/qa/shots/boxes/option_menu.png	bytes=63 over=2 op_info; %s is an option_wide label
-option_wide	px	400	work/qa/shots/boxes/option_skip.png	bytes=45 op_game, op_skip: a label alone on its row
-option_mode	px	175	work/qa/shots/boxes/option_game.png	op_game: label before the first value
+option_info	px	560	work/qa/shots/boxes/option_menu.png	bytes=63 over=0 op_info; %s is an option_wide label
+option_wide	px	400	work/qa/shots/boxes/option_skip.png	scale=0.949,0.899 bytes=45 op_game, op_skip: a label alone on its row
+option_mode	px	175	work/qa/shots/boxes/option_game.png	scale=0.949 op_game: label before the first value
 option_cancel	px	130	work/qa/shots/boxes/option_menu.png	op_main: second column of the last row, up to the frame
-option_label	px	100	work/qa/shots/boxes/option_sound.png	op_sound, op_game, op_skip: short labels and values
-option_mark	px	35	work/qa/shots/boxes/option_game.png	op_game: Slow/Fast beside a slider
+option_label	px	100	work/qa/shots/boxes/option_sound.png	scale=1,0.949,0.899 op_sound, op_game, op_skip: short labels and values
+option_mark	px	35	work/qa/shots/boxes/option_game.png	scale=0.949 op_game: Slow/Fast beside a slider
 option_slider	px	75	work/qa/shots/boxes/option_sound.png	op_sound, op_skip: ends of a slider, one column each
 map_menu	px	120	work/qa/shots/boxes/map_menu.png	bytes=31 mapmenu_win
-map_prompt	px	290	work/qa/shots/boxes/map_prompt.png	lines=2 bytes=80 over=1 mapys_win, sta_yesno_win, yes/no after a fight, at 0.8: up to the drawn frame, not the window's 300
+map_prompt	px	290	work/qa/shots/boxes/map_prompt.png	scale=0.8 lines=2 bytes=80 over=1 mapys_win, sta_yesno_win, yes/no after a fight, at 0.8: up to the drawn frame, not the window's 300
 battle_log	px	415	work/qa/shots/boxes/battle_log.png	bytes=95 over=46 btl_log; every %s counts as the widest member or enemy name
 battle_prompt	px	185	work/qa/shots/boxes/battle_escape.png	escape_win
 battle_yesno	px	80	work/qa/shots/boxes/battle_escape.png	escape_yes, escape_no
-bonus	px	270	work/qa/shots/boxes/bonus.png	lines=9 result_exwin at 0.9: a label and number above each gauge
-SCRIPT50_surname	px	110	work/qa/shots/boxes/status.png	sta_name_win: given name, space and surname in 196 pixels together at 0.80 (tests/test_textboxes.py)
+bonus	px	270	work/qa/shots/boxes/bonus.png	scale=0.9 lines=9 result_exwin at 0.9: a label and number above each gauge
+SCRIPT50_surname	px	110	work/qa/shots/boxes/status.png	sta_name_win and the other full-name windows: asm/engine.asm FitName shrinks a given name and surname that are too wide together (tests/test_names.py)
 SCRIPT50_given	px	100	work/qa/shots/boxes/status.png	sta_name_win: see SCRIPT50_surname
-SCRIPT51_name	px	225	work/qa/shots/boxes/battle_skill.png	btlsub_swin at 0.9 (cost at the right), sta_skill_win at 0.70
-SCRIPT51_desc	px	365	work/qa/shots/boxes/battle_skill.png	lines=2 over=4btlsub_win_i at 0.8
-SCRIPT52_name	px	235	work/qa/shots/boxes/items.png	stasub_iwin, btlsub_iwin, result_iwin at 0.9 (count at the right)
-SCRIPT52_desc	px	365	work/qa/shots/boxes/items.png	lines=2 over=13 item_infowin, btlsub_win_i at 0.8
+SCRIPT51_name	px	225	work/qa/shots/boxes/battle_skill.png	scale=0.9,0.7 btlsub_swin at 0.9 (cost at the right), sta_skill_win at 0.70
+SCRIPT51_desc	px	365	work/qa/shots/boxes/battle_skill.png	scale=0.8 lines=2 over=4btlsub_win_i at 0.8
+SCRIPT52_name	px	235	work/qa/shots/boxes/items.png	scale=0.9 stasub_iwin, btlsub_iwin, result_iwin at 0.9 (count at the right)
+SCRIPT52_desc	px	365	work/qa/shots/boxes/items.png	scale=0.8 lines=2 over=13 item_infowin, btlsub_win_i at 0.8
 SCRIPT53_name	px	225	work/qa/shots/boxes/battle_log.png	bytes=31 btl_log: enemy names, half the line
-SCRIPT54_name	px	250	work/qa/shots/boxes/shop_buy.png	stasub_iwin, sta_equip_win at 0.9, sta_acce_win
-SCRIPT54_desc	px	365	work/qa/shots/boxes/shop_buy.png	lines=2 item_infowin, btlsub_win_i at 0.8
-SCRIPT56_name	px	250	work/qa/shots/boxes/battle_union.png	uniwin at 0.9 (cost at the right)
-SCRIPT56_desc	px	365	work/qa/shots/boxes/battle_union.png	lines=2 over=21 btlsub_win_i at 0.8
-item_none	px	330	work/qa/shots/boxes/item_none.png	stasub_iwin, stasub_viwin at 0.8: the empty lists
-key_item_name	px	250	work/qa/shots/boxes/key_items.png	bytes=38 stasub_viwin at 0.9
-key_item_desc	px	365	work/qa/shots/boxes/key_items.png	lines=2 bytes=72 over=7 vitem_infowin at 0.8
-shop_menu	px	125	work/qa/shots/boxes/shop_menu.png	lines=3 shop_topwin at 0.9
-shop_kind	px	190	work/qa/shots/boxes/shop_menu.png	lines=2 shop_top2win at 0.9
-shop_header	px	230	work/qa/shots/boxes/shop_buy.png	lines=2 bytes=45 shop_leftupwin at 0.9; the amount stands right of line 2
+SCRIPT54_name	px	250	work/qa/shots/boxes/shop_buy.png	scale=0.9 stasub_iwin, sta_equip_win at 0.9, sta_acce_win
+SCRIPT54_desc	px	365	work/qa/shots/boxes/shop_buy.png	scale=0.8 lines=2 item_infowin, btlsub_win_i at 0.8
+SCRIPT56_name	px	250	work/qa/shots/boxes/battle_union.png	scale=0.9 uniwin at 0.9 (cost at the right)
+SCRIPT56_desc	px	365	work/qa/shots/boxes/battle_union.png	scale=0.8 lines=2 over=21 btlsub_win_i at 0.8
+item_none	px	330	work/qa/shots/boxes/item_none.png	scale=0.8 stasub_iwin, stasub_viwin at 0.8: the empty lists
+key_item_name	px	250	work/qa/shots/boxes/key_items.png	scale=0.9 bytes=38 stasub_viwin at 0.9
+key_item_desc	px	365	work/qa/shots/boxes/key_items.png	scale=0.8 lines=2 bytes=72 over=7 vitem_infowin at 0.8
+shop_menu	px	125	work/qa/shots/boxes/shop_menu.png	scale=0.9 lines=3 shop_topwin at 0.9
+shop_kind	px	190	work/qa/shots/boxes/shop_menu.png	scale=0.9 lines=2 shop_top2win at 0.9
+shop_header	px	230	work/qa/shots/boxes/shop_buy.png	scale=0.9 lines=2 bytes=45 shop_leftupwin at 0.9; the amount stands right of line 2
 stat_label	px	55	work/qa/shots/boxes/status.png	sta_str_win and the like at 0.85: the gauge starts 70 pixels right of the label; copied into 20 bytes, so 7 letters after #Scale[0.85]
-status_type	px	120	work/qa/shots/boxes/status.png	type_win at 0.85: three column heads over the values
-weapon	px	180	work/qa/shots/boxes/status.png	bytes=31 over=27 sta_pon_win at 0.85: "LV" starts 183 pixels after the name
-affinity_text	px	365	work/qa/shots/boxes/affinity.png	lines=5 bytes=85 over=58 sta_ainfo_win, sta_cinfo_win at 0.8
-stone_title	px	185	work/qa/shots/boxes/stone.png	st_titlewin at 0.9
+status_type	px	120	work/qa/shots/boxes/status.png	scale=0.85 type_win at 0.85: three column heads over the values
+weapon	px	180	work/qa/shots/boxes/status.png	bytes=31 over=23 sta_pon_win at 0.85: "LV" starts 183 pixels after the name
+affinity_text	px	365	work/qa/shots/boxes/affinity.png	scale=0.8 lines=5 bytes=85 over=58 sta_ainfo_win, sta_cinfo_win at 0.8
+stone_title	px	185	work/qa/shots/boxes/stone.png	scale=0.9 st_titlewin at 0.9
 stone_info	px	330	work/qa/shots/boxes/stone.png	bytes=60 over=1 st_karmamwin; the cost follows the label
-stone_prompt	px	260	work/qa/shots/boxes/stone.png	lines=3 bytes=45 st_yswin, st_getwin, st_changewin at 0.8: from x 255 to the drawn frame, not the window's 300; %s is a skill name, best on its own line
+stone_prompt	px	260	work/qa/shots/boxes/stone.png	scale=0.8 lines=3 bytes=45 st_yswin, st_getwin, st_changewin at 0.8: from x 255 to the drawn frame, not the window's 300; %s is a skill name, best on its own line
 unseen	px	175	work/qa/shots/boxes/place.png	over=1 never seen on screen (a default value, a flag, the save's name in the console browser): the narrowest name box

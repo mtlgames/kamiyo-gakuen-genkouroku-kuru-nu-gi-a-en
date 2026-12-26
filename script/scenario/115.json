@@ -240,7 +240,7 @@
  {
   "id": "115:00b628",
   "jp": "しかし、見慣れた光景が、こんな状態に\nなっているのを見るのは#Name[4]に\n少なからず衝撃を与えた。",
-  "en": "Yet to see so familiar a scene brought to such a\nstate was no small shock to #Name[4].",
+  "en": "Yet to see so familiar a scene brought to such a state\nwas no small shock to #Name[4].",
   "box": "dialogue",
   "speaker": ""
  },
@@ -394,7 +394,7 @@
  {
   "id": "115:00d0e4",
   "jp": "薙刀を握る手が汗ばむ……\n明らかに今迄感じた事の無い恐怖……\nそれはこの”瘴気”のせいだろうか？",
-  "en": "Her hands grew damp upon the naginata... This was\nplainly a terror such as she had never known. Was\nit the doing of this “miasma”?",
+  "en": "Her hands grew damp upon the naginata... This was\nplainly a terror such as she had never known. Was it\nthe doing of this “miasma”?",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -422,7 +422,7 @@
  {
   "id": "115:00d400",
   "jp": "「私が何の策も無くて、\n　勝負を挑むとお思いかえ？」",
-  "en": "“Did you suppose that I would challenge you\nwithout some stratagem of my own?”",
+  "en": "“Did you suppose that I would challenge you without\nsome stratagem of my own?”",
   "box": "dialogue",
   "speaker": "女郎蜘蛛"
  },
@@ -520,14 +520,14 @@
  {
   "id": "115:00e518",
   "jp": "「出来ない？　しっかりしろ、\n　出来なければここで死ぬだけだ！」",
-  "en": "“You can’t? Pull yourself together! If you can’t,\nthen we simply die here!”",
+  "en": "“You can’t? Pull yourself together! If you can’t, then\nwe simply die here!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "115:00e728",
   "jp": "「ああ、僕も楽しいよ、これも僕達が\n　背負う業なんだろうな！」",
-  "en": "“Yes, I’m enjoying it too! I suppose that’s part of\nthe karma we must bear!”",
+  "en": "“Yes, I’m enjoying it too! I suppose that’s part of the\nkarma we must bear!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -702,7 +702,7 @@
  {
   "id": "115:01108c",
   "jp": "（でも、そう考えれば全ての辻褄は合う）",
-  "en": "(But if I think of it so, then\neverything fits together.)",
+  "en": "(But if I think of it so, then everything fits together.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -828,7 +828,7 @@
  {
   "id": "115:012f58",
   "jp": "「さて、そろそろ二人も\n　終わっているだろう。\n　トウキョウ塔に行ってみよう」",
-  "en": "“Well then, the other two should be finished by\nnow. Let’s go to Tokyo Tower and see.”",
+  "en": "“Well then, the other two should be finished by now.\nLet’s go to Tokyo Tower and see.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

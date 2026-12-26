@@ -2,16 +2,16 @@
 
 - phase 6 still holds (tools/phase6_check.py: text lint with control codes, every line reviewed as it reads now,
   story verdicts, redraws);
-- every string fits its measured box (tools/textboxes.py);
 - every note in docs/polish.md is ticked;
-- the image builds from the dump, and it differs from the dump only where the translation writes and holds all of the
-  text and redraws (tools/build.py, then tools/romcheck.py)."""
+- the one-command check passes (tools/check.py): every test, and with the dump in rom/ (required here) every string
+  fits its measured box, the image builds from the dump, and tools/romcheck.py finds it to be exactly what the
+  translation makes of it."""
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PARTS = ("tools/phase6_check.py", "tools/textboxes.py", "tools/build.py", "tools/romcheck.py")
+PARTS = ("tools/phase6_check.py", "tools/check_rom.py", "tools/check.py")
 
 
 def main():

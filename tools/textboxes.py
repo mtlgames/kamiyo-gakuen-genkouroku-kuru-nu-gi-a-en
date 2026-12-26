@@ -6,7 +6,11 @@
     python -X utf8 tools/textboxes.py --overflow every line wider than its box
 
 docs/boxes.tsv columns: group, wrap (always px here), pixels per line, shot, note. The note holds lines= (most lines),
-bytes= (longest line the code takes), over= (how many Japanese strings are wider than the box in the original)."""
+bytes= (longest line the code takes), over= (how many Japanese strings are wider than the box in the original),
+scale= (what the windows of the group draw a string without its own #Scale at; a list when they differ).
+
+Widths are screen pixels as the game's pen moves: every character is scaled and rounded on its own (engine.text_px), and
+a box of P pixels drawn at scale s has P * s of them."""
 import argparse
 import re
 import subprocess
@@ -98,22 +102,16 @@ def load(path=BOXES):
         if line and not line.startswith("#"):
             name, _wrap, px, shot, note = line.split("\t")
             num = {k: int(v) for k, v in re.findall(r"\b(lines|bytes|over)=(\d+)", note)}
+            scales = re.search(r"\bscale=([\d.,]+)", note)
             out[name] = {"px": int(px), "lines": num.get("lines", 1), "bytes": num.get("bytes"),
-                         "over": num.get("over", 0), "shot": shot}
+                         "over": num.get("over", 0), "shot": shot,
+                         "scales": [float(s) for s in scales[1].split(",")] if scales else [1.0]}
     return out
 
 
 def lines_of(text):
     """The drawn lines of a text; columns set apart by full-width spaces or #Pos count on their own."""
     return [part for line in text.replace("#n", "\n").rstrip("\n").split("\n") for part in COLUMNS.split(line)]
-
-
-def width(table, text, encode, name=0):
-    """Widest line in pixels, with %d as three digits (%02d as two) and %s as a name of `name` pixels."""
-    def one(part):
-        text = re.sub(r"%-?0?(\d*)d", lambda m: "9" * int(m.group(1) or 3), part)
-        return engine.text_px(table, encode(re.sub(r"%-?\d*[a-z]", "", text))) + name * len(re.findall(r"%s", text))
-    return max(one(part) for part in lines_of(text))
 
 
 def japanese(text):
@@ -123,19 +121,68 @@ def japanese(text):
 SCALE = re.compile(r"#Scale\[([\d.]+)\]")
 SCALED = {"dialogue": 1.0, "place": 1.0, "weapon": 0.85, "stat_label": 0.85}  # groups whose English may set a #Scale of its own
 PLAYER_NAME = re.compile(r"#Name\[\d\]")
-PLAYER_NAME_PX = 100  # the widest name the name entry screen takes
+
+
+def own_scale(text):
+    """The first #Scale a string sets, or None."""
+    m = SCALE.search(text)
+    return float(m[1]) if m else None
+
+
+def bases(entry, boxes):
+    """The scales the windows draw this entry at when it sets none: its box's pixels are counted at these."""
+    name = group(entry)
+    own = SCALED.get(name) or own_scale(entry["jp"])
+    return [own] if own else boxes[name]["scales"]
 
 
 def name_widths(entries, table, lang="en"):
-    """{group: widest name} for the groups a %s can stand for (NAMES_IN), English where there is any."""
+    """{group: {encoded name, ...}} for the groups a %s can stand for (NAMES_IN), English where there is any."""
     wanted = {g for groups in (*NAMES_IN.values(), *TWO_NAMES.values()) for g in groups}
     out = {}
     for e in entries:
         for name in {group(e), e["id"]} & wanted:
             text = e.get("en") if lang == "en" else ""
-            px = width(table, text, engine.encode) if text else width(table, e["jp"], japanese)
-            out[name] = max(out.get(name, 0), px)
+            encode = engine.encode if text else japanese
+            out.setdefault(name, set()).update(encode(part) for part in lines_of(text or e["jp"]))
     return out
+
+
+def name_px(names, table, groups, scale):
+    """The widest name any of the groups can put in a %s, drawn at `scale`. A party member's given name may be the one
+    the player typed."""
+    found = [engine.text_px(table, raw, scale) for g in groups for raw in names.get(g, ())]
+    found += [engine.name_px(table, scale) for g in groups if g == "SCRIPT50_given"]
+    return max(found, default=0)
+
+
+def inside_px(entry, names, table, scale):
+    """Pixels each %s of the entry is drawn as, at `scale`."""
+    if entry["id"] in TWO_NAMES:  # two different names: counted once per %s
+        return sum(name_px(names, table, (g,), scale) for g in TWO_NAMES[entry["id"]]) / 2
+    return name_px(names, table, NAMES_IN.get(group(entry), ()), scale)
+
+
+def drawn(table, text, encode, scale, inside=0):
+    """Pixels of the widest line, drawn from `scale` (or the string's first #Scale), with %d as three digits (%02d as
+    two), %s as `inside` pixels and #Name[n] as the widest name the player can type."""
+    scale = own_scale(text) or scale
+
+    def one(part):
+        text = re.sub(r"%-?0?(\d*)d", lambda m: "9" * int(m.group(1) or 3), part)
+        rest = PLAYER_NAME.sub("", re.sub(r"%-?\d*[a-z]", "", text))
+        return (engine.text_px(table, encode(rest), scale) + inside * len(re.findall(r"%s", text))
+                + len(PLAYER_NAME.findall(text)) * engine.name_px(table, scale))
+    return max(one(part) for part in lines_of(text))
+
+
+def measure(entry, text, encode, boxes, table, names):
+    """(fits, width in the box's own pixels) of one string of the entry, at the worst of its windows' scales."""
+    out = []
+    for base in bases(entry, boxes):
+        px = drawn(table, text, encode, base, inside_px(entry, names, table, own_scale(text) or base))
+        out.append((px <= boxes[group(entry)]["px"] * base + 1e-6, px / base))
+    return all(fits for fits, _px in out), max(px for _fits, px in out)
 
 
 def english_problems(entry, en, boxes, table, names):
@@ -145,17 +192,9 @@ def english_problems(entry, en, boxes, table, names):
     rows = en.replace("#n", "\n").rstrip("\n").split("\n")
     if len(rows) > box["lines"]:
         out.append(f"{len(rows)} lines, {name} shows {box['lines']}")
-    inside = max((names.get(g, 0) for g in NAMES_IN.get(name, ())), default=0)
-    if entry["id"] in TWO_NAMES:
-        inside = sum(names.get(g, 0) for g in TWO_NAMES[entry["id"]]) / 2  # counted once per %s
-    # A row's pixels hold at the scale of the Japanese string, or at the one the window draws these boxes with.
-    own = {lang: float(m[1]) if (m := SCALE.search(text)) else None for lang, text in (("jp", entry["jp"]), ("en", en))}
-    base = SCALED.get(name) or own["jp"] or 1.0
-    scale = (own["en"] or base) / base
-    px = scale * max(width(table, row, engine.encode, inside) + PLAYER_NAME_PX * len(PLAYER_NAME.findall(row))
-                     for row in rows)
-    if px > box["px"]:
-        out.append(f"{px:g} px, {name} takes {box['px']}")
+    fits, px = measure(entry, en, engine.encode, boxes, table, names)
+    if not fits:
+        out.append(f"{px:.1f} px, {name} takes {box['px']}")
     longest = max(len(engine.encode(row)) for row in rows)
     if box["bytes"] and longest > box["bytes"]:
         out.append(f"{longest} bytes, {name} takes {box['bytes']}")
@@ -165,7 +204,6 @@ def english_problems(entry, en, boxes, table, names):
 def problems(entries, boxes, table):
     """(messages, {group: [widest jp, widest en, entries, Japanese strings wider than the box]})"""
     out, stats, grouped = [], {}, []
-    names = {"jp": {}, "en": {}}  # {group: widest entry}
     for e in entries:
         try:
             name = group(e)
@@ -174,28 +212,22 @@ def problems(entries, boxes, table):
             out.append(f"{e['id']}: no measured box for {err}")
             continue
         grouped.append((e, name))
-        for lang, encode in (("jp", japanese), ("en", engine.encode)):
-            if e.get(lang):
-                names[lang][name] = max(names[lang].get(name, 0), width(table, e[lang], encode))
 
-    inside_names = name_widths([e for e, _name in grouped], table)
-
-    def inside(lang, name):
-        return max((names[lang].get(g, 0) for g in NAMES_IN.get(name, ())), default=0)
+    names = {lang: name_widths([e for e, _name in grouped], table, lang) for lang in ("jp", "en")}
     for e, name in grouped:
         box = boxes[name]
         s = stats.setdefault(name, [0, 0, 0, []])
         s[2] += 1
-        jp = width(table, e["jp"], japanese, inside("jp", name))
+        fits, jp = measure(e, e["jp"], japanese, boxes, table, names["jp"])
         s[0] = max(s[0], jp)
-        if jp > box["px"]:
+        if not fits:
             s[3].append((e["id"], jp))
         count = e["jp"].replace("#n", "\n").rstrip("\n").count("\n") + 1
         if count > box["lines"]:
             out.append(f"{e['id']}: {count} lines, {name} shows {box['lines']}")
         if e.get("en"):
-            s[1] = max(s[1], width(table, e["en"], engine.encode, inside("en", name)))
-            out += [f"{e['id']}: {p}" for p in english_problems(e, e["en"], boxes, table, inside_names)]
+            s[1] = max(s[1], measure(e, e["en"], engine.encode, boxes, table, names["en"])[1])
+            out += [f"{e['id']}: {p}" for p in english_problems(e, e["en"], boxes, table, names["en"])]
     # Names the code compares: the executable's copy must read the same as the table's or the map's.
     table_names = {e["jp"]: e for e in entries if e["box"] in ("SCRIPT53_name", "place")}
     for e in entries:

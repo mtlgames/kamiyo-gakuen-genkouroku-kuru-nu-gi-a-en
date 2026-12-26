@@ -598,11 +598,15 @@ def decode(name, data):
 
 
 def make(name, data, jobs=6):
-    """The English movie (bytes), from the original one; kept in build/movies until something it depends on changes."""
+    """The English movie (bytes), from the original one; kept in build/movies until something it depends on changes.
+    NAME.sha1 records a successful encode, "inputs output": a movie that no longer matches it is encoded again."""
     done, mark = OUT / f"{name}.PSS", OUT / f"{name}.sha1"
     want = digest(name, data)
-    if done.exists() and mark.exists() and mark.read_text() == want:
-        return done.read_bytes()
+    if done.exists() and mark.exists():
+        kept = done.read_bytes()
+        if mark.read_text() == f"{want} {hashlib.sha1(kept).hexdigest()}":
+            return kept
+    mark.unlink(missing_ok=True)
     print(f"movie {name}: drawing the English credits")
     source, target = decode(name, data), OUT / f"{name}.new.yuv"
     count = len(frames(source))
@@ -626,7 +630,7 @@ def make(name, data, jobs=6):
                               QUANTISERS))
     out = refill(data, splice(video, rungs, a, groups, pics, changed))
     done.write_bytes(out)
-    mark.write_text(want)
+    mark.write_text(f"{want} {hashlib.sha1(out).hexdigest()}")
     for path in (source, target, ready, *OUT.glob(f"{name}.q*.m2v")):
         path.unlink()
     return out

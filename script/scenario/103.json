@@ -134,7 +134,7 @@
  {
   "id": "103:005a9c",
   "jp": "視線を上げると、\n友人の航（わたる）が立っていた。",
-  "en": "I looked up to find my friend\nWataru standing there.",
+  "en": "I looked up to find my friend Wataru standing there.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -162,7 +162,7 @@
  {
   "id": "103:005fe8",
   "jp": "「まぁ、春眠暁を覚えずって言うからな」",
-  "en": "“Well, you know what they say. In spring, one\nsleeps right through the dawn.”",
+  "en": "“Well, you know what they say. In spring, one sleeps\nright through the dawn.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -554,7 +554,7 @@
  {
   "id": "103:009df0",
   "jp": "「ごめんな。\n　でもなぁ、この辺で不審者を見かけたって\n　話は聞かないよな？」",
-  "en": "“Sorry, sorry. But hey, nobody’s said anything\nabout seeing any creeps around here, have they?”",
+  "en": "“Sorry, sorry. But hey, nobody’s said anything about\nseeing any creeps around here, have they?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -638,7 +638,7 @@
  {
   "id": "103:00afac",
   "jp": "「おう、幸せになります、なんちゃって」",
-  "en": "“Yep, we’re gonna be so happy\ntogether! Just kidding.”",
+  "en": "“Yep, we’re gonna be so\nhappy together! Just kidding.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -680,7 +680,7 @@
  {
   "id": "103:00b928",
   "jp": "ふざけあって、\n二人が笑う事で雰囲気が\n元の和やかなものになる……",
-  "en": "With all the fooling around and the\ntwo of them laughing, the mood\nwent back to being warm and easy...",
+  "en": "With all the fooling around and the\ntwo of them laughing, the mood went\nback to being warm and easy...",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -866,14 +866,14 @@
  {
   "id": "103:00d948",
   "jp": "クリームの甘さの中にも、\n大粒のダークチェリーが甘酸っぱくて、\n飽きのこない美味しさだ！",
-  "en": "The big dark cherries were just tart enough to\nbalance the sweet cream. I could never get tired of\na taste this good!",
+  "en": "The big dark cherries were just tart\nenough to balance the sweet cream. I\ncould never get tired of a taste this good!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:00db6c",
   "jp": "どれにしようか迷った挙句、\n航と同じものを注文した。",
-  "en": "After agonizing over what to get, I ordered the\nsame thing as Wataru.",
+  "en": "After agonizing over what to get, I ordered the same\nthing as Wataru.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1738,7 +1738,7 @@
  {
   "id": "103:01a948",
   "jp": "「そうだよな！\n　あの挙動……どう見ても怪しいもんな！」",
-  "en": "“I know, right!? The way he’s acting... He’s gotta\nbe up to something!”",
+  "en": "“I know, right!? The way he’s acting... He’s gotta be\nup to something!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2184,7 +2184,7 @@
  {
   "id": "103:0202e0",
   "jp": "そこには、同じクラスのサカモト君がいた。\n彼のテーブルの前には、大きなラーメンの\n空どんぶりが置かれている……。",
-  "en": "There sat our classmate\nSakamoto-kun. On the table in front of\nhim was a huge, empty ramen bowl...",
+  "en": "There sat our classmate Sakamoto-kun. On the table\nin front of him was a huge, empty ramen bowl...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2268,7 +2268,7 @@
  {
   "id": "103:0213f0",
   "jp": "「いや、実は……あのね。お腹すいちゃって、\n　意識も朦朧としてきちゃってね」",
-  "en": "“Well, um, you see... I got so hungry that\neverything started going all fuzzy...”",
+  "en": "“Well, um, you see... I got so hungry that everything\nstarted going all fuzzy...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -2310,7 +2310,7 @@
  {
   "id": "103:022368",
   "jp": "「店主さんが可哀相？\n　確かに泣いてるね……」",
-  "en": "“You feel sorry for the owner? He is crying, now\nthat you mention it...”",
+  "en": "“You feel sorry for the owner? He is crying, now that\nyou mention it...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -2380,7 +2380,7 @@
  {
   "id": "103:0232e4",
   "jp": "「うん！　ダイエットをしようと思って、\n　今日のお昼は抜いちゃったから。\n　だからお腹すいちゃってたんだね！」",
-  "en": "“Yeah! I thought I’d go on a diet, so I skipped\nlunch today. I guess that’s why I was so hungry!”",
+  "en": "“Yeah! I thought I’d go on a diet, so I skipped lunch\ntoday. I guess that’s why I was so hungry!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },

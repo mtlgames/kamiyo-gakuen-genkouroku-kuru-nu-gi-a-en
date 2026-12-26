@@ -63,17 +63,21 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x1a9d2c :: jal DisplayLength
 .org 0x20fa74 :: jal DisplayLength      ; mcsDrawFrameTitleWindow
 
-; --- Every sprintf(buf, "%s %s", surname, given): given name first (Western order)
-.org 0x1c2008 :: jal GivenNameFirst     ; StaItemUseWinUpdate
-.org 0x1c21c0 :: jal GivenNameFirst     ; StaItemUseWinMake
-.org 0x1c2dbc :: jal GivenNameFirst     ; StaNameAffWinUpdate
-.org 0x1c2ea4 :: jal GivenNameFirst     ; StaNameAffWinMake
-.org 0x1c4948 :: jal GivenNameFirst     ; StaNameWinUpdate
-.org 0x1c4988 :: jal GivenNameFirst
-.org 0x1c4ae8 :: jal GivenNameFirst     ; StaNameWinMake
-.org 0x1c4b28 :: jal GivenNameFirst
-.org 0x1c4ce8 :: jal GivenNameFirst     ; StaNameStaWinMake
-.org 0x1c4d28 :: jal GivenNameFirst
+; --- Every sprintf(buf, "%s %s", surname, given): given name first (Western order). Where the window has less room
+; than two names of the longest the name entry screen takes, the Fit hooks also shrink a name that is too wide
+; (FitName below): PANEL pixels beside the HP column or the screen's edge, STATUS pixels in front of "LV".
+STATUS  equ 155
+PANEL   equ 182
+.org 0x1c2008 :: jal FitPanel           ; StaItemUseWinUpdate
+.org 0x1c21c0 :: jal FitPanel           ; StaItemUseWinMake
+.org 0x1c2dbc :: jal FitPanel           ; StaNameAffWinUpdate
+.org 0x1c2ea4 :: jal FitPanel           ; StaNameAffWinMake
+.org 0x1c4948 :: jal FitStatusSmall     ; StaNameWinUpdate (the string with #Scale[0.80])
+.org 0x1c4988 :: jal FitStatus
+.org 0x1c4ae8 :: jal FitStatusSmall     ; StaNameWinMake
+.org 0x1c4b28 :: jal FitStatus
+.org 0x1c4ce8 :: jal FitStatusSmall     ; StaNameStaWinMake
+.org 0x1c4d28 :: jal FitStatus
 .org 0x1c6e5c :: jal GivenNameFirst     ; StaPlayerNameWinUpdate
 .org 0x1c6ed4 :: jal GivenNameFirst
 .org 0x1c6f38 :: jal GivenNameFirst
@@ -81,11 +85,11 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x1c7018 :: jal GivenNameFirst
 .org 0x1c707c :: jal GivenNameFirst
 .org 0x1c7420 :: jal GivenNameFirst     ; StaPlayerNameWinMake
-.org 0x1c9960 :: jal GivenNameFirst     ; StoneMainProc
-.org 0x1c9d9c :: jal GivenNameFirst
-.org 0x1ca0bc :: jal GivenNameFirst
-.org 0x1cb324 :: jal GivenNameFirst
-.org 0x1cb410 :: jal GivenNameFirst
+.org 0x1c9960 :: jal FitStone           ; StoneMainProc ("#Scale[0.9]%s %s")
+.org 0x1c9d9c :: jal FitStone
+.org 0x1ca0bc :: jal FitStone
+.org 0x1cb324 :: jal FitStone
+.org 0x1cb410 :: jal FitStone
 
 ; --- Name entry: one-byte letters typed straight from the grid (no popup), at most NAME_BYTES letters and NAME_WIDTH
 ; pixels. The buffer is at NAME_BUFFER, its length in bytes at NAME_COUNT (it counted two-byte characters).
@@ -231,6 +235,108 @@ GivenNameFirst:                         ; sprintf with its third and fourth argu
         move    a2, a3
         j       0x129768
         move    a3, at
+
+; The sprintf of a full name, t4 = pixels the window has, t5 = the scale its string draws at, in percent. A name that
+; is wider, every character rounded as AdvanceSingle rounds it, gets FitFormat: a smaller #Scale that holds even if
+; every character rounds up, and the window's own scale behind the name (a list's line pitch follows the scale).
+FitStatusSmall:
+        addiu   t4, zero, STATUS
+        j       FitName
+        addiu   t5, zero, 80
+FitStatus:
+        addiu   t4, zero, STATUS
+        j       FitName
+        addiu   t5, zero, 100
+FitPanel:
+        addiu   t4, zero, PANEL
+        j       FitName
+        addiu   t5, zero, 100
+FitStone:
+        addiu   t4, zero, PANEL
+        addiu   t5, zero, 90
+FitName:                                ; t6 = half pixels, t7 = pixels at t5, t8 = characters; the space first
+        lui     v1, hi(CharWidth)
+        addiu   v1, v1, lo(CharWidth)
+        lbu     t6, 0x20(v1)
+        addiu   t8, zero, 1
+        multu   t6, t5
+        mflo    t7
+        addiu   t7, t7, 100
+        addiu   t2, zero, 200
+        divu    zero, t7, t2
+        mflo    t7
+        move    t9, a2                  ; one name, then the other
+        move    t3, a3
+@@next:
+        lbu     t0, 0(t9)
+        bnez    t0, @@char
+        nop
+        beqz    t3, @@end
+        nop
+        move    t9, t3
+        b       @@next
+        move    t3, zero
+@@char:
+        sltiu   t2, t0, 0x81
+        bnez    t2, @@single
+        sltiu   t2, t0, 0xa0
+        bnez    t2, @@double
+        sltiu   t2, t0, 0xe0
+        beqz    t2, @@double
+        nop
+@@single:
+        addu    t2, v1, t0
+        lbu     v0, 0(t2)
+        b       @@add
+        addiu   t9, t9, 1
+@@double:                               ; a name from a Japanese save
+        addiu   v0, zero, 50
+        addiu   t9, t9, 2
+@@add:
+        addu    t6, t6, v0
+        addiu   t8, t8, 1
+        multu   v0, t5
+        mflo    v0
+        addiu   v0, v0, 100
+        addiu   t2, zero, 200
+        divu    zero, v0, t2
+        mflo    v0
+        b       @@next
+        addu    t7, t7, v0
+@@end:
+        slt     t2, t4, t7
+        beqz    t2, GivenNameFirst
+        nop
+        addu    v0, t4, t4              ; percent = (2 * room - characters) * 100 / half pixels
+        subu    v0, v0, t8
+        addiu   t2, zero, 100
+        multu   v0, t2
+        mflo    v0
+        divu    zero, v0, t6
+        mflo    v0
+        lui     a1, hi(FitFormat)
+        addiu   a1, a1, lo(FitFormat)
+        addiu   t2, zero, 10
+        divu    zero, v0, t2
+        mflo    v0
+        mfhi    v1
+        addiu   v0, v0, 0x30
+        addiu   v1, v1, 0x30
+        sb      v0, 9(a1)
+        sb      v1, 10(a1)
+        divu    zero, t5, t2            ; the scale behind the name: t5 as d.dd
+        mflo    v0
+        mfhi    v1
+        addiu   v1, v1, 0x30
+        sb      v1, 27(a1)
+        divu    zero, v0, t2
+        mflo    v0
+        mfhi    v1
+        addiu   v0, v0, 0x30
+        addiu   v1, v1, 0x30
+        sb      v0, 24(a1)
+        b       GivenNameFirst
+        sb      v1, 26(a1)
 
 MeasureSingle:                          ; s0 = the character; leaves its unscaled width in f0
         lbu     v0, 0(s0)
@@ -392,6 +498,8 @@ ShownLine:                              ; under the other name
         .byte   0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0x81, 0x51, 0
 NameKeys:                               ; filled in by engine.py
         .fill   60, 0
+FitFormat:                              ; FitName writes the two scales
+        .asciiz "#Scale[0.00]%s %s#Scale[0.00]"
 
         .align 64
 MediaBuffer:                            ; only ever accessed uncached: alone in its cache line

@@ -1,6 +1,8 @@
-"""check.py: the repo's one-command check (every test file and the text lint, side by side). The pre-commit hook runs it.
+"""check.py: the repo's one-command check. The pre-commit hook runs it.
 
-    python -X utf8 tools/check.py            # fast tests (ROM tests skip when rom/ is absent)
+    python -X utf8 tools/check.py            # every test file and the text lint side by side (ROM tests skip when
+                                             # rom/ is absent), then, with the dump in rom/, the width gate, the
+                                             # build and tools/romcheck.py on the image it wrote
     python -X utf8 tools/check.py --slow     # also tests marked slow (full ISO rebuilds, emulator runs), one at a time
 
 Exit code: 0 when every part passed, else 1; the output of each failed part is printed."""
@@ -32,6 +34,11 @@ def main():
         parts.append(["tools/batches.py", "check"])
     with ThreadPoolExecutor(JOBS) as pool:
         passed = list(pool.map(run, parts))
+    if any((ROOT / "rom").glob("*.iso")) and all(passed):
+        for part in ("tools/textboxes.py", "tools/build.py", "tools/romcheck.py"):  # one at a time: each needs the last
+            passed.append(run([part]))
+            if not passed[-1]:
+                break
     if "--slow" in sys.argv and all(passed):
         passed += [run(["-m", "pytest", "-q", "-m", "slow", f]) for f in files]
     return 0 if all(passed) else 1

@@ -51,7 +51,7 @@
  {
   "id": "129:006640",
   "jp": "「……マァ、なるべく急ぐに越した事は\n　無いと思います」",
-  "en": "“...Well, I think it best that we\nhurry, as much as we can.”",
+  "en": "“...Well, I think it best that\nwe hurry, as much as we can.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -79,7 +79,7 @@
  {
   "id": "129:006f80",
   "jp": "「……マァ、なるべく急ぐに越した事は\n　無いと思います」",
-  "en": "“...Well, I think it best that we\nhurry, as much as we can.”",
+  "en": "“...Well, I think it best that\nwe hurry, as much as we can.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -121,7 +121,7 @@
  {
   "id": "129:0081e8",
   "jp": "「……マァ、なるべく急ぐに越した事は\n　無いと思います」",
-  "en": "“...Well, I think it best that we\nhurry, as much as we can.”",
+  "en": "“...Well, I think it best that\nwe hurry, as much as we can.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -350,7 +350,7 @@
  {
   "id": "129:00d484",
   "jp": "リョウは妖魔が完全に動かなくなっても\n矢を番え続け、その手の動きを止めようと\nしなかった。",
-  "en": "Even once the yoma had gone completely still, Ryo\nwent on nocking arrow after arrow, making no\nmove to stay his hands.",
+  "en": "Even once the yoma had gone completely still, Ryo\nwent on nocking arrow after arrow, making no move\nto stay his hands.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -427,7 +427,7 @@
  {
   "id": "129:00ebd8",
   "jp": "（……リョウさんの掴む腕が痛い）",
-  "en": "(...Ryo-san is gripping my\narm so hard that it hurts.)",
+  "en": "(...Ryo-san is gripping my arm so hard that it hurts.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -539,7 +539,7 @@
  {
   "id": "129:01072c",
   "jp": "「……僕は決めていました。\n　”巫女”に会ったらその全てに\n　服従しようと」",
-  "en": "“...I had made up my mind. If ever I met the\n‘miko’, I would obey her in all things.”",
+  "en": "“...I had made up my mind. If ever I met the ‘miko’,\nI would obey her in all things.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -567,7 +567,7 @@
  {
   "id": "129:010c50",
   "jp": "「……お願いです。僕が決めた事を、最後まで\n　やらせてください……僕が初めて自分で\n　決めた事を……どうか、通させてください」",
-  "en": "“...Please. Let me see this through to the end... It’s\nthe first thing I ever decided for myself... Please,\nlet me stand by that decision.”",
+  "en": "“...Please. Let me see this through to the end... It’s\nthe first thing I ever decided for myself... Please, let\nme stand by that decision.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },

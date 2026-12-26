@@ -162,7 +162,7 @@
  {
   "id": "112:0069e4",
   "jp": "そして隙を見計らって永劫回帰を撃つ。",
-  "en": "Then, choosing his moment,\nhe fired Eternal Return.",
+  "en": "Then, choosing his moment, he fired Eternal Return.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -197,7 +197,7 @@
  {
   "id": "112:0074d8",
   "jp": "「こんな時間に出てくるたぁな、\n　そりゃあ聞いてないってもんだ。\n　最良の面子といえないが、仕方ねぇだろう」",
-  "en": "“Nobody told me they’d be out at this hour. We\nain’t the best crew for the job, but what can ya do?”",
+  "en": "“Nobody told me they’d be out at this hour. We ain’t\nthe best crew for the job, but what can ya do?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -645,7 +645,7 @@
  {
   "id": "112:00fd20",
   "jp": "「ならば何故”力”を……\n　妖魔に対抗しうる力を持つことが出来る？」",
-  "en": "“Then why is it that you possess a ‘power’... a\npower that can stand against yoma?”",
+  "en": "“Then why is it that you possess a ‘power’... a power\nthat can stand against yoma?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -867,7 +867,7 @@
  {
   "id": "112:011b0c",
   "jp": "「しかし、情に流されて、\n　この研究を止めるわけにはいきません」",
-  "en": "“But I cannot let myself be swayed by sentiment\nand halt this research.”",
+  "en": "“But I cannot let myself be swayed by sentiment and\nhalt this research.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -972,7 +972,7 @@
  {
   "id": "112:012e60",
   "jp": "「私は思うのです……天を剥奪された異端者\n　……それが全ての生有る者であるならば、\n　天をすら退けることが出来るのでは？　と」",
-  "en": "“I wonder... Heretics, stripped of heaven... If that\nis what all living things are, might they not drive\nback even heaven itself?”",
+  "en": "“I wonder... Heretics, stripped of heaven... If that is\nwhat all living things are, might they not drive back\neven heaven itself?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1028,7 +1028,7 @@
  {
   "id": "112:013978",
   "jp": "「貴方はその目的に近づく手だて。\n　協力してくれますね」",
-  "en": "“You are a means of drawing nearer to that\npurpose. You will help me, will you not?”",
+  "en": "“You are a means of drawing nearer to that purpose.\nYou will help me, will you not?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1042,7 +1042,7 @@
  {
   "id": "112:013a9c",
   "jp": "優しい眼差しを#Name[4]に向ける\nファウスト……然しそれが不気味でもある……",
-  "en": "Faust turned a tender gaze upon #Name[4]... and\nyet there was something eerie in it...",
+  "en": "Faust turned a tender gaze upon #Name[4]... and yet\nthere was something eerie in it...",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1133,7 +1133,7 @@
  {
   "id": "112:0149cc",
   "jp": "「フム……\n　これは最初からこんなに濃かった？」",
-  "en": "“Hmm... Was it as dark as\nthis from the beginning?”",
+  "en": "“Hmm... Was it as dark as this from the beginning?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1203,7 +1203,7 @@
  {
   "id": "112:015174",
   "jp": "#Name[4]は己の未来に不穏な影を感じ、\n上衣を抱きしめたまま\nしばらく動けなかった……",
-  "en": "#Name[4] sensed a disquieting shadow over her own\nfuture. For a while she could not move, only hug\nher garment to her...",
+  "en": "#Name[4] sensed a disquieting shadow over her own\nfuture. For a while she could not move, only hug her\ngarment to her...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1224,7 +1224,7 @@
  {
   "id": "112:01561c",
   "jp": "「何方（どなた）？\n　そんなのコッチが聞きてえや」",
-  "en": "“‘Who might you be?’ That’s\nwhat I wanna ask you!”",
+  "en": "“‘Who might you be?’ That’s what I wanna ask you!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1483,7 +1483,7 @@
  {
   "id": "112:018a68",
   "jp": "「俺の天下はそう長くはなかったよ。\n　でもまだずるずると居る。閣下が……\n　ファウストが俺を必要としているなら」",
-  "en": "“My reign didn’t last long. But\nhere I am, still hangin’ on. If His\nExcellency... if Faust needs me...”",
+  "en": "“My reign didn’t last long. But here I am, still\nhangin’ on. If His Excellency... if Faust needs me...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1735,7 +1735,7 @@
  {
   "id": "112:01b1e4",
   "jp": "「……僕の気持ちも恭介君には\n　よくわからないそうなので、\n　そういうものなのでしょう」",
-  "en": "“...Kyosuke-kun says that he can’t\nmake out my feelings either, so I\nsuppose that is simply how it is.”",
+  "en": "“...Kyosuke-kun says that he can’t make out my\nfeelings either, so I suppose that is simply how it is.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1860,7 +1860,7 @@
  {
   "id": "112:01d228",
   "jp": "「……そうですね。\n　人に対する期待を捨てきるのは難しい。\n　恭介君を見てるとよくわかります」",
-  "en": "“...True. It is hard to cast off every last\nhope one has in people. I see that very\nwell when I look at Kyosuke-kun.”",
+  "en": "“...True. It is hard to cast off every\nlast hope one has in people. I see that\nvery well when I look at Kyosuke-kun.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },

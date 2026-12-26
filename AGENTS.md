@@ -5,11 +5,11 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root, in a POSIX shell)
 - Build:    `python -X utf8 tools/build.py`        -> build/kuru_nu_gi_a_en.iso (checks the dump against `rom.sha1` first; `--identity`: no-edit rebuild compared with the dump)
 - Extract:  `python -X utf8 tools/extract.py` (dump -> `script/`; `--verify`: round trip and coverage)
-- Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; `--slow` adds rebuilds and emulator runs)
+- Check:    `python -X utf8 tools/check.py`  (tests + lint, then with the dump in `rom/` width gate, build and `romcheck.py`; the pre-commit hook runs this and takes minutes; `--slow` adds emulator runs)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kuru_nu_gi_a_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); one scene: `emu.py <iso> --script tools/debug/warp.lua --var "SCENE='shop'"` (`docs/re/debug.md`)
 - Marker:   `python -X utf8 tools/marker.py` -> build/marker.iso (every string shows its id; `--fill 2` stress, `--torture` glyphs); look at screens in bulk: `python -X utf8 tools/debug/explore.py PLAN.json` (`docs/re/debug.md`)
-- Text:     `python -X utf8 tools/batches.py lint` (after every script edit); graphics and movies: `docs/graphics.tsv`, `tools/gfx.py`, `tools/signs.py`, `tools/movies.py`; phase 6's check: `tools/phase6_check.py` (an edited line needs a new review: `tools/review.py --help`); phase 7's: `tools/phase7_check.py` (builds, then `tools/romcheck.py` on the image)
+- Text:     `python -X utf8 tools/batches.py lint` (after every script edit); graphics and movies: `docs/graphics.tsv`, `tools/gfx.py`, `tools/signs.py`, `tools/movies.py`; phase 6's check: `tools/phase6_check.py` (an edited line needs a new review: `tools/review.py --help`); phase 7's: `tools/phase7_check.py` (phase 6 + `check.py`); after a reviewed `asm/engine.asm` change: `tools/romcheck.py --sites`
 - Widths:   `python -X utf8 tools/textboxes.py` (every string against its measured box in `docs/boxes.tsv`; `--overflow` lists them)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9; patch + verify; never publish without the user)

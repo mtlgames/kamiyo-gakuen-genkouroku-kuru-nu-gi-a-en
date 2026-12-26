@@ -71,7 +71,7 @@
  {
   "id": "122:005430",
   "jp": "しかし、そんな日々に不穏な影。\nそれは新聞屋の呼びかけによって\n落とされた……。",
-  "en": "Yet over those days there fell an ominous shadow.\nIt was cast by the cry of a newspaper seller...",
+  "en": "Yet over those days there fell an ominous shadow. It\nwas cast by the cry of a newspaper seller...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -211,7 +211,7 @@
  {
   "id": "122:006ce4",
   "jp": "「……それにしても無事に退院出来て\n　良かったですよ……後遺症は？」",
-  "en": "“...At any rate, I am glad you were able to leave\nthe hospital safely... Are there any aftereffects?”",
+  "en": "“...At any rate, I am glad you were able to leave the\nhospital safely... Are there any aftereffects?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -442,7 +442,7 @@
  {
   "id": "122:00a974",
   "jp": "「……街中に妖魔、もしくはそれに準ずる\n　何かが居るようです」",
-  "en": "“...It would seem there are yoma in the town, or\nelse something very like them.”",
+  "en": "“...It would seem there are yoma in the town, or else\nsomething very like them.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1091,7 +1091,7 @@
  {
   "id": "122:013be4",
   "jp": "「ったく、\n　立つ鳥後を濁しまくりじゃあねェか！\n　駄目な親の後始末は子供が、ってか！？」",
-  "en": "“Damn it, he sure left one hell of a mess behind\nhim! So the kids gotta clean up after their no-good\nparent, that it!?”",
+  "en": "“Damn it, he sure left one hell of a mess behind him!\nSo the kids gotta clean up after their no-good\nparent, that it!?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1168,7 +1168,7 @@
  {
   "id": "122:01507c",
   "jp": "「君の魂は今は日の神と一緒にいる……\n　だから、出来るね」",
-  "en": "“Your soul is together with the god of the Sun\nnow... So you can do it, can’t you?”",
+  "en": "“Your soul is together with the god of the Sun now...\nSo you can do it, can’t you?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1378,7 +1378,7 @@
  {
   "id": "122:017a20",
   "jp": "しかし二人は断固として受け取らない……。\nならば四人で行こうと提案するが……。",
-  "en": "But the two of them flatly refused to take the\ntickets back... She suggested that all four of them\ngo together, but...",
+  "en": "But the two of them flatly refused to\ntake the tickets back... She suggested\nthat all four of them go together, but...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1483,7 +1483,7 @@
  {
   "id": "122:019084",
   "jp": "「ファウストは最初から全体を見通していた\n　……愛情も何もかも、全部俺の一人相撲\n　だったってわけだ」",
-  "en": "“Faust saw it all comin’, right from the\nstart... All that love and the rest of it...\nturns out it was all on my side.”",
+  "en": "“Faust saw it all comin’, right from the\nstart... All that love and the rest of\nit... turns out it was all on my side.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

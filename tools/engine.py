@@ -2,6 +2,7 @@
 
 patch() assembles asm/engine.asm, fills the width table, adds glyphs, moves strings that outgrew their slot into the
 font's rare-kanji bitmaps and stores the long texts that #T[n] shows. encode() is the build's character encoding."""
+import functools
 import re
 import struct
 import subprocess
@@ -28,12 +29,14 @@ DRAW_FLAGS = 0x229CE0  # MkFontPrint's table: 0xFF = advance without drawing
 FIGURE_SPACE = 0x1F    # as wide as a digit and never drawn: pads right-aligned numbers
 PADDED_NUMBERS = (0x32BEF0, 0x32BF30)  # "  %d" formats of NumRightSift2/3/6
 DIGIT_WIDTH = 25       # half pixels: what the game's number fields were laid out with
-WIDTHS = {" ": 15, "I": 18, "~": 34, "'": 9}  # half pixels, where the font's own width reads badly
+WIDTHS = {" ": 14,"I": 18, "~": 34, "'": 9}  # half pixels, where the font's own width reads badly
+NAME_LETTERS, NAME_PX = 10, 100  # what the name entry screen takes (NAME_BYTES, NAME_WIDTH in asm/engine.asm)
 
 # Characters outside ASCII, on the half-width katakana codes (one byte, and the English has no katakana).
 EXTRA = {"\u2018": 0xA1, "\u2019": 0xA2, "\u201c": 0xA3, "\u201d": 0xA4, "\u2014": 0xA5, "\u00e9": 0xA6,
          "\uff03": 0xA7}
 NUMBER_SIGN = "\uff03"
+UNDRAWN = [ord(c) for c in ";$@[]~{|}_\\^`"] + list(EXTRA.values())  # DRAW_FLAGS entries the patch clears
 
 
 # Name entry grid: 4 lines of 3 groups of 5 keys. KEY_CAPS is what the grid shows where it is not the full-width letter.
@@ -131,18 +134,60 @@ def widths(elf):
     return {code: w / 2 for code, w in enumerate(width_table(fnt, new_glyphs(fnt)))}
 
 
-def text_px(table, raw):
-    """Drawn width of one line of encoded text at scale 1. '#' codes count nothing."""
-    total, i = 0.0, 0
+def _single(value):
+    """value as the console's float unit leaves a result: the nearest single towards zero."""
+    near = struct.unpack("<f", struct.pack("<f", value))[0]
+    if abs(near) <= abs(value):
+        return near
+    return struct.unpack("<f", struct.pack("<I", struct.unpack("<I", struct.pack("<f", near))[0] - 1))[0]
+
+
+def advance(width, scale):
+    """Pixels the pen moves for a one-byte character `width` half pixels wide (AdvanceSingle in asm/engine.asm): every
+    character is rounded on its own."""
+    return int(_single(_single(_single(width * scale) * 0.5) + 0.5))
+
+
+def text_px(table, raw, scale=1.0):
+    """Pixels MkFontPrint's pen moves over one line of encoded text. scale: what the line is drawn at when it starts.
+    A #Scale[v] code inside sets v. Other '#' codes count nothing. table: widths(), in pixels."""
+    total, i = 0, 0
+    scale = struct.unpack("<f", struct.pack("<f", scale))[0]
     while i < len(raw):
         c = raw[i]
         if c == 0x23:
-            i = i + 2 if raw[i + 1:i + 2] == b"n" else (raw.find(b"]", i) + 1 or len(raw))
+            if raw[i + 1:i + 2] == b"n":
+                i += 2
+                continue
+            end = raw.find(b"]", i) + 1 or len(raw)
+            if raw[i:i + 7] == b"#Scale[":
+                scale = struct.unpack("<f", struct.pack("<f", float(raw[i + 7:end - 1])))[0]
+            i = end
         elif 0x81 <= c < 0xA0 or c >= 0xE0:
-            total, i = total + 25, i + 2
+            total, i = total + int(_single(25 * scale)), i + 2  # the game's own code: no rounding up
         else:
-            total, i = total + table[c], i + 1
+            total, i = total + advance(int(table[c] * 2), scale), i + 1
     return total
+
+
+def name_px(table, scale=1.0):
+    """The widest a player-entered name can be drawn: up to NAME_LETTERS keys of the grid, NAME_PX pixels in all."""
+    return _widest_name(tuple(sorted({int(table[c] * 2) for c in encode("".join(KEYS))})), scale)
+
+
+@functools.cache
+def _widest_name(halves, scale):
+    best = {0: 0}  # {half pixels used: most pixels drawn} for names of the length reached
+    widest = 0
+    for _ in range(NAME_LETTERS):
+        step = {}
+        for used, drawn in best.items():
+            for half in halves:
+                if used + half <= NAME_PX * 2:
+                    step[used + half] = max(step.get(used + half, 0), drawn + advance(half, scale))
+        best = step
+        widest = max(widest, max(best.values(), default=0))
+    return widest
 
 
 def reference_sites(elf, wanted):
@@ -198,6 +243,27 @@ def _assemble(elf, long_texts):
         return bytearray(dst.read_bytes()), symbols
 
 
+def asm_writes(elf):
+    """[(start va, end va)] of every byte asm/engine.asm writes, in order: assembled over a file of zeros and one of
+    0xFF, the written bytes are the ones that come out the same."""
+    zeros, _ = _assemble(bytes(len(elf)), 0)
+    ones, _ = _assemble(b"\xff" * len(elf), 0)
+    out = []
+    for at, (a, b) in enumerate(zip(zeros, ones)):
+        if a == b:
+            va = at - FILE_OFFSET + BASE
+            if out and out[-1][1] == va:
+                out[-1][1] = va + 1
+            else:
+                out.append([va, va + 1])
+    return [(low, high) for low, high in out]
+
+
+def symbols(elf):
+    """{label in asm/engine.asm, lower case: va}."""
+    return _assemble(elf, 0)[1]
+
+
 def patch(elf, moved=None, long_texts=()):
     """The patched executable. moved: {va: encoded string} for strings longer than their slot; every reference is
     redirected. long_texts: encoded strings for #T[0], #T[1], ..."""
@@ -226,7 +292,7 @@ def patch(elf, moved=None, long_texts=()):
         data = pack(rows, width)
         struct.pack_into("<BBHI", out, fnt.pos + fnt.info + fnt.index(EXTRA.get(ch, ord(ch) & 0xFF)) * 8,
                          width, len(rows), len(data), store(data) - bitmaps_va)
-    for code in [ord(c) for c in ";$@[]~{|}_\\^`"] + list(EXTRA.values()):
+    for code in UNDRAWN:
         out[file_offset(DRAW_FLAGS) + code] = 0
 
     low, high = map(file_offset, PADDED_NUMBERS)

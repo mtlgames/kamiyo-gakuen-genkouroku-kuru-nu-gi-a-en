@@ -132,7 +132,7 @@
  {
   "id": "110:005c4c",
   "jp": "「身持ちが軽い女性より、余程いい。\n　日本語ではなんといいましたか……\n　テイソウ？」",
-  "en": "“Far better than being a woman of easy virtue.\nWhat was the Japanese word for it...? Chastity?”",
+  "en": "“Far better than being a woman of easy virtue. What\nwas the Japanese word for it...? Chastity?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -228,7 +228,7 @@
  {
   "id": "110:006e68",
   "jp": "（そういうと……\n　今度こそノインは雑踏に消えていった）",
-  "en": "(And with that... this time Neun really did\ndisappear into the crowd.)",
+  "en": "(And with that... this time Neun really did disappear\ninto the crowd.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -543,7 +543,7 @@
  {
   "id": "110:00b480",
   "jp": "老人など古い人間は、\n今でも池の水は血と信じて疑っていない。",
-  "en": "The elderly and the old-fashioned\nstill did not doubt for a moment that\nthe water of the pond was blood.",
+  "en": "The elderly and the old-fashioned still did not doubt\nfor a moment that the water of the pond was blood.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -757,7 +757,7 @@
  {
   "id": "110:00e6bc",
   "jp": "「……すまない。そうだよな。\n　僕がそんなことをいえる立場ではない」",
-  "en": "“...Forgive me. You’re quite right. I’m in no\nposition to say such a thing.”",
+  "en": "“...Forgive me. You’re quite right. I’m in no position\nto say such a thing.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -778,7 +778,7 @@
  {
   "id": "110:00ebc4",
   "jp": "「とにかく、\n　君はマサク・マヴデヰルにいないのに、\n　妖魔に対抗しうる力を持っている……」",
-  "en": "“In any case, you’ve never belonged to Masak\nMavdil, and yet you have the power to stand\nagainst yoma...”",
+  "en": "“In any case, you’ve never belonged\nto Masak Mavdil, and yet you have\nthe power to stand against yoma...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -806,7 +806,7 @@
  {
   "id": "110:00ef90",
   "jp": "「君の恐怖も戸惑いも……わかるつもりだ。\n　それでも僕は、\n　君にお願いしなければならない」",
-  "en": "“Your fear, your confusion... I\nbelieve I understand them. Even so,\nthere is something I must ask of you.”",
+  "en": "“Your fear, your confusion... I believe\nI understand them. Even so, there is\nsomething I must ask of you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1286,7 +1286,7 @@
  {
   "id": "110:0154e8",
   "jp": "「貴方は何らかの可能性を秘めている」",
-  "en": "“Some manner of possibility\nlies hidden within you.”",
+  "en": "“Some manner of possibility lies hidden within you.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1482,7 +1482,7 @@
  {
   "id": "110:0177d0",
   "jp": "紹介されるも樹の間から出てこない。\nどうやらよっぽどシャイなようだ……",
-  "en": "Even when introduced, he would not\ncome out from among the trees. He\nwas, it seemed, dreadfully shy...",
+  "en": "Even when introduced, he would\nnot come out from among the trees.\nHe was, it seemed, dreadfully shy...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1559,7 +1559,7 @@
  {
   "id": "110:0186c8",
   "jp": "（こんな表現を殿方に使うのはおかしい\n　けれど、そうとしか表現できないわ）",
-  "en": "(It’s an odd way to speak of a gentleman, but I\ncan’t think how else to describe it.)",
+  "en": "(It’s an odd way to speak of a gentleman, but I can’t\nthink how else to describe it.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1692,7 +1692,7 @@
  {
   "id": "110:01a0a8",
   "jp": "（ノインが声をかけた場所に殿方がいる）",
-  "en": "(There is a gentleman over\nwhere Neun was calling.)",
+  "en": "(There is a gentleman over where Neun was calling.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1727,7 +1727,7 @@
  {
   "id": "110:01a498",
   "jp": "紹介されるも木の間から出てこない。\nどうやらよっぽどシャイなようだ……",
-  "en": "Even when introduced, he would not\ncome out from among the trees. He\nwas, it seemed, dreadfully shy...",
+  "en": "Even when introduced, he would\nnot come out from among the trees.\nHe was, it seemed, dreadfully shy...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1741,7 +1741,7 @@
  {
   "id": "110:01a700",
   "jp": "「リョウは本当に優れた術者なのだが、\n　少々人見知りが激しいのがタマにキズだ」",
-  "en": "“Ryo is a truly gifted adept. His one flaw is that\nhe’s more than a little timid around strangers.”",
+  "en": "“Ryo is a truly gifted adept. His one flaw is that he’s\nmore than a little timid around strangers.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2012,7 +2012,7 @@
  {
   "id": "110:01de88",
   "jp": "「独逸ッ、手前の指図なんて受けねェよ！！」",
-  "en": "“Germany! I ain’t takin’ orders\nfrom the likes of you!!”",
+  "en": "“Germany! I ain’t takin’\norders from the likes of you!!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2466,7 +2466,7 @@
  {
   "id": "110:022940",
   "jp": "二人は慣れているのか何事もなかったかの\nように#Name[4]越しに話している。",
-  "en": "The two of them went on talking right past\n#Name[4] as though nothing were amiss. Perhaps\nthey were used to it.",
+  "en": "The two of them went on talking right\npast #Name[4] as though nothing were\namiss. Perhaps they were used to it.",
   "box": "dialogue",
   "speaker": "リョウ"
  },

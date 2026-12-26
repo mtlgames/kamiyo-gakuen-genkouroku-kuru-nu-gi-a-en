@@ -357,14 +357,14 @@
  {
   "id": "128:00dc50",
   "jp": "「何泣きそうな顔してるんだ？\n　死なねぇよ」",
-  "en": "“What’re you lookin’ ready to\ncry for? I ain’t gonna die.”",
+  "en": "“What’re you lookin’ ready\nto cry for? I ain’t gonna die.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "128:00de90",
   "jp": "「人の血見て喜ぶたぁ、\n　お前も中々人間から逸脱してきてんな」",
-  "en": "“Happy at the sight of a man’s blood, are ya?\nYou’re strayin’ a fair way from human yourself.”",
+  "en": "“Happy at the sight of a man’s blood, are ya? You’re\nstrayin’ a fair way from human yourself.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -392,7 +392,7 @@
  {
   "id": "128:00e3c0",
   "jp": "「方や親も無く力も無い餓鬼。\n　方や組織の中枢に居座る能力者」",
-  "en": "“On the one side, a brat with no folks and no\npower. On the other, an adept sittin’ pretty at the\nheart of the organization.”",
+  "en": "“On the one side, a brat with no folks and no power.\nOn the other, an adept sittin’ pretty at the heart of\nthe organization.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -448,7 +448,7 @@
  {
   "id": "128:00ed0c",
   "jp": "「こんな浮世の中で、\n　俺として必死に生きるのも悪かぁないって、\n　思える奴に出会えたからな」",
-  "en": "“’Cause I met someone who made me think maybe\nit ain’t so bad to be me and fight like hell for every\nday I get in this world.”",
+  "en": "“’Cause I met someone who made me think maybe it\nain’t so bad to be me and fight like hell for every\nday I get in this world.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -462,7 +462,7 @@
  {
   "id": "128:00eee4",
   "jp": "「”巫女”を守りきれたら、\n　俺は今度こそ変われる気がする……俺は\n　”ヒジリ”として生きていける気がする」",
-  "en": "“If I can see the ‘miko’ safe to the\nend, I feel like I can really change this\ntime... like I can live on as ‘Hijiri’.”",
+  "en": "“If I can see the ‘miko’ safe to the end,\nI feel like I can really change this\ntime... like I can live on as ‘Hijiri’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

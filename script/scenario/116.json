@@ -288,7 +288,7 @@
  {
   "id": "116:008268",
   "jp": "そして、出会った日と同じように\n艶然と微笑みかける。",
-  "en": "And just as on the day they had met, he turned\nupon them that bewitching smile.",
+  "en": "And just as on the day they had met, he turned upon\nthem that bewitching smile.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -391,7 +391,7 @@
  {
   "id": "116:00b070",
   "jp": "「…………審神者ですよ。\n　審神者とは神と巫女の仲介者の事です」",
-  "en": "“...A saniwa. A saniwa is one who mediates\nbetween a god and the miko.”",
+  "en": "“...A saniwa. A saniwa is one who mediates between\na god and the miko.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -412,7 +412,7 @@
  {
   "id": "116:00b444",
   "jp": "「恐らくファウスト様以外に、\n　できる方は存在しないでしょう」",
-  "en": "“In all likelihood, there is no one alive who could\ndo it but Faust-sama.”",
+  "en": "“In all likelihood, there is no one alive who could do\nit but Faust-sama.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -538,7 +538,7 @@
  {
   "id": "116:00c88c",
   "jp": "「おいで、可愛がって上げよう、\n　君の足りない箇所を私が埋めてあげよう」",
-  "en": "“Come, and I shall cherish\nyou. I shall fill what you lack.”",
+  "en": "“Come, and I shall cherish you.\nI shall fill what you lack.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -566,7 +566,7 @@
  {
   "id": "116:00cccc",
   "jp": "全てを包む暖かな光が……声と成る。",
-  "en": "A warm light, enfolding all\nthings... became a voice.",
+  "en": "A warm light, enfolding all things... became a voice.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1476,7 +1476,7 @@
  {
   "id": "116:018f38",
   "jp": "ふと見ると出会った日のように\nリョウが物陰から顔を覗かせている……",
-  "en": "She looked round, and there, just as on the day\nthey met, was Ryo, peeping out from the shadows...",
+  "en": "She looked round, and there, just as on the day they\nmet, was Ryo, peeping out from the shadows...",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

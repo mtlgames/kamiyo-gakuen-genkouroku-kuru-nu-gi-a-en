@@ -154,9 +154,11 @@ def fitter():
 
 
 def pixels(text, scale=1.0):
+    """Screen pixels the game draws one line in, from `scale` on."""
     _boxes, table, _names = fitter()
     names = len(textboxes.PLAYER_NAME.findall(text))
-    return scale * (engine.text_px(table, engine.encode(text)) + names * textboxes.PLAYER_NAME_PX)
+    return (engine.text_px(table, engine.encode(textboxes.PLAYER_NAME.sub("", text)), scale)
+            + names * engine.name_px(table, scale))
 
 
 def typeset(text):
@@ -175,24 +177,28 @@ def plain_typing(text):
     return " ".join(re.sub(r" *(?:\u2014|---?) *", "--", text).split())
 
 
-def wrap(text, limit, glue):
-    """Fewest lines of at most `limit` pixels; when the last one would be a stub, the lines are evened out."""
+def wrap(text, limit, glue, scale=1.0):
+    """Fewest lines of at most `limit` screen pixels at `scale`; when the last one would be a stub, the lines are
+    evened out."""
+    def px(row):
+        return pixels(row, textboxes.own_scale(text) or scale)
+
     def fill(room):
         rows = [""]
         for word in words:
             joined = f"{rows[-1]} {word}".strip()
-            if rows[-1] and pixels(joined) > room:
+            if rows[-1] and px(joined) > room:
                 rows.append(word)
             else:
                 rows[-1] = joined
         return rows
     words = text.split()
     rows = fill(limit)
-    if len(rows) > 1 and pixels(rows[-1]) < limit * 0.3:
-        room = max(pixels(w) for w in words)
+    if len(rows) > 1 and px(rows[-1]) < limit * 0.3:
+        room = max(px(w) for w in words)
         while len(even := fill(room)) > len(rows):
             room += 8
-        rows = even if all(pixels(r) <= limit for r in even) else rows
+        rows = even if all(px(r) <= limit for r in even) else rows
     return glue.join(rows)
 
 
@@ -211,11 +217,13 @@ def normalise(entry, en):
         return centred(en)
     if any(ord(c) > 0x7E and c not in engine.EXTRA and c not in SYMBOLS and c != "\n" for c in en):
         return en  # problems() names the character
-    limit = fitter()[0][group]["px"]
+    boxes = fitter()[0]
+    scale = textboxes.bases(entry, boxes)[0]
+    limit = boxes[group]["px"] * scale
     if group == "dialogue" and "\n" not in en:
-        return wrap(en, limit, "\n")
+        return wrap(en, limit, "\n", scale)
     if group in WRAPPED and "#n" not in en:
-        return wrap(en, limit, "#n") + ("#n" if entry["jp"].endswith("#n") else "")
+        return wrap(en, limit, "#n", scale) + ("#n" if entry["jp"].endswith("#n") else "")
     return en
 
 
@@ -253,8 +261,9 @@ def lines(en):
 
 
 def width(line, entry):
-    """One line's width in pixels."""
-    return pixels(line)
+    """One line's width in its box's own pixels, the ones docs/boxes.tsv counts."""
+    scale = textboxes.bases(entry, fitter()[0])[0]
+    return round(pixels(line, textboxes.own_scale(line) or scale) / scale, 1)
 
 
 def width_problems(entry, en):

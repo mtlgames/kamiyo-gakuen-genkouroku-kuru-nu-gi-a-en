@@ -665,7 +665,7 @@
  {
   "id": "108:00da28",
   "jp": "「俺は、俺は一体、何のためにトウキョウ\n　まできたんだ！　クソッ、こんな事態を\n　防ぐために来たんじゃないか！」",
-  "en": "“I... What the hell did I come all the way to Tokyo\nfor!? Damn it, I came here to stop somethin’ like\nthis from happenin’!”",
+  "en": "“I... What the hell did I come all the way to Tokyo\nfor!? Damn it, I came here to stop somethin’ like this\nfrom happenin’!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -735,7 +735,7 @@
  {
   "id": "108:00e788",
   "jp": "「……ええ、聞いている話と、だいぶ違う」",
-  "en": "“...Yes. It’s quite different\nfrom what we were told.”",
+  "en": "“...Yes. It’s quite different from what we were told.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -819,7 +819,7 @@
  {
   "id": "108:00f734",
   "jp": "「この先失敗は許されない。\n　まずは、”上”に指示を仰ごう」",
-  "en": "“From here on, failure is not an option. First, we\nask the ‘higher-ups’ for instructions.”",
+  "en": "“From here on, failure is not an option. First, we ask\nthe ‘higher-ups’ for instructions.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1120,7 +1120,7 @@
  {
   "id": "108:013dd4",
   "jp": "「それとも、俺の”コキュートス”で\n　体ごと吹っ飛ばすがいいか？」",
-  "en": "“Or should I blow him away, body\nand all, with my ‘Cocytus’?”",
+  "en": "“Or should I blow him away,\nbody and all, with my ‘Cocytus’?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1183,7 +1183,7 @@
  {
   "id": "108:0147b0",
   "jp": "「右手から腕にかけて妖魔が移植されている。\n　今やらないと手遅れになる」",
-  "en": "“A yoma’s been grafted on, from the\nright hand up into the arm. If we\ndon’t do it now, it’ll be too late.”",
+  "en": "“A yoma’s been grafted on, from the right hand up\ninto the arm. If we don’t do it now, it’ll be too late.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1253,7 +1253,7 @@
  {
   "id": "108:0156b0",
   "jp": "「そして、その失くした右手の代わりに、\n　そのマレブランケが移植されている。今に\n　腕だけじゃなく魂まで持っていかれるぞ」",
-  "en": "“The Malebranche have been grafted onto him in\nplace of his missing right hand. Soon they’ll take\nhis arm, and his soul with it.”",
+  "en": "“The Malebranche have been grafted onto him in\nplace of his missing right hand. Soon they’ll take his\narm, and his soul with it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1913,7 +1913,7 @@
  {
   "id": "108:01fa18",
   "jp": "「いいから、払うもん払ったんだ。\n　とっととコイツを治せ！」",
-  "en": "“Enough already, you got your money. Now hurry\nup and fix him!”",
+  "en": "“Enough already, you got your\nmoney. Now hurry up and fix him!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2478,7 +2478,7 @@
  {
   "id": "108:026d44",
   "jp": "九藤に切られた右手は、\n黒く、毒々しい色をしているが、\nどうにか、以前と同じように動くようだ。",
-  "en": "Where Kudo had cut off his right hand, he now had\na venomous black one. Somehow, it seemed to\nmove just as his old hand had.",
+  "en": "Where Kudo had cut off his right hand, he now had\na venomous black one. Somehow, it seemed to move\njust as his old hand had.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2527,7 +2527,7 @@
  {
   "id": "108:0273f8",
   "jp": "「僕は#Name[1]#Name[2]……。\n　そんなことより、妹は？　航は？」",
-  "en": "“I’m #Name[2] #Name[1]... Never mind that,\nwhere’s my sister? Where’s Wataru?”",
+  "en": "“I’m #Name[2] #Name[1]... Never mind that, where’s\nmy sister? Where’s Wataru?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2833,7 +2833,7 @@
  {
   "id": "108:02b8b0",
   "jp": "「異界に通じる何かよ、\n　きっとこの神代町にあるはずだわ」",
-  "en": "“Something that leads to another world. I’m sure\nit’s somewhere here in Kamiyo Town.”",
+  "en": "“Something that leads to another world. I’m sure it’s\nsomewhere here in Kamiyo Town.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2868,7 +2868,7 @@
  {
   "id": "108:02c4a0",
   "jp": "メニュー画面では、\nバトルに参加するメンバーを、\n入れ替える事が出来ます。",
-  "en": "On the menu screen, you can swap the members\nwho take part in battle.",
+  "en": "On the menu screen, you can swap the members who\ntake part in battle.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2910,7 +2910,7 @@
  {
   "id": "108:02e8b0",
   "jp": "「何かあるかもしれない。行ってみよう」",
-  "en": "“There might be something\nthere. Let’s take a look.”",
+  "en": "“There might be something there. Let’s take a look.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2945,7 +2945,7 @@
  {
   "id": "108:02ef60",
   "jp": "「この電話ボックスは前から、\n　変な噂があるんだ」",
-  "en": "“There’ve been weird rumors about this phone\nbooth for a long time.”",
+  "en": "“There’ve been weird rumors about this phone booth\nfor a long time.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -3050,7 +3050,7 @@
  {
   "id": "108:0304d0",
   "jp": "「はい！　20分以内にお持ちします。\n　20分過ぎたら料金は無料（タダ）で\n　結構です」",
-  "en": "“Yes, ma’am! We’ll have it to you within 20\nminutes. If it takes any longer than 20 minutes, it’s\nfree of charge.”",
+  "en": "“Yes, ma’am! We’ll have it to you\nwithin 20 minutes. If it takes any longer\nthan 20 minutes, it’s free of charge.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -3120,7 +3120,7 @@
  {
   "id": "108:031724",
   "jp": "店内は電気が落ちている為、薄暗い状態だ。\n当たり前だが、パソコンは電源スイッチを\n押しても起動しない。",
-  "en": "With the power out, it was gloomy inside. Naturally,\nthe computers wouldn’t start up even when I\npressed the power switch.",
+  "en": "With the power out, it was gloomy inside. Naturally,\nthe computers wouldn’t start up even when I pressed\nthe power switch.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3162,7 +3162,7 @@
  {
   "id": "108:032208",
   "jp": "「アイツ、なんか……。\n　ぼんやりと光ってんな……」",
-  "en": "“That guy, he’s kinda... Looks like he’s glowin’,\nreal dim-like...”",
+  "en": "“That guy, he’s kinda... Looks\nlike he’s glowin’, real dim-like...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3321,7 +3321,7 @@
  {
   "id": "108:0346c8",
   "jp": "「死亡原因は交通事故とか言われてるけど、\n　本当は違う。ケド、教えない」",
-  "en": "“They say it was a traffic accident\nthat killed me, but that’s not the\ntruth. I’m not telling you, though.”",
+  "en": "“They say it was a traffic accident that killed me,\nbut that’s not the truth. I’m not telling you, though.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },

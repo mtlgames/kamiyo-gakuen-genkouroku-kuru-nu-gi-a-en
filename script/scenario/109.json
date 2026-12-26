@@ -356,7 +356,7 @@
  {
   "id": "109:008578",
   "jp": "「兎に角、あの”公衆電話”で何かが\n　起きているのは事実ですッ！」",
-  "en": "“At any rate, it is a fact that something is\nhappening with that ‘public telephone’!”",
+  "en": "“At any rate, it is a fact that something is happening\nwith that ‘public telephone’!”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -419,7 +419,7 @@
  {
   "id": "109:008e68",
   "jp": "「最近設置されたあの電話が鳴り、\n　異界から声が聞こえるという」",
-  "en": "“That newly installed telephone rings, and one\nhears a voice from another world...”",
+  "en": "“That newly installed telephone rings, and one hears\na voice from another world...”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -440,7 +440,7 @@
  {
   "id": "109:00912c",
   "jp": "「松子さん。新しい文化を受け入れるのは\n　良いのですけれど、それで今迄築きあげた\n　ものが無くなってしまいつつあるのよ」",
-  "en": "“Matsuko-san. To welcome a new culture\nis all very well, but because of it, all that\nwe have built up is being lost.”",
+  "en": "“Matsuko-san. To welcome a new\nculture is all very well, but because of it,\nall that we have built up is being lost.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -454,7 +454,7 @@
  {
   "id": "109:009458",
   "jp": "「何だか私達の大切なものが、\n　壊れていってしまう気がするのよ」",
-  "en": "“I can’t help feeling that the things we hold dear\nare being broken to pieces.”",
+  "en": "“I can’t help feeling that the things we hold dear are\nbeing broken to pieces.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -636,7 +636,7 @@
  {
   "id": "109:00b1e0",
   "jp": "「あの……あんなことがあったばかり\n　ですし……」",
-  "en": "“Um... After what has only\njust happened, I think...”",
+  "en": "“Um... After what has only just happened, I think...”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -863,7 +863,7 @@
  {
   "id": "109:00ea04",
   "jp": "「興味がおあり？　ならば今日先輩に話して\n　おきますわね」",
-  "en": "“Oh, are you interested? Then I’ll be sure to put in\na word for you when we meet today.”",
+  "en": "“Oh, are you interested? Then I’ll be sure to put in a\nword for you when we meet today.”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -1031,7 +1031,7 @@
  {
   "id": "109:0115f4",
   "jp": "「ご、ごめんなさい……どうしても、\n　薬局に行かなくちゃいけないの」",
-  "en": "“I-I’m so sorry... I simply\nmust go to the pharmacy.”",
+  "en": "“I-I’m so sorry... I simply must go to the pharmacy.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -1247,7 +1247,7 @@
  {
   "id": "109:014848",
   "jp": "いつもはこの時間も神代女学校の生徒で\n賑わっているが、ここ最近はこの時間の客は\n見込めないようだ。閑古鳥が鳴いている。",
-  "en": "At this hour it was usually bustling with pupils from\nKamiyo Girls’ School, but of late no customers\ncould be hoped for. The place was deserted.",
+  "en": "At this hour it was usually bustling with pupils from\nKamiyo Girls’ School, but of late no customers could\nbe hoped for. The place was deserted.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1455,7 +1455,7 @@
  {
   "id": "109:016ba0",
   "jp": "受話器を取る#Name[4]、電話口から声。",
-  "en": "#Name[4] picked up the receiver. From the other\nend came a voice.",
+  "en": "#Name[4] picked up the receiver.\nFrom the other end came a voice.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1553,7 +1553,7 @@
  {
   "id": "109:0178ec",
   "jp": "（若い女の子ばかりが……捕まえられて、\n　その後見つからないッ……）",
-  "en": "(Only young girls... They’re caught, and then\nthey’re never found again...)",
+  "en": "(Only young girls... They’re caught, and then they’re\nnever found again...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1665,7 +1665,7 @@
  {
   "id": "109:019458",
   "jp": "自身の不思議な”力”に脅える#Name[4]。\nそれを凝（じつ）と見つめる異邦人。",
-  "en": "#Name[4] trembled at the mysterious\n“power” within her. The stranger\nfrom abroad gazed at her steadily.",
+  "en": "#Name[4] trembled at the mysterious “power” within\nher. The stranger from abroad gazed at her steadily.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1973,7 +1973,7 @@
  {
   "id": "109:01c624",
   "jp": "「お願いです。僕を信じて、\n　ついてきてはくれないでしょうか？」",
-  "en": "“I beg of you. Won’t you\ntrust me, and come with me?”",
+  "en": "“I beg of you. Won’t you trust\nme, and come with me?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1994,7 +1994,7 @@
  {
   "id": "109:01c8b0",
   "jp": "「その”痣”……\n　貴女はわかっているのでしょう？」",
-  "en": "“That ‘bruise’ of yours...\nYou understand, don’t you?”",
+  "en": "“That ‘bruise’ of yours... You\nunderstand, don’t you?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

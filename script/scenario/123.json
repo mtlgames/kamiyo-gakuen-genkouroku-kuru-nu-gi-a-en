@@ -114,7 +114,7 @@
  {
   "id": "123:0062f8",
   "jp": "「ええ、そうよ。\n　やっぱり貴方ってすごいわ～、\n　って住人なんだから当然かしら？」",
-  "en": "“Yes, that’s it! You really are something, aren’t\nyou? Or is that only natural, since you live here?”",
+  "en": "“Yes, that’s it! You really are something, aren’t you?\nOr is that only natural, since you live here?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -394,14 +394,14 @@
  {
   "id": "123:00b240",
   "jp": "「見つかったら……って、\n　今まで散々沢山の奴がこっそり\n　参拝に来てるんだ、見つからねぇよ」",
-  "en": "“‘If we’re found’...? Look, droves of folk have been\nsneakin’ in here to pray all this time. We ain’t\ngonna be found.”",
+  "en": "“‘If we’re found’...? Look, droves of\nfolk have been sneakin’ in here to pray\nall this time. We ain’t gonna be found.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00b4a0",
   "jp": "「って、おいおい、\n　一寸精力的になりすぎやしねぇか？」",
-  "en": "“Hey, hey, ain’t you gettin’\na mite too full of vigor?”",
+  "en": "“Hey, hey, ain’t you gettin’ a mite too full of vigor?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -560,7 +560,7 @@
  {
   "id": "123:00e4f4",
   "jp": "「ほんっと、可愛くないわねぇ。\n　尋ねてるだけじゃない」",
-  "en": "“Honestly, you’re not very charming, are you?\nWe’re only asking.”",
+  "en": "“Honestly, you’re not very charming,\nare you? We’re only asking.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -574,7 +574,7 @@
  {
   "id": "123:00e69c",
   "jp": "異変が起こるまで”ムコウ島君”というのは\n単なる噂でしかなく、ここまで堂々と姿を\n現していなかったはずだが……",
-  "en": "Until the strange events began, “Mukojima-kun”\nhad been nothing more than a rumor, and he’d\nnever shown himself this openly before...",
+  "en": "Until the strange events began, “Mukojima-kun” had\nbeen nothing more than a rumor, and he’d never\nshown himself this openly before...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -602,7 +602,7 @@
  {
   "id": "123:00ed00",
   "jp": "「ゲッ、じゃあムコウ島みたいなのが\n　そこかしこにいるってことか？」",
-  "en": "“Geh, so you’re sayin’ there’s guys like Mukojima\nall over the place?”",
+  "en": "“Geh, so you’re sayin’ there’s guys like Mukojima all\nover the place?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -616,7 +616,7 @@
  {
   "id": "123:00f100",
   "jp": "「いや、よく考えろ。今までそんな奴に\n　会ってないだろ」",
-  "en": "“No, think about it. We haven’t met anyone like\nthat so far, have we?”",
+  "en": "“No, think about it. We haven’t met anyone like that\nso far, have we?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -838,7 +838,7 @@
  {
   "id": "123:011ad0",
   "jp": "「うん、無理にとは言わない。\n　さっさとこの現象おさめてくれるほうが\n　嬉しいし」",
-  "en": "“Fine, I’m not gonna force you. I’d\nbe happier if you just hurried up\nand put a stop to all this, anyway.”",
+  "en": "“Fine, I’m not gonna force you. I’d be happier if you\njust hurried up and put a stop to all this, anyway.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -999,7 +999,7 @@
  {
   "id": "123:0142b0",
   "jp": "「……ふん、こんなのに縛られている\n　なんて俺も女々しいよな」",
-  "en": "“...Hmph. Still tied to a thing like this... Guess I’m\na real sap, huh?”",
+  "en": "“...Hmph. Still tied to a thing like\nthis... Guess I’m a real sap, huh?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },

@@ -2,11 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (not started). Phase 7 passed on 2026-12-27.
-- **Phase 7:** `tools/phase7_check.py` runs the phase 6 check, the width gate, the build and `tools/romcheck.py` (the
-  built image differs from the dump only where the translation writes, and holds every line and redraw), and wants
-  `docs/polish.md` ticked. All 80 polish notes are closed: 48 fixed, 32 of the last review round waived there as local
-  wording. The English build passes `emu.py --smoke`.
+- **Phase:** 8. QA in the emulator (not started). Phase 7 passed on 2026-12-27, failed its outside review, and passes
+  again with the five Important findings fixed (same day).
+- **Phase 7:** `tools/phase7_check.py` runs the phase 6 check and `tools/check.py`, which with the dump in `rom/` also
+  runs the width gate, the build and `tools/romcheck.py` (so the pre-commit hook does too, in a few minutes). It wants
+  `docs/polish.md` ticked. The review's one Minor finding is open: the 32 polish notes waived with one generic wording
+  have no rows in `docs/rulings.tsv`. The English build passes `emu.py --smoke`.
+  What the review fixes changed: widths are screen pixels with per-character rounding (space now 7 px; 316 lines
+  re-wrapped, no words changed); `FitName` shrinks full player names that don't fit their window; `romcheck.py` compares
+  every resource with a fresh build and movies with the encoder's recorded hash, reads all text back, checks exact patch
+  sites (`asm/sites.tsv`) and scans for Japanese (`tools/jp_accepted.tsv`). `tests/test_romcheck.py` and
+  `tests/test_names.py` hold the negative cases. `build/marker.iso`, `stress.iso`, `torture.iso` and `work/marker/`
+  states are from the old engine: rebuild them before use.
 - **Done:** phase 0 setup; phase 1 recon (`docs/re/`); phase 3 identity build (2026-12-26): `tools/build.py` runs every
   archive through `uni2.pack` and `tools/disc.py` (ISO9660 and UDF; grown files move into the padding area), and with
   `--identity` gives the dump's SHA-1; the game reads ISO9660 (`docs/re/disc.md`). Edits go in `build.files()`.
@@ -44,7 +51,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Battle messages: the widest member or enemy name plus the message must fit 415 pixels, so keep both short.
   - 力 魔 防 運 have room for about three letters (STR, MAG, DEF, LUK: the battle messages already use these).
   - A save file's date has 28 pixels between the numbers for 年 月 日: use `/`, `/` and nothing.
-  - The player's name: up to 10 letters.
+  - The player's name: up to 10 letters (and 100 pixels) for each of the two names.
 - **Notes for later phases:** no official English title and no earlier English patch found (web search, 2026-12-26).
   `0x334000` (the save's name in the console's browser) needs full-width Shift-JIS. Finished movies are kept in
   `build/movies/`; any edit to `tools/movies.py`, the lettering functions of `tools/gfx.py` or the credit tables in

@@ -50,7 +50,7 @@
  {
   "id": "121:004fc0",
   "jp": "ただ、皆一様に居なくなっていた時の記憶は\n一切無く、当分”神隠し”の噂は絶えない\nだろう。",
-  "en": "Only, not one of them remembered a thing about\nthe time she was gone, so the “spirited away”\nrumors wouldn’t be dying out for a while.",
+  "en": "Only, not one of them remembered a thing about the\ntime she was gone, so the “spirited away” rumors\nwouldn’t be dying out for a while.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -342,7 +342,7 @@
  {
   "id": "121:0085c4",
   "jp": "「トウキョウ塔にここ数日、\n　夜中に光の柱が立ってるのを知ってるか」",
-  "en": "“Did you know there’s been a pillar of\nlight at Tokyo Tower in the middle of\nthe night, these past few days?”",
+  "en": "“Did you know there’s been a pillar\nof light at Tokyo Tower in the middle\nof the night, these past few days?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -944,7 +944,7 @@
  {
   "id": "121:013510",
   "jp": "「ファウスト。\n　また、あの時のメンバーが揃うんだ。\n　心配は要らない。な？」",
-  "en": "“Faust. We’ll have the whole crew from\nback then together again. There’s\nnothing to worry about. Right?”",
+  "en": "“Faust. We’ll have the whole crew\nfrom back then together again. There’s\nnothing to worry about. Right?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1306,7 +1306,7 @@
  {
   "id": "121:018ab0",
   "jp": "「目に見えぬブランデーの霊よ。\n　おまえに名乗る名がないのなら、\n　デヴィルと呼ぶぞ」",
-  "en": "“O thou invisible spirit of wine, if thou hast no\nname to be known by, let us call thee devil!”",
+  "en": "“O thou invisible spirit of wine, if thou hast no name\nto be known by, let us call thee devil!”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1327,7 +1327,7 @@
  {
   "id": "121:018e54",
   "jp": "「あぁ、日本か。それに#Name[1]。\n　久しぶりだ」",
-  "en": "“Ah, Hinomoto. And #Name[1].\nIt has been a while.”",
+  "en": "“Ah, Hinomoto. And #Name[1]. It has been a while.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1493,7 +1493,7 @@
  {
   "id": "121:01b074",
   "jp": "「そういう問題じゃ……。\n　まあいいや、夜にトウキョウ塔で待って\n　ますから、ちゃんと来てくださいよ」",
-  "en": "“That’s not the point... Oh, forget it.\nWe’ll be waiting at Tokyo Tower\ntonight, so make sure you show up.”",
+  "en": "“That’s not the point... Oh, forget\nit. We’ll be waiting at Tokyo Tower\ntonight, so make sure you show up.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "121:01bf18",
   "jp": "「あ！　ちょっとそこの君！\n　私とこの後デート……」",
-  "en": "“Oh! You there, honey! How\nabout a date with me after this...”",
+  "en": "“Oh! You there, honey! How about\na date with me after this...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "121:01c660",
   "jp": "「やっぱりあたし達、\n　運命の赤い糸で繋がっているのよ、\n　そう思わない？」",
-  "en": "“I knew it, the two of us are joined by the red\nthread of fate. Don’t you think so?”",
+  "en": "“I knew it, the two of us are joined by the red thread\nof fate. Don’t you think so?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1591,7 +1591,7 @@
  {
   "id": "121:01cfd8",
   "jp": "「ふん、ならば俺は何もいうまい。\n　任務だけはちゃんとこなせよ」",
-  "en": "“Hmph. Then I won’t say another word. Just do\nyour job properly.”",
+  "en": "“Hmph. Then I won’t say another\nword. Just do your job properly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2394,7 +2394,7 @@
  {
   "id": "121:027d60",
   "jp": "「いや！　それもそうなんだが、\n　それだけじゃなくて……\n　これ、どうやって頼むんだ？」",
-  "en": "“No! I mean, that’s true too, but that’s not all of\nit... How do you order this stuff?”",
+  "en": "“No! I mean, that’s true too, but that’s not all of it...\nHow do you order this stuff?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2443,7 +2443,7 @@
  {
   "id": "121:0286b8",
   "jp": "「はい、ありがとうございますー！\n　プレーンワッフル生クリーム、\n　チョコレートソースがけ二つー」",
-  "en": "“Okay, thank you very much! Two\nplain waffles with whipped cream\nand chocolate sauce, coming up!”",
+  "en": "“Okay, thank you very much! Two plain waffles with\nwhipped cream and chocolate sauce, coming up!”",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -2464,7 +2464,7 @@
  {
   "id": "121:0289b0",
   "jp": "大丈夫といいながら明らかに無理に\nワッフルを口に運ぶマドカを見て\n少し悪い事をしたと思った……",
-  "en": "He kept saying he was fine, but he was clearly\nforcing the waffle down. Watching him, I felt a\nlittle bad about what I’d done...",
+  "en": "He kept saying he was fine, but he was clearly\nforcing the waffle down. Watching him, I felt a little\nbad about what I’d done...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2527,14 +2527,14 @@
  {
   "id": "121:0299f4",
   "jp": "#Name[2]に手伝われ四苦八苦しながら頼んだ\nマドカはプレーンベーグルにチーズを\nはさんでオーブンで焼いたものを食べている。",
-  "en": "Madoka, who had struggled through his order with\n#Name[2]’s help, was eating a plain bagel filled\nwith cheese and baked in the oven.",
+  "en": "Madoka, who had struggled through his order with\n#Name[2]’s help, was eating a plain bagel filled with\ncheese and baked in the oven.",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "121:029c0c",
   "jp": "これを機に気になっていたことを\n聞いてみようか……",
-  "en": "Maybe this was my chance to ask something I’d\nbeen wondering about...",
+  "en": "Maybe this was my chance to ask something I’d been\nwondering about...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2573,7 +2573,7 @@
  {
   "id": "121:02a490",
   "jp": "「お前達みたいに\n　普通に高校行ったりしてるよ」",
-  "en": "“I go to high school and all\nthat, same as you guys.”",
+  "en": "“I go to high school and all that, same as you guys.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },

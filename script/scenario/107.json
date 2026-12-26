@@ -29,7 +29,7 @@
  {
   "id": "107:004c94",
   "jp": "「望月君が先週から家に\n　帰っていないそうです」",
-  "en": "“I’m told that Mochizuki-kun hasn’t been home\nsince last week.”",
+  "en": "“I’m told that Mochizuki-kun\nhasn’t been home since last week.”",
   "box": "dialogue",
   "speaker": "先生"
  },
@@ -574,7 +574,7 @@
  {
   "id": "107:00edf4",
   "jp": "坂道を、足元から伸びる影を引きずりながら\n登る。この光景から”影縫坂”という\n名称になった。",
-  "en": "As we climbed the slope, our long shadows trailed\nbehind us. That sight was how “Shadowstitch\nSlope” got its name.",
+  "en": "As we climbed the slope, our long\nshadows trailed behind us. That sight was\nhow “Shadowstitch Slope” got its name.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "107:01b060",
   "jp": "「時代を経て同じ町で起こる二つの事件……\n　関連性がないと考えるほうが\n　無理があるよな？」",
-  "en": "“Two cases in the same town, in two different\neras... It’d be harder to believe they aren’t related,\nwouldn’t you say?”",
+  "en": "“Two cases in the same town, in two different eras...\nIt’d be harder to believe they aren’t related,\nwouldn’t you say?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "107:01b76c",
   "jp": "「どうしたんだい？　嘘じゃあないよ。\n　まぁ、最後まで聞いてから判断してくれ」",
-  "en": "“What’s the matter? It’s no lie, you\nknow. Well, hear me out to the\nend, and then judge for yourself.”",
+  "en": "“What’s the matter? It’s no lie, you know. Well, hear\nme out to the end, and then judge for yourself.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1612,7 +1612,7 @@
  {
   "id": "107:01c2fc",
   "jp": "「#Name[1]君、高島君。君たちは、この神代町の\n　大通りが、”五芒星”の形になっているのは\n　もう気づいているかな？」",
-  "en": "“#Name[1]-kun, Takashima-kun. Have you two\nnoticed that the main streets of Kamiyo Town form\na ‘pentagram’?”",
+  "en": "“#Name[1]-kun, Takashima-kun. Have\nyou two noticed that the main streets\nof Kamiyo Town form a ‘pentagram’?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1857,21 +1857,21 @@
  {
   "id": "107:01f178",
   "jp": "九藤はいつかのように手を振り去っていった。",
-  "en": "Kudo walked off with a\nwave, just as he had before.",
+  "en": "Kudo walked off with a wave, just as he had before.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "107:01f370",
   "jp": "「なんか凄い話だったな。\n　普通にはありえない事なのかもしれないが、\n　現に奇怪な事件が多い」",
-  "en": "“That was quite a story. Such things may not be\npossible ordinarily, but there have in fact been\nmany bizarre incidents.”",
+  "en": "“That was quite a story. Such things may not be\npossible ordinarily, but there have in fact been many\nbizarre incidents.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "107:01f4c8",
   "jp": "「あの人の話を軽んじる訳にはいかない\n　だろう」",
-  "en": "“We can hardly afford to\nmake light of what he told us.”",
+  "en": "“We can hardly afford to make\nlight of what he told us.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "107:01f788",
   "jp": "そう言うと、タカシマ氏は#Name[2]の肩を\n強く叩き去っていった。",
-  "en": "With that, Mr. Takashima gave #Name[2] a firm\nclap on the shoulder and left.",
+  "en": "With that, Mr. Takashima gave #Name[2] a firm clap\non the shoulder and left.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1989,7 +1989,7 @@
  {
   "id": "107:020aa0",
   "jp": "「いいじゃない、まだ何が起こるか判らない\n　わけだし、それに危なかったら引き返して\n　もらいましょ？」",
-  "en": "“Oh, why not? We don’t know yet what’s going to\nhappen, and if it gets dangerous, we’ll just have\nhim turn back, hm?”",
+  "en": "“Oh, why not? We don’t know yet what’s going to\nhappen, and if it gets dangerous, we’ll just have him\nturn back, hm?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2286,7 +2286,7 @@
  {
   "id": "107:024d00",
   "jp": "その問いに、九藤は曖昧な表情を見せた。\nあまり触れられたくないのだろうか……",
-  "en": "At that question, an ambiguous\nlook came over Kudo’s face. Maybe\nhe didn’t want to talk about it...",
+  "en": "At that question, an ambiguous look came over\nKudo’s face. Maybe he didn’t want to talk about it...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2300,7 +2300,7 @@
  {
   "id": "107:024fa4",
   "jp": "「悪いが、俺は何も知らないな……しかし、\n　夜の闇は危険だぜ。しかも、こんなに\n　ねっとりとしているとびきりのやつはさ」",
-  "en": "“Sorry, but I don’t know a thing... The dark of\nnight can be dangerous, you know. And tonight’s\nsomething special. Feel how it clings to you?”",
+  "en": "“Sorry, but I don’t know a thing... The dark of night\ncan be dangerous, you know. And tonight’s\nsomething special. Feel how it clings to you?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -2405,7 +2405,7 @@
  {
   "id": "107:02624c",
   "jp": "視線に気付いたのか振り向いて頬を心なしか\n赤く染める。",
-  "en": "She must have felt our eyes on her,\nbecause she turned around, and\nher cheeks seemed to flush a little.",
+  "en": "She must have felt our eyes on her,\nbecause she turned around, and her\ncheeks seemed to flush a little.",
   "box": "dialogue",
   "speaker": ""
  },

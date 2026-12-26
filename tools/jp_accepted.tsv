@@ -1,0 +1,101 @@
+# Runs of the executable's string areas that read as Japanese but are not text: va, byte phase, what it reads as,
+# what it is. tools/romcheck.py accepts one only while its bytes are the dump's. Text that is Japanese on
+# purpose has its class in tools/exe_strings.tsv instead.
+0x220cfb	0	或	machine code of a library without symbols: the instruction 0x88000000
+0x220d0b	0	誠	machine code of a library without symbols: the instruction 0x90000000
+0x2210aa	0	筮	machine code of a library without symbols: the instruction 0xace20000
+0x221211	0	(ァ	machine code of a library without symbols: the instruction 0x40832800
+0x221211	1	ァ	machine code of a library without symbols: the instruction 0x40832800
+0x22170a	0	う	machine code of a library without symbols: the instruction 0xa4820002
+0x2217a2	0	ｌ	machine code of a library without symbols: the instruction 0x8c820000
+0x2217ba	0	筅	machine code of a library without symbols: the instruction 0xa4e20002
+0x221bbe	1	臭	machine code of a library without symbols: the instruction 0x8fa50004
+0x221f46	0	T掘	machine code of a library without symbols: the instruction 0x8c540000
+0x221f46	1	掘	machine code of a library without symbols: the instruction 0x8c540000
+0x221fe2	0	筈	machine code of a library without symbols: the instruction 0xa4940002
+0x22200e	1	死	machine code of a library without symbols: the instruction 0x8e020000
+0x222086	0	C繰	machine code of a library without symbols: the instruction 0x8c430004
+0x222086	1	繰	machine code of a library without symbols: the instruction 0x8c430004
+0x22208d	0	gｍ	machine code of a library without symbols: the instruction 0x8d826700
+0x22208d	1	ｍ	machine code of a library without symbols: the instruction 0x8d826700
+0x22232a	0	吃	machine code of a library without symbols: the instruction 0x688b0007
+0x224bd4	0	雛2	address word 0x00329790: points at a table row
+0x224bdc	0	雛2	address word 0x00329790: points at a table row
+0x224be0	0	雛2	address word 0x00329790: points at a table row
+0x224f98	0	唇"	address word 0x00224f90: points at a table row
+0x224f9c	0	唇"	address word 0x00224f90: points at a table row
+0x224fa0	0	楼"	address word 0x00224f98: points at a table row
+0x224fa4	0	楼"	address word 0x00224f98: points at a table row
+0x224fe8	0	澎"	address word 0x00224fe0: points at a table row
+0x224fec	0	澎"	address word 0x00224fe0: points at a table row
+0x224ff0	0	鎔"	address word 0x00224fe8: points at a table row
+0x224ff4	0	鎔"	address word 0x00224fe8: points at a table row
+0x225098	0	娠"	address word 0x00225090: points at a table row
+0x22509c	0	娠"	address word 0x00225090: points at a table row
+0x2250a0	0	榔"	address word 0x00225098: points at a table row
+0x2250a4	0	榔"	address word 0x00225098: points at a table row
+0x2250e8	0	澑"	address word 0x002250e0: points at a table row
+0x2250ec	0	澑"	address word 0x002250e0: points at a table row
+0x2250f0	0	鎹"	address word 0x002250e8: points at a table row
+0x2250f4	0	鎹"	address word 0x002250e8: points at a table row
+0x225198	0	寝"	address word 0x00225190: points at a table row
+0x22519c	0	寝"	address word 0x00225190: points at a table row
+0x2251a0	0	浪"	address word 0x00225198: points at a table row
+0x2251a4	0	浪"	address word 0x00225198: points at a table row
+0x2251e8	0	濂"	address word 0x002251e0: points at a table row
+0x2251ec	0	濂"	address word 0x002251e0: points at a table row
+0x2251f0	0	鏖"	address word 0x002251e8: points at a table row
+0x2251f4	0	鏖"	address word 0x002251e8: points at a table row
+0x225298	0	審"	address word 0x00225290: points at a table row
+0x22529c	0	審"	address word 0x00225290: points at a table row
+0x2252a0	0	漏"	address word 0x00225298: points at a table row
+0x2252a4	0	漏"	address word 0x00225298: points at a table row
+0x2252e8	0	潦"	address word 0x002252e0: points at a table row
+0x2252ec	0	潦"	address word 0x002252e0: points at a table row
+0x2252f0	0	鏗"	address word 0x002252e8: points at a table row
+0x2252f4	0	鏗"	address word 0x002252e8: points at a table row
+0x225428	0	犇2	address word 0x0032b4e0: points at a string
+0x22542c	0	雍2	address word 0x0032b4e8: points at a string
+0x22547c	0	扱2	address word 0x0032b588: points at a string
+0x225480	0	牲2	address word 0x0032b590: points at a string
+0x225484	0	亰2	address word 0x0032b598: points at a string
+0x2254a8	0	犒2	address word 0x0032b5e0: points at a string
+0x2254ac	0	襍2	address word 0x0032b5e8: points at a string
+0x225658	0	愑	binary table value: the word 0x0000c3fa between numbers
+0x22565c	0	鈊	binary table value: the word 0x0000c3fb between numbers
+0x226650	0	狠2	address word 0x0032c1e0: points at a string
+0x226654	0	霖2	address word 0x0032c1e8: points at a string
+0x22665c	0	狠2	address word 0x0032c1e0: points at a string
+0x22666c	0	霖2	address word 0x0032c1e8: points at a string
+0x226688	0	霖2	address word 0x0032c1e8: points at a string
+0x2266c4	0	席2	address word 0x0032c890: points at a string
+0x2266cc	0	席2	address word 0x0032c890: points at a string
+0x2266d4	0	席2	address word 0x0032c890: points at a string
+0x2266d8	0	猜2	address word 0x0032c8e0: points at a string
+0x2266dc	0	席2	address word 0x0032c890: points at a string
+0x2266e0	0	霾2	address word 0x0032c8e8: points at a string
+0x2266e4	0	席2	address word 0x0032c890: points at a string
+0x2266ec	0	席2	address word 0x0032c890: points at a string
+0x2266f4	0	席2	address word 0x0032c890: points at a string
+0x227038	0	琥2	address word 0x0032e6e0: points at a string
+0x227064	0	川2	address word 0x0032ec90: points at a string
+0x22706c	0	戦2	address word 0x0032ed90: points at a string
+0x227084	0	瑜2	address word 0x0032efe0: points at a string
+0x22708c	0	瑩2	address word 0x0032f0e0: points at a string
+0x2270dc	0	璞2	address word 0x0032f7e0: points at a string
+0x2270e4	0	璧2	address word 0x0032f8e0: points at a string
+0x2270f4	0	穿2	address word 0x0032fa90: points at a string
+0x2270f8	0	瓏2	address word 0x0032fae0: points at a string
+0x227dcc	0	莱	binary table value: the word 0x00008997 between numbers
+0x227ed4	0	驫	binary table value: the word 0x00008ae9 between numbers
+0x227f58	0	繼	binary table value: the word 0x00008be3 between numbers
+0x228504	0	熬	binary table value: the word 0x000092e0 between numbers
+0x228dc8	0	逍	binary table value: the word 0x000096e7 between numbers
+0x331b08	0	戻2	address word 0x0032df96: points at a string
+0x331b20	0	次2	address word 0x00329f8e: points at a string
+0x333c14	0	櫓 	address word 0x00204598: points at code
+0x333c68	0	弄 	address word 0x00204d98: points at code
+0x333c6c	0	聾 	address word 0x00205798: points at code
+0x333c74	0	聾 	address word 0x00205798: points at code
+0x336900	0	炒 	address word 0x002075e0: points at code
+0x33691c	0	炒 	address word 0x002075e0: points at code

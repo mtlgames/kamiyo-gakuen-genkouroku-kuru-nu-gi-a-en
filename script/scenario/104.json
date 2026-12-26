@@ -587,7 +587,7 @@
  {
   "id": "104:00e3ec",
   "jp": "他に人を呼ぼうとした航の背中に、\n突然、蹴りが食らわされた。",
-  "en": "Wataru was about to call someone over when, out\nof nowhere, a kick landed square in his back.",
+  "en": "Wataru was about to call someone over when, out of\nnowhere, a kick landed square in his back.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -946,7 +946,7 @@
  {
   "id": "104:0129fc",
   "jp": "「ねぇ、この街初めてなの。\n　案内してくださらない？」",
-  "en": "“You know, it’s my first time in this town. Won’t\nyou show me around?”",
+  "en": "“You know, it’s my first time in this town. Won’t you\nshow me around?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1093,7 +1093,7 @@
  {
   "id": "104:014538",
   "jp": "「お前なぁ、ナスカの地上絵を\n　見にきてんじゃねぇんだぞ」",
-  "en": "“Gimme a break. We didn’t come here to look at\nthe Nazca Lines.”",
+  "en": "“Gimme a break. We didn’t come\nhere to look at the Nazca Lines.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1219,7 +1219,7 @@
  {
   "id": "104:015e34",
   "jp": "そういい残すと航とともに\nサークル＆ワッフルを後にした。",
-  "en": "With those parting words, Wataru and I left Circle\n& Waffle behind.",
+  "en": "With those parting words, Wataru\nand I left Circle & Waffle behind.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1351,7 +1351,7 @@
  {
   "id": "104:017420",
   "jp": "僕と航は噂の検証に\n駅前の「真夜中に鳴る電話ボックス」に\n来ている。",
-  "en": "To verify the rumor, Wataru and I had come to\n“The Phone Booth That Rings in the Dead of Night”\nin front of the station.",
+  "en": "To verify the rumor, Wataru and I had come to “The\nPhone Booth That Rings in the Dead of Night” in\nfront of the station.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1379,7 +1379,7 @@
  {
   "id": "104:0179c0",
   "jp": "「恐らく俺が察するに、呼び出し音で人を\n　ひきつけ、気をとられているうちに襲われて\n　いるんだと思う」",
-  "en": "“If you ask me, I bet the ringing\nlures people in, and then they get\nattacked while they’re distracted.”",
+  "en": "“If you ask me, I bet the ringing lures people in, and\nthen they get attacked while they’re distracted.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1463,7 +1463,7 @@
  {
   "id": "104:018c48",
   "jp": "「ビックリした～。腕時計のタイマーを、\n　２時５分前にセットしておいたんだ」",
-  "en": "“Man, that scared me! I set the timer on my watch\nto go off five minutes before two.”",
+  "en": "“Man, that scared me! I set the timer on my watch to\ngo off five minutes before two.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1680,7 +1680,7 @@
  {
   "id": "104:01a538",
   "jp": "電話から気持ちの悪い声が聞こえてきて、\n思わず受話器を置いてしまった。",
-  "en": "A sickening voice came out of the phone, and I\nhung up before I knew it.",
+  "en": "A sickening voice came out of the phone, and I hung\nup before I knew it.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1883,14 +1883,14 @@
  {
   "id": "104:01c6ec",
   "jp": "「何それ？　妖魔とナンパって、\n　なんのカンケーがあんのよ？」",
-  "en": "“What’s that supposed to mean? What do yoma\nhave to do with picking up guys?”",
+  "en": "“What’s that supposed to mean? What do yoma have\nto do with picking up guys?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "104:01c8ac",
   "jp": "「お前のナンパは、妖魔にしか効かねぇ」",
-  "en": "“Yoma are the only ones\nwho ever fall for your lines.”",
+  "en": "“Yoma are the only ones who\never fall for your lines.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2023,7 +2023,7 @@
  {
   "id": "104:01ee48",
   "jp": "「普通、人に害を為す妖魔は、\n　この世にはいないはずなの」",
-  "en": "“Normally, yoma that harm people shouldn’t be\nhere in this world at all.”",
+  "en": "“Normally, yoma that harm people shouldn’t be here\nin this world at all.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2135,7 +2135,7 @@
  {
   "id": "104:0200d8",
   "jp": "「君、あんまり気にしないで。\n　でも、夜が危険なのは本当だから」",
-  "en": "“Don’t let it bother you too much, okay? But it’s\ntrue that the nights are dangerous.”",
+  "en": "“Don’t let it bother you too much, okay? But it’s true\nthat the nights are dangerous.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2177,7 +2177,7 @@
  {
   "id": "104:0206c4",
   "jp": "『今この街は危険な状態にある』……\n二人は、何か知っている様子だったが……。",
-  "en": "‘This town’s in a dangerous state right now’...\nThose two seemed to know something...",
+  "en": "‘This town’s in a dangerous state right now’... Those\ntwo seemed to know something...",
   "box": "dialogue",
   "speaker": ""
  },

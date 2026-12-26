@@ -470,7 +470,7 @@
  {
   "id": "111:00be58",
   "jp": "「そうだわ、これから私、\n　トワヰラヰト・シヨウのお歌を聴きに\n　参りますのよ」",
-  "en": "“Oh, I know! I’m just on my way to hear the songs\nat the Twilight Show.”",
+  "en": "“Oh, I know! I’m just on my way to hear the songs at\nthe Twilight Show.”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -517,7 +517,7 @@
  {
   "id": "111:00c6cc",
   "jp": "「今大人気なんだから、\n　入場券なんてすぐに売り切れてしまうのよ」",
-  "en": "“It’s all the rage just now, so the tickets are sold\nout in no time at all.”",
+  "en": "“It’s all the rage just now, so the tickets are sold out\nin no time at all.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -601,7 +601,7 @@
  {
   "id": "111:00d2e4",
   "jp": "「今日本国国民であれば、\n　誰一人知らない人はいないと言われる、\n　最先端中の最先端じゃなくて？」",
-  "en": "“It’s the very newest of the new!\nThey say there isn’t one citizen of\nJapan today who doesn’t know of it!”",
+  "en": "“It’s the very newest of the new! They say there isn’t\none citizen of Japan today who doesn’t know of it!”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -657,7 +657,7 @@
  {
   "id": "111:00dd98",
   "jp": "「うまくいけば電話ボックスのように\n　何かわかるかもしれない」",
-  "en": "“With luck, we might learn something, just as we\ndid with the phone booth.”",
+  "en": "“With luck, we might learn something, just as we did\nwith the phone booth.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -704,7 +704,7 @@
  {
   "id": "111:00e728",
   "jp": "「いくらお国の為とは言っても、こんなに\n　急騰しちゃうんじゃ、困っちゃうワ」",
-  "en": "“They can say it’s for the good of\nthe country, but when things shoot\nup like this, what’s a body to do?”",
+  "en": "“They can say it’s for the good of the country, but\nwhen things shoot up like this, what’s a body to do?”",
   "box": "dialogue",
   "speaker": "主婦Ａ"
  },
@@ -725,7 +725,7 @@
  {
   "id": "111:00ea94",
   "jp": "「でも、そんなこと言えないでしょ？\n　ア～ア、住みにくい世の中よ」",
-  "en": "“But you can’t very well tell him that, can you?\nAhh, it’s a hard world to live in.”",
+  "en": "“But you can’t very well tell him that, can you? Ahh,\nit’s a hard world to live in.”",
   "box": "dialogue",
   "speaker": "主婦Ａ"
  },
@@ -851,7 +851,7 @@
  {
   "id": "111:01011c",
   "jp": "（ノインたちの役に立つものが売っていたのね\n　……それは一般人はわからないはずだわ）",
-  "en": "(So they were selling things that Neun and the\nothers could use... No wonder ordinary people\ncould make nothing of them.)",
+  "en": "(So they were selling things that Neun and the\nothers could use... No wonder ordinary people could\nmake nothing of them.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -963,7 +963,7 @@
  {
   "id": "111:011820",
   "jp": "「妖魔の野郎、俺達に恐れを為して逃げたに\n　違いあるめェ」",
-  "en": "“That damn yoma got scared of us and ran for it,\nno two ways about it!”",
+  "en": "“That damn yoma got scared of us and ran for it, no\ntwo ways about it!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1061,7 +1061,7 @@
  {
   "id": "111:0135b4",
   "jp": "「おや、どうしたんだい、僕が恋しく\n　なってついてきちまったのかい。\n　なんてな、ハハハ」",
-  "en": "“Why, what is it, boy? Did you miss me so much\nthat you followed me here? Only joking, hahaha!”",
+  "en": "“Why, what is it, boy? Did you miss me so much that\nyou followed me here? Only joking, hahaha!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1334,7 +1334,7 @@
  {
   "id": "111:018858",
   "jp": "「スマン、スマン。違うんだよ、二人とも。\n　誤解しないでくれ」",
-  "en": "“Sorry, sorry. It isn’t like that, you two. Please\ndon’t misunderstand.”",
+  "en": "“Sorry, sorry. It isn’t like that, you two. Please don’t\nmisunderstand.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1355,7 +1355,7 @@
  {
   "id": "111:018c98",
   "jp": "「髪の色も目の色も顔立ちも違うけれど、\n　なんとなく雰囲気が妹によく似ているよ」",
-  "en": "“Your hair, your eyes, your features are all\ndifferent, and yet there’s something about you\nthat’s very like her.”",
+  "en": "“Your hair, your eyes, your features are\nall different, and yet there’s something\nabout you that’s very like her.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1418,7 +1418,7 @@
  {
   "id": "111:0199ec",
   "jp": "「ヒジリには兄弟が居ないんだ……\n　いや、兄弟どころか父も母もいない」",
-  "en": "“Hijiri has no brothers or sisters... No, not only\nthat. He has no father or mother, either.”",
+  "en": "“Hijiri has no brothers or sisters... No, not only that.\nHe has no father or mother, either.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1558,7 +1558,7 @@
  {
   "id": "111:01b940",
   "jp": "「あれらが何を目的としているのかは解ら\n　ない。混沌の闇…地獄より生づるモノ…そう\n　言われている。ただこれだけは判っている」",
-  "en": "“What they are after, we don’t know. Things born\nof the darkness of chaos... of hell itself... so it’s\nsaid. But this much is certain.”",
+  "en": "“What they are after, we don’t know. Things born of\nthe darkness of chaos... of hell itself... so it’s said.\nBut this much is certain.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1593,7 +1593,7 @@
  {
   "id": "111:01c42c",
   "jp": "「巫女さえいりゃあ封印できんのにな……\n　どこかにいるっていう」",
-  "en": "“If only we had the miko, we could seal it up...\nThey say she’s out there somewhere.”",
+  "en": "“If only we had the miko, we could seal it up... They\nsay she’s out there somewhere.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1696,7 +1696,7 @@
  {
   "id": "111:01ddf4",
   "jp": "「……どんな人間でしょうか。\n　未だこの幕に登場せぬ登場人物……」",
-  "en": "“...What manner of person is she, I\nwonder? A character who has yet\nto appear in this act of the play...”",
+  "en": "“...What manner of person is she,\nI wonder? A character who has yet\nto appear in this act of the play...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
