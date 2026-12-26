@@ -44,6 +44,7 @@ def test_an_explicit_break_stays():
 def test_quotes():
     assert batches.typeset("'Tis 'fine' and it's \"ok\"") == "\u2019Tis \u2018fine\u2019 and it\u2019s \u201cok\u201d"
     assert batches.typeset("(\"a\")") == "(\u201ca\u201d)"
+    assert batches.typeset("\"'Scuse me--\"") == "\u201c\u2019Scuse me\u2014\u201d"
 
 
 def test_too_much_text_is_caught():

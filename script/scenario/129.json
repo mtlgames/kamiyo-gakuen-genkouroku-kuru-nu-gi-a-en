@@ -163,7 +163,7 @@
  {
   "id": "129:0095b8",
   "jp": "赤池－－。",
-  "en": "Akaike—",
+  "en": "Akaike Pond—",
   "box": "dialogue",
   "speaker": ""
  },
@@ -247,7 +247,7 @@
  {
   "id": "129:00bd44",
   "jp": "「……口惜しやぁ、巫女を前にして\n　仕留められぬこの口惜しさよ」",
-  "en": "“...Oh, the shame of it! To have the\nmiko right before me and not finish\nher off... Oh, the bitter shame!”",
+  "en": "“...Oh, the bitterness of it! To have\nthe miko right before me and fail to\nfinish her off... Oh, how it galls me!”",
   "box": "dialogue",
   "speaker": "脱衣婆"
  },
@@ -308,7 +308,7 @@
  {
   "id": "129:00cdc8",
   "jp": "（そして何より、\n　巫女と呼ばれた時のこの感情……\n　しっくりと馴染むこの感じ……）",
-  "en": "(And above all, this feeling when she\ncalled me the miko... It settles over\nme as if it had always been mine...)",
+  "en": "(And above all, this feeling when I\nwas called the miko... It settles over\nme as if it had always been mine...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -336,7 +336,7 @@
  {
   "id": "129:00d23c",
   "jp": "（妖魔の悲鳴に驚いてそっちを見ると\n　リョウさんが妖魔に止めをさしている\n　所だった）",
-  "en": "(Startled by the yoma’s shriek, I looked round to\nfind Ryo-san dealing it the finishing blow.)",
+  "en": "(Startled by the yoma’s shriek, I looked over to find\nRyo-san dealing it the finishing blow.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -350,7 +350,7 @@
  {
   "id": "129:00d484",
   "jp": "リョウは妖魔が完全に動かなくなっても\n矢を番え続け、その手の動きを止めようと\nしなかった。",
-  "en": "Even once the yoma had gone completely\nstill, Ryo went on nocking arrow after\narrow, and his hands would not stop.",
+  "en": "Even once the yoma had gone completely still, Ryo\nwent on nocking arrow after arrow, making no\nmove to stay his hands.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -364,7 +364,7 @@
  {
   "id": "129:00da94",
   "jp": "「そうでしょ、僕の事褒めて…………」",
-  "en": "“I did, didn’t I? Praise me...”",
+  "en": "“I did well, didn’t I? Praise me...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -392,7 +392,7 @@
  {
   "id": "129:00e1a4",
   "jp": "「…………#Name[4]、\n　お願いだから今すぐ忘れて！」",
-  "en": "“...#Name[4], I beg you,\nforget it, right this instant!”",
+  "en": "“...#Name[4], please, forget what you heard! Forget\nit now, I beg you!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -406,14 +406,14 @@
  {
   "id": "129:00e828",
   "jp": "「……#Name[4]、僕、この間言いましたね。\n　……実家のこと」",
-  "en": "“...#Name[4], I told you the other day, didn’t I?\n...About my family.”",
+  "en": "“...#Name[4], I told you the other day, didn’t I?\n...About my family home.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "129:00e92c",
   "jp": "「……あそこに戻れば、世界なんて\n　お金で雇う誰かに、任せることができる、\n　もう戦う必要も無い！」",
-  "en": "“...If I went back there, we could leave\nthe world to somebody hired with money.\nWe’d have no need to fight anymore!”",
+  "en": "“...If I go back there, we can pay\nsomeone else to take care of the world.\nWe’ll have no need to fight anymore!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -455,7 +455,7 @@
  {
   "id": "129:00f1a4",
   "jp": "「本当………………どうして、\n　どうしてそんな目で僕を見るの」",
-  "en": "“...Really, why... why do you\nlook at me with eyes like that?”",
+  "en": "“Really...? ...Why, why do you\nlook at me with eyes like that?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -567,7 +567,7 @@
  {
   "id": "129:010c50",
   "jp": "「……お願いです。僕が決めた事を、最後まで\n　やらせてください……僕が初めて自分で\n　決めた事を……どうか、通させてください」",
-  "en": "“...Please. Let me see what I decided through to the\nend... The first thing I ever decided for myself...\nPlease, let me hold to it.”",
+  "en": "“...Please. Let me see this through to the end... It’s\nthe first thing I ever decided for myself... Please,\nlet me stand by that decision.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -588,7 +588,7 @@
  {
   "id": "129:01133c",
   "jp": "リョウが落ち着くのを待って移動した……。",
-  "en": "They waited for Ryo to calm\nhimself, then moved on...",
+  "en": "She waited for Ryo to calm\nhimself, and then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -602,7 +602,7 @@
  {
   "id": "129:01158c",
   "jp": "リョウが落ち着くのを待って移動した……。",
-  "en": "They waited for Ryo to calm\nhimself, then moved on...",
+  "en": "She waited for Ryo to calm\nhimself, and then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -616,7 +616,7 @@
  {
   "id": "129:01185c",
   "jp": "リョウが落ち着くのを待って移動した……。",
-  "en": "They waited for Ryo to calm\nhimself, then moved on...",
+  "en": "She waited for Ryo to calm\nhimself, and then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -630,7 +630,7 @@
  {
   "id": "129:011a54",
   "jp": "リョウが落ち着くのを待って移動した……。",
-  "en": "They waited for Ryo to calm\nhimself, then moved on...",
+  "en": "She waited for Ryo to calm\nhimself, and then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },

@@ -37,7 +37,7 @@
  {
   "id": "113:005b08",
   "jp": "「皆さんの生活の安全の為よ」",
-  "en": "“It’s to keep everyone’s lives safe.”",
+  "en": "“So that everyone may go\nabout their lives in safety.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -282,7 +282,7 @@
  {
   "id": "113:008d20",
   "jp": "「上機嫌だな、#Name[4]。\n　僕も誘った甲斐があるってもんだよ」",
-  "en": "“You’re in high spirits, #Name[4]. That makes it\nwell worth my while to have asked you.”",
+  "en": "“You’re in high spirits, #Name[4].\nI’m glad I asked you along!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -310,7 +310,7 @@
  {
   "id": "113:0090d4",
   "jp": "帰りにミルクホオルやカフエに寄って、\nラジオやら蓄音機やらに耳を澄ませている。",
-  "en": "stopped in at milk halls and cafés on\ntheir way home, and pricked up their\nears at radios and gramophones.",
+  "en": "stopped in at milk halls and cafés on\ntheir way home, listening intently to\nthe radios and gramophones.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -380,7 +380,7 @@
  {
   "id": "113:009c9c",
   "jp": "「エエ、本当に。有難い事ですわ」",
-  "en": "“Yes, it is indeed. And how grateful we are for it.”",
+  "en": "“Yes, quite a crowd indeed. And\nhow grateful we are for it.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -394,7 +394,7 @@
  {
   "id": "113:009ec0",
   "jp": "「貴方達もごゆるりと、楽しんでいらしてね」",
-  "en": "“Do make yourselves at home,\nyou two, and enjoy the evening.”",
+  "en": "“Do take your time, you two, and enjoy yourselves.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -457,7 +457,7 @@
  {
   "id": "113:00a8ec",
   "jp": "「良かったな」",
-  "en": "“How nice for you.”",
+  "en": "“I’m glad for you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -562,7 +562,7 @@
  {
   "id": "113:00c674",
   "jp": "「君はそういうが……\n　何かあったら大変だ、送らせてくれ。\n　何、送り狼にはならないよ」",
-  "en": "“You say so, but... it would be terrible if anything\nhappened, so let me see you home. Don’t worry, I\nwon’t turn into a wolf on the way.”",
+  "en": "“You say that, but... it would be terrible if anything\nhappened. Let me see you home. Don’t worry, I\nshall be a perfect gentleman.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -639,7 +639,7 @@
  {
   "id": "113:00df04",
   "jp": "ファウストは今何をしているのだろう？\n観劇の最中に考えていた事を\nまた考えてしまう……。",
-  "en": "What was Faust doing now? She caught herself\nwondering again, just as she had during the play...",
+  "en": "What was Faust doing now? She caught herself\nwondering again, just as she had during the show...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -793,14 +793,14 @@
  {
   "id": "113:00f648",
   "jp": "「そう……遥か、昔に」",
-  "en": "“Let me see... Long, long ago.”",
+  "en": "“Well... Long, long ago.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "113:00f6d4",
   "jp": "「御免なさい。私ったらそんな事、\n　些も気付かなくて……」",
-  "en": "“I’m so sorry. How could I not\nhave had the least idea...”",
+  "en": "“Oh, forgive me. I hadn’t the slightest idea...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -842,7 +842,7 @@
  {
   "id": "113:00fdf0",
   "jp": "「そんな悲しそうな顔をしないでくれ。\n　妹を泣かせているみたいで、落ち込むよ」",
-  "en": "“Please don’t look so sad. It makes me feel as if I\nwere making my sister cry, and that gets me down.”",
+  "en": "“Please don’t look so sad. It makes\nme feel as though I’ve made my\nlittle sister cry, and I feel awful.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -919,7 +919,7 @@
  {
   "id": "113:010c10",
   "jp": "「……#Name[4]、鳥渡我慢してくれ」",
-  "en": "“...#Name[4], bear with me for just a moment.”",
+  "en": "“...#Name[4], please put up\nwith this for a little while.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1029,7 +1029,7 @@
  {
   "id": "113:011a8c",
   "jp": "ノインが楽しそうに#Name[4]を\n揺らしたりする。\n思わず抗議の声を上げる……。",
-  "en": "Neun jogged #Name[4] up and down as\nif he were enjoying himself. She cried\nout in protest in spite of herself...",
+  "en": "Neun bounced #Name[4] up and down gleefully. She\ncried out in protest in spite of herself...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1050,7 +1050,7 @@
  {
   "id": "113:011cc4",
   "jp": "その優しい旋律に#Name[4]は\n幼い日の父の背中を思い出していた……。",
-  "en": "The gentle melody brought back to #Name[4] her\nfather’s back, when she was a little girl...",
+  "en": "The gentle melody reminded #Name[4] of riding on\nher father’s back as a little girl...",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1335,7 +1335,7 @@
  {
   "id": "113:014fac",
   "jp": "「おっと誰一人として逃げる事は許しません」",
-  "en": "“Oh no. I shall not permit a\nsingle one of you to flee.”",
+  "en": "“Not so fast. I shall not permit\na single one of you to flee.”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1356,7 +1356,7 @@
  {
   "id": "113:015678",
   "jp": "「#Name[4]！？\n　ハハッ、やっぱり君は守られている姫よりも\n　そちらの方が似合っているよ！」",
-  "en": "“#Name[4]!? Haha, I knew it! That suits you far\nbetter than being a princess under guard!”",
+  "en": "“#Name[4]!? Haha, I knew it! That suits you far\nbetter than being some sheltered princess!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1473,14 +1473,14 @@
  {
   "id": "113:0176b0",
   "jp": "「ああ、君を戦わせたりはしないさ。\n　隙を見てどこかに隠れろ！」",
-  "en": "“Right, I’d never let you fight. Find your moment\nand hide somewhere!”",
+  "en": "“Right, I won’t make you fight. Watch for an\nopening and hide somewhere!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "113:0178d0",
   "jp": "「おっと誰一人として逃げる事は許しません」",
-  "en": "“Oh no. I shall not permit a\nsingle one of you to flee.”",
+  "en": "“Not so fast. I shall not permit\na single one of you to flee.”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1501,14 +1501,14 @@
  {
   "id": "113:017d80",
   "jp": "「……逃げるな……ということのようですね」",
-  "en": "“...No running away... is what\nit means, it would seem.”",
+  "en": "“...‘No running away’... or so it would seem.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "113:018008",
   "jp": "「ああ、そうだな……\n　矢張り君の戦う姿は凛々しいよ！」",
-  "en": "“Yes, so it is... You really\nare gallant when you fight!”",
+  "en": "“Yes, you’re right... You really\nare gallant when you fight!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1543,7 +1543,7 @@
  {
   "id": "113:018b10",
   "jp": "「…………………………………………\n　頑張ります」",
-  "en": "“... ... ...I shall do my best.”",
+  "en": "“... ... ... ...I shall do my best.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1571,7 +1571,7 @@
  {
   "id": "113:019898",
   "jp": "「上機嫌だな、#Name[4]。\n　僕も誘った甲斐があるってもんだよ」",
-  "en": "“You’re in high spirits, #Name[4]. That makes it\nwell worth my while to have asked you.”",
+  "en": "“You’re in high spirits, #Name[4].\nI’m glad I asked you along!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1599,7 +1599,7 @@
  {
   "id": "113:019c4c",
   "jp": "帰りにミルクホオルやカフエに寄って、\nラジオやら蓄音機やらに耳を澄ませている。",
-  "en": "stopped in at milk halls and cafés on\ntheir way home, and pricked up their\nears at radios and gramophones.",
+  "en": "stopped in at milk halls and cafés on\ntheir way home, listening intently to\nthe radios and gramophones.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1669,7 +1669,7 @@
  {
   "id": "113:01a814",
   "jp": "「エエ、本当に。有難い事ですわ」",
-  "en": "“Yes, it is indeed. And how grateful we are for it.”",
+  "en": "“Yes, quite a crowd indeed. And\nhow grateful we are for it.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1683,7 +1683,7 @@
  {
   "id": "113:01aa38",
   "jp": "「貴方達もごゆるりと、楽しんでいらしてね」",
-  "en": "“Do make yourselves at home,\nyou two, and enjoy the evening.”",
+  "en": "“Do take your time, you two, and enjoy yourselves.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1746,7 +1746,7 @@
  {
   "id": "113:01b464",
   "jp": "「良かったな」",
-  "en": "“How nice for you.”",
+  "en": "“I’m glad for you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1816,7 +1816,7 @@
  {
   "id": "113:01c5fc",
   "jp": "目の前には餡蜜、抹茶、白玉……\n無理やり付き合わせたお礼とのことだ……。",
-  "en": "Before her were anmitsu, matcha, rice-flour\ndumplings... By way of thanks, he said, for having\nmade her come along...",
+  "en": "Before her were anmitsu, matcha, rice-flour\ndumplings... His way of thanking her, he said, for\nletting him drag her along...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1893,7 +1893,7 @@
  {
   "id": "113:01d478",
   "jp": "忙しいなら仕方ないわ",
-  "en": "If you’re busy, you’re busy",
+  "en": "If you’re busy, it can’t be helped",
   "box": "choice"
  },
  {
@@ -2003,7 +2003,7 @@
  {
   "id": "113:01efb4",
   "jp": "「守られるだけのお姫様になりたいって？」",
-  "en": "“You’d like to be a princess who\ndoes nothing but be protected?”",
+  "en": "“You’d like to be a princess\nwho only ever gets protected?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2017,7 +2017,7 @@
  {
   "id": "113:01f4a0",
   "jp": "「アン！？\n　何だお前達は、何でこんな所にいる？\n　兎に角、手を貸せ！」",
-  "en": "“Ahn!? What are you lot doin’ in a place like this?\nNever mind, just lend me a hand!”",
+  "en": "“Huh!? What are you lot doin’ in a place like this?\nNever mind, just lend me a hand!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2059,7 +2059,7 @@
  {
   "id": "113:0205fc",
   "jp": "「アン？　俺が何でお前と出かけなきゃア\n　いけないんだ」",
-  "en": "“Ahn? Why the hell should I go out with you?”",
+  "en": "“Huh? Why the hell should I go out with you?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2087,7 +2087,7 @@
  {
   "id": "113:020ac4",
   "jp": "「観劇だア～？\n　そんな女子供が見る様なもの見れるかよ」",
-  "en": "“A play? Ya gotta be kiddin’. Who’d watch a thing\nlike that? That’s for women and kids.”",
+  "en": "“The theatre!? Like hell I’m watchin’ stuff meant for\nwomen and kids.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2148,7 +2148,7 @@
  {
   "id": "113:021404",
   "jp": "「アン？」",
-  "en": "“Ahn?”",
+  "en": "“Huh?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2253,7 +2253,7 @@
  {
   "id": "113:022558",
   "jp": "「逢引なんかして。\n　色々言われるんじゃないか？」",
-  "en": "“Bein’ out on a lovers’ meetin’ and all. Won’t folks\nhave things to say?”",
+  "en": "“Out courtin’ like this. Ain’t folks gonna talk?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2288,7 +2288,7 @@
  {
   "id": "113:022aec",
   "jp": "「っと、もうこんな時間か」",
-  "en": "“Whoa, is it this late already?”",
+  "en": "“Hey, is it this late already?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2309,7 +2309,7 @@
  {
   "id": "113:022f10",
   "jp": "「アン？　ノイン……？　もしや……」",
-  "en": "“Ahn? Neun...? Don’t tell me...”",
+  "en": "“Huh? Neun...? Don’t tell me...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2344,7 +2344,7 @@
  {
   "id": "113:0236b8",
   "jp": "「ったく、都合のいい奴だ」",
-  "en": "“Honestly, you do suit yourself, don’t you.”",
+  "en": "“Honestly, you sure have a\nconvenient way of seeing things.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2545,7 +2545,7 @@
  {
   "id": "113:025fd0",
   "jp": "リョウは今も樹の陰からこちらを\n伺っている……",
-  "en": "Even now Ryo was peeking at\nher from the shade of a tree...",
+  "en": "Even now Ryo was peeking\nat her from behind a tree...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2657,7 +2657,7 @@
  {
   "id": "113:02732c",
   "jp": "さすがにこの時期の水浴びは、\n風邪をひいてしまうだろう……。",
-  "en": "At this time of year, even she would surely have\ncaught cold from a dip in the water...",
+  "en": "At this time of year, a dip in the water would surely\nhave given her a cold...",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -2678,7 +2678,7 @@
  {
   "id": "113:02752c",
   "jp": "と思ったら直ぐに目をそらす……。",
-  "en": "Or so she thought, when he promptly looked away...",
+  "en": "No sooner had she thought so\nthan he promptly looked away...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2706,7 +2706,7 @@
  {
   "id": "113:027838",
   "jp": "「#Name[4]に怪我が無くて何より、です」",
-  "en": "“I’m only glad that you are unhurt, #Name[4].”",
+  "en": "“I’m glad you’re unhurt, #Name[4]... very glad.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2734,7 +2734,7 @@
  {
   "id": "113:027b78",
   "jp": "「……”逢魔ヶ刻”……その名に、恥じない」",
-  "en": "“...‘The hour when evil walks’... It does not\ndisgrace the name.”",
+  "en": "“...‘The hour when evil walks’...\nIt certainly lives up to its name.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2748,7 +2748,7 @@
  {
   "id": "113:027f70",
   "jp": "「リョウ！　#Name[4]！\n　此処に居たか、丁度いい……」",
-  "en": "“Ryo! #Name[4]! So this is\nwhere you were. Just in time...”",
+  "en": "“Ryo! #Name[4]! So this is where\nyou were. Good timing...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2762,7 +2762,7 @@
  {
   "id": "113:028280",
   "jp": "「さッすが。索敵能力は\n　マサク・マヴディルイチだな！！」",
-  "en": "“That’s our Ryo! At sensing the enemy, you’re\nnumber one in all Masak Mavdil!!”",
+  "en": "“That’s our Ryo! Nobody in Masak Mavdil can sense\nan enemy like you can!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2817,14 +2817,14 @@
  {
   "id": "113:029414",
   "jp": "「……女出入りで地獄に落ちるんだ\n　そうですよ」",
-  "en": "“...They do say that trouble with\nwomen sends a man to hell.”",
+  "en": "“...They do say a man’s amorous entanglements can\nland him in hell.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "113:02950c",
   "jp": "「？　何だソリャア」",
-  "en": "“? What the hell’s that mean?”",
+  "en": "“Eh? What the hell’s that mean?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2845,7 +2845,7 @@
  {
   "id": "113:0297cc",
   "jp": "「……この場合。ノインさんが#Name[4]さん\n　関係で、問題を起こしたため妖魔を呼んだ\n　のではないか、と揶揄っているのです」",
-  "en": "“...In this case, I am teasing Neun-san that he\ncaused some trouble over #Name[4]-san, and that is\nwhat called the yoma.”",
+  "en": "“...In this instance, I am suggesting, in jest, that\nsome indiscretion on Neun-san’s part involving\n#Name[4]-san may have drawn the yoma here.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2866,7 +2866,7 @@
  {
   "id": "113:029d10",
   "jp": "「……ノインさん。\n　冗談は置いておいて矢張り”儀式”を……」",
-  "en": "“...Neun-san. Joking aside,\nthe ‘rite’ must, after all...”",
+  "en": "“...Neun-san. Joking aside, we\nreally must perform the ‘rite’...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2915,7 +2915,7 @@
  {
   "id": "113:02a5e4",
   "jp": "「その前に……君たちには\n　真実を告げなければならないと、\n　僕は思う」",
-  "en": "“Before it does... I feel I\nmust tell you all the truth.”",
+  "en": "“Before it does... I feel I\nmust tell all of you the truth.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3151,7 +3151,7 @@
  {
   "id": "113:02d3cc",
   "jp": "「そんなに前から！　……アン？\n　何かおかしくはねェか？」",
-  "en": "“That long ago! ...Ahn? Ain’t\nthere somethin’ odd about that?”",
+  "en": "“That long ago! ...Huh? Ain’t\nthere somethin’ odd about that?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3198,7 +3198,7 @@
  {
   "id": "113:02def4",
   "jp": "「アン！？\n　なんだ、お前、喧嘩売ってるのか！？」",
-  "en": "“Ahn!? What, you pickin’ a fight with me!?”",
+  "en": "“Huh!? What, you pickin’ a fight with me!?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3254,7 +3254,7 @@
  {
   "id": "113:02f044",
   "jp": "「おっと……そんなに親身に\n　なっているとは思わなかったぜ」",
-  "en": "“Oh, my... I never realized\nyou took it so much to heart.”",
+  "en": "“Well, now... I never realized\nyou cared so deeply for him.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3289,7 +3289,7 @@
  {
   "id": "113:02f734",
   "jp": "「そのファンタスティックな謎に、\n　裏世界中が狂喜していた」",
-  "en": "“The whole of the world behind the scenes went\nwild with joy over that fantastic riddle.”",
+  "en": "“The entire secret world went wild with joy over\nthat fantastic riddle.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3317,7 +3317,7 @@
  {
   "id": "113:02fac8",
   "jp": "「”巫女”は確かに日本にいる。しかしその対\n　と成る”巫覡”の存在は我等が”カミヨリ”\n　を発見した戦国時代から確認されていない」",
-  "en": "“The ‘miko’ is surely in Japan. But her other half,\nthe ‘fugeki’, hasn’t been seen since we found\n‘Kamiyori’ in the age of civil wars.”",
+  "en": "“The ‘miko’ is indeed in Japan. But since we found\n‘Kamiyori’ in the age of civil wars, no one has ever\nconfirmed that her other half, the ‘fugeki’, exists.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3401,7 +3401,7 @@
  {
   "id": "113:030cb0",
   "jp": "「もしかしたら……」",
-  "en": "“Unless, perhaps...”",
+  "en": "“Or perhaps...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3513,7 +3513,7 @@
  {
   "id": "113:031eac",
   "jp": "「それが僕達の……すべきこと」",
-  "en": "“And that is what we... must do.”",
+  "en": "“Preventing that is what we... must do.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -3534,7 +3534,7 @@
  {
   "id": "113:0321d8",
   "jp": "「そう。重い使命だ……\n　だが誰かがやらなければならない」",
-  "en": "“Yes. It’s a heavy mission...\nBut somebody has to do it.”",
+  "en": "“Yes. It’s a heavy burden to bear...\nBut somebody has to do it.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3569,7 +3569,7 @@
  {
   "id": "113:033ca0",
   "jp": "「そこまで自分の身を投げ出せねぇやな、\n　俺は」",
-  "en": "“I can’t go throwin’ myself into it that far, not me.”",
+  "en": "“I can’t go layin’ down my\nown life like that, not me.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3590,14 +3590,14 @@
  {
   "id": "113:034474",
   "jp": "「オイオイ、そんな楽観視は出来ない状況だと\n　思うがな。マア、ふさぎこむよりはいいか」",
-  "en": "“Oi, oi, I don’t reckon we’re in any spot to take it\nso easy. Well, I guess it beats mopin’.”",
+  "en": "“Oi, oi, I don’t reckon we’re in any spot to be so\noptimistic. Well, I guess it beats mopin’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "113:034be4",
   "jp": "「割り切れれば……平気なのでしょうか」",
-  "en": "“If one could only take it as a matter of course...\nwould one be all right, I wonder?”",
+  "en": "“If one could only resign oneself to it... would one\nbe all right, I wonder?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -3632,7 +3632,7 @@
  {
   "id": "113:03586c",
   "jp": "「マア、どっちにしても俺はやることはネェ。\n　あんたらの指示に従うだけだ」",
-  "en": "“Well, either way, there’s nothin’ for me to do. I\njust follow your orders.”",
+  "en": "“Well, either way, I’ve got nothin’ else to do. I just\nfollow your orders.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3681,7 +3681,7 @@
  {
   "id": "113:036064",
   "jp": "「……サア、今日はもう遅い、帰ろう」",
-  "en": "“...Well, it’s late. Let’s go home for today.”",
+  "en": "“...Well, it’s late. Let’s head home for the night.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3779,7 +3779,7 @@
  {
   "id": "113:0372d8",
   "jp": "陶磁器より白い肌は月に照らされ妖しく光る\n……ファウストの呼気の音、そして\n#Name[4]の呼吸音……後は静寂……",
-  "en": "His skin, whiter than porcelain, gleamed\nbewitchingly in the moonlight... Faust’s breath, and\n#Name[4]’s... and then, silence...",
+  "en": "His skin, whiter than porcelain, gleamed\nbewitchingly in the moonlight... Faust’s breath, and\n#Name[4]’s... and all else was silence...",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3800,7 +3800,7 @@
  {
   "id": "113:037524",
   "jp": "時が流れる……静寂……\nそれはファウストの至高の鈴の音のような\n声で終幕を告げる。",
-  "en": "Time flowed by... Silence... Then Faust’s voice, like\nthe sound of some supreme bell, announced that the\ncurtain had come down.",
+  "en": "Time passed... Silence... Then Faust’s\nvoice, sweet and clear as a silver bell,\ndrew the curtain on that silence.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3863,14 +3863,14 @@
  {
   "id": "113:037dc8",
   "jp": "#Name[4]の頭をノインの顔が掠めるけれど、\nそれも直ぐに消えて仕舞う。",
-  "en": "Neun’s face brushed through #Name[4]’s mind, but\nthat, too, soon faded away.",
+  "en": "Neun’s face flashed through #Name[4]’s mind, but\nthat, too, soon faded away.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "113:037f94",
   "jp": "「”貴方には”\n　悲しい思いをさせてしまうでしょう」",
-  "en": "“I fear that I shall be the\ncause of sorrow... ‘to you’.”",
+  "en": "“‘To you’, I fear, I shall bring sorrow.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -3891,14 +3891,14 @@
  {
   "id": "113:0382d8",
   "jp": "「其処に生きるものが誰であろうが、\n　どの様に足掻こうが」",
-  "en": "“Whoever it may be that lives there, and however\nthey may struggle...”",
+  "en": "“Whoever must live out that destiny, however they\nmay struggle...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "113:0383dc",
   "jp": "「それら全てを圧倒的な力で奪い去る……\n　運命とは時に大自然よりも残酷です」",
-  "en": "“it sweeps all of it away with\noverwhelming force... There are times\nwhen destiny is crueler than nature itself.”",
+  "en": "“it sweeps them all away with overwhelming force...\nAt times, destiny is crueler than nature itself.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

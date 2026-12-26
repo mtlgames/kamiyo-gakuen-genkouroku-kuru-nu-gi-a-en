@@ -36,7 +36,7 @@
  {
   "id": "112:004e3c",
   "jp": "「キャアアア！！」",
-  "en": "“Kyaaaah!!”",
+  "en": "“Aaaah!!”",
   "box": "dialogue",
   "speaker": "通行人"
  },
@@ -253,7 +253,7 @@
  {
   "id": "112:0085dc",
   "jp": "「何でもいい！\n　俺達の女神の登場だ、行くぞ！」",
-  "en": "“Who cares which! Our goddess has made her\nentrance. Let’s go!”",
+  "en": "“No matter! Our goddess has\nmade her entrance. Let’s go!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -414,7 +414,7 @@
  {
   "id": "112:00aaa8",
   "jp": "（な、何？　この異様な空気は……）",
-  "en": "(Wh-What is it? What is this peculiar mood...?)",
+  "en": "(Wh-What is it? What is this\nunsettling atmosphere...?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -428,7 +428,7 @@
  {
   "id": "112:00afe4",
   "jp": "「それと、ヒジリ。\n　君のこともファウストは、\n　大事な戦力だと思っていらっしゃるよ」",
-  "en": "“And Hijiri. Faust thinks of you, too, as a valuable\npart of our strength.”",
+  "en": "“And Hijiri... Faust thinks\nhighly of you as a fighter, too.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -958,7 +958,7 @@
  {
   "id": "112:012cd4",
   "jp": "「エデン……その民が全て\n　禁断の果実を口にしたらどうなりますか？」",
-  "en": "“Eden... If all of its people were to taste the\nforbidden fruit, what would become of it?”",
+  "en": "“Eden... If all of its people were to taste the\nforbidden fruit, what would happen?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1063,7 +1063,7 @@
  {
   "id": "112:013d90",
   "jp": "「わかりました。脱げばいいのですね」",
-  "en": "“Very well. I need only take it off, I suppose.”",
+  "en": "“Very well. I need only undress, then.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1077,14 +1077,14 @@
  {
   "id": "112:013e9c",
   "jp": "上衣だけで脱ぐのを止めた#Name[4]に対して\nファウストは何も言わなかった……",
-  "en": "When #Name[4] stopped at her upper garment,\nFaust said nothing...",
+  "en": "Faust said nothing when #Name[4] removed her\nupper garment and went no further...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "112:0143cc",
   "jp": "上衣を脱いだ#Name[4]自身にファウストは\n一切興味が無く、ファウストが知りたいのは\nこの体の外殻だけの様だった。",
-  "en": "Faust took no interest whatever in #Name[4] herself.\nAll he wished to know, it seemed, was the outer\nshell of this body.",
+  "en": "Faust took no interest whatever in #Name[4] herself,\neven with her upper garment off. All he wished to\nknow, it seemed, was the outer shell of her body.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1105,7 +1105,7 @@
  {
   "id": "112:014654",
   "jp": "（この”ファウスト”という人形の\n　ような殿方に見蕩れて仕舞っていた……）",
-  "en": "(I had been gazing, quite entranced, at this doll of\na gentleman called ‘Faust’...)",
+  "en": "(I had been gazing, quite entranced, at this\ngentleman called ‘Faust’, so like a doll...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1154,7 +1154,7 @@
  {
   "id": "112:014b80",
   "jp": "この異常な雰囲気、\n過度な羞恥がそうさせたのだろうか……",
-  "en": "Had this abnormal atmosphere brought it on, or her\nexcess of embarrassment...?",
+  "en": "Had the strange atmosphere brought it on, or had\nshe been so very mortified...?",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1231,7 +1231,7 @@
  {
   "id": "112:015714",
   "jp": "「人ン家で何してんだ、あんた？\n　ファウストの妾か？」",
-  "en": "“What’re ya doin’ in other folks’ house? You Faust’s\nmistress or somethin’?”",
+  "en": "“What’re ya doin’ in somebody else’s house? You\nFaust’s mistress or somethin’?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1252,7 +1252,7 @@
  {
   "id": "112:015edc",
   "jp": "「なッ、泣く事ぁねえだろ！？」",
-  "en": "“H-Hey, no need to cry about it!”",
+  "en": "“H-Hey, no need to cry about it!?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1273,7 +1273,7 @@
  {
   "id": "112:0162f4",
   "jp": "「そんな格好で何を云う？」",
-  "en": "“And who’s gonna believe that,\nwith you dressed like so?”",
+  "en": "“And who’s gonna believe that,\nwith you dressed like that?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1455,7 +1455,7 @@
  {
   "id": "112:018444",
   "jp": "「そしたら妖魔って奴が現れた。\n　これで楽になる、と思ったけど、\n　そいつを倒しちまったんだな」",
-  "en": "“Then one of them yoma showed up. I figured, now\nI can rest easy... only I went and beat the thing.”",
+  "en": "“Then one of them yoma showed up. I\nfigured it’d finally put me out of my\nmisery... only I went and beat the thing.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1553,7 +1553,7 @@
  {
   "id": "112:01944c",
   "jp": "「閣下がくれたのは”自分の時計”じゃねぇ。\n　”不要なもの”を”捨てた”だけなんだよ」",
-  "en": "“What he gave me wasn’t ‘his own watch’. He just\n‘threw out’ somethin’ he ‘didn’t need’.”",
+  "en": "“What His Excellency gave me wasn’t\n‘his own watch’. He just ‘threw out’\nsomethin’ he ‘didn’t need’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1609,7 +1609,7 @@
  {
   "id": "112:019c20",
   "jp": "（人形のようなファウストを思い浮かべると、\n　確かに個体への愛情を得る事は難しいと\n　思う）",
-  "en": "(When I picture Faust, so like a doll, I do think it\nmust be hard to win his love for any one person.)",
+  "en": "(When I picture Faust, so like a doll, I do think it\nmust be hard for any one person to win his love.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1637,7 +1637,7 @@
  {
   "id": "112:01a094",
   "jp": "「……そこまで言うなら、\n　これは捨てないでまだ持ってるか……」",
-  "en": "“...If you’re gonna go that far, maybe I won’t throw\nit out. Maybe I’ll hang on to it yet...”",
+  "en": "“...If you’re gonna insist like that,\nmaybe I won’t throw it out. Maybe\nI’ll hang on to it a while longer...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1679,7 +1679,7 @@
  {
   "id": "112:01a91c",
   "jp": "「ちょっと僕は連絡を取ってくるよ」",
-  "en": "“I’ll just go and get in touch with them.”",
+  "en": "“I’ll just go and check in.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1776,7 +1776,7 @@
  {
   "id": "112:01be98",
   "jp": "「……そうですね。誤解を承知で端的に言えば\n　恭介君が親に捨てられたことに対し、\n　僕は親を捨てた」",
-  "en": "“...Let me see. To be blunt, at the risk of being\nmisunderstood: his parents abandoned\nKyosuke-kun, and I abandoned mine.”",
+  "en": "“...Let me see. To be blunt, at the risk of being\nmisunderstood: Kyosuke-kun was abandoned by his\nparents, whereas I abandoned mine.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1797,7 +1797,7 @@
  {
   "id": "112:01c1c8",
   "jp": "「……そりゃあ、同年代ですからね。話を\n　すればウマが合う事もある。だけど、肝心な\n　所で僕達は永久に分かり合えないのです」",
-  "en": "“...Well, we are the same age. When we talk, at\ntimes we hit it off. But where it matters most, we\nshall never see eye to eye.”",
+  "en": "“...Well, we are the same age. When we talk, at\ntimes we hit it off. But where it matters most, we\nshall never understand one another.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1992,7 +1992,7 @@
  {
   "id": "112:01f33c",
   "jp": "「ちょっとやんちゃな所が有る」",
-  "en": "“he does have a bit of a wild streak.”",
+  "en": "“...he does have a bit of a wild streak.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2006,7 +2006,7 @@
  {
   "id": "112:01f52c",
   "jp": "「許してやってくれ。な、この通り」",
-  "en": "“Do forgive him. There, I’m begging you.”",
+  "en": "“Do forgive him. Come on, I’m begging you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2020,7 +2020,7 @@
  {
   "id": "112:01f5f4",
   "jp": "ノインに免じて許すと告げると、\nノインはにっこりと笑った。",
-  "en": "When she told him she would forgive Hijiri for his\nsake, Neun broke into a smile.",
+  "en": "When she told him she would forgive Hijiri for\nNeun’s sake, he broke into a smile.",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2076,14 +2076,14 @@
  {
   "id": "112:01fda0",
   "jp": "「ごめんごめん、やっぱり言うよ。#Name[4]。\n　観劇のチケットを二枚貰ったんだ」",
-  "en": "“Sorry, sorry, I’ll tell you after all. #Name[4], I was\ngiven two tickets to a play.”",
+  "en": "“Sorry, sorry, I’ll tell you after all. #Name[4], I was\ngiven two billets to a play.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "112:01fee0",
   "jp": "「ちけっと……入場券ね」",
-  "en": "“‘Tickets’... Slips for admission, you mean.”",
+  "en": "“‘Billets’... Admission tickets, you mean.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -2125,7 +2125,7 @@
  {
   "id": "112:020840",
   "jp": "「どうしたっていうんだ？」",
-  "en": "“Why, whatever is the matter?”",
+  "en": "“Hey, what’s the matter?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2185,7 +2185,7 @@
  {
   "id": "112:021c8c",
   "jp": "（観劇までまだ時間があるわね……\n　少しでも妖魔を見つけて退治して\n　しまいましょう）",
-  "en": "(There’s still time before the play... I\nought to find what yoma I can and be\nrid of them, even if it’s only a few.)",
+  "en": "(There’s still time before the show... I\nought to find what yoma I can and be\nrid of them, even if it’s only a few.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

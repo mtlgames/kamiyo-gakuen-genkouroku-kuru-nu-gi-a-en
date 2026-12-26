@@ -17,3 +17,5 @@ D1-D8 come from the owner's standing answers for unattended runs.
 | D7 | 2026-12-26 | Existing saves | - | None provided; build the debug tool as usual. |
 | D8 | 2026-12-26 | Review agent | claude, codex, opencode, antigravity | `antigravity:gemini-4-neon-high`, run through the skill's `review_agent.py`; the harness's setting wins over this line. |
 | D9 | 2026-12-26 | Release and visibility | - | Never run `gh release create` or change the repo's visibility; stop at a built and verified zip. |
+| D10 | 2026-12-26 | Painted signs in the backgrounds | leave as scenery, translate | Translate every legible one (D5): the phase-1 survey left it open, and the owner asked for all text drawn as graphics. |
+| D11 | 2026-12-26 | Review agent from phase 6's story pass on (chapters 16-22) | - | `codex` with its own default model: the harness now names it, which replaces D8. |

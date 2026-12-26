@@ -29,7 +29,7 @@
  {
   "id": "120:00498c",
   "jp": "あんなにいた妖魔もその存在を闇へと還し、\nその形（なり）を潜めている。",
-  "en": "The yoma that had been so many had\ngone back into the darkness, and not\na trace of them was to be seen.",
+  "en": "All the countless yoma had returned to the\ndarkness, and not a trace of them was to be seen.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -85,7 +85,7 @@
  {
   "id": "120:00546c",
   "jp": "ファウストの言う通り、触れた誄の\n体からは温度を感じた。",
-  "en": "Just as Faust said, there was\nwarmth in Rui’s body to the touch.",
+  "en": "Just as Faust said, Rui’s\nbody was warm to the touch.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -323,7 +323,7 @@
  {
   "id": "120:00875c",
   "jp": "二人はどうやら記憶がすっぽりと抜け\n落ちている様子で、マドカの言う通り、\n誄も航もその方が幸せだろう。",
-  "en": "Their memories seemed to have dropped clean\naway, and just as Madoka said, Rui and Wataru\nwere surely happier that way.",
+  "en": "Their memories seemed to have vanished\ncompletely, and just as Madoka said, Rui and\nWataru were surely happier that way.",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -463,14 +463,14 @@
  {
   "id": "120:00a938",
   "jp": "また、神代町に普段と変わらない\n日常が戻ってくる。",
-  "en": "And so the same everyday life as\never came back to Kamiyo Town.",
+  "en": "And so life in Kamiyo Town returned to normal.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
  {
   "id": "120:00a9d4",
   "jp": "でも、元に戻った世界はどこか新鮮で、\n同じ景色なのにいつもと違う、\nまるで生まれ変わったように感じた。",
-  "en": "And yet the restored world felt somehow fresh. The\nscenery was the same, but it was different from\nalways, as if it had been reborn.",
+  "en": "And yet the restored world felt somehow fresh. The\nscenery was the same, but it felt different from\nbefore, as if it had been reborn.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -498,7 +498,7 @@
  {
   "id": "120:00b420",
   "jp": "夜明け前、日は昇ると信じて",
-  "en": "Before Dawn, Faith in the Sun",
+  "en": "Believing the Sun Will Rise",
   "box": "title"
  },
  {
@@ -567,7 +567,7 @@
  {
   "id": "120:00c458",
   "jp": "「……どうだった」",
-  "en": "“...How was he?”",
+  "en": "“...How did it go?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -651,7 +651,7 @@
  {
   "id": "120:00d0c4",
   "jp": "（ノインは直ぐに病院に収容され、\n　それから面会謝絶で治療が行われた……）",
-  "en": "(He was taken straight to the hospital,\nand has been under treatment ever\nsince, with no visitors allowed...)",
+  "en": "(He was taken straight to the hospital, and after\nthat he was treated with no visitors allowed...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -826,7 +826,7 @@
  {
   "id": "120:00e760",
   "jp": "「#Name[4]、泣いているのかい？\n　もう僕が戻ってきたら、\n　君にそんな顔はさせない……」",
-  "en": "“#Name[4], are you crying? Now that I’m back, I\nwon’t let you make a face like that anymore...”",
+  "en": "“#Name[4], are you crying? Now that I’m back, I\nwon’t let you wear such a sad face anymore...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

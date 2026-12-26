@@ -212,7 +212,7 @@
  {
   "id": "115:00b0c8",
   "jp": "「その様子なら大丈夫そうだな……」",
-  "en": "“If you can look like that, I\nthink you’ll be all right...”",
+  "en": "“Seeing you like that, I think you’ll be all right...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -233,7 +233,7 @@
  {
   "id": "115:00b53c",
   "jp": "「僕の前で無理はしなくて良い」",
-  "en": "“You needn’t force yourself in front of me.”",
+  "en": "“You needn’t push yourself so\nhard when you’re with me.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -317,7 +317,7 @@
  {
   "id": "115:00c428",
   "jp": "「いったん体勢を立て直すぞ！」",
-  "en": "“We fall back and regroup!”",
+  "en": "“Let’s fall back and regroup!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -394,7 +394,7 @@
  {
   "id": "115:00d0e4",
   "jp": "薙刀を握る手が汗ばむ……\n明らかに今迄感じた事の無い恐怖……\nそれはこの”瘴気”のせいだろうか？",
-  "en": "Her hands grew damp upon the naginata... This was\nplainly a terror such as she had never known. Was\nit the doing of this ‘miasma’?",
+  "en": "Her hands grew damp upon the naginata... This was\nplainly a terror such as she had never known. Was\nit the doing of this “miasma”?",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -408,7 +408,7 @@
  {
   "id": "115:00d2bc",
   "jp": "「浅はかなり、巫女」",
-  "en": "“How shallow of you, miko.”",
+  "en": "“How foolish of you, miko.”",
   "box": "dialogue",
   "speaker": "女郎蜘蛛"
  },
@@ -527,7 +527,7 @@
  {
   "id": "115:00e728",
   "jp": "「ああ、僕も楽しいよ、これも僕達が\n　背負う業なんだろうな！」",
-  "en": "“Yes, I’m enjoying it too! I suppose that’s one more\nsin for us to bear!”",
+  "en": "“Yes, I’m enjoying it too! I suppose that’s part of\nthe karma we must bear!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -681,7 +681,7 @@
  {
   "id": "115:010e54",
   "jp": "（子供を守るように。\n　あやすような……でも熱い腕……）",
-  "en": "(As if he were protecting a child. As if to soothe\nme... and yet, how warm his arms are...)",
+  "en": "(As if he were protecting a child. As if to soothe\nme... and yet, there is such heat in his arms...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -828,7 +828,7 @@
  {
   "id": "115:012f58",
   "jp": "「さて、そろそろ二人も\n　終わっているだろう。\n　トウキョウ塔に行ってみよう」",
-  "en": "“Well now, the other two should be finishing about\nnow. Let’s go and see at Tokyo Tower.”",
+  "en": "“Well then, the other two should be finished by\nnow. Let’s go to Tokyo Tower and see.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

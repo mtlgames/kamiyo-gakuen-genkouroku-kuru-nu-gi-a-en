@@ -50,7 +50,7 @@
  {
   "id": "116:004f44",
   "jp": "「皆さん、私は”巫女”として……\n　やります。この神代町を守る」",
-  "en": "“Everyone, I will do this... as the ‘miko’. I will\nprotect this Kamiyo Town of ours.”",
+  "en": "“Everyone, I will do this... as the ‘miko’. I will\nprotect Kamiyo Town.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -78,14 +78,14 @@
  {
   "id": "116:00565c",
   "jp": "（慕う方のいるこの町を……\n　私の生きてきた町を、世界を！）",
-  "en": "(This town, where one I hold dear is living... The\ntown where I have lived my life, and the world!)",
+  "en": "(This town, where one I hold dear lives... The town\nwhere I have lived my life, and the world!)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "116:00573c",
   "jp": "（そうは決めたものの、トウキョウ塔……\n　今迄見たどの建造物よりも巨大で……\n　怖い）",
-  "en": "(So I have resolved, and yet Tokyo Tower... It’s\nmore enormous than any building I have ever\nseen... It frightens me.)",
+  "en": "(So I have resolved, and yet Tokyo\nTower... It towers above any building\nI have ever seen... It frightens me.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -190,7 +190,7 @@
  {
   "id": "116:006c6c",
   "jp": "「……貴女が巫女というのは、ノインさん\n　から聞きました。でも、魔力が高い者が\n　いれば何とかなるとも」",
-  "en": "“...Neun-san told me that you are the miko. And\nalso that, with someone of great magical power, it\ncan be managed.”",
+  "en": "“...Neun-san told me that you are the miko. But he\nalso said that, with someone of great magical\npower, it can be managed.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -321,7 +321,7 @@
  {
   "id": "116:008a64",
   "jp": "「では、今しばらくお待ちしましょう」",
-  "en": "“Then we shall wait a little while longer.”",
+  "en": "“Then I shall wait a little while longer.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -377,7 +377,7 @@
  {
   "id": "116:00ae00",
   "jp": "「…………なるほど、\n　”審神者”（サニワ）、ですか」",
-  "en": "“......I see. So he is to be the ‘saniwa’.”",
+  "en": "“...I see. A ‘saniwa’, is it?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -391,7 +391,7 @@
  {
   "id": "116:00b070",
   "jp": "「…………審神者ですよ。\n　審神者とは神と巫女の仲介者の事です」",
-  "en": "“......A saniwa. A saniwa is one who mediates\nbetween a god and the miko.”",
+  "en": "“...A saniwa. A saniwa is one who mediates\nbetween a god and the miko.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -482,7 +482,7 @@
  {
   "id": "116:00bf40",
   "jp": "（嗚呼、ノイン、なんて苦しそうなの！）",
-  "en": "(Oh, Neun, how he is suffering!)",
+  "en": "(Oh, Neun, how you are suffering!)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -580,7 +580,7 @@
  {
   "id": "116:00d044",
   "jp": "「#Name[4]、必ず、守る！！」",
-  "en": "“#Name[4], I will protect you!!”",
+  "en": "“#Name[4], I’ll protect you... whatever happens!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -608,7 +608,7 @@
  {
   "id": "116:00d6a4",
   "jp": "「……#Name[4]さんも、ノインさんも、\n　神に選ばれた一対で無かったのに……」",
-  "en": "“...And yet neither #Name[4]-san nor Neun-san...\nThey were not the pair chosen by the gods...”",
+  "en": "“...Even though #Name[4]-san and Neun-san were\nnot the pair chosen by the gods...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -643,7 +643,7 @@
  {
   "id": "116:00e1b4",
   "jp": "「……妖魔が！」",
-  "en": "“...The yoma!”",
+  "en": "“...A yoma!”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -818,7 +818,7 @@
  {
   "id": "116:011704",
   "jp": "「な、ナンだぁ？」",
-  "en": "“Wh-What the heck?”",
+  "en": "“Wh-What the hell?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -853,14 +853,14 @@
  {
   "id": "116:012394",
   "jp": "「………………どうしたのですか？\n　気を落ち着けて」",
-  "en": "“......What is the matter? Please, calm yourself.”",
+  "en": "“...What is the matter? Please, calm yourself.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "116:0124e0",
   "jp": "「………………妖魔に憐れみを……\n　貴方は優しい人だね」",
-  "en": "“......Pity, for a yoma... You are a kind person.”",
+  "en": "“...Pity, for a yoma... You are a kind person.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -930,7 +930,7 @@
  {
   "id": "116:013180",
   "jp": "（走りざま小銃を撃つノインに弾かれ、\n　倒れこむ。そして再び目を明けると……）",
-  "en": "(Neun comes running, firing his rifle, and knocks\nme aside. I fall. And when I open my eyes again...)",
+  "en": "(Neun came running, firing his rifle,\nand knocked me aside. I fell. And\nwhen I opened my eyes again...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -979,7 +979,7 @@
  {
   "id": "116:013910",
   "jp": "「ノイン……貴方、馬鹿よ……」",
-  "en": "“Neun... You’re a fool, you are...”",
+  "en": "“Neun... What a fool you are...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1028,7 +1028,7 @@
  {
   "id": "116:013f4c",
   "jp": "（ノインは、\n　私が掴んでいた手を振り払うと、\n　闇に呑まれていく）",
-  "en": "(I had hold of his hand. Neun shakes it free, and\nthe darkness swallows him.)",
+  "en": "(Neun shook his hand free from my grasp, and the\ndarkness swallowed him.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1042,7 +1042,7 @@
  {
   "id": "116:014288",
   "jp": "（ノインが飲み込まれた後、\n　闇は何事も無かったように塞がる）",
-  "en": "(Once it has swallowed Neun, the darkness closes\nup as if nothing had happened.)",
+  "en": "(Once it had swallowed Neun, the darkness closed\nup as if nothing had happened.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1056,7 +1056,7 @@
  {
   "id": "116:01444c",
   "jp": "（世界を守る代わりに……\n　私は大切なものを失くしてしまった）",
-  "en": "(In return for saving the world... I have lost the one\nmost precious to me.)",
+  "en": "(In return for saving the world... I have lost\nsomething precious to me.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1161,7 +1161,7 @@
  {
   "id": "116:015c10",
   "jp": "「エエ～、つまらないわ」",
-  "en": "“Aww, but that’s no fun at all.”",
+  "en": "“Oh, really, that’s no fun at all.”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -1203,7 +1203,7 @@
  {
   "id": "116:016304",
   "jp": "（ノインはもうどこを探しても居ない）",
-  "en": "(However I search, Neun is\nnowhere to be found any longer.)",
+  "en": "(No matter where I look, I\nshall never find Neun again.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1224,7 +1224,7 @@
  {
   "id": "116:0165c4",
   "jp": "（あの空をどう思うかも……どんな物を\n　どんな風に感じるかも）",
-  "en": "(What he thinks of that sky... What sort of things he\nfeels, and how he feels them...)",
+  "en": "(What he thinks of that sky... What things move\nhim, and how he feels about them...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1238,7 +1238,7 @@
  {
   "id": "116:016780",
   "jp": "「ウウッ……ノイン……！！」",
-  "en": "“Uuh... Neun...!!”",
+  "en": "“Nngh... Neun...!!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1322,7 +1322,7 @@
  {
   "id": "116:017668",
   "jp": "「？　ああ、貴女は……」",
-  "en": "“? Ah, it is you...”",
+  "en": "“Hm? Ah, it is you...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1483,7 +1483,7 @@
  {
   "id": "116:0190a4",
   "jp": "「……僕の探索能力を甘く見ないで欲しい」",
-  "en": "“...I’ll thank you not to underrate\nmy powers of detection.”",
+  "en": "“...Please do not underestimate\nmy powers of detection.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1497,7 +1497,7 @@
  {
   "id": "116:019210",
   "jp": "「………………#Name[4]、\n　うまく言えないですが、\n　僕達は失くしたばかりじゃない」",
-  "en": "“......#Name[4], I can’t put it very well, but... losing\nthings is not all that has happened to us.”",
+  "en": "“...#Name[4], I cannot quite put it into words, but...\nwe have known more than loss.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1511,14 +1511,14 @@
  {
   "id": "116:0193dc",
   "jp": "「……勿論ノインさんがいなくなった事は\n　大きな損失です。ファウスト様も」",
-  "en": "“...Of course, losing Neun-san is a terrible loss. And\nFaust-sama, too.”",
+  "en": "“...Of course, having Neun-san gone is a terrible\nloss. And Faust-sama, too.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "116:0194ec",
   "jp": "「………………そしてそれは僕達も同じ、\n　君だけではない」",
-  "en": "“......And it’s the same for us. It isn’t only you.”",
+  "en": "“...And it’s the same for us. It isn’t only you.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1532,7 +1532,7 @@
  {
   "id": "116:019668",
   "jp": "「…………ノインさんが巫覡の役をかって\n　出た理由を忘れないで」",
-  "en": "“......Don’t forget why Neun-san offered to take the\npart of the fugeki.”",
+  "en": "“...Don’t forget why Neun-san offered to take the\npart of the fugeki.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1546,7 +1546,7 @@
  {
   "id": "116:019914",
   "jp": "「そうだよ、それと、僕と、君と、\n　恭介君が残った……」",
-  "en": "“That’s right. And there’s still me, and you, and\nKyosuke-kun. We were left...”",
+  "en": "“That’s right. We still have that... and you and I\nand Kyosuke-kun are still here...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1595,7 +1595,7 @@
  {
   "id": "116:01a240",
   "jp": "「ったく、町中走って探したんだぜ……」",
-  "en": "“Sheesh, I been runnin’ all\nover town lookin’ for ya...”",
+  "en": "“Cripes, I been runnin’ all\nover town lookin’ for ya...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1616,7 +1616,7 @@
  {
   "id": "116:01a4f8",
   "jp": "ハンケチで汗を拭ってあげようとすると\nヒジリは#Name[4]の腕を掴んだ。",
-  "en": "She made to wipe it away with her handkerchief,\nbut Hijiri caught hold of #Name[4]’s arm.",
+  "en": "When #Name[4] made to wipe it away with her\nhandkerchief, Hijiri caught hold of her arm.",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1658,7 +1658,7 @@
  {
   "id": "116:01aba0",
   "jp": "「でも……”俺達は残った”んだろ……」",
-  "en": "“But... ‘we were left,’ weren’t we...?”",
+  "en": "“But... ‘we’re still here,’ ain’t we...?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1735,14 +1735,14 @@
  {
   "id": "116:01b4f0",
   "jp": "#Name[4]は泣きそうな顔で、\nそれでも或る種の決意を秘めて、\n受話器を取る。",
-  "en": "#Name[4], her face on the verge of\ntears, and yet with a certain resolve\nhidden in it, reached for the receiver.",
+  "en": "Though close to tears, #Name[4] reached for the\nreceiver with a quiet resolve.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "116:01b5d0",
   "jp": "その感情は”#Name[4]”にしか\nわからないだろう。",
-  "en": "What she felt then, no one but\n‘#Name[4]’ could ever know.",
+  "en": "What she felt then, no one but\n“#Name[4]” could ever know.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1868,7 +1868,7 @@
  {
   "id": "116:01c210",
   "jp": "「……ここには……ない、ただ、……をこ\n　……僕た……の街そうとして……る！\n　僕達の大事な人……殺そうとしている！」",
-  "en": "“...not... here. He just... to k... ou... trying to... our\ntown! He’s trying to kill... people we care about!”",
+  "en": "“...not... right here. He’s just... trying\nto d... oy... our town! He’s trying to\nkill... the people we care about!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1882,14 +1882,14 @@
  {
   "id": "116:01c3f4",
   "jp": "「嘘じゃない\n　僕らは……それで\n　……っているんだ…………！」",
-  "en": "“It’s not a lie. We’re... and that’s\nwhy... we’re all... ing......!”",
+  "en": "“It’s not a lie. We’re... and\nthat’s why... we’re all... ing...!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "116:01c504",
   "jp": "「今は……君達の時代のおよそ\n　１００年後で……とにかくこの時代に\n　”ノインがいる”！」",
-  "en": "“Right now it’s... about a hundred years after your\ntime... Anyway, in this time, ‘Neun is here’!”",
+  "en": "“It’s... about a hundred years after your time...\nLook, ‘Neun is here’ in our time!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1910,7 +1910,7 @@
  {
   "id": "116:01c7e0",
   "jp": "「何とかして……を殺して、\n　お願い…………！」",
-  "en": "“Somehow, you’ve got to... kill... Please......!”",
+  "en": "“Somehow, you’ve got to... kill... Please...!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },

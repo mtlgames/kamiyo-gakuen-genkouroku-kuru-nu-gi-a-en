@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 from skill import SKILL  # noqa: E402
 
-AGENT = "antigravity:gemini-4-neon-high"
+AGENT = "codex"
 BRIEFS = {"lines": "docs/reviewer-brief.md", "story": "docs/story-reviewer-brief.md"}
 
 

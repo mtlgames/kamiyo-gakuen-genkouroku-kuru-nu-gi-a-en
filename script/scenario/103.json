@@ -260,7 +260,7 @@
  {
   "id": "103:006ca4",
   "jp": "「じゃあ、もう帰ろうぜ～」",
-  "en": "“C’mon, let’s go home alreadyyy.”",
+  "en": "“C’mon, let’s go home already!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -302,7 +302,7 @@
  {
   "id": "103:007630",
   "jp": "新しい制服に身を包んだ誄が、\nこちらに手を振っている。",
-  "en": "Rui was waving to us, dressed in her new uniform.",
+  "en": "Rui was waving this way,\ndressed in her new uniform.",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -407,14 +407,14 @@
  {
   "id": "103:008880",
   "jp": "「気の利かない兄貴だな。\n　俺が上手く撮ってやるから感謝しろな」",
-  "en": "“Some thoughtful big brother you are. I’ll get some\nawesome shots for you, so be grateful, dude.”",
+  "en": "“Some big brother you are. I’ll get some awesome\nshots for you, so be grateful, dude.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:00892c",
   "jp": "航はそういうと、#Name[2]のカメラを手に\n何枚も誄の写真を撮っている。",
-  "en": "With that, Wataru took #Name[2]’s camera and\nsnapped photo after photo of Rui.",
+  "en": "With #Name[2]’s camera in hand, Wataru snapped\nphoto after photo of Rui.",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -435,7 +435,7 @@
  {
   "id": "103:008cac",
   "jp": "「誰かウチの子みませんでした？\n　カオリちゃん！」",
-  "en": "“Has anyone seen my child? Kaori-chan!”",
+  "en": "“Has anyone seen my daughter? Kaori-chan!”",
   "box": "dialogue",
   "speaker": "保護者Ａ"
  },
@@ -568,7 +568,7 @@
  {
   "id": "103:00a06c",
   "jp": "「なんかあったらこの航先輩がいるさ。\n　えっへん！」",
-  "en": "“If anything happens, you’ve got me, the great\nWataru-senpai! Ta-dah!”",
+  "en": "“If anything happens, you’ve got me, the great\nWataru-senpai! Ahem!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -750,7 +750,7 @@
  {
   "id": "103:00c660",
   "jp": "「いらっしゃいませー」",
-  "en": "“Welcomeee!”",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -792,7 +792,7 @@
  {
   "id": "103:00cd04",
   "jp": "「俺のオススメはプレーンワッフルに\n　トッピングでダークチェリー、カスタード\n　クリーム、最後にストロベリーソース！」",
-  "en": "“My pick? A plain waffle topped with\ndark cherries and custard cream, then\nstrawberry sauce to finish it off!”",
+  "en": "“My recommendation? A plain waffle topped with\ndark cherries and custard cream, then strawberry\nsauce to finish it off!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -922,21 +922,21 @@
  {
   "id": "103:00e1bc",
   "jp": "「当店ナンバー１商品」と書かれた\n　プレートに同じメニューがある。",
-  "en": "“Our No. 1 Seller,” said a sign, right next to the\nvery same item.",
+  "en": "“Our No. 1 Seller,” read the sign, and on it was the\nvery same item.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:00e26c",
   "jp": "店員さんのマニュアル通りの対応に\n少しがっかりした。",
-  "en": "I was a little let down by\nsuch by-the-manual service.",
+  "en": "I was a little let down by such by-the-book service.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "103:00e6e8",
   "jp": "会計を済ませた。",
-  "en": "We paid the bill.",
+  "en": "We finished paying at the counter.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -985,7 +985,7 @@
  {
   "id": "103:00edfc",
   "jp": "「うん、よろしくね。先輩達」",
-  "en": "“Yep, take good care of me, my dear senpais!”",
+  "en": "“Yep, take good care of me, senpais!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1195,7 +1195,7 @@
  {
   "id": "103:011df8",
   "jp": "「”校庭の學園長像が夜光る”、”音楽室の\n　タンバリンが鳴り出す”、”体育館の\n　バレーボールがバスケットゴールに入る”」",
-  "en": "“‘The headmaster’s statue in the yard glows at\nnight’, ‘the music room tambourine plays itself’, ‘the\ngym volleyball goes in the hoop’...”",
+  "en": "“‘The headmaster’s statue in the yard glows at\nnight,’ ‘the music room tambourine plays itself,’ ‘the\ngym volleyball goes in the hoop’...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1209,7 +1209,7 @@
  {
   "id": "103:0120d4",
   "jp": "「この内の”校庭の學園長像が夜光る”は\n　俺達が解明したんだぞ！　なぁ」",
-  "en": "“And we’re the ones who solved ‘the\nheadmaster’s statue in the yard glows\nat night’, I’ll have you know! Right?”",
+  "en": "“And we’re the ones who solved ‘the\nheadmaster’s statue in the yard glows\nat night,’ I’ll have you know! Right?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1251,7 +1251,7 @@
  {
   "id": "103:0128a4",
   "jp": "「もう、そんなに危ないことしちゃ駄目だよ」",
-  "en": "“Honestly! You mustn’t do such dangerous things!”",
+  "en": "“Geez, you can’t go doing\ndangerous stuff like that!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1314,7 +1314,7 @@
  {
   "id": "103:01358c",
   "jp": "「航先輩、\n　お兄ちゃんをよろしくお願いします。\n　ちょっと抜けてるところがあるから……」",
-  "en": "“Wataru-senpai, please take good care of my\nbrother. He can be a bit of an airhead sometimes...”",
+  "en": "“Wataru-senpai, please take good\ncare of Onii-chan. He can be a bit\nof an airhead sometimes...”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1370,7 +1370,7 @@
  {
   "id": "103:013ff0",
   "jp": "「『真夜中に鳴る電話ボックス』ってのが\n　あるんだけど、聞いたことある？」",
-  "en": "“It’s called ‘The Phone Booth That Rings at\nMidnight’. Ever heard of it?”",
+  "en": "“There’s this thing called ‘The Phone Booth That\nRings in the Dead of Night.’ Ever heard of it?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1412,7 +1412,7 @@
  {
   "id": "103:01469c",
   "jp": "「つーわけで、久しぶりに噂の検証！\n　行かない？」",
-  "en": "“So, how about it? Wanna go verify a rumor, for\nold times’ sake?”",
+  "en": "“So, how about it? It’s been a while—wanna go\nverify a rumor?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1579,7 +1579,7 @@
  {
   "id": "103:017b9c",
   "jp": "「ウエッ……、それでも思い出しただけで\n　胸焼けがするぜ……\n　俺、しばらく飯いらねぇかも……」",
-  "en": "“Urgh... Even so, just thinking about it gives me\nheartburn... I might not need food for a while...”",
+  "en": "“Urgh... Even so, just thinking about it gives me\nheartburn... I might be off food for a while...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1656,7 +1656,7 @@
  {
   "id": "103:0196a8",
   "jp": "「お前仲良かったっけ？」",
-  "en": "“Were you two ever friends?”",
+  "en": "“Wait, were you two friends?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "103:01c858",
   "jp": "「……ふん。望月、貴様に理解できないのは、\n　端から判っている。ところで、\n　もう宿題を見せなくていいのか？」",
-  "en": "“...Hmph. I knew from the outset that you would\nnever understand, Mochizuki. By the way, do you\nno longer need to see my homework?”",
+  "en": "“...Hmph. I knew from the outset that you, of all\npeople, would never understand, Mochizuki. By the\nway, do you no longer need to see my homework?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "103:01d13c",
   "jp": "「フン。怪異は実在する。\n　あまりそんな話ばかりしてると\n　今に痛い目を見るぜ？」",
-  "en": "“Hmph. The supernatural is real.\nKeep on talking of nothing else, and\none of these days you will get hurt.”",
+  "en": "“Hmph. The supernatural is real. Keep dwelling on\nsuch talk, and one of these days you will get hurt.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1976,7 +1976,7 @@
  {
   "id": "103:01e144",
   "jp": "神代町：ｶﾐﾖﾁｮｳ",
-  "en": "Kamiyo Town: Kamiyo-cho",
+  "en": "Kamiyo Town",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1997,7 +1997,7 @@
  {
   "id": "103:01e298",
   "jp": "一柱目の神は日の神となり、\n二柱目の神は月の神となりました。",
-  "en": "The first became the god of the Sun, and the second\nbecame the god of the Moon.",
+  "en": "The first became the deity of the Sun, and the\nsecond became the deity of the Moon.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2053,14 +2053,14 @@
  {
   "id": "103:01e99c",
   "jp": "それから、百年に一度だけ、この町は\n女神と男神が会うため、生の世界と冥府が\n近づくようになりました。",
-  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw near this town,\nso that goddess and god may meet.",
+  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw close in this\ntown, so that goddess and god may meet.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:01ea98",
   "jp": "これを「カミヨリ」といい、この辺りは\nそれから「神代」と呼ばれています。",
-  "en": "This is called “Kamiyori,” and from it these parts\ncame to be known as “Kamiyo.”",
+  "en": "This is called “Kamiyori,” and since then these parts\nhave been known as “Kamiyo.”",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2088,7 +2088,7 @@
  {
   "id": "103:01ee50",
   "jp": "そう思いながら學園を後にした……",
-  "en": "With that thought, I left the academy behind...",
+  "en": "With that thought, we left the academy behind...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2109,7 +2109,7 @@
  {
   "id": "103:01f8b0",
   "jp": "「ちょっとスミマセン！\n　通してください……ウオオ！？\n　こいつはすげぇ！！」",
-  "en": "“‘Scuse me! Coming through...\nWhoaaa!? Now this is awesome!!”",
+  "en": "“’Scuse me! Coming through...\nWhoaaa!? Now this is awesome!!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2136,7 +2136,7 @@
  {
   "id": "103:01fadc",
   "jp": "やめておく",
-  "en": "Give it a miss",
+  "en": "Skip it",
   "box": "choice"
  },
  {
@@ -2149,7 +2149,7 @@
  {
   "id": "103:01fe2c",
   "jp": "「スミマセンー！\n　コイツ、通してやってください！」",
-  "en": "“‘Scuse meee! Let this guy through, please!”",
+  "en": "“’Scuse meee! Let this guy through, please!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2226,14 +2226,14 @@
  {
   "id": "103:020be8",
   "jp": "吃吃ではこれを十分以内に完食すると肉まん\nが無料で食べられるクーポン（１０枚綴り）を\nゲットできる。",
-  "en": "Finish it at Kitsukitsu within ten minutes,\nand you got a book of ten coupons, each\ngood for a free meat bun.",
+  "en": "Anyone who finished it at Kitsukitsu\nwithin ten minutes got a book of ten\ncoupons, each good for a free meat bun.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "103:020ce4",
   "jp": "まさに食通を唸らせるチャレンジメニューだ。",
-  "en": "Truly a challenge to make any gourmet groan.",
+  "en": "Truly a challenge to wow any gourmet.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2275,7 +2275,7 @@
  {
   "id": "103:0215c0",
   "jp": "「だから、吃吃で一番量の多いも\n　のくださいって言ったらこれが\n　運ばれてきてね」",
-  "en": "“So I asked Kitsukitsu for the biggest thing on the\nmenu, and this is what they brought me.”",
+  "en": "“So I asked for the biggest thing on the menu at\nKitsukitsu, and this is what they brought me.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -2408,7 +2408,7 @@
  {
   "id": "103:023aa0",
   "jp": "「？　ウン！　わかった！」",
-  "en": "“? Okaaay! Got it!”",
+  "en": "“...? Okaaay! Got it!”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -2464,14 +2464,14 @@
  {
   "id": "103:024b50",
   "jp": "「なんだよ、相変わらず潔癖症だな！」",
-  "en": "“What the heck, dude? You’re\nas squeaky-clean as ever!”",
+  "en": "“What the heck, dude? You’re still such a prude!”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "103:024dd4",
   "jp": "「お前って女の子苦手だったっけ？\n　え、まさか……違うよな？　\n　男が好きとかってオチじゃないよな？」",
-  "en": "“Were you always shy around girls? Wait, don’t tell\nme... No way, right? The punchline’s not gonna be\nthat you’re into guys, right?”",
+  "en": "“Were you always shy around girls? Wait, don’t tell\nme... No way, right? It’s not gonna turn out you’re\ninto guys, is it?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2520,7 +2520,7 @@
  {
   "id": "103:025a98",
   "jp": "「あ！　先輩達、まさか誄の友達に\n　声をかけたんじゃないよね！？」",
-  "en": "“Oh! You two weren’t trying to\npick up Rui’s friend, were you!?”",
+  "en": "“Oh! Senpais, you weren’t trying to pick up Rui’s\nfriend, were you!?”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -2534,7 +2534,7 @@
  {
   "id": "103:0261b4",
   "jp": "「も、もしかして図星なの？」",
-  "en": "“D-Don’t tell me I hit the nail on the head?”",
+  "en": "“W-Wait, was I right!?”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -2625,7 +2625,7 @@
  {
   "id": "103:0275a8",
   "jp": "何だかわからないが、\nそういうことにしておこう……",
-  "en": "I had no idea what he was on about, but I decided\nto leave it at that...",
+  "en": "I had no idea what he was talking about, but I\ndecided to leave it at that...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2646,7 +2646,7 @@
  {
   "id": "103:027e30",
   "jp": "「いらっしゃいませー」",
-  "en": "“Welcomeee!”",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -2700,7 +2700,7 @@
  {
   "id": "103:02873c",
   "jp": "「#Name[2]って意外と負けず嫌いなんだな……」",
-  "en": "“You’re a sorer loser than I thought, #Name[2]...”",
+  "en": "“You’re more competitive\nthan I thought, #Name[2]...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2873,7 +2873,7 @@
  {
   "id": "103:02a144",
   "jp": "恨めしそうな視線が僕らを見送っていた。",
-  "en": "A reproachful gaze saw us off.",
+  "en": "Someone watched us leave, eyes full of resentment.",
   "box": "dialogue",
   "speaker": ""
  }

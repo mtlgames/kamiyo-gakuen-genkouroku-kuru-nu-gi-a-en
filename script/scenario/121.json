@@ -50,7 +50,7 @@
  {
   "id": "121:004fc0",
   "jp": "ただ、皆一様に居なくなっていた時の記憶は\n一切無く、当分”神隠し”の噂は絶えない\nだろう。",
-  "en": "Only, not one of them remembered a thing about\nthe time she was gone, so the ‘spirited away’ rumors\nwouldn’t be dying out for a while.",
+  "en": "Only, not one of them remembered a thing about\nthe time she was gone, so the “spirited away”\nrumors wouldn’t be dying out for a while.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -162,7 +162,7 @@
  {
   "id": "121:0063cc",
   "jp": "「久しぶり！　元気だったか？　って\n　あれから１ヶ月もたってねぇけど……」",
-  "en": "“Long time no see! Been keeping well? Not that it’s\neven been a month...”",
+  "en": "“Long time no see! How’ve you been? Not that it’s\neven been a month...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -370,7 +370,7 @@
  {
   "id": "121:008a80",
   "jp": "「だから、カミヨリは無事に封印されたのは、\n　まず間違いないんだ」",
-  "en": "“So there’s pretty much no doubt that Kamiyori was\nsealed the way it should be.”",
+  "en": "“So there’s pretty much no doubt\nthat Kamiyori was sealed safely.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -398,7 +398,7 @@
  {
   "id": "121:008dc8",
   "jp": "「ただ、楽観視できる状態じゃないって\n　事だけは、心に刻んでおいてくれ」",
-  "en": "“Just get this into your head: the situation’s nothing\nto be optimistic about.”",
+  "en": "“Just remember one thing. We\ncan’t afford to take this lightly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -755,7 +755,7 @@
  {
   "id": "121:010c54",
   "jp": "「お兄ちゃん！　絶対に帰ってきてね」",
-  "en": "“Onii-chan! You’d better\ncome home, no matter what!”",
+  "en": "“Onii-chan! Promise you’ll\ncome home, no matter what!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -790,7 +790,7 @@
  {
   "id": "121:011068",
   "jp": "「それよりも……航。送り狼になるなよ！」",
-  "en": "“More to the point... Wataru. See her home, and no\nturning into a wolf on the way!”",
+  "en": "“More to the point... Wataru. Walk her home, and\nkeep your paws to yourself!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -895,7 +895,7 @@
  {
   "id": "121:0128c4",
   "jp": "「ええ。それに私は何よりも、\n　#Name[2]にまた会えたのが嬉しい」",
-  "en": "“Indeed. And more than anything, I am glad to\nhave met #Name[2] again.”",
+  "en": "“Indeed. And more than anything, I am glad to see\n#Name[2] again.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -930,7 +930,7 @@
  {
   "id": "121:0132a8",
   "jp": "「円、少々不謹慎なのではないでしょうか」",
-  "en": "“Madoka, is that not a trifle indiscreet?”",
+  "en": "“Madoka, is that not a trifle flippant?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1014,7 +1014,7 @@
  {
   "id": "121:014278",
   "jp": "「しょうがないだろ！\n　知らなかったんだから」",
-  "en": "“So what! We not know!”",
+  "en": "“We couldn’t help it! We didn’t know!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1028,7 +1028,7 @@
  {
   "id": "121:01457c",
   "jp": "「味と命を保障するには、\n　食べるのが一番早いアルネ」",
-  "en": "“To guarantee taste and life, eating it first is\nquickest way, yes!”",
+  "en": "“We taste first! Quickest way to make sure ramen\ngood and nobody dies, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1159,7 +1159,7 @@
  {
   "id": "121:016514",
   "jp": "「一口でも食べたら、全部食べるアル」",
-  "en": "“You take one bite, you eat it all, yes!”",
+  "en": "“Take even one bite, we eat it all, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1222,14 +1222,14 @@
  {
   "id": "121:0174a0",
   "jp": "「親父さんの作るラーメンは、世界一アル」",
-  "en": "“Pops makes best ramen in the world, yes!”",
+  "en": "“Ramen Pops makes is best in the world!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "121:017564",
   "jp": "「世界一、世界一！」",
-  "en": "“In the world! In the world!”",
+  "en": "“Best in the world! Best in the world!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -1416,7 +1416,7 @@
  {
   "id": "121:019e28",
   "jp": "「獣が進化して手に入れた脳だ。\n　もっと磨き給え」",
-  "en": "“It is a brain the beasts evolved to obtain. Kindly\npolish it a little more.”",
+  "en": "“It is a brain won by evolving beyond the beasts.\nKindly polish it a little more.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1444,7 +1444,7 @@
  {
   "id": "121:01a5c8",
   "jp": "「また、あの時の薬を造ろうと思うのだが、\n　あれは偶然の代物でね。\n　造り方がいまいち把握できていないのだ」",
-  "en": "“I mean to make that medicine once more, but it\nwas the product of chance. I have not quite grasped\nhow it is made.”",
+  "en": "“I mean to make that elixir once more,\nbut it was the product of chance. I\nhave not quite grasped how I made it.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "121:01aefc",
   "jp": "「ふん、つまらない事を言う人間だ」",
-  "en": "“Hmph. What tiresome things you humans say.”",
+  "en": "“Hmph. What a tiresome man you are.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "121:01f42c",
   "jp": "「当たり前よ、\n　そうそう簡単に変わってたまるもんですか。\n　これはポリシーよ、信念。わかる？」",
-  "en": "“Naturally. As if I’d change that easily! This is my\npolicy, my creed. Understand?”",
+  "en": "“Naturally. As if I’d change that easily! This is a\nmatter of principle, my creed. Understand?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "121:01f784",
   "jp": "「お前といい、アツシといい、ハァ……」",
-  "en": "“First you, then Atsushi... Hahh...”",
+  "en": "“Between you and Atsushi... Hahh...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1843,7 +1843,7 @@
  {
   "id": "121:020920",
   "jp": "「当店は３時間パック、\n　５時間パックと分かれておりまして」",
-  "en": "“We have a three-hour pack\nand a five-hour pack, so...”",
+  "en": "“We offer a three-hour pack and a five-hour pack.”",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -2081,7 +2081,7 @@
  {
   "id": "121:023a8c",
   "jp": "「よお！　元気だったか？」",
-  "en": "“Yo! Been keeping well?”",
+  "en": "“Hey. How’ve you been?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2207,7 +2207,7 @@
  {
   "id": "121:024be4",
   "jp": "「#Name[1]は、俺らの大切な友人だ。\n　絶対に返してくれよ！」",
-  "en": "“#Name[1] is our precious friend. You had better\nbring him back to us, no matter what!”",
+  "en": "“#Name[1] is a dear friend of ours. Make sure you\nbring him back to us!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -2263,7 +2263,7 @@
  {
   "id": "121:025cf4",
   "jp": "「#Name[2]も一緒に食べていかない？」",
-  "en": "“Won’t you stay and eat with us, #Name[2]?”",
+  "en": "“Why don’t you grab a bite with us too, #Name[2]?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2291,7 +2291,7 @@
  {
   "id": "121:026834",
   "jp": "「だよなっ！\n　美味しいもんを皆で食べるのは楽しい！\n　これ、鉄則ってな！」",
-  "en": "“Damn right! Eatin’ good stuff with everybody is a\nblast! That’s, like, an iron rule!”",
+  "en": "“Damn right! Eatin’ good stuff with everybody is a\nblast! That’s rule number one!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2354,7 +2354,7 @@
  {
   "id": "121:02743c",
   "jp": "？\n様子が変だ……",
-  "en": "? Something was up with him...",
+  "en": "Huh? Something seemed off about him...",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -2457,7 +2457,7 @@
  {
   "id": "121:02885c",
   "jp": "？\nマドカは甘いものが嫌いだったのだろうか？",
-  "en": "? Did Madoka maybe not like sweet things?",
+  "en": "Huh? Did Madoka not like sweet things?",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2478,7 +2478,7 @@
  {
   "id": "121:029168",
   "jp": "アイスティで乾杯する……",
-  "en": "They toasted with iced tea...",
+  "en": "We toasted with iced tea...",
   "box": "dialogue",
   "speaker": "三人"
  },
@@ -2657,7 +2657,7 @@
  {
   "id": "121:02b690",
   "jp": "「いいわよ！　#Name[2]なら大歓迎！」",
-  "en": "“I don’t mind! You’re more\nthan welcome, #Name[2]!”",
+  "en": "“Be my guest! You’re more\nthan welcome, #Name[2]!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2678,7 +2678,7 @@
  {
   "id": "121:02bbf4",
   "jp": "「アツシ？　いっぺん死んでくる？」",
-  "en": "“Atsushi? Would you like to go and die once?”",
+  "en": "“Atsushi? Care to go drop dead for a minute?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2797,7 +2797,7 @@
  {
   "id": "121:02dc08",
   "jp": "「プルートゥ（アイツ）よりも？」",
-  "en": "“Worse than that Pluto guy?”",
+  "en": "“Even stronger than Pluto?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2839,7 +2839,7 @@
  {
   "id": "121:02e694",
   "jp": "準備は……",
-  "en": "My preparations were...",
+  "en": "My preparations are...",
   "box": "dialogue",
   "speaker": ""
  },

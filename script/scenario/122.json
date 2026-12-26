@@ -29,7 +29,7 @@
  {
   "id": "122:004fdc",
   "jp": "”マサク・マヴデヰル”を自身たちの手で\n存続し、神代町を守っていく事に決めた\n#Name[4]たち。",
-  "en": "#Name[4] and the others had resolved to\ncarry on ‘Masak Mavdil’ with their own\nhands, and to protect Kamiyo Town.",
+  "en": "#Name[4] and the others had resolved to\nkeep “Masak Mavdil” alive themselves\nand to protect Kamiyo Town.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -57,7 +57,7 @@
  {
   "id": "122:0052e4",
   "jp": "これから四人となるマサク・マヴデヰルの\n前途を祝う……",
-  "en": "They would celebrate the future of Masak Mavdil,\nwhich from now on would be four...",
+  "en": "They would celebrate the future of Masak Mavdil,\nwhich from now on would number four...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -99,7 +99,7 @@
  {
   "id": "122:005730",
   "jp": "号外とは珍しい……。\n何気なく受け取る#Name[4]……。\nその見出しには”怪異再び”の文字が……。",
-  "en": "An extra was a rare thing... #Name[4] took it\nwithout much thought... In the headline stood the\nwords ‘Mysteries Strike Again’...",
+  "en": "An extra was a rare thing... #Name[4] took it\nwithout much thought... The headline read\n“Mysteries Strike Again”...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -225,7 +225,7 @@
  {
   "id": "122:0070a4",
   "jp": "「ッたく、もうあんな無茶すんじゃねェよ\n　……まぁまたあんなことになったら\n　いつでもブッ倒してやるけどな！」",
-  "en": "“Sheesh, don’t ya ever pull a crazy stunt like that\nagain... Well, if it does happen again, I’ll knock ya\nflat any time ya like!”",
+  "en": "“Tch, don’t ya ever pull a crazy stunt like that\nagain... Well, if it does happen again, I’ll knock ya\nflat any time ya like!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -407,14 +407,14 @@
  {
   "id": "122:009d3c",
   "jp": "「……ところで、ノインさん、\n　体は大丈夫なんですか？」",
-  "en": "“...By the way, Neun-san, is your body up to this?”",
+  "en": "“...By the way, Neun-san, is your health up to this?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:009ef4",
   "jp": "「ン？\n　ああ、でも君達が動いているのに\n　僕だけが寝ているわけにはいかないよ」",
-  "en": "“Hm? Oh, yes. But I can’t very well be the only one\nlying in bed while you’re all hard at work.”",
+  "en": "“Hm? Oh, I’m fine. Besides, I can’t very well be the\nonly one lying in bed while you’re all hard at work.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -491,7 +491,7 @@
  {
   "id": "122:00c4d8",
   "jp": "「……花も色もよくありませんよ」",
-  "en": "“...Neither the cards nor the\nladies do one any good.”",
+  "en": "“...Neither a flutter nor a\ndalliance does one any good.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -582,7 +582,7 @@
  {
   "id": "122:00d4b0",
   "jp": "「ンじゃ、俺には意味無ェ……\n　ちと行ってみたかったんだが残念だ」",
-  "en": "“Then there’s no point in it for me... Too bad. I\nkinda wanted to give it a try.”",
+  "en": "“Then there’s no point in it for me... Too bad. I\nkinda wanted to try goin’ to school.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -874,7 +874,7 @@
  {
   "id": "122:010680",
   "jp": "「さすがにわかります」",
-  "en": "“Even I can tell by now.”",
+  "en": "“Of course I can tell by now.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -972,7 +972,7 @@
  {
   "id": "122:011e90",
   "jp": "「人の子よ……」",
-  "en": "“Child of man...”",
+  "en": "“Children of man...”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
@@ -1007,7 +1007,7 @@
  {
   "id": "122:012608",
   "jp": "「ヒエ～。\n　それにしても独逸、急に神やら何やらに\n　精通しちまったみたいだな」",
-  "en": "“Yeesh. Ya know, Germany, looks like\nyou’ve turned into a real expert on\ngods and whatnot all of a sudden.”",
+  "en": "“Cripes. Ya know, Germany, looks\nlike you’ve turned into a real expert\non gods and whatnot all of a sudden.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1056,7 +1056,7 @@
  {
   "id": "122:013340",
   "jp": "「因果に触れ、其れを曲げるなど愚か\n　極まりない……演目を捻じ曲げる事は\n　人の領分を超越している！」",
-  "en": "“To lay hands on karma and bend it is folly beyond\nmeasure... To twist the program is to go beyond the\ndomain of man!”",
+  "en": "“To lay hands on karma and bend it is folly beyond\nmeasure... To rewrite the play is beyond the\nprovince of man!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
@@ -1070,7 +1070,7 @@
  {
   "id": "122:013668",
   "jp": "「お前達は私に裁かれねばならない！」",
-  "en": "“You must be judged by me!”",
+  "en": "“You shall all be judged by me!”",
   "box": "dialogue",
   "speaker": "ネメシス"
  },
@@ -1154,7 +1154,7 @@
  {
   "id": "122:014dfc",
   "jp": "「いつまたこんなことが起こるか\n　わからない…だから、この場所を\n　浄化するんだ」",
-  "en": "“There’s no knowing when something like this may\nhappen again... So we’re going to purify this place.”",
+  "en": "“There’s no knowing when something like this may\nhappen again... So you need to purify this place.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1217,7 +1217,7 @@
  {
   "id": "122:0158e0",
   "jp": "「……この人、順番を待ちきれないで\n店員さんを怒鳴りつけちゃったんだよ」",
-  "en": "“...This person could not wait his turn, and shouted\nat the poor shop assistant.”",
+  "en": "“...This fellow could not wait his turn, and shouted\nat the poor shop assistant.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1350,7 +1350,7 @@
  {
   "id": "122:01731c",
   "jp": "「まぁ、なー。\n　こんだけ騒いで何だが、当たり前だろ。\n　だから、そんなお前達に俺達からお祝いだ」",
-  "en": "“Well, yeah. After all the racket we’ve made, too,\nbut who can blame her? So here’s a present to the\ntwo of ya, from the two of us.”",
+  "en": "“Well, yeah. Kinda rich after all the fuss we made,\nbut who can blame her? So here’s a present to the\ntwo of ya, from the two of us.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1378,14 +1378,14 @@
  {
   "id": "122:017a20",
   "jp": "しかし二人は断固として受け取らない……。\nならば四人で行こうと提案するが……。",
-  "en": "But the two of them flatly refused to take the\ntickets back... Then why not go all four together,\nshe suggested, but...",
+  "en": "But the two of them flatly refused to take the\ntickets back... She suggested that all four of them\ngo together, but...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "122:017bec",
   "jp": "「……\n　残念ながら僕達はまだやる事があるので」",
-  "en": "“... Unfortunately, we still\nhave things to attend to.”",
+  "en": "“...Unfortunately, we still have things to attend to.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1462,7 +1462,7 @@
  {
   "id": "122:018c34",
   "jp": "「むしろ、俺が閣下のことを……\n　ファウストのことを吹っ切れたから\n　渡すんだ」",
-  "en": "“It’s more like, I’m over His Excellency... I’m over\nFaust now. That’s why I’m givin’ it to ya.”",
+  "en": "“It’s ’cause I’ve finally let go of His Excellency... of\nFaust. That’s why I’m givin’ it to ya.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1483,7 +1483,7 @@
  {
   "id": "122:019084",
   "jp": "「ファウストは最初から全体を見通していた\n　……愛情も何もかも、全部俺の一人相撲\n　だったってわけだ」",
-  "en": "“Faust saw the whole of it, right from the start...\nThe love and all the rest, it was just me wrestlin’\nwith myself the whole time.”",
+  "en": "“Faust saw it all comin’, right from the\nstart... All that love and the rest of it...\nturns out it was all on my side.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1567,7 +1567,7 @@
  {
   "id": "122:01a1fc",
   "jp": "「ア～ア、畜生め！\n　良、今日はめいっぱい遊んでやろうぜ」",
-  "en": "“Aaah, damn it all! Right, today we’re gonna live it\nup for all we’re worth!”",
+  "en": "“Aaah, damn it all! Ryo, today we’re gonna live it\nup for all we’re worth!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1609,7 +1609,7 @@
  {
   "id": "122:01acc4",
   "jp": "「これからの人生は君と共に歩もう。\n　そして今、\n　この瞬間からもう一度始めるんだ」",
-  "en": "“Let me walk the rest of my life\ntogether with you. And now, from\nthis very moment, we’ll begin again.”",
+  "en": "“Let me walk through the rest of my\nlife with you. And now, from this\nvery moment, we’ll begin again.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

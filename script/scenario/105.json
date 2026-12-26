@@ -428,7 +428,7 @@
  {
   "id": "105:00b304",
   "jp": "「リアリティがありすぎないか？」",
-  "en": "“Isn’t it a little too realistic?”",
+  "en": "“Isn’t that a little too real?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -652,14 +652,14 @@
  {
   "id": "105:00f2a4",
   "jp": "「いや、まさか！」",
-  "en": "“No, surely you don’t mean—!”",
+  "en": "“No, surely you do not mean—!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "105:00f458",
   "jp": "「そのまさか、だったんだよ！」",
-  "en": "“Surely I do! That’s exactly what happened!”",
+  "en": "“Oh, I mean it! That’s exactly what happened!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -790,7 +790,7 @@
  {
   "id": "105:010ecc",
   "jp": "「その……、え……とっと……。\n　ええい、男は直球勝負だ！　……実はな、\n　俺たちを襲ったのは妖怪だったんだ」",
-  "en": "“They were, uh... Well, y’know... Ahh,\nscrew it, a real man pitches it straight!\n...See, what attacked us were yokai.”",
+  "en": "“They were, uh... Well, y’know... Ahh, screw it! A\nreal man throws it right down the middle! ...See,\nwhat attacked us were yokai.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -935,7 +935,7 @@
  {
   "id": "105:012a84",
   "jp": "「ノブヒコ。\n　幾ら何でも都会に熊はいないだろう」",
-  "en": "“Nobuhiko. Whatever else there may be, there are\nsurely no bears in the city.”",
+  "en": "“Nobuhiko. Come now, there\nare surely no bears in the city.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1115,7 +1115,7 @@
  {
   "id": "105:01523c",
   "jp": "「そうだな。今、神代町は変な事が多い。\n　望月の言うよう、　……妖怪って表現は\n　止めないか？どうもアニメの影響が……」",
-  "en": "“True, there is much that is strange in Kamiyo Town\nnow. As you say... Might we drop the word ‘yokai’,\nthough? It smacks of cartoons...”",
+  "en": "“True, there is much that is strange in Kamiyo Town\nnow. As Mochizuki says... Might we drop the word\n‘yokai’, though? It smacks of anime...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1297,7 +1297,7 @@
  {
   "id": "105:017770",
   "jp": "「あれ？　先輩達、こんにちは」",
-  "en": "“Huh? Oh, hello, senpais!”",
+  "en": "“Huh? Oh, hello, everyone!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1346,7 +1346,7 @@
  {
   "id": "105:01815c",
   "jp": "「誄です、先輩方、はじめまして！\n　お兄ちゃんがいつもお世話になって\n　います！」",
-  "en": "“I’m Rui! It’s nice to meet you, senpais! Thank you\nfor always looking after my brother!”",
+  "en": "“I’m Rui! It’s nice to meet you all! Thank you for\nalways looking after Onii-chan!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1388,7 +1388,7 @@
  {
   "id": "105:018980",
   "jp": "「いや、\n　用事っていう程の事はないけど……」",
-  "en": "“No, it’s nothing important enough to call it that...”",
+  "en": "“No, it’s nothing that important...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1409,14 +1409,14 @@
  {
   "id": "105:018e40",
   "jp": "「そうだよなぁー、お兄ちゃん、\n　いつまでもベッタリしすぎだぜ！」",
-  "en": "“Yeah, seriously! You’re way too clingy, big\nbrother. Give it a rest already!”",
+  "en": "“Yeah, seriously, Onii-chan! How long are you\ngonna keep clinging to her like that!?”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "105:018eec",
   "jp": "航に釘を刺された……\nあながち間違っていないので\n何も言えない……",
-  "en": "Wataru had put me in my place... He wasn’t entirely\nwrong, so I couldn’t say a thing...",
+  "en": "Wataru called me out... He wasn’t entirely wrong,\nso I couldn’t say a thing...",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1577,7 +1577,7 @@
  {
   "id": "105:01bc6c",
   "jp": "振り向くと、誄が耳打ちをしてくる。",
-  "en": "When I turned around, Rui whispered in my ear.",
+  "en": "When he turned around, Rui whispered in his ear.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "105:01c4a4",
   "jp": "「それにしても～、妹と一緒の學園って\n　どんな感じなんだろうね～」",
-  "en": "“Stilll, I wonder what it’s like, going to the same\nacademy as your little sister...”",
+  "en": "“Stiiill, I wonder what it’s like, going to the same\nacademy as your little sister...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -1674,7 +1674,7 @@
  {
   "id": "105:01d164",
   "jp": "坂道を足元から伸びる影を引きずりながらに\n登る。この光景から”影縫坂”という\n名称になった。",
-  "en": "You climbed the slope dragging behind you the\nshadow that stretched from your feet. That sight\ngave “Shadowstitch Slope” its name.",
+  "en": "As you climbed the slope, you dragged your shadow\nbehind you, stretching all the way from your feet.\nThat was how Shadowstitch Slope got its name.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1730,7 +1730,7 @@
  {
   "id": "105:01d8a0",
   "jp": "（いつの間にか大人になったんだな……）",
-  "en": "(She’s grown up before I knew it, hasn’t she...)",
+  "en": "(When did she get so grown-up...?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1784,7 +1784,7 @@
  {
   "id": "105:01e250",
   "jp": "「冗談だよ、誄。\n　お兄ちゃんもケチャップがいいな」",
-  "en": "“I’m joking, Rui. Your big\nbrother wants ketchup, too.”",
+  "en": "“Just kidding, Rui. Onii-chan wants ketchup, too.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1805,7 +1805,7 @@
  {
   "id": "105:01e548",
   "jp": "（コイツ……）",
-  "en": "(Why, you little...)",
+  "en": "(This girl...)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1840,7 +1840,7 @@
  {
   "id": "105:01eab4",
   "jp": "ガサガサと音をさせて袋を見せる……\nどう見ても二人分の量じゃない……",
-  "en": "She held up the bags for me to see,\nplastic rustling... That was in no way\nenough food for just two people...",
+  "en": "She held up the bags for me to see, plastic\nrustling... No matter how you looked at it, that was\nway too much food for two people...",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1896,7 +1896,7 @@
  {
   "id": "105:01f640",
   "jp": "「やっぱり、怖いもん……」",
-  "en": "“I really am scared, you know...”",
+  "en": "“I’m still scared, after all...”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1980,7 +1980,7 @@
  {
   "id": "105:020834",
   "jp": "そう言う誄を染める夕日は、\nまるで血の色のようで\n何かゾっとさせられた感じだった……",
-  "en": "The sunset that bathed Rui as she said\nthis was like the color of blood, and\nsomehow it sent a chill through me...",
+  "en": "As Rui spoke, the light of the setting sun that\nbathed her was the color of blood. Somehow, it sent\na chill through me...",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -2099,7 +2099,7 @@
  {
   "id": "105:0217fc",
   "jp": "（やっぱり誄は、\n　僕にとって、まだまだ小さな……）",
-  "en": "(Rui really is still my little...)",
+  "en": "(To me, Rui is still so small...)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },

@@ -1867,21 +1867,21 @@
  {
   "id": "exe:32f9c0",
   "jp": "二人の関係は………………………#n………………………………………#n………………………………………#n……………特筆する事は無い。#n",
-  "en": "Your relationship is...#n...........................#n........................... Nothing#nworth mentioning.#n",
+  "en": "Your relationship is...#n...#n... Nothing#nworth mentioning.#n",
   "box": "exe_data",
   "max": 127
  },
  {
   "id": "exe:32fa40",
   "jp": "二人の関係は………………………#n……………………少し距離が縮ん#nだようだ。#n",
-  "en": "Your relationship is...#n........................... The distance#nseems to have shrunk a little.#n",
+  "en": "Your relationship is...#n... The distance#nseems to have shrunk a little.#n",
   "box": "exe_data",
   "max": 79
  },
  {
   "id": "exe:32fa90",
   "jp": "二人の関係は………………………#n深淵の仲間だと認#nめてくれているようだ。#n",
-  "en": "Your relationship is...#n........................... He seems to#naccept you as one of the Abyss.#n",
+  "en": "Your relationship is...#n... He seems to#naccept you as one of the Abyss.#n",
   "box": "exe_data",
   "max": 79
  },

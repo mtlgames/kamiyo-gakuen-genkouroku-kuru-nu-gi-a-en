@@ -57,7 +57,7 @@
  {
   "id": "114:004ca4",
   "jp": "半ば予想して居た事とは云え、\n其の定めには落胆せざるを得なかった。",
-  "en": "He had half expected it, and yet he could not but\nbe disheartened by such a fate.",
+  "en": "Neun had half expected it, and yet he could not but\nbe disheartened by such a fate.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -106,7 +106,7 @@
  {
   "id": "114:005324",
   "jp": "フアウストの言葉に、思わずその言葉の零れる\n可憐な唇を凝視するも、其れはびくともせず\n元の位置に形良く収まってゐた。",
-  "en": "At these words he stared in spite of himself at the\nlovely lips they had spilled from, but Faust’s lips\nrested shapely in their place, quite unmoved.",
+  "en": "Neun could not help staring at the lovely lips those\nwords had fallen from. Yet they stayed perfectly\ncomposed, without so much as a twitch.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -288,7 +288,7 @@
  {
   "id": "114:006dc4",
   "jp": "「判りました。直ちに」",
-  "en": "“Understood. I’ll go at once.”",
+  "en": "“Understood. At once.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -379,7 +379,7 @@
  {
   "id": "114:007c40",
   "jp": "「…………\n　”時期”が近づいている、のかも」",
-  "en": "“......Perhaps the ‘time’ is drawing near.”",
+  "en": "“...Perhaps the ‘time’ is drawing near.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -505,7 +505,7 @@
  {
   "id": "114:00a62c",
   "jp": "店の扉は堅く閉ざされている……。\n”餡蜜”の暖簾が空しく風に揺れている……",
-  "en": "The door was shut fast... The shop curtain, with its\n‘Anmitsu’, swayed forlornly in the wind...",
+  "en": "The door was shut fast... The “Anmitsu” shop\ncurtain swayed forlornly in the wind...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -610,7 +610,7 @@
  {
   "id": "114:00b894",
   "jp": "「……………………何でもありません……」",
-  "en": "“......It’s nothing...”",
+  "en": "“...It’s nothing...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -624,7 +624,7 @@
  {
   "id": "114:00ba28",
   "jp": "さながら血の色のような池は\n今見るのは縁起が悪い……。",
-  "en": "The pond, so very like the color of blood, was an ill\nomen to look upon just now...",
+  "en": "The pond, the very color of blood, seemed an ill\nomen just now...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -740,7 +740,7 @@
  {
   "id": "114:00d04c",
   "jp": "「……仕方がない、そういうことですね。\n　時は満ちる……」",
-  "en": "“...There is no help for it. That is what it comes to.\nThe hour grows full...”",
+  "en": "“...There is no help for it. That is what you mean,\nisn’t it? The hour draws near...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -866,7 +866,7 @@
  {
   "id": "114:00e790",
   "jp": "「残ったら残ったで構わない。つまり、\n　俺は賭けに勝つわけだ。十割の確率で。\n　なら、賭けてみる価値はあらァな」",
-  "en": "“And if it’s still here after, that’s fine too. Means I\nwin the bet. Can’t lose, any way ya cut it. I’d say\nthat’s worth a wager.”",
+  "en": "“And if it’s still here after, that’s fine too. Means I\nwin the bet. Can’t lose, any way ya cut it. I’d say\nthat’s worth a gamble.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -915,14 +915,14 @@
  {
   "id": "114:00f234",
   "jp": "「皆……皆、\n　もしかしたら命の保証はできない。\n　それぞれ悔いの無いように過ごしてくれ」",
-  "en": "“Everyone... I may not be able to promise you your\nlives. Please, each of you, spend the time so that\nyou’ll have no regrets.”",
+  "en": "“Everyone... Everyone, I can’t promise you’ll all\ncome back alive. Please, spend the time you have\nleft so that you’ll have no regrets.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "114:00f328",
   "jp": "唐突に全ては終わる、幕は引かれる。\nそれで御仕舞いトワイライト・ショウ－－。",
-  "en": "All at once everything ends, and the curtain is\ndrawn. And that is all for the Twilight Show—",
+  "en": "All at once it was over. The curtain fell. And so\nended the Twilight Show—",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1243,7 +1243,7 @@
  {
   "id": "114:01522c",
   "jp": "（ノインも不思議に思ったのか、\n　そんなことを言って来る）",
-  "en": "(Perhaps Neun finds it strange\ntoo, to say a thing like that.)",
+  "en": "(Perhaps Neun finds my choice\nstrange too. Is that why he asks?)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1411,7 +1411,7 @@
  {
   "id": "114:01727c",
   "jp": "「何だ？\n　僕をからかって遊んでいるのか？」",
-  "en": "“What’s this? Are you having a bit of fun with me?”",
+  "en": "“What’s this? Are you just toying with me for your\nown amusement?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1425,7 +1425,7 @@
  {
   "id": "114:0176a4",
   "jp": "「駄目だ、#Name[4]……\n　ファウストに心を許しては……」",
-  "en": "“You mustn’t, #Name[4]... You mustn’t give your\nheart to Faust...”",
+  "en": "“You mustn’t, #Name[4]... You mustn’t open your\nheart to Faust...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "114:018bec",
   "jp": "闇が更なる闇によって蹂躙されうることが\nあると、人の子は知る……。",
-  "en": "That darkness may itself be overrun, by a darkness\ndeeper still: this the child of man came to know...",
+  "en": "That darkness may itself be ravaged, by a darkness\ndeeper still: this the child of man came to know...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1605,7 +1605,7 @@
  {
   "id": "114:019358",
   "jp": "「#Name[4]。\n　僕は……ファウストの手前、\n　こんなことはおおっぴらに云えないんだが」",
-  "en": "“#Name[4]. I... Out of respect for Faust, I can’t very\nwell say this out loud, but...”",
+  "en": "“#Name[4]. I... With Faust to consider, I can’t very\nwell say this openly, but...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1682,7 +1682,7 @@
  {
   "id": "114:019fb0",
   "jp": "「ウン」",
-  "en": "“Mm-hm.”",
+  "en": "“Mm.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1696,14 +1696,14 @@
  {
   "id": "114:01a130",
   "jp": "「ウン」",
-  "en": "“Mm-hm.”",
+  "en": "“Mm.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "114:01a1d4",
   "jp": "「力を持った人間を小さい頃から\n　研究出来ると、あいつらには都合が\n　良かったんだろう」",
-  "en": "“Somebody with the power that they\ncould study from when he was little...\nGuess that suited ’em just fine.”",
+  "en": "“A kid with the power, one they could study right\nfrom the start... Guess that suited ’em just fine.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1745,14 +1745,14 @@
  {
   "id": "114:01a7e8",
   "jp": "「昔はこんな世界無くなれって思ってたけど、\n　いざなくなると思うと哀しいな」",
-  "en": "“I used to wish this whole world’d\njust disappear. But now that it really\nmight, it makes me kinda sad.”",
+  "en": "“I used to wish this whole world’d just disappear.\nBut now that it really might, it makes me sad.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "114:01a8d8",
   "jp": "「……ウン」",
-  "en": "“...Mm-hm.”",
+  "en": "“...Mm.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1787,7 +1787,7 @@
  {
   "id": "114:01adc0",
   "jp": "「ウン……ねぇ、本当だと思う？\n　明日のことも、ファウストのことも……」",
-  "en": "“Mm-hm... Tell me, do you think it’s all true? About\ntomorrow, and about Faust...”",
+  "en": "“Mm... Tell me, do you think it’s all true? About\ntomorrow, and about Faust...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1843,14 +1843,14 @@
  {
   "id": "114:01b630",
   "jp": "（聖君はノインに…似てた）",
-  "en": "(Hijiri-kun always... reminded me of Neun.)",
+  "en": "(Hijiri-kun... used to seem so much like Neun.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "114:01b6c0",
   "jp": "（でも、今、\n　私にはぜんぜん違う人間に見えます）",
-  "en": "(But now, to my eyes, he is\nsomeone else altogether.)",
+  "en": "(But now I see how very\ndifferent the two of them are.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "114:01bd58",
   "jp": "最後の夜会う相手として選んだのはリョウ。\n一緒に出かけてからというもの、\nリョウにはとても懐かれている。",
-  "en": "The one she had chosen to see on the last night was\nRyo. Ever since their outing together, he had grown\ndreadfully attached to her.",
+  "en": "The one she had chosen to see on the last night was\nRyo. Ever since their outing together, he had grown\never so attached to her.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2081,14 +2081,14 @@
  {
   "id": "114:01d470",
   "jp": "（リョウさん……何故だかとても寂しそうだわ）",
-  "en": "(Ryo-san... I wonder why he\nseems so terribly lonely.)",
+  "en": "(Ryo-san... Somehow, he seems so terribly lonely.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "114:01d538",
   "jp": "「……#Name[4]にこの話ができてよかった。\n　もしも僕が明日死んだら、実家に連絡して\n　もらおうかな」",
-  "en": "“...I’m glad I could tell you this, #Name[4].\nIf I should die tomorrow, perhaps I’ll ask\nyou to let my family know.”",
+  "en": "“...I’m glad I could tell you this,\n#Name[4]. If I should die tomorrow,\nmight I ask you to let my family know?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2116,7 +2116,7 @@
  {
   "id": "114:01dc6c",
   "jp": "「？　どうしたのですか我が君」",
-  "en": "“? What has brought this on, my lord?”",
+  "en": "“Pardon? What has brought this on, my lord?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2172,14 +2172,14 @@
  {
   "id": "114:01e46c",
   "jp": "「人の世を守る為に\n　我々は人である事を捨てると」",
-  "en": "“That in order to protect the world of men, we\ncease to be men ourselves.”",
+  "en": "“That to protect the world of men,\nwe cast aside our humanity.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "114:01e568",
   "jp": "「人の身で役割を果たす事はできないと、\n　私は貴方に話をしたのを覚えていますか」",
-  "en": "“That the role cannot be fulfilled in human form.\nDo you remember my telling you this?”",
+  "en": "“That the role cannot be fulfilled as a human. Do\nyou remember my telling you this?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -2200,7 +2200,7 @@
  {
   "id": "114:01e894",
   "jp": "「我が君、仰っている意味が……」",
-  "en": "“My lord, I don’t understand what you mean...”",
+  "en": "“My lord, I do not understand what you mean...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2297,7 +2297,7 @@
  {
   "id": "114:01fc80",
   "jp": "さすがに皆が押し黙る……。",
-  "en": "Now, of all times, not one of\nthem had a word to say...",
+  "en": "As might be expected, they all fell silent...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2409,7 +2409,7 @@
  {
   "id": "114:021384",
   "jp": "「何だコリャ？」",
-  "en": "“What the heck’s this?”",
+  "en": "“What the hell’s this?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2465,7 +2465,7 @@
  {
   "id": "114:021ae0",
   "jp": "「ヒャア～」",
-  "en": "“Hoo-ee!”",
+  "en": "“Whew...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2528,7 +2528,7 @@
  {
   "id": "114:022588",
   "jp": "「又、封印を行い始めたら何が起こるか\n　判らない。成るべく早く、全ての封印を\n　行うのが良いと言うことだ」",
-  "en": "“And once we begin the sealing, there’s no telling\nwhat may happen. We had best seal every one of\nthem as quickly as we can.”",
+  "en": "“And once we begin the sealing, there’s no telling\nwhat may happen. We had best complete all the\nseals as quickly as we can.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2549,7 +2549,7 @@
  {
   "id": "114:02293c",
   "jp": "「ウン……心配は残るが……\n　封印をし損なう事のほうが怖い」",
-  "en": "“Mm... I can’t say I’m not worried... but failing to\nseal them frightens me more.”",
+  "en": "“Mm... I can’t say I’m not worried... but failing to\ncomplete the sealing frightens me more.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2630,7 +2630,7 @@
  {
   "id": "114:024070",
   "jp": "「…………僕では貴女を守りきる\n　自信が無いので遠慮します」",
-  "en": "“......I am not confident that I could protect you to\nthe last, and so I must decline.”",
+  "en": "“...I am not confident that I could protect you to the\nlast, and so I must decline.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2651,7 +2651,7 @@
  {
   "id": "114:024e90",
   "jp": "「よし、チームは決まったな。\n　じゃあ、皆、行くぞ」",
-  "en": "“Good, then the teams are decided. All right,\neveryone, let’s go.”",
+  "en": "“Good, that settles the teams.\nAll right, everyone, let’s go.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2665,7 +2665,7 @@
  {
   "id": "114:025048",
   "jp": "「担当する箇所の封印が終わったら、\n　トウキョウ塔の下に集合だ。\n　絶対先に行ったりするなよ」",
-  "en": "“When you’ve finished sealing your\nplaces, we gather at the foot of Tokyo\nTower. Don’t you dare go on ahead.”",
+  "en": "“Once you’ve sealed the Points assigned\nto you, gather at the foot of Tokyo\nTower. Don’t you dare go on ahead.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2679,14 +2679,14 @@
  {
   "id": "114:0253fc",
   "jp": "「…………ハイ」",
-  "en": "“......Yes.”",
+  "en": "“...Yes.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "114:0254a8",
   "jp": "「ところで、ちいむって何だ？」",
-  "en": "“By the way, what the heck’s a ‘teem’?”",
+  "en": "“By the way, what the hell’s a ‘team’?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

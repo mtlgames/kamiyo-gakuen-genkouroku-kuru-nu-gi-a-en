@@ -79,14 +79,14 @@
  {
   "id": "126:006a28",
   "jp": "準備は……",
-  "en": "Was everything ready...?",
+  "en": "My preparations are...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "126:006a70",
   "jp": "万全",
-  "en": "Everything’s ready",
+  "en": "Complete",
   "box": "choice"
  },
  {
@@ -147,14 +147,14 @@
  {
   "id": "126:007b34",
   "jp": "「ゲッ！　今、”治す”が”直す”に\n　聞こえたぜ」",
-  "en": "“Geh! Just now, that didn’t sound like the ‘fix’ you\ndo to sick people!”",
+  "en": "“Geh! When you said ‘fix,’ that didn’t sound like\nyou meant ‘make ’em better’!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "126:007d9c",
   "jp": "「同じじゃないの」",
-  "en": "“Isn’t it the same word?”",
+  "en": "“But ‘fix’ sounds the same either way, doesn’t it?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -294,14 +294,14 @@
  {
   "id": "126:00a4b4",
   "jp": "「それにミチルの技にはあれが必要……」",
-  "en": "“Besides, for her techniques,\nMichiru needs those...”",
+  "en": "“Besides, Michiru needs that\nstuff for her techniques...”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "126:00a630",
   "jp": "「わーわー！！\n　それ以上は言うな！　エグい！！」",
-  "en": "“Waah, waah!! Don’t say\nanother word! That’s just sick!!”",
+  "en": "“Aaaah, aaaah!! Don’t say\nanother word! That’s just sick!!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -510,7 +510,7 @@
  {
   "id": "126:00e270",
   "jp": "「情は時として道理すらねじまげる。\n　面白いものだよ、人間というのはね。\n　クフフ」",
-  "en": "“Sentiment will at times bend even\nreason out of shape. What fascinating\nthings human beings are. Heh heh heh.”",
+  "en": "“Sentiment will at times twist even\nreason itself. What fascinating things\nhuman beings are. Heh heh heh.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -719,7 +719,7 @@
  {
   "id": "126:010de4",
   "jp": "「三日月はよくこうしてわたしを怒った。\n　わがままばかりじゃだめだよ、\n　満月ちゃん、って」",
-  "en": "“The real Kakeru used to get mad at me like this all\nthe time. ‘You can’t be selfish all the time,\nMichiru-chan,’ he’d say.”",
+  "en": "“He used to scold me like that all\nthe time. ‘You can’t always have\nyour way, Michiru-chan,’ he’d say.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -754,7 +754,7 @@
  {
   "id": "126:01158c",
   "jp": "「っ」",
-  "en": "“Ah...”",
+  "en": "“Ah!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -775,7 +775,7 @@
  {
   "id": "126:011994",
   "jp": "「泣いてくれるのか？　私のため？\n　それとも……、”カケル”のため？」",
-  "en": "“Are you crying for us? Is it for\nme? Or... is it for ‘Kakeru’?”",
+  "en": "“You’re crying...? Is it for\nme? Or... is it for ‘Kakeru’?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -824,14 +824,14 @@
  {
   "id": "126:0126bc",
   "jp": "「我は、死を司りし神の悪意、サマエル」",
-  "en": "“I am Samael, the malice of\nGod, who presides over death.”",
+  "en": "“I am Samael, the malice of\nGod, presiding over death.”",
   "box": "dialogue",
   "speaker": "サマエル"
  },
  {
   "id": "126:012780",
   "jp": "「冥王プルートゥを手にかけし人間共よ、\n　汝らの驕り穢れた魂、\n　我が刈り取ってやろう」",
-  "en": "“O humans who laid hands upon\nPluto, King of the Netherworld, I shall\nreap your proud and defiled souls.”",
+  "en": "“O humans who slew Pluto, King\nof the Netherworld, I shall reap\nyour proud and defiled souls.”",
   "box": "dialogue",
   "speaker": "サマエル"
  },
@@ -873,7 +873,7 @@
  {
   "id": "126:013684",
   "jp": "「人間よ我らをみくびるなかれ」",
-  "en": "“Humans, do not hold us in contempt.”",
+  "en": "“Humans, do not underestimate us.”",
   "box": "dialogue",
   "speaker": "サマエル"
  },
@@ -915,14 +915,14 @@
  {
   "id": "126:014090",
   "jp": "「本当。\n　私たちって、凄く強いんじゃない？」",
-  "en": "“We really did. Aren’t we\nawfully strong, you know?”",
+  "en": "“We really did. I think we might\nbe awfully strong, don’t you?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "126:014188",
   "jp": "「だよな～」",
-  "en": "“Riiight?”",
+  "en": "“Damn right we are!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -964,7 +964,7 @@
  {
   "id": "126:014f00",
   "jp": "「こりゃ、\n　食いっぱぐれる心配は無さそうだ」",
-  "en": "“Well, looks like I won’t have\nto worry about going hungry!”",
+  "en": "“Well, looks like I’ll never be out of work!”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -1174,7 +1174,7 @@
  {
   "id": "126:018440",
   "jp": "「うぉ！？　なんだコレ？\n　黒い薔薇が鏡に刺さったぞ」",
-  "en": "“Whoa!? What the hell? A black rose just stuck\nitself in the mirror!”",
+  "en": "“Whoa!? What the hell? A black\nrose just pierced the mirror!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1391,7 +1391,7 @@
  {
   "id": "126:01b400",
   "jp": "それを救いたかった……\n後にはそう聞こえた様な気がした。",
-  "en": "I wanted to save them from it... I thought I heard\nhim say, after that.",
+  "en": "He’d wanted to save them from that... Or so I\nthought I heard him say behind us.",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

@@ -57,7 +57,7 @@
  {
   "id": "107:004fa8",
   "jp": "警察も一応は動いてはくれたが\n一切の手がかりも見出せないまま\n時だけが過ぎていった……。",
-  "en": "The police had gone through the\nmotions, but time simply slipped by\nwithout their finding a single clue...",
+  "en": "The police had at least looked into it, yet time\nsimply slipped by without turning up a single clue...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -113,7 +113,7 @@
  {
   "id": "107:0055d4",
   "jp": "「ハアハア、さっきから呼んでいるのに、\n　どんどん行っちゃうんだもの」",
-  "en": "“Haah, haah... I’ve been calling you all this time,\nand you just keep on walking...”",
+  "en": "“Haah, haah... I’ve been calling you all this time,\nand you just kept on walking...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -141,7 +141,7 @@
  {
   "id": "107:005a78",
   "jp": "用事がそれだけなら、と告げると\nサカモト君はすごい勢いで首を振る……\n顔の肉が左右にぶるんぶるんと揺れた。",
-  "en": "When I asked if that was all he wanted,\nSakamoto-kun shook his head like mad... The flesh\non his face wobbled from side to side.",
+  "en": "When I asked if that was all he wanted,\nSakamoto-kun shook his head like mad... His\nchubby cheeks wobbled from side to side.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -358,7 +358,7 @@
  {
   "id": "107:00a9f4",
   "jp": "「あいよー、いらっしゃい」",
-  "en": "“Yeah, yeah, welcome!”",
+  "en": "“Yeah, what’ll it be? Welcome!”",
   "box": "dialogue",
   "speaker": "店主"
  },
@@ -567,7 +567,7 @@
  {
   "id": "107:00eca0",
   "jp": "誄……。今、どうしているだろうか？",
-  "en": "Rui... What was she doing right now?",
+  "en": "Rui... How was she doing right now?",
   "box": "dialogue",
   "speaker": ""
  },
@@ -595,7 +595,7 @@
  {
   "id": "107:00f040",
   "jp": "いつ頃からかそんな説が生まれた場所だ。\n神代町で育った子供は必ず一度は\nその言い伝えに怯える。",
-  "en": "Nobody knows when that story began,\nbut every child raised in Kamiyo Town\nhas been frightened by it at least once.",
+  "en": "Nobody knows when that story began, but this is\nwhere it was born. Every child raised in Kamiyo\nTown has been scared by it at least once.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -742,14 +742,14 @@
  {
   "id": "107:0103a8",
   "jp": "「食い逃げ違う！」",
-  "en": "“Not dine-and-dash!”",
+  "en": "“Dine and dash? We didn’t!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010510",
   "jp": "「違う、違う！」",
-  "en": "“Not dash! Not dash!”",
+  "en": "“Didn’t, didn’t!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -763,7 +763,7 @@
  {
   "id": "107:010668",
   "jp": "「世の中、金！」",
-  "en": "“World is all money!”",
+  "en": "“It’s all about money!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -784,21 +784,21 @@
  {
   "id": "107:010dc0",
   "jp": "「お前、生意気！」",
-  "en": "“You, very cheeky!”",
+  "en": "“Hey, you’re pretty cheeky!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:010f28",
   "jp": "「生意気だ！」",
-  "en": "“Very cheeky!”",
+  "en": "“Pretty cheeky!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:0110dc",
   "jp": "「別に悲しい事情はないぞ」",
-  "en": "“Is no sad story behind it, you know!”",
+  "en": "“There’s no sad story behind it, you know.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -826,14 +826,14 @@
  {
   "id": "107:0116dc",
   "jp": "「そうそう、楽して生きるのが一番だ！」",
-  "en": "“Yes, yes! Easy life is best life!”",
+  "en": "“Yep, yep! Living the easy life is the best!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011858",
   "jp": "「良い子は真似しちゃだめだ……」",
-  "en": "“Good children must not copy this...”",
+  "en": "“Kids, don’t try this at home...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -896,14 +896,14 @@
  {
   "id": "107:012c34",
   "jp": "「なぁ、オマエ名前は？」",
-  "en": "“Hey, you. What is name?”",
+  "en": "“Hey, you. What’s your name?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:012ce8",
   "jp": "「オマエ名前は？」",
-  "en": "“What is name?”",
+  "en": "“What’s your name?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -952,21 +952,21 @@
  {
   "id": "107:0136e0",
   "jp": "「！？　我々のことは忘れろ。いいなッ？」",
-  "en": "“!? You forget all about us. Got it?”",
+  "en": "“!? Forget all about us. Got it?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013860",
   "jp": "「いいなッ！」",
-  "en": "“Got it!”",
+  "en": "“Got it!?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013a28",
   "jp": "「これはもらっていくぞ」",
-  "en": "“We take these!”",
+  "en": "“We’ll be taking these!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -980,14 +980,14 @@
  {
   "id": "107:013d04",
   "jp": "「じゃあな」",
-  "en": "“Bye, then!”",
+  "en": "“Later!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:013e68",
   "jp": "「あばよ！」",
-  "en": "“Bye-bye!”",
+  "en": "“See ya!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1221,7 +1221,7 @@
  {
   "id": "107:0178d4",
   "jp": "”九”の字を持つ男",
-  "en": "A Man with ‘Nine’ in His Name",
+  "en": "The ‘Ku’ (Nine) in His Name",
   "box": "title"
  },
  {
@@ -1269,7 +1269,7 @@
  {
   "id": "107:017f88",
   "jp": "「それに、望月だ……君は仲が良かったから、\n　余計に心配だろう……」",
-  "en": "“And then there is Mochizuki... The two of you were\nclose, so you must be all the more worried...”",
+  "en": "“And then there is Mochizuki... You two are close,\nso you must be all the more worried...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "107:01a614",
   "jp": "「あぁ、俺と同じ考えだ。俺も二つの\n　事件は、裏で繋がっていると考えている」",
-  "en": "“Ah, then he and I think alike. I, too, believe that\nthe two cases are connected behind the scenes.”",
+  "en": "“Ah, then he and I think alike. I think those two\ncases are connected behind the scenes, too.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1535,7 +1535,7 @@
  {
   "id": "107:01af58",
   "jp": "「そう。同じ事件が、およそ１００年前の\n　神代町でも起こっていた」",
-  "en": "“That’s right. The very same case also occurred in\nthe Kamiyo Town of about a hundred years ago.”",
+  "en": "“That’s right. The very same thing happened in\nKamiyo Town about a hundred years ago.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1626,7 +1626,7 @@
  {
   "id": "107:01c52c",
   "jp": "「そうだね。実際、神代町（ここ）に住む\n　者にとっては、意識しないかもしれない。\n　けど、他から見るととても稀有だ」",
-  "en": "“True. People who actually live in this town may\nnever think about it. But to an outsider, it’s an\nextraordinary sight.”",
+  "en": "“True. People who actually live in this town may\nnever think about it. But to an outsider, it’s\nextraordinarily rare.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1661,7 +1661,7 @@
  {
   "id": "107:01cd38",
   "jp": "「ここからは、\n　俺の推測と思って聞いて欲しい。\n　この五芒星も中央にある巨大な塔も、」",
-  "en": "“From here on, take what I say as\nmy own conjecture. This pentagram,\nand the giant tower at its center...”",
+  "en": "“Now, this next part’s just my theory. The\npentagram and that giant tower at its center...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1710,7 +1710,7 @@
  {
   "id": "107:01d644",
   "jp": "「え？　それは……」",
-  "en": "“What? You mean...”",
+  "en": "“Oh? And that is...?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1745,7 +1745,7 @@
  {
   "id": "107:01db64",
   "jp": "「あぁ、どちらも近年では壊され、\n　廃れてしまったものだね」",
-  "en": "“Right. In recent years, the one was destroyed and\nthe other fell out of use.”",
+  "en": "“Right. In recent years, the seal’s been broken and\nthe rite’s fallen out of use.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1808,7 +1808,7 @@
  {
   "id": "107:01e85c",
   "jp": "「まぁ、俺が言うのは全て推論にすぎない。\n　何も起こらなくて、妹さんが帰ってくるのが\n　一番だしね」",
-  "en": "“Well, everything I say is pure conjecture.\nIt’d be best if nothing happened and your\nsister simply came home.”",
+  "en": "“Well, everything I’m saying is pure\nconjecture. It’d be best if nothing happened\nand your sister simply came home.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1892,7 +1892,7 @@
  {
   "id": "107:01f788",
   "jp": "そう言うと、タカシマ氏は#Name[2]の肩を\n強く叩き去っていった。",
-  "en": "With that, Mr. Takashima gave #Name[2] a hard\nslap on the shoulder and left.",
+  "en": "With that, Mr. Takashima gave #Name[2] a firm\nclap on the shoulder and left.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1940,7 +1940,7 @@
  {
   "id": "107:020168",
   "jp": "「え？　何？」",
-  "en": "“Hm? What is it?”",
+  "en": "“Huh? Wait, what?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1975,7 +1975,7 @@
  {
   "id": "107:0206d8",
   "jp": "「そこに、妹の、\n　誄の手がかりがあるかもしれない！\n　一緒に連れて行ってくれないか」",
-  "en": "“There might be some clue to my sister there, to\nRui! Please, take me with you.”",
+  "en": "“There might be a clue there about my sister...\nabout Rui! Please, take me with you.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2010,7 +2010,7 @@
  {
   "id": "107:020f34",
   "jp": "「……わかったよ、\n　その代わり俺らから離れるなよ」",
-  "en": "“...Fine, I get it. But you\nstick close to us, you hear?”",
+  "en": "“...Fine, all right. But you\nstick close to us, you hear?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2043,7 +2043,7 @@
  {
   "id": "107:0221f0",
   "jp": "「おい、鏡子、やっぱり明日は……」",
-  "en": "“Hey, Kyoko, about tomorrow.\nMaybe we really should...”",
+  "en": "“Hey, Kyoko, about tomorrow...\nMaybe we really shouldn’t...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2265,14 +2265,14 @@
  {
   "id": "107:024a1c",
   "jp": "「俺はここの……」",
-  "en": "“Me? I’m this place’s...”",
+  "en": "“Me? Well, this place and I...”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:024af4",
   "jp": "「九藤さんは、神代學園を以前から\n　ご存知だったんですか？」",
-  "en": "“Kudo-san, did you already know about Kamiyo\nAcademy from before?”",
+  "en": "“Kudo-san, did you know about\nKamiyo Academy before?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2300,7 +2300,7 @@
  {
   "id": "107:024fa4",
   "jp": "「悪いが、俺は何も知らないな……しかし、\n　夜の闇は危険だぜ。しかも、こんなに\n　ねっとりとしているとびきりのやつはさ」",
-  "en": "“Sorry, but I don’t know a thing... The dark of\nnight is dangerous, though. Especially an exquisite\none that clings like this.”",
+  "en": "“Sorry, but I don’t know a thing... The dark of\nnight can be dangerous, you know. And tonight’s\nsomething special. Feel how it clings to you?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -2314,7 +2314,7 @@
  {
   "id": "107:0252cc",
   "jp": "「君もあんまり闇に深入りしないほうが\n　いいぜ。お遊びの時は余計、な」",
-  "en": "“You’d better not go too deep into the dark, either.\nAll the less when you’re out to play.”",
+  "en": "“You’d better not go too deep into the dark, either.\nEspecially not when you’re just playing around.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -2356,7 +2356,7 @@
  {
   "id": "107:0259f8",
   "jp": "「お？　鏡子遅い遅い」",
-  "en": "“Oh? Kyoko, you’re late, you’re late!”",
+  "en": "“Oh, Kyoko! Took ya long enough!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2433,14 +2433,14 @@
  {
   "id": "107:02683c",
   "jp": "「ヤベッ！　じゃなかった！\n　鏡子、それどころじゃねぇんだ、妖魔だ！」",
-  "en": "“Yikes! I mean, no! Kyoko, there’s no time for that!\nWe’ve got yoma!”",
+  "en": "“Crap! I mean, no! Kyoko, there’s no time for that!\nWe’ve got yoma!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "107:026948",
   "jp": "「！？　それを先に言いなさい！」",
-  "en": "“!? Say that first!”",
+  "en": "“!? You should’ve said that first!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2510,7 +2510,7 @@
  {
   "id": "107:02821c",
   "jp": "「お前は！」",
-  "en": "“It is you!”",
+  "en": "“You’re...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -2636,7 +2636,7 @@
  {
   "id": "107:029750",
   "jp": "妖しい……",
-  "en": "They were up to something...",
+  "en": "There was something eerie about them...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2755,7 +2755,7 @@
  {
   "id": "107:02a914",
   "jp": "「お前達の行く道を、ボクたちは知ってる！」",
-  "en": "“We know the road you will take!”",
+  "en": "“The road ahead of you all... We know it!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },

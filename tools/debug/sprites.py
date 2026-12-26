@@ -11,19 +11,31 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
+sys.path.append(str(ROOT / "tools/debug"))
+import explore  # noqa: E402
 from skill import SKILL  # noqa: E402
 
 ORIGINAL = "rom/Kamiyo Gakuen Genkouroku - Kuru Nu Gi A (Japan).iso"
 JOBS = 4  # the owner's limit
-FRAMES = 150
+FRAMES, BOOT = 150, 3000  # frames a look runs on, and from power-on to the scene
 
 
-def run(scene):
-    out = ROOT / "work/qa/spr" / scene
+def run(look):
+    """look: SCENE, SCENE=STEPS (explore.py's steps: "-20 triangle*100"), or FILE:LABEL=STEPS for a cold boot."""
+    scene, _, extra = look.partition("=")
+    name = "".join(c if c.isalnum() else "_" for c in look)[:60]
+    out = ROOT / "work/qa/spr" / name
+    frames = FRAMES + sum(int(t[1:]) if t[0] == "-" else 6 + int(t.partition("*")[2] or 60) for t in extra.split())
+    start = ["--state-in", f"work/states/{scene}.p2s"]
+    if ":" in scene:
+        start, frames = ["--var", f"SCENE='{scene}'"], frames + BOOT
+    if extra:
+        start += ["--var", f"EXTRA='{explore.steps(extra)}'"]
     subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/emu.py", ORIGINAL, "--out", str(out), "--script",
-                    "tools/debug/warp.lua", "--var", "SPRITELOG=1", "--state-in", f"work/states/{scene}.p2s",
-                    "--frames", str(FRAMES)], cwd=ROOT, capture_output=True)
+                    "tools/debug/warp.lua", "--var", "SPRITELOG=1", *start, "--frames", str(frames),
+                    "--shots", str(frames - 10)], cwd=ROOT, capture_output=True)
     log = out / "sprites.tsv"
+    scene = name
     return scene, log.read_bytes().decode("cp932", "replace").splitlines() if log.exists() else []
 
 

@@ -30,7 +30,7 @@
  {
   "id": "128:006260",
   "jp": "「オイオイ、\n　ここはあいつ等の取り分だろ」",
-  "en": "“Oi, oi, this one’s on those two’s plate, ain’t it?”",
+  "en": "“Oi, oi, this spot’s their share, ain’t it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -51,7 +51,7 @@
  {
   "id": "128:0069ec",
   "jp": "「オイオイ、\n　ここはあいつ等の取り分だろ」",
-  "en": "“Oi, oi, this one’s on those two’s plate, ain’t it?”",
+  "en": "“Oi, oi, this spot’s their share, ain’t it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -72,7 +72,7 @@
  {
   "id": "128:007174",
   "jp": "「おいでなすったぜ」",
-  "en": "“Here they come.”",
+  "en": "“Well, look who’s come to call!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -86,7 +86,7 @@
  {
   "id": "128:007ab0",
   "jp": "「オイオイ、\n　ここはあいつ等の取り分だろ」",
-  "en": "“Oi, oi, this one’s on those two’s plate, ain’t it?”",
+  "en": "“Oi, oi, this spot’s their share, ain’t it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -135,14 +135,14 @@
  {
   "id": "128:008f90",
   "jp": "赤池－－。",
-  "en": "Akaike—",
+  "en": "Akaike Pond—",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "128:0092d8",
   "jp": "「おいでなすったぜ」",
-  "en": "“Here they come.”",
+  "en": "“Well, look who’s come to call!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -184,14 +184,14 @@
  {
   "id": "128:00ab20",
   "jp": "「アア、嫌な予感がプンプンしてるな」",
-  "en": "“Aye. I’ve got a real bad feelin’ about this.”",
+  "en": "“Aye. This whole place reeks of trouble.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "128:00acec",
   "jp": "「もうすぐ妖魔と戦えそうだって？\n　イヤ、さすがに俺はそこまで\n　神経図太くないぜ」",
-  "en": "“Looks like we’ll get to fight a yoma soon, you say?\nNah, even I ain’t got nerves as thick as that.”",
+  "en": "“Looks like we’ll get to fight a yoma soon, you say?\nNah, even I ain’t got nerves like that.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -219,7 +219,7 @@
  {
   "id": "128:00b92c",
   "jp": "「……口惜しやぁ、巫女を前にして\n　仕留められぬこの口惜しさよ」",
-  "en": "“...Oh, the shame of it! To have the\nmiko right before me and not finish\nher off... Oh, the bitter shame!”",
+  "en": "“...Oh, the bitterness of it! To have the miko right\nbefore me and still fail to strike the killing blow...\nOh, how it galls me!”",
   "box": "dialogue",
   "speaker": "脱衣婆"
  },
@@ -371,7 +371,7 @@
  {
   "id": "128:00e0c8",
   "jp": "「#Name[4]、俺とノインの雰囲気、\n　どことなく似てるって思わなかったか？」",
-  "en": "“#Name[4], did you never think there’s somethin’\nalike about me and Neun? The air about us, like?”",
+  "en": "“#Name[4], didn’t ya ever think me and Neun were\nalike somehow? Somethin’ about the two of us?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -539,7 +539,7 @@
  {
   "id": "128:0100f8",
   "jp": "ヒジリが回復するのを待って移動した……。",
-  "en": "They waited for Hijiri to recover, then moved on...",
+  "en": "She waited for Hijiri to\nrecover, then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -553,7 +553,7 @@
  {
   "id": "128:0103f8",
   "jp": "ヒジリが回復するのを待って移動した……。",
-  "en": "They waited for Hijiri to recover, then moved on...",
+  "en": "She waited for Hijiri to\nrecover, then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -567,7 +567,7 @@
  {
   "id": "128:0106ec",
   "jp": "ヒジリが回復するのを待って移動した……。",
-  "en": "They waited for Hijiri to recover, then moved on...",
+  "en": "She waited for Hijiri to\nrecover, then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -581,7 +581,7 @@
  {
   "id": "128:0109a4",
   "jp": "ヒジリが回復するのを待って移動した……。",
-  "en": "They waited for Hijiri to recover, then moved on...",
+  "en": "She waited for Hijiri to\nrecover, then they moved on...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -651,7 +651,7 @@
  {
   "id": "128:011ec4",
   "jp": "「そろそろいい加減だろ。\n　トウキョウ塔に行こうぜ」",
-  "en": "“That oughta about do it.\nLet’s head for Tokyo Tower.”",
+  "en": "“That oughta do it. Let’s head for Tokyo Tower.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

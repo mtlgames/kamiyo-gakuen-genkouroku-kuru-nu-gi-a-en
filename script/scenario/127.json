@@ -100,7 +100,7 @@
  {
   "id": "127:0064f4",
   "jp": "！　タカシマ氏にはそう見えるのか……",
-  "en": "! So that was how it looked to Mr. Takashima...",
+  "en": "Wait... Was that how it looked to Mr. Takashima...?",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -114,7 +114,7 @@
  {
   "id": "127:0066c4",
   "jp": "「そんなことできるわけ……」",
-  "en": "“I could hardly do such a...”",
+  "en": "“How could I possibly...”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -329,7 +329,7 @@
  {
   "id": "127:0090a0",
   "jp": "「どれ？」",
-  "en": "“Yeah? Lemme see.”",
+  "en": "“Yeah? Lemme feel.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -434,14 +434,14 @@
  {
   "id": "127:00a388",
   "jp": "「実は俺ずっと、\n　誄ちゃんを捜していたんだ」",
-  "en": "“Listen, dude, I’ve been out looking for Rui-chan\nthis whole time.”",
+  "en": "“Truth is, I’ve been out looking\nfor Rui-chan this whole time.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "127:00a4cc",
   "jp": "「それで、最近、\n　真夜中にお前の姿を見かけて、それで俺……\n　今日、お前の後をつけてきたんだ」",
-  "en": "“And lately I kept spotting you around in the middle\nof the night, so I... I followed you here today.”",
+  "en": "“And lately I kept spotting you around in the middle\nof the night, so I... I followed you here tonight.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -588,7 +588,7 @@
  {
   "id": "127:00bf3c",
   "jp": "「頼む、生きて帰ってくれ」",
-  "en": "“I beg of you, come back alive.”",
+  "en": "“Please, come back alive.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -721,7 +721,7 @@
  {
   "id": "127:00d730",
   "jp": "「ふふ。流石、ファウストの使者。\n　たいした観察眼ですね」",
-  "en": "“Heh heh. Just what one would hope for in an\nemissary of Faust. What a keen eye you have.”",
+  "en": "“Heh heh. Just what one would expect of an\nemissary of Faust. What a keen eye you have.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -770,7 +770,7 @@
  {
   "id": "127:00e3d8",
   "jp": "「ほう、トウキョウにいないマドカまで。\n　大した念の入れようだな」",
-  "en": "“Oh yeah? Even Madoka, and he wasn’t in Tokyo.\nYou sure were thorough.”",
+  "en": "“Oh yeah? Even Madoka, and he isn’t even in\nTokyo. You sure were thorough.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -826,7 +826,7 @@
  {
   "id": "127:00edb0",
   "jp": "「ふん。いいだろう、来な。\n　相手になってやるぜ」",
-  "en": "“Hmph. Fine by me. Bring it on. I’ll take you on.”",
+  "en": "“Hmph. Fine by me. Come at me. I’ll take you on.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1084,7 +1084,7 @@
  {
   "id": "127:011d2c",
   "jp": "「そんな、そんなことのために誄が！」",
-  "en": "“That’s... You used Rui for something like that!?”",
+  "en": "“No... You used Rui for something like that!?”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1105,7 +1105,7 @@
  {
   "id": "127:0121d4",
   "jp": "「そ、そんなの人間だったら当たり前だろ！\n　#Name[2]は間違っていない！」",
-  "en": "“A-Anybody human would do that! #Name[2] hasn’t\ndone a damn thing wrong!”",
+  "en": "“A-Anybody human would do\nthat! #Name[2]’s not wrong!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1175,7 +1175,7 @@
  {
   "id": "127:013034",
   "jp": "「ですから霊力の強い女性には、妖魔を使って\n　私の許へお越し頂きましたし」",
-  "en": "“And so I had yoma bring women of strong spirit\npower to my side.”",
+  "en": "“And so I had yoma escort women of great spirit\npower into my presence.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1210,14 +1210,14 @@
  {
   "id": "127:013620",
   "jp": "「御堂君。私の探し物は、\n　先に君たちに出会っていたんです」",
-  "en": "“Mido-kun. The very thing I was searching for had\nalready met all of you.”",
+  "en": "“Mido-kun. What I was searching for had crossed\npaths with you first.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013724",
   "jp": "「#Name[1]君の右手の痣（あざ）、\n　まさしく巫覡の証」",
-  "en": "“The bruise on #Name[1]-kun’s right hand is the\nunmistakable proof of a fugeki.”",
+  "en": "“The bruise on #Name[1]-kun’s right hand proves\nbeyond a doubt that he is a fugeki.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1259,14 +1259,14 @@
  {
   "id": "127:013d54",
   "jp": "「そう！　なんて私は幸運なのでしょう。\n　まさか、”巫覡”の妹を攫っていたとは！」",
-  "en": "“Yes! How very fortunate I am! To think that the\ngirl I had carried off was the ‘fugeki’s’ own sister!”",
+  "en": "“Yes! How very fortunate I am! To think that the\ngirl I had carried off was the sister of the ‘fugeki’!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:013e6c",
   "jp": "「力を持つ巫女に成り得る女性（うつわ）、\n　巫覡の印を持つ貴方……\n　私はついていますよ！」",
-  "en": "“A woman fit to be the vessel of a\nmighty miko, and you, who bear the\nmark of the fugeki... Luck is with me!”",
+  "en": "“A vessel capable of becoming a\nmighty miko, and you, who bear the\nSign of the fugeki... Luck is with me!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1287,7 +1287,7 @@
  {
   "id": "127:014218",
   "jp": "「すべて偶然。そう片付けてしまうには、\n　余りにも機は重なりすぎました」",
-  "en": "“All a coincidence. But the pieces fell into place far\ntoo neatly to be dismissed as that.”",
+  "en": "“All mere coincidence? No, far too many things fell\ninto place for me to dismiss it as such.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1329,7 +1329,7 @@
  {
   "id": "127:014938",
   "jp": "「ダメだ。#Name[2]、逃げろ。\n　逃げてくれ！」",
-  "en": "“No! #Name[2], run. Get outta here!”",
+  "en": "“No! #Name[2], run! Please, run!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1343,7 +1343,7 @@
  {
   "id": "127:014c3c",
   "jp": "「うわぁぁぁぁぁ」",
-  "en": "“Uwaaaaaah!”",
+  "en": "“Aaaaaagh!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1406,7 +1406,7 @@
  {
   "id": "127:015584",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "“Uwaaaaaah!!!”",
+  "en": "“Aaaaaagh!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1441,7 +1441,7 @@
  {
   "id": "127:015a24",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "“Uwaaaaaah!!!”",
+  "en": "“Aaaaaagh!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1455,7 +1455,7 @@
  {
   "id": "127:015c8c",
   "jp": "「うわぁぁぁぁぁ！！！」",
-  "en": "“Uwaaaaaah!!!”",
+  "en": "“Aaaaaagh!!!”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1574,7 +1574,7 @@
  {
   "id": "127:0174a0",
   "jp": "「ごめんな、俺……。でも、どんな事が\n　あっても、絶対お前は死なせねぇ。\n　命に代えても、俺が守りきってやる」",
-  "en": "“I’m sorry, man... But no matter what\nhappens, I ain’t lettin’ you die. I’ll\nprotect you, even if it costs me my life.”",
+  "en": "“I’m sorry... I... But no matter what\nhappens, I ain’t lettin’ you die. I’ll\nprotect you, even if it costs me my life.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1609,21 +1609,21 @@
  {
   "id": "127:017c80",
   "jp": "「さあ、\n　人の世の過ちを更なる闇で塗りつぶせ\n　黒く暗く暗黒が支配する混沌へと」",
-  "en": "“Come, paint over the errors of the human world\nwith deeper darkness. Black and dim, into a chaos\nwhere darkness reigns.”",
+  "en": "“Come, blot out the errors of mankind with deeper\ndarkness! Plunge the world into chaos, blacker and\ndarker still, where utter darkness reigns!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017dc8",
   "jp": "「世界を更なる闇に閉ざし、この地を\n　我が千年王国（ミレニアム）とするのだ」",
-  "en": "“I shall shut the world away in deeper darkness\nstill, and make this land my Millennium, my\nthousand-year kingdom.”",
+  "en": "“I shall shut the world away in deeper darkness\nstill, and make this land my Millennial Kingdom.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "127:017fe4",
   "jp": "「……#Name[2]、今助けるからな」",
-  "en": "“...#Name[2], I’m comin’ to get you outta there.”",
+  "en": "“...#Name[2], I’m gettin’ you outta here right now.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1693,7 +1693,7 @@
  {
   "id": "127:01906c",
   "jp": "「今最高のシナリオでな……」",
-  "en": "“And with the finest of scenarios...”",
+  "en": "“And I have the perfect script for it...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

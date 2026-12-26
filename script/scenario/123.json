@@ -142,7 +142,7 @@
  {
   "id": "123:006aa4",
   "jp": "「オイ、二人で話を進めるなよ」",
-  "en": "“Hey, don’t go runnin’ ahead, just the two of you.”",
+  "en": "“Hey, how ’bout lettin’ the rest of us in on this?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -198,7 +198,7 @@
  {
   "id": "123:007874",
   "jp": "さすが、いわくのある\nストーンヘンジだ……",
-  "en": "Just what you’d hope for from Stonehenge, with all\nthose stories about it...",
+  "en": "Just what you’d expect from Stonehenge, with all\nthose stories about it...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -226,7 +226,7 @@
  {
   "id": "123:008478",
   "jp": "「さすがですね！\n　俺もすぐに気付いたんですけど！」",
-  "en": "“That’s our Hosho-san! ‘Course,\nI noticed it right away, too!”",
+  "en": "“Just what I’d expect from you! ‘Course, I noticed it\nright away, too!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -240,7 +240,7 @@
  {
   "id": "123:00874c",
   "jp": "「最後まで疑ってたのは誰よ」",
-  "en": "“And who was it that kept\ndoubting to the very end?”",
+  "en": "“And who was the very last\none to believe me, hmm?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -254,7 +254,7 @@
  {
   "id": "123:0088b4",
   "jp": "「どの口が調子のいい嘘を\n　ついてるのかしら～？」",
-  "en": "“Which mouth is it that’s telling those smooth little\nlies, I wonder?”",
+  "en": "“Is this the mouth telling those\nsmooth little lies, I wonder?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -317,7 +317,7 @@
  {
   "id": "123:009c98",
   "jp": "迷信を嫌う政府によって出入りを\n禁止されている。しかしこの場所に来ると\n子供が安産だったり、",
-  "en": "and the superstition-hating government had\nforbidden all entry. Even so, it was said that those\nwho came here would have an easy childbirth,",
+  "en": "and the government, in its distaste for superstition,\nhad forbidden all entry. Even so, it was said that\nthose who came here would have an easy childbirth,",
   "box": "dialogue",
   "speaker": ""
  },
@@ -373,14 +373,14 @@
  {
   "id": "123:00aa0c",
   "jp": "「間近で見ると益々凄い。\n　そう思いはしねェか、#Name[4]？」",
-  "en": "“They’re even grander up close.\nDon’t you think so, #Name[4]?”",
+  "en": "“They’re even grander up\nclose, ain’t they, #Name[4]?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "123:00ae60",
   "jp": "「おう！　なんだか活力が湧くんだ。\n　これは普通のもんじゃあるめぇ」",
-  "en": "“Aye! Fills me with vigor, somehow. This can’t be\nany ordinary thing.”",
+  "en": "“Aye! Dunno why, but I’m full of vigor. These ain’t\nno ordinary stones!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -450,7 +450,7 @@
  {
   "id": "123:00c0d4",
   "jp": "「ええ……\n　はっきりとは言えないのだけれど……\n　新しい力を得たみたい」",
-  "en": "“Yes... I cannot say for certain, but... I seem to\nhave gained a new power.”",
+  "en": "“Well... I cannot say for certain, but... I seem to\nhave gained a new power.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -499,7 +499,7 @@
  {
   "id": "123:00d650",
   "jp": "「いらっしゃい。何の用でしょーか」",
-  "en": "“Welcome. And what would you be wanting?”",
+  "en": "“Welcome. How can I help yooou?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -532,7 +532,7 @@
  {
   "id": "123:00dcb4",
   "jp": "やっぱり可愛くない……",
-  "en": "He really wasn’t cute at all...",
+  "en": "A real charmer, as usual...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -560,7 +560,7 @@
  {
   "id": "123:00e4f4",
   "jp": "「ほんっと、可愛くないわねぇ。\n　尋ねてるだけじゃない」",
-  "en": "“Honestly, you’re not cute\nat all. We’re only asking.”",
+  "en": "“Honestly, you’re not very charming, are you?\nWe’re only asking.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -574,7 +574,7 @@
  {
   "id": "123:00e69c",
   "jp": "異変が起こるまで”ムコウ島君”というのは\n単なる噂でしかなく、ここまで堂々と姿を\n現していなかったはずだが……",
-  "en": "Until the strange events began, “Mukojima-kun”\nhad been nothing more than a rumor. He shouldn’t\nhave been showing himself this openly...",
+  "en": "Until the strange events began, “Mukojima-kun”\nhad been nothing more than a rumor, and he’d\nnever shown himself this openly before...",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -665,7 +665,7 @@
  {
   "id": "123:00f838",
   "jp": "「ああ。\n　実は俺、自分が何で死んだか知らないんだ」",
-  "en": "“Yeah. The truth is, I don’t know what I died of.”",
+  "en": "“Yeah. The truth is, I don’t know how I died.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -777,7 +777,7 @@
  {
   "id": "123:010ea8",
   "jp": "「ったく、つくづく可愛くねぇガキだな」",
-  "en": "“Sheesh, you are one seriously uncute brat.”",
+  "en": "“Sheesh, you sure are a mouthy little brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -845,14 +845,14 @@
  {
   "id": "123:011cc8",
   "jp": "「ったく、本当に可愛くねぇガキだな」",
-  "en": "“Sheesh, you really are one uncute brat.”",
+  "en": "“Sheesh, you really are a mouthy little brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "123:012064",
   "jp": "「うん、じゃあお願い」",
-  "en": "“Okay. It’s all yours, then.”",
+  "en": "“Okay. I’ll leave it to you, then.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -999,7 +999,7 @@
  {
   "id": "123:0142b0",
   "jp": "「……ふん、こんなのに縛られている\n　なんて俺も女々しいよな」",
-  "en": "“...Hmph. Tied down by a thing like this... I’m\npretty pathetic myself.”",
+  "en": "“...Hmph. Still tied to a thing like this... Guess I’m\na real sap, huh?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -1027,7 +1027,7 @@
  {
   "id": "123:0149bc",
   "jp": "「フッ、\n　何あんたが泣きそうな顔してるんだ」",
-  "en": "“Heh. What are you looking\nlike you’re about to cry for?”",
+  "en": "“Heh. How come you’re the\none who looks ready to cry?”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -1090,7 +1090,7 @@
  {
   "id": "123:015904",
   "jp": "「ハハ……ほんっと、可愛くねぇガキ」",
-  "en": "“Ha ha... You really are one uncute brat.”",
+  "en": "“Ha ha... Man, you really are a mouthy little brat.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1139,7 +1139,7 @@
  {
   "id": "123:015fbc",
   "jp": "「それよりも、中に俺の本名が\n　あるかもしれない」",
-  "en": "“More to the point, my real name might be\nsomewhere inside.”",
+  "en": "“Anyway, my real name might\nbe in there somewhere.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },
@@ -1153,7 +1153,7 @@
  {
   "id": "123:016210",
   "jp": "「なんかそうした方がいいと思うんだ」",
-  "en": "“I just kinda feel like that’s what I should do.”",
+  "en": "“I just kinda feel like that’s the right thing to do.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },

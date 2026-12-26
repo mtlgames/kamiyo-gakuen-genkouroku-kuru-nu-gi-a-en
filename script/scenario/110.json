@@ -132,7 +132,7 @@
  {
   "id": "110:005c4c",
   "jp": "「身持ちが軽い女性より、余程いい。\n　日本語ではなんといいましたか……\n　テイソウ？」",
-  "en": "“It is far better than a woman of easy ways. What is\nit you call it in Japanese...? Chastity?”",
+  "en": "“Far better than being a woman of easy virtue.\nWhat is it you call it in Japanese...? Chastity?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -207,7 +207,7 @@
  {
   "id": "110:0069bc",
   "jp": "（名前を告げると、\n　ノインは零れんばかりの笑顔を見せた）",
-  "en": "(When I told him my name, Neun’s whole face\noverflowed with a smile.)",
+  "en": "(When I told him my name, Neun\nbroke into a radiant smile.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -305,7 +305,7 @@
  {
   "id": "110:0079e0",
   "jp": "「あの、男女が並んで歩くのは、\n　鳥渡（ちょっと）……」",
-  "en": "“Um, for a man and a woman to\nwalk side by side is a little...”",
+  "en": "“Well, for a man and a woman\nto walk side by side is a little...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -354,7 +354,7 @@
  {
   "id": "110:008cf8",
   "jp": "製薬会社、その研究所が立ち並ぶ通りは文明\n通りと呼ばれている。店構えも薬屋が多く、\nここに来れば万病が治ると言われている。",
-  "en": "A street lined with drug companies and their\nlaboratories. Most of its shops sold medicine, and it\nwas said that any illness could be cured here.",
+  "en": "A street lined with pharmaceutical companies and\ntheir laboratories. Most of its shops sold medicine,\nand it was said that any illness could be cured here.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -382,7 +382,7 @@
  {
   "id": "110:00939c",
   "jp": "近代化されてから定められた休日の今日は、\n生徒の姿は見当たらない。皆、家で良妻賢母と\nなるべく母の手伝いをしているのだろうか。",
-  "en": "It was the weekly holiday, a modern custom, and no\npupils were in sight. Were they all at home helping\ntheir mothers, to become good wives themselves?",
+  "en": "Today was a holiday of the new age, and no pupils\nwere in sight. Were they all at home helping, to\nbecome good wives and wise mothers?",
   "box": "dialogue",
   "speaker": ""
  },
@@ -501,14 +501,14 @@
  {
   "id": "110:00ae0c",
   "jp": "外国に見せ付けるため、\n日本帝国の技術を集めて建設中の塔。",
-  "en": "A tower under construction, uniting all the\ntechnology of the Empire of Japan, to be flaunted\nbefore foreign countries.",
+  "en": "The Empire of Japan was building\nthis tower to show the world the\nfull extent of its technical prowess.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "110:00aeb0",
   "jp": "怪しい噂が絶えない。\n矢張り受け入れられないものもいるのだろう。",
-  "en": "Dubious rumors about it never ceased.\nThere were bound to be some, no\ndoubt, who could not accept it.",
+  "en": "Strange rumors about it never ceased.\nThere were bound to be some, no\ndoubt, who could not accept it.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -645,7 +645,7 @@
  {
   "id": "110:00cd2c",
   "jp": "「そんな……そこをなんとか頼むよ」",
-  "en": "“Oh, no... Please, can’t you make an exception?”",
+  "en": "“Oh, come now... Please, won’t you reconsider?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -729,7 +729,7 @@
  {
   "id": "110:00df58",
   "jp": "「君が”マサク・マヴデヰル”にいなかった\n　ということは、もともと力を持っていた\n　人間ではないということに等しい」",
-  "en": "“You weren’t at ‘Masak Mavdil’. That’s\nas good as saying you weren’t someone\nwho had the power to begin with.”",
+  "en": "“If you’d had the power all along,\nyou’d almost certainly have been\none of us here at ‘Masak Mavdil’.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -771,7 +771,7 @@
  {
   "id": "110:00e9cc",
   "jp": "「君が考えているような楽しいことは\n　何もないと思うよ」",
-  "en": "“I’m afraid there’s none of the fun you’re imagining\nto be had here.”",
+  "en": "“If you’re expecting it to be fun,\nI’m afraid you’ll be disappointed.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -907,7 +907,7 @@
  {
   "id": "110:010540",
   "jp": "「もちろん費用などは、\n　政府から捻出されている」",
-  "en": "“The funds, of course, are\nsqueezed out of the government.”",
+  "en": "“The expenses, of course, are\ndisbursed by the government.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -956,7 +956,7 @@
  {
   "id": "110:010cc4",
   "jp": "「君は異分子だ。それはつまり……」",
-  "en": "“You’re the odd one out. And that would mean...”",
+  "en": "“You’re an anomaly. And that would mean...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1510,7 +1510,7 @@
  {
   "id": "110:017e40",
   "jp": "「あっ……！\n　あのリョウが微笑んでいる……！！\n　き、奇跡だ！！」",
-  "en": "“Ah...! Ryo is smiling... Our\nRyo!! It’s a, a miracle!!”",
+  "en": "“Ah...! Ryo is smiling... Our\nRyo!! It’s a m-miracle!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1608,7 +1608,7 @@
  {
   "id": "110:018f14",
   "jp": "（……何だか可愛く見えるから不思議だわ）",
-  "en": "(...And yet, strangely, I find it rather sweet.)",
+  "en": "(...Strangely enough, he looks rather endearing.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1762,7 +1762,7 @@
  {
   "id": "110:01a93c",
   "jp": "「おや、此方も少々シャイなようだな……\n　これは仲良くなるのに時間がかかりそうだ」",
-  "en": "“Oh dear, this one’s a little shy too, it seems... It\nmay be a while before you two are friends.”",
+  "en": "“Oh dear, it seems you’re a little shy yourself... It\nmay be a while before you two are friends.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1804,7 +1804,7 @@
  {
   "id": "110:01b3b0",
   "jp": "「あの時の不良の方！！」",
-  "en": "“You’re that delinquent from the other day!!”",
+  "en": "“Why, you’re that delinquent\ngentleman from the other day!!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1851,7 +1851,7 @@
  {
   "id": "110:01bc64",
   "jp": "「フン、いけすかねェ」",
-  "en": "“Hmph. Stuck-up bastard.”",
+  "en": "“Hmph. Rubs me the wrong way.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1914,7 +1914,7 @@
  {
   "id": "110:01cce4",
   "jp": "「ああッ、俺あ嬉しいぜ。\n　ドイツもコイツも澄ましたツラして、\n　気に入らなかッたんだよ」",
-  "en": "“Ahh, that makes me happy! Every last\none of ’em goes around with his nose\nin the air, and I couldn’t stand it.”",
+  "en": "“Ahh, am I glad! I was gettin’ sick of all those\nstuck-up mugs, from here to Germany!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2061,7 +2061,7 @@
  {
   "id": "110:01e9f8",
   "jp": "”仲間”を紹介され\nマサク・マヴデヰルの前に戻ってきた……",
-  "en": "Having been introduced to her ‘companions’, she\ncame back to the front of Masak Mavdil...",
+  "en": "Having been introduced to her “companions”, she\ncame back to the front of Masak Mavdil...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2145,7 +2145,7 @@
  {
   "id": "110:01fa20",
   "jp": "「？　ワア、とても可愛い犬だな」",
-  "en": "“? Oh, what a darling dog!”",
+  "en": "“Hm? Oh, what a darling dog!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2396,7 +2396,7 @@
  {
   "id": "110:022150",
   "jp": "「ン。妖魔、やも知れません。\n　そうではないやも知れません」",
-  "en": "“Mm. It is a yoma, perhaps. Perhaps it is not.”",
+  "en": "“Mm. A yoma, perhaps. Perhaps not.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2424,7 +2424,7 @@
  {
   "id": "110:022458",
   "jp": "「#Name[4]、リョウは慣れてない人の前に\n　出る事は有りえない。慣れていない人と\n　話す時はその目線の届かぬ……」",
-  "en": "“#Name[4], Ryo would never show himself to\nsomeone he isn’t used to. When he has to talk to\nthem, he goes where their eyes can’t reach...”",
+  "en": "“#Name[4], Ryo would never stand in front of\nsomeone he isn’t used to. When he has to speak to\nthem, he goes somewhere they can’t see him...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2466,7 +2466,7 @@
  {
   "id": "110:022940",
   "jp": "二人は慣れているのか何事もなかったかの\nように#Name[4]越しに話している。",
-  "en": "The two of them went on talking over\n#Name[4]’s head as though nothing were\namiss. Perhaps they were used to it.",
+  "en": "The two of them went on talking right past\n#Name[4] as though nothing were amiss. Perhaps\nthey were used to it.",
   "box": "dialogue",
   "speaker": "リョウ"
  },

@@ -13,9 +13,9 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Not started |
-| Menus and system messages | Not started |
-| Graphics with text, credits | Not started |
+| Dialogue and story | Translated and reviewed; testing in the game comes next |
+| Menus and system messages | Translated; testing in the game comes next |
+| Graphics with text, credits | Redrawn; testing in the game comes next |
 
 ## What's here
 
@@ -33,14 +33,16 @@ helps most.
 
 ## Build your own patched ROM
 
-Needs Python 3.12+ and your own dump of the Japanese game.
+Needs Python 3.12+ with `numpy`, `opencv-python` and `Pillow` (`pytest` for the tests), ffmpeg on the PATH, and your own
+dump of the Japanese game. The first build encodes the opening and the four endings again and is slow; later builds take
+them from `build/movies/`.
 
 ```sh
 git clone https://github.com/mtlgames/kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en
 cd kamiyo-gakuen-genkouroku-kuru-nu-gi-a-en
 # copy your dump to: rom/Kamiyo Gakuen Genkouroku - Kuru Nu Gi A (Japan).iso
 #   (1715372032 bytes, SHA-1 b8fd56cb5c5c3c0ec090e4e274a3f815d4f229d2; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/kuru_nu_gi_a_en.iso (not written yet)
+python -X utf8 tools/build.py                          # -> build/kuru_nu_gi_a_en.iso
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 

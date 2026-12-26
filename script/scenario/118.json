@@ -22,7 +22,7 @@
  {
   "id": "118:004dfc",
   "jp": "未来からと名乗った電話の相手……。\n相手に詳細を問い質そうと何度か掛けなおして\nみるもののその場所に繋がる事は無かった……",
-  "en": "The voice on the telephone had claimed to be from\nthe future... They rang back several times to press\nfor details, but never again did it reach that place...",
+  "en": "The voice on the telephone had claimed to be from\nthe future... They rang back several times for\ndetails, but it would not connect to that place...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -57,7 +57,7 @@
  {
   "id": "118:005438",
   "jp": "「……#Name[4]さん、矢張り、\n　考えすぎでは無いでしょうか」",
-  "en": "“...#Name[4]-san, I do believe that we are reading\ntoo much into it, after all.”",
+  "en": "“...#Name[4]-san, I do believe that you are reading\ntoo much into it, after all.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -85,7 +85,7 @@
  {
   "id": "118:005a04",
   "jp": "「オイ、良！\n　お前、あの儀式のことは触れないって\n　決めただろ！」",
-  "en": "“Oi, Ryo! You swore we weren’t\ngonna bring up that rite!”",
+  "en": "“Oi, Ryo! We agreed we weren’t\ngonna bring up that rite!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -134,7 +134,7 @@
  {
   "id": "118:006900",
   "jp": "「そりゃあさすがに言いすぎだろうが」",
-  "en": "“Now that’s goin’ too far, even for you.”",
+  "en": "“Come on, now that’s really goin’ too far.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -162,7 +162,7 @@
  {
   "id": "118:006f70",
   "jp": "「……それとも……\n　折角学生服を着ているんだから、\n　学校でも行きますか？」",
-  "en": "“...Or else... since you’ve gone to\nthe trouble of putting on your school\nuniform, shall we go to school?”",
+  "en": "“...Or else... since you’ve gone to the\ntrouble of wearing a school uniform,\nwould you care to go to school?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -274,7 +274,7 @@
  {
   "id": "118:0084a8",
   "jp": "「繋がったのさ、\n　大正（コッチ）と未来（あっち）がな」",
-  "en": "“We got connected, see. The Taisho era over here,\nand the future over there.”",
+  "en": "“They got connected, see. The Taisho era over here,\nand the future over there.”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -330,14 +330,14 @@
  {
   "id": "118:008eb8",
   "jp": "「馬鹿にしやあがって！！　#Name[4]！」",
-  "en": "“Don’t you make fools of us!! #Name[4]!”",
+  "en": "“Quit mockin’ us, ya bastard!! #Name[4]!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "118:008f54",
   "jp": "「……行きます！」",
-  "en": "“...Let us go!”",
+  "en": "“...Here we go!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -596,7 +596,7 @@
  {
   "id": "118:00b968",
   "jp": "「は……。今、僕らは……”カミヨリ”、\n　冥府の門が開く前に……を戻すために、７つ\n　……ポイントを巡って、力を集めています」",
-  "en": "“Ye... Now we’re... to turn... back to before the\n‘Kamiyori,’ the Gate of the Netherworld opening...\ngoing to seven... Points, gathering power.”",
+  "en": "“Ye... We’re going around the... Seven Points,\ngathering power to turn... back before ‘Kamiyori,’\nbefore the Gate of the Netherworld opened.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -811,7 +811,7 @@
  {
   "id": "118:010d2c",
   "jp": "「ノインが……でも、それならどうして\n　ノインは私達の元へ戻ってこないの？」",
-  "en": "“Neun was...? But if that’s so, why doesn’t Neun\ncome back to us?”",
+  "en": "“Neun...? But if that’s so, why\nhasn’t Neun come back to us?”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -930,7 +930,7 @@
  {
   "id": "118:012708",
   "jp": "「……大丈夫。\n　#Name[4]ならノインさんが居なくなってから\n　ずっとああサ、何かを考え込んでいる……」",
-  "en": "“...It’s all right. #Name[4] has been like\nthat ever since Neun-san went away.\nAlways brooding over something...”",
+  "en": "“...It’s all right. #Name[4] has been like\nthat ever since Neun-san disappeared.\nAlways brooding over something...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -951,7 +951,7 @@
  {
   "id": "118:012b20",
   "jp": "「……チッ……やるせねェな……\n　ノインは何処にいっちまったんだろう？」",
-  "en": "“...Tch... It just eats at ya... Where the hell did\nNeun go off to?”",
+  "en": "“...Tch... It just eats at ya...\nWhere’d Neun go off to?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1042,7 +1042,7 @@
  {
   "id": "118:0139e0",
   "jp": "「……違うよ、僕達は信じる人を\n　間違えたのサ」",
-  "en": "“...No. Our mistake was in whom we trusted.”",
+  "en": "“...No. Our mistake was trusting the wrong person.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1231,7 +1231,7 @@
  {
   "id": "118:015b10",
   "jp": "「そうか……あれからあんまり時は経って\n　いないんだね……#Name[4]、寂しい思いを\n　させて悪かったな。これからは俺が一緒だ」",
-  "en": "“I see... So it hasn’t been all that long here...\n#Name[4], I’m sorry I left you lonely. From now on,\nyou’ve got me with you.”",
+  "en": "“I see... So not much time has passed since then...\n#Name[4], I’m sorry I left you lonely. From now on,\nyou’ve got me with you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1336,7 +1336,7 @@
  {
   "id": "118:0177d4",
   "jp": "二人は#Name[4]の前に立ちはだかる。",
-  "en": "The two of them planted\nthemselves in front of #Name[4].",
+  "en": "The two of them stepped in front of #Name[4],\nbarring the way.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1350,7 +1350,7 @@
  {
   "id": "118:017b00",
   "jp": "「残念ながら誰を騙せても俺は騙せないぜ。\n　アイツを誰よりも近くで見てきたんだ！」",
-  "en": "“Too bad for you. Fool anybody else\nya like, but ya can’t fool me. I watched\nhim from closer up than anyone!”",
+  "en": "“Too bad for you. Fool anybody else\nya like, but ya can’t fool me. I’ve\nbeen at his side more than anyone!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1453,7 +1453,7 @@
  {
   "id": "118:019260",
   "jp": "「オーケー、分かったよ。\n　お前と俺は最早相容れないって訳だ」",
-  "en": "“Okay, I get it. So you and I can\nno longer stand on the same side.”",
+  "en": "“Okay, I get it. So you and I\ncan’t be together anymore.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1607,14 +1607,14 @@
  {
   "id": "118:01afc0",
   "jp": "（違う、違うわ、聖君。\n　あれはノイン。紛れもなく本物のノイン）",
-  "en": "(No, that isn’t so, Hijiri-kun. That was Neun. The\nreal Neun, beyond any doubt.)",
+  "en": "(That isn’t right. That isn’t right, Hijiri-kun. That\nwas Neun. The real Neun, beyond any doubt.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "118:01b18c",
   "jp": "「……#Name[4]さん、\n　とりあえず障害は取り除きました。\n　未来に連絡を……」",
-  "en": "“...#Name[4]-san, the obstacle has been removed,\nfor now. We should contact the future...”",
+  "en": "“...#Name[4]-san, at any rate, we have removed the\nobstacle. We should contact the future...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1635,7 +1635,7 @@
  {
   "id": "118:01b7b8",
   "jp": "「何だ。急に曇って……」",
-  "en": "“What the? It’s gone all cloudy all of a sudden...”",
+  "en": "“What the? It’s clouded over all of a sudden...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1782,7 +1782,7 @@
  {
   "id": "118:01ce20",
   "jp": "「頼まれた通り、無事……」",
-  "en": "“Just as you asked, it was safely...”",
+  "en": "“Just as you asked, we safely...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1796,7 +1796,7 @@
  {
   "id": "118:01cf48",
   "jp": "「…………今日、ノインに会いました」",
-  "en": "“...Today, I met Neun.”",
+  "en": "“...Today, I saw Neun.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1817,7 +1817,7 @@
  {
   "id": "118:01d190",
   "jp": "「…………ノインはそちらでも\n　カ……リを、……府の門を開ける……\n　もりなの……しれな……」",
-  "en": "“...On your side too, Neun... may be... ning a Ka...\nri... to open the Gate of the Neth...”",
+  "en": "“...On your side too, Neun... Ka... ri... he may be\npl... nning to open the Gate of the Neth...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1831,7 +1831,7 @@
  {
   "id": "118:01d350",
   "jp": "「……は、ト……キョウ塔へ……」",
-  "en": "“...ease... go to To... kyo Tower...”",
+  "en": "“...now, go to To... kyo Tower...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1907,7 +1907,7 @@
  {
   "id": "118:01e924",
   "jp": "「まずいわね～。\n　思っていた以上に状況はシビアだわ……」",
-  "en": "“Oh, this is bad. Things are a whole lot more severe\nthan I thought...”",
+  "en": "“Oh dear... Things are even\nworse than I thought...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1970,7 +1970,7 @@
  {
   "id": "118:02189c",
   "jp": "「おーし、気合いれて行こうぜ！」",
-  "en": "“Okaaay, let’s give it all we’ve got!”",
+  "en": "“All right, let’s give it everything we’ve got!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1998,7 +1998,7 @@
  {
   "id": "118:021d88",
   "jp": "「#Name[2]、辺りは俺達が見ている。\n　後ろは任せてくれ！」",
-  "en": "“#Name[2], we’ll keep watch around here. Leave\nyour back to us!”",
+  "en": "“#Name[2], we’ll keep watch. We’ve got your back!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2019,7 +2019,7 @@
  {
   "id": "118:022590",
   "jp": "「かかってこ～い！」",
-  "en": "“Come and get uuus!”",
+  "en": "“Come ooon and get us!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2054,7 +2054,7 @@
  {
   "id": "118:022ed8",
   "jp": "他のポイントで行ったように、\nその場所で#Name[2]が球を掲げると、\n辺り一面を激しい光が包む！",
-  "en": "Just as at the other Points, #Name[2] held the orb\naloft on the spot, and a fierce light engulfed\neverything around!",
+  "en": "Just as at the other Points, #Name[2] held the orb\naloft in that spot, and a fierce light engulfed\neverything around!",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2075,21 +2075,21 @@
  {
   "id": "118:0234f8",
   "jp": "「今までより格段に強い……まいったね。\n　洒落にもなんねぇな」",
-  "en": "“It’s way stronger than anything so far... I give up.\nThis isn’t even funny.”",
+  "en": "“It’s way stronger than anything so far... What a\nmess. This isn’t even funny.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "118:0236b8",
   "jp": "「チッ！　伯爵、やってくれたわね……」",
-  "en": "“Tch! Count, you really did it to us this time...”",
+  "en": "“Tch! The Count really\npulled one on us this time...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "118:023778",
   "jp": "「ああ、これがポイントセブンに力を\n　注ぐという事……なんだろうな！」",
-  "en": "“Yeah. So this is what it means to pour power into\nthe Seven Points... I guess!”",
+  "en": "“Yeah. So this must be what it means to pour power\ninto the Seven Points...!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2131,7 +2131,7 @@
  {
   "id": "118:0245d4",
   "jp": "「さっすが、伯爵！\n　ウ～ン、こういう空気っていうの？\n　わかってるよねぇ～」",
-  "en": "“That’s the Count for you! Mmm, what\ndo you call it, a sense of the mood?\nThe man really gets it, doesn’t he?”",
+  "en": "“That’s the Count for you! Mmm, what\ndo you call it, a feel for the drama?\nThe man really gets it, doesn’t he?”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -2145,7 +2145,7 @@
  {
   "id": "118:024c94",
   "jp": "「そーゆー問題じゃない！」",
-  "en": "“That’s not the problem here!”",
+  "en": "“That’s not the point!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2166,14 +2166,14 @@
  {
   "id": "118:024eb0",
   "jp": "「伯爵の手助けなんて！」",
-  "en": "“Help from the Count, of all things!”",
+  "en": "“The Count, giving us a hand!?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "118:024f64",
   "jp": "「伯爵が手助けなんて！」",
-  "en": "“The Count helping, of all people!”",
+  "en": "“The Count, giving us a hand!?”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2236,7 +2236,7 @@
  {
   "id": "118:026864",
   "jp": "「……ゲホ、ゲホッ」",
-  "en": "“...*cough*, *cough*!”",
+  "en": "“...Cough, cough!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2257,7 +2257,7 @@
  {
   "id": "118:027180",
   "jp": "「きゅう」",
-  "en": "“Kyuuu...”",
+  "en": "“Uuugh...”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2376,14 +2376,14 @@
  {
   "id": "118:029840",
   "jp": "「…………ハァ、じゃれるな。\n　#Name[2]、本当に大丈夫か？」",
-  "en": "“......*sigh*. Quit fooling around. #Name[2], are\nyou really all right?”",
+  "en": "“...Haaah. Quit fooling around. #Name[2], are you\nreally all right?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "118:029c1c",
   "jp": "「ゲェ～！　お前も中々どうして\n　人間離れしてきてるよ」",
-  "en": "“Yikes! Man, you’re gettin’ to\nbe pretty inhuman yourself.”",
+  "en": "“Yikes! Man, you’re gettin’ to\nbe pretty superhuman yourself.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2481,7 +2481,7 @@
  {
   "id": "118:02b938",
   "jp": "「恨み言は直接本人に言うんだな。\n　行くぞ」",
-  "en": "“Save your grudges and tell them to the man\nhimself. Let’s go.”",
+  "en": "“Save your complaints for\nthe man himself. Let’s go.”",
   "box": "dialogue",
   "speaker": "マドカ"
  }

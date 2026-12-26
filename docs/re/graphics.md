@@ -1,5 +1,8 @@
 # Graphics with text
 
+What was done with each file: `docs/graphics.tsv` (redrawn, or kept with the reason). The redraws are code: `tools/gfx.py`
+(menus, cards), `tools/signs.py` (painted signs), `tools/movies.py`. The tables below are the phase-1 survey.
+
 ## ART2 (**verified**: 500+ images render correctly with `tools/art2.py`)
 
 `"ART2"`, u32 bpp (8), u32 width, u32 height, 16-byte SJIS name; then width x height indices, then a 256-colour RGBA
@@ -52,9 +55,12 @@ CHARA_01181-01182 are developer placeholders (ダミー), probably unused.
 MPEG-2 PSS; frames sampled every 5 s with ffmpeg.
 
 - `/PSS/OP.PSS` (95 s): vertical title logo and a theme-song card (主題歌, 蒼穹航路).
-- `/PSS/ED_G_L.PSS`, `ED_G_S.PSS`, `ED_T_L.PSS`, `ED_T_S.PSS` (125-216 s): the four endings, scrolling Japanese credits
-  over art (only `ED_G_L` was looked at; the others are **guessed** to match). D3 puts credits in English, so these need
-  re-encoding with a new roll.
+- `/PSS/ED_G_L.PSS`, `ED_G_S.PSS` (present-day endings): Japanese credits scrolling over art; `ED_G_S` ends on lines typed
+  out on black. `ED_T_L.PSS`, `ED_T_S.PSS` (Taisho endings): the same credits as still cards that fade in and out.
+- English versions: `tools/movies.py` heals the Japanese strokes out of each frame and draws the English in the same place
+  (`gfx/credits.tsv`: the lines and their height in the roll; `gfx/cards.tsv`: which lines each card shows, and when), then
+  encodes the changed groups of pictures again at their old size. The PSS packets keep their places and the sound is not
+  touched. `build.py` puts them on the disc; finished movies are kept in `build/movies/` until an input changes.
 - `/LOGO/OP.PSS`, `ED_AKI.PSS`, `_OP.PSS`: opening and ending of other games (leftovers, **guess**: the ELF names
   `\PSS\OP.PSS`). `/LOGO/` logo movies are company logos.
 - Voiced story FMVs: none seen.

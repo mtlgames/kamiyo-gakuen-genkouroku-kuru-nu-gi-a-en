@@ -211,14 +211,14 @@
  {
   "id": "111:008c70",
   "jp": "「いえ、別に……」",
-  "en": "“Oh, nowhere in particular...”",
+  "en": "“No, nowhere in particular...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "111:008cf8",
   "jp": "「？　あちらは樹しかないようですが」",
-  "en": "“? There seems to be nothing over there but trees.”",
+  "en": "“Oh? There seems to be\nnothing over there but trees.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -267,7 +267,7 @@
  {
   "id": "111:009f04",
   "jp": "歌劇が上演される、市民の憩いの場。\n最近ではラヂオを賑わすヒットチャートの\n歌い手を招いた演目を一番のウリとしている。",
-  "en": "Here operas were staged, and here the townspeople\ncame to relax. Of late its great attraction was shows\nstarring the hit singers of the radio.",
+  "en": "Here operas were staged, and here the townspeople\ncame to relax. Of late, shows by the most popular\nradio singers drew the largest crowds.",
   "box": "dialogue",
   "speaker": "テアトル－－。"
  },
@@ -337,7 +337,7 @@
  {
   "id": "111:00a810",
   "jp": "歌劇が上演される、市民の憩いの場。\n最近ではラヂオを賑わすヒットチャートの\n歌い手を招いた演目を一番のウリとしている。",
-  "en": "Here operas were staged, and here the townspeople\ncame to relax. Of late its great attraction was shows\nstarring the hit singers of the radio.",
+  "en": "Here operas were staged, and here the townspeople\ncame to relax. Of late, shows by the most popular\nradio singers drew the largest crowds.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -428,7 +428,7 @@
  {
   "id": "111:00b86c",
   "jp": "ノインたちを適当な場所に押し込めた。",
-  "en": "She pushed Neun and the others into the first hiding\nplace she could find.",
+  "en": "She pushed Neun and his companion into the first\nhiding place she could find.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -650,7 +650,7 @@
  {
   "id": "111:00dc94",
   "jp": "「#Name[4]。何かこの辺りで変なことがないか\n　聞いてみよう」",
-  "en": "“#Name[4], let’s ask whether anything odd has been\nhappening around here.”",
+  "en": "“#Name[4], let’s see what we can hear about\nanything odd happening around here.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -774,7 +774,7 @@
  {
   "id": "111:00f374",
   "jp": "「今回ばかりは別ですわ……あの建物の周りで\n　奇怪な現象が起きてるようですのよ」",
-  "en": "“But this time is different... Weird things have been\nhappening all around that building, it seems!”",
+  "en": "“But this time is different... Strange things have\nbeen happening all around that building, it seems!”",
   "box": "dialogue",
   "speaker": "主婦Ｂ"
  },
@@ -942,7 +942,7 @@
  {
   "id": "111:011154",
   "jp": "「？　……ここで確かに\n　妖魔の気配を感じたんだが……」",
-  "en": "“? ...I was certain I sensed a yoma here...”",
+  "en": "“Hm? ...I was certain I sensed a yoma here...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1033,7 +1033,7 @@
  {
   "id": "111:0130bc",
   "jp": "「もう歩きたくないのかな？」",
-  "en": "“Don’t you want to walk any more?”",
+  "en": "“Don’t you want to walk anymore?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1341,7 +1341,7 @@
  {
   "id": "111:018a18",
   "jp": "「こうしてみると\n　#Name[4]はまるで妹みたいでね。\n　祖国に調度君位の妹が居る」",
-  "en": "“It’s just that #Name[4] seems like a\nlittle sister to me. I have a sister back\nin my homeland, just about your age.”",
+  "en": "“When I look at you like this, #Name[4], I almost\nfeel as though you were my little sister. I have a\nsister back home just about your age.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1376,7 +1376,7 @@
  {
   "id": "111:01916c",
   "jp": "「君には兄弟がいたっけ？」",
-  "en": "“Did you have any, I wonder?”",
+  "en": "“Do you have any? I can’t quite recall.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "111:01e1f8",
   "jp": "「さッさと出てきてくれりゃあいいんだがな」",
-  "en": "“I just wish she’d hurry up and show herself.”",
+  "en": "“Wish she’d just hurry up\nand show her face already.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

@@ -85,7 +85,7 @@
  {
   "id": "106:005a58",
   "jp": "「いや、うん、まあ楽しい事ではあるんだけど\n　よ、そんなに無邪気に喜ばれると、俺もどう\n　切り出して良いかわかんねェよ……」",
-  "en": "“Uh, yeah, I mean, sure, it’s a happy thing, but\nwhen you get all innocently excited like that, I\ndunno how to bring it up...”",
+  "en": "“Uh, yeah, I mean, it’s good news and\nall, but when you’re grinning at me like\nthat, I dunno how to bring it up...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -148,7 +148,7 @@
  {
   "id": "106:006430",
   "jp": "「イヤ！　マズかねーよ。\n　むしろめでたい事なんだけど、\n　からかわれたら可哀相だからな……」",
-  "en": "“Nah! Nothing like that. It’s actually\nsomething to celebrate, but it’d be\nmean if somebody got teased over it...”",
+  "en": "“Nah! Nothing like that. It’s actually\nsomething to celebrate, but I’d feel\nbad if somebody got teased over it...”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -176,7 +176,7 @@
  {
   "id": "106:006884",
   "jp": "「俺、他にも声かける人がいるから……\n　放課後、赤池公園で待っている。\n　そこで話すよ」",
-  "en": "“There’s somebody else I’ve gotta ask\nalong, so... I’ll be waiting in Akaike\nPark after school. I’ll tell you there.”",
+  "en": "“There’s somebody else I’ve gotta talk\nto too, so... I’ll be waiting in Akaike\nPark after school. I’ll tell you there.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -190,7 +190,7 @@
  {
   "id": "106:006a7c",
   "jp": "航はそういうと去っていってしまった。\nとりあえず放課後は、赤池公園に行ってみよう\n……そう思った。",
-  "en": "And with that, Wataru was gone. I’d go to Akaike\nPark after school, then... or so I decided.",
+  "en": "And with that, Wataru was gone. Anyway, I decided\nI’d go to Akaike Park after school.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -362,7 +362,7 @@
  {
   "id": "106:0085fc",
   "jp": "羨ましい",
-  "en": "I envy you",
+  "en": "I’m jealous",
   "box": "choice"
  },
  {
@@ -466,7 +466,7 @@
  {
   "id": "106:009eec",
   "jp": "仕方ない……\n航のそばについていることにした。",
-  "en": "There was nothing else for it... I\ndecided to stay by Wataru’s side.",
+  "en": "I had no choice... I decided\nto stick around with Wataru.",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -861,7 +861,7 @@
  {
   "id": "106:00e588",
   "jp": "「俺は未だに心臓が落ち着かないよ。\n　まったく、お互い大変な目にあったね」",
-  "en": "“My heart still hasn’t settled down. Good grief,\nwe’ve both had a rough time of it, haven’t we?”",
+  "en": "“My heart still hasn’t settled down. Honestly, we’ve\nboth had a rough time of it, haven’t we?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1130,7 +1130,7 @@
  {
   "id": "106:011788",
   "jp": "「そうか……。\n　とにかく二人で手分けして探そう」",
-  "en": "“I see... Anyway, let’s split up and look for her.”",
+  "en": "“Oh... Look, let’s split up and look for her.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1186,7 +1186,7 @@
  {
   "id": "106:012de0",
   "jp": "誰も出ない。\nそう言えば、\n両親は今海外に転勤に行っている。",
-  "en": "Nobody answered. Come to think of it, our parents\nwere away, posted overseas.",
+  "en": "Nobody answered. Come to think of it, Mom and\nDad had been transferred overseas.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1494,7 +1494,7 @@
  {
   "id": "106:0169c8",
   "jp": "「僕はこの辺を捜すから、お前は他に\n　誄ちゃんが行きそうな所を当たってくれ」",
-  "en": "“I’ll search this area. You go and check anywhere\nelse Rui-chan is likely to be.”",
+  "en": "“I will search this area. Check anywhere else\nRui-chan is likely to be.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1508,7 +1508,7 @@
  {
   "id": "106:016ed8",
   "jp": "「あ、#Name[2]君」",
-  "en": "“Oh, hey, #Name[2]-kun!”",
+  "en": "“Oh, #Name[2]-kun...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -1529,7 +1529,7 @@
  {
   "id": "106:0173b8",
   "jp": "「心配だね。僕も心当たりを探すよ」",
-  "en": "“That’s worrying. I’ll go look\nanywhere I can think of, too.”",
+  "en": "“I’m really worried about her... I’ll go look\nanywhere I can think of, too.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -1578,14 +1578,14 @@
  {
   "id": "106:017d68",
   "jp": "「こっちは紙幣様なんだぞ！」",
-  "en": "“Cash is king, and we’ve got cash!”",
+  "en": "“The cash-tomer’s always right!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "106:017e24",
   "jp": "「何が紙幣様だ。\n　この食い逃げヤローめ！　性懲りも無く\n　ノコノコやってきやがって！」",
-  "en": "“Cash is king, my foot! You damn dine-and-dashers\nnever learn, do ya? Strollin’ back in here like\nnothin’ happened!”",
+  "en": "“What the hell’s a ‘cash-tomer’!? You damn\ndine-and-dashers never learn, do ya? Strollin’ back\nin here like nothin’ happened!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -1599,7 +1599,7 @@
  {
   "id": "106:01810c",
   "jp": "後ろでいつかの出来事が\n繰り返されている音がした。",
-  "en": "Behind me, I could hear the events of the other day\nrepeating themselves.",
+  "en": "From the sound of things behind me, it was the\nother day all over again.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1683,7 +1683,7 @@
  {
   "id": "106:019140",
   "jp": "「クソッ！　どこ行っちまったんだ。\n　どうしよう、一体どうしたらいいんだ？」",
-  "en": "“Damn it! Where’d she go? What do we do? What\nthe heck are we supposed to do?”",
+  "en": "“Damn it! Where’d she go? What do we do? What\nthe hell are we supposed to do?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1697,7 +1697,7 @@
  {
   "id": "106:01941c",
   "jp": "「な、何を不吉なこと言ってるんだよ。\n　そんな訳ねぇよ」",
-  "en": "“D-Dude, don’t say creepy stuff\nlike that. No way that’s it.”",
+  "en": "“W-What kind of awful thing is\nthat to say?! No way that’s it!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1718,7 +1718,7 @@
  {
   "id": "106:019890",
   "jp": "航は凄く落ち込んでいるようだ。",
-  "en": "Wataru seemed terribly down.",
+  "en": "Wataru looked completely crushed.",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1844,7 +1844,7 @@
  {
   "id": "106:01a814",
   "jp": "突然、後方から声をかけられ、\n#Name[2]は恐る恐る後ろを振り返った。",
-  "en": "At the sudden voice from behind, #Name[2] turned\naround in fear and trembling.",
+  "en": "At the sudden voice from behind,\n#Name[2] timidly turned around.",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1914,14 +1914,14 @@
  {
   "id": "106:01b644",
   "jp": "「君ね、今この街は普通じゃない状態なの」",
-  "en": "“Listen, honey. This town isn’t\nin a normal state right now.”",
+  "en": "“Listen, honey. There’s something very wrong with\nthis town right now.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "106:01b708",
   "jp": "「君だって妖魔の恐ろしさを身をもって\n　体験しているはずよ」",
-  "en": "“You’ve had a taste of how terrifying yoma can be\nyourself, haven’t you?”",
+  "en": "“You’ve seen for yourself how terrifying yoma can\nbe, haven’t you?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2054,14 +2054,14 @@
  {
   "id": "106:01d5f4",
   "jp": "アツシと鏡子に\n誄が居なくなった時の事を話した。",
-  "en": "I told Atsushi and Kyoko about\nthe day Rui disappeared.",
+  "en": "I told Atsushi and Kyoko what\nhappened when Rui disappeared.",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "106:01d7a8",
   "jp": "「なるほどな、それでいなくなった妹を\n　探してたってわけか……」",
-  "en": "“I get it. So you were out\nlookin’ for your missin’ sister...”",
+  "en": "“I get it. So you were out lookin’\nfor your missing sister...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2110,7 +2110,7 @@
  {
   "id": "106:01e1b8",
   "jp": "これから夜の神代町を\nアツシ、鏡子と探索することになった。",
-  "en": "And so I was to explore Kamiyo Town by night with\nAtsushi and Kyoko.",
+  "en": "And that was how I ended up exploring Kamiyo\nTown at night with Atsushi and Kyoko.",
   "box": "dialogue",
   "speaker": ""
  },

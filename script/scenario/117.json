@@ -99,14 +99,14 @@
  {
   "id": "117:005724",
   "jp": "「繋がった先が大正ってさ、\n　スゲー幸運じゃん」",
-  "en": "“Of all the places to get hooked up to, we got\nTaisho? Man, that’s crazy lucky!”",
+  "en": "“We get hooked up to the Taisho era, of all things?\nMan, that’s crazy lucky!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "117:00581c",
   "jp": "「いや、偶然で起きている訳じゃないんだ。\n　前と同じ現象が起きているからこそ、\n　繋がったのさ」",
-  "en": "“No, it isn’t happening by chance. We got connected\nprecisely because the same phenomenon as before is\nhappening again.”",
+  "en": "“No. It’s no coincidence. We got through precisely\nbecause the same thing’s happening again.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -330,7 +330,7 @@
  {
   "id": "117:008e04",
   "jp": "「この双子、命が惜しくないのかよ」",
-  "en": "“Don’t these twins value their lives?”",
+  "en": "“What, do these two have a death wish?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -421,7 +421,7 @@
  {
   "id": "117:00a524",
   "jp": "「貴様、またそんな事を……」",
-  "en": "“You wretch, still at that sort of thing...”",
+  "en": "“You wretch, at that sort of thing again...”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -442,7 +442,7 @@
  {
   "id": "117:00ad04",
   "jp": "「嫌！　伯爵なんて居なくなっちゃえ」",
-  "en": "“No! I wish you’d just go away, Count!”",
+  "en": "“No! I wish the Count would just go away!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -484,7 +484,7 @@
  {
   "id": "117:00b4b0",
   "jp": "「……。まさか、な」",
-  "en": "“... It couldn’t be...”",
+  "en": "“...It couldn’t be...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -694,14 +694,14 @@
  {
   "id": "117:00e24c",
   "jp": "「誰が戦うと言った？」",
-  "en": "“Who said anything about fighting?”",
+  "en": "“Who said I was going to fight?”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
  {
   "id": "117:00e4dc",
   "jp": "「え？」",
-  "en": "“Hm?”",
+  "en": "“What?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -736,7 +736,7 @@
  {
   "id": "117:00ee40",
   "jp": "「なんつー我がまま……」",
-  "en": "“Talk about spoiled...”",
+  "en": "“Talk about selfish...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -792,7 +792,7 @@
  {
   "id": "117:00f868",
   "jp": "「？　ファウストが求めるもの？」",
-  "en": "“? What Faust seeks?”",
+  "en": "“Wait... what Faust seeks?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -890,14 +890,14 @@
  {
   "id": "117:011188",
   "jp": "「！？　何が始まるんだ？」",
-  "en": "“!? What’s about to start?”",
+  "en": "“Whoa! What’s about to start?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "117:011350",
   "jp": "「この弓は天に届く光矢哉。\n　弓の名は”栄光（ヘラクレス）”\n　同記、カバラのホドを通じ、」",
-  "en": "“Lo, this bow is an arrow of light that reaches unto\nheaven. The name of the bow is ‘Heracles, the\nGlory.’ Through its like, the Hod of the Kabbalah,”",
+  "en": "“Lo, this bow is an arrow of light reaching unto\nheaven. Its name is ‘Heracles, the Glory.’ Through\nits namesake, Hod of the Kabbalah,”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1085,7 +1085,7 @@
  {
   "id": "117:014024",
   "jp": "「一度手にした金は払いたくないヨ！」",
-  "en": "“Money once in hand, not want to give back!”",
+  "en": "“Once I get money, I keep it!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1169,7 +1169,7 @@
  {
   "id": "117:015760",
   "jp": "「いや～、伯爵ぅ～」",
-  "en": "“Nooo! Counttt!”",
+  "en": "“Nooo! Count!!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1266,7 +1266,7 @@
  {
   "id": "117:016b48",
   "jp": "「とことん我がままだな……」",
-  "en": "“Spoiled to the bitter end...”",
+  "en": "“Selfish to the very core...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1759,7 +1759,7 @@
  {
   "id": "117:022ebc",
   "jp": "「お前今度殺す」",
-  "en": "“Next time, I kill you.”",
+  "en": "“Next time, I’m killing you.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1829,7 +1829,7 @@
  {
   "id": "117:024414",
   "jp": "「……店主の前に、まずお前らから\n　血祭りにあげてやる～」",
-  "en": "“...Before the boss man, you’re the first ones we’ll\nsacrifice in bloooood!”",
+  "en": "“...The boss man can wait. We’ll\ntear you guys to pieces fiiirst!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1878,7 +1878,7 @@
  {
   "id": "117:02506c",
   "jp": "二人の恨みがましい声がいつまでも\n聞こえていたような気がした……。",
-  "en": "It felt as if we could hear those two reproachful\nvoices for a long, long time...",
+  "en": "It felt as if we could hear their resentful voices for\na long, long time...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1906,7 +1906,7 @@
  {
   "id": "117:025854",
   "jp": "「それはナイアルね…」",
-  "en": "“That one is a yes, yes... no.”",
+  "en": "“No level for us. Big no, yes, yes...”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2011,21 +2011,21 @@
  {
   "id": "117:0271cc",
   "jp": "「何しに来たアル。\n　次無駄に来たら妖魔みたいに\n　退治するアルよ」",
-  "en": "“Why you come here? Next time you come for\nnothing, we hunt you down like yoma, yes, yes!”",
+  "en": "“Why you come here? Next time you come for\nnothing, we wipe you out like yoma, yes, yes!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "117:027304",
   "jp": "「妖魔退治するアルよ」",
-  "en": "“Hunt down like yoma, yes, yes!”",
+  "en": "“Wipe out like yoma, yes, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "117:027714",
   "jp": "「おぉ！　お前ら」",
-  "en": "“Hey! It’s you lot!”",
+  "en": "“Hey! It’s you guys!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -2074,7 +2074,7 @@
  {
   "id": "117:028268",
   "jp": "「そうかい、そうかい。まぁウチも、\n　ミチルとカケルに抜けられた時は、\n　正直どうしようかと思ったけど」",
-  "en": "“That so? That so? Well, when Michiru\nand Kakeru up and quit on me, I honestly\ndidn’t know what I was gonna do.”",
+  "en": "“That so? That so? Well, when I\nlost Michiru and Kakeru, I honestly\ndidn’t know what I was gonna do.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -2172,7 +2172,7 @@
  {
   "id": "117:029c70",
   "jp": "「タコ……」",
-  "en": "“Octopus...”",
+  "en": "“Octopus-head...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2760,14 +2760,14 @@
  {
   "id": "117:032da4",
   "jp": "「#Name[2]君！\n　今、神代町はどうなっているんだろうね」",
-  "en": "“#Name[2]-kun! I wonder what’s going on in Kamiyo\nTown right nowww.”",
+  "en": "“#Name[2]-kun! I wonder what’s going on in Kamiyo\nTown right now.”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
  {
   "id": "117:032ea8",
   "jp": "「僕、変なものに追いかけられて、\n　食べられそうになって……」",
-  "en": "“Some weird things were chasing me, and they\nalmost ate me uppp...”",
+  "en": "“Some weird things were chasing me, and they\nalmost ate me up...”",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -3054,14 +3054,14 @@
  {
   "id": "117:0368b0",
   "jp": "「#Name[1]、生きてたのか！\n　良かった」",
-  "en": "“#Name[1], you were alive! Thank goodness.”",
+  "en": "“#Name[1], you’re alive! Thank goodness.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
  {
   "id": "117:0369a4",
   "jp": "「もう、生きて君に会えるとは\n　思っていなかった」",
-  "en": "“I no longer believed I would\never see you alive again.”",
+  "en": "“I never thought I’d live to see you again.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -3131,7 +3131,7 @@
  {
   "id": "117:037b98",
   "jp": "「そうだな、俺らの世界を滅茶苦茶にした\n　奴らだものな……」",
-  "en": "“True. They’re the ones who turned our world\nupside down...”",
+  "en": "“True. They’re the ones who wrecked our world...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -3166,7 +3166,7 @@
  {
   "id": "117:038124",
   "jp": "名残惜しいがいつまでも\nここにいるわけにはいかない……",
-  "en": "I was sorry to part, but we\ncouldn’t stay here forever...",
+  "en": "I hated to leave, but we\ncouldn’t stay here forever...",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -3313,7 +3313,7 @@
  {
   "id": "117:039d4c",
   "jp": "「親しい人を殺された……\n　#Name[2]が一番辛いんだよ」",
-  "en": "“He had people close to him murdered... #Name[2]’s\nthe one hurting the most.”",
+  "en": "“Two people he loved were murdered... #Name[2]’s\nthe one hurting the most.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -3355,14 +3355,14 @@
  {
   "id": "117:03aa00",
   "jp": "「アツシも貴方の気持ちが全く\n　分からないわけじゃないの。\n　許してあげて」",
-  "en": "“It’s not that Atsushi doesn’t understand how you\nfeel at all. Please forgive him.”",
+  "en": "“Atsushi does know a little of what you’re going\nthrough. Please forgive him.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "117:03ac00",
   "jp": "「鏡子、余計な事は言うんじゃねぇ」",
-  "en": "“Kyoko, keep your nose out of it.”",
+  "en": "“Kyoko, don’t go runnin’ your mouth.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3383,7 +3383,7 @@
  {
   "id": "117:03b034",
   "jp": "「あぁ、この怒りは全部アイツに\n　ぶつけるしか、もう、ないんだよ」",
-  "en": "“Yeah. There’s nothing left to do now but take all\nthis anger out on him.”",
+  "en": "“Yeah. All we can do now is take that anger out on\nthe guy who did this.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -3467,7 +3467,7 @@
  {
   "id": "117:03c308",
   "jp": "「伯爵～、俺もうダメ。疲れた、死にそう」",
-  "en": "“Counttt, I’m done for. I’m beat. I’m gonna die.”",
+  "en": "“Count... I’m done for. I’m beat. I’m gonna die.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3481,21 +3481,21 @@
  {
   "id": "117:03c7c0",
   "jp": "「いっそ、一思いに……」",
-  "en": "“Then let’s put him out of his misery...”",
+  "en": "“Then let’s be merciful and just...”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "117:03c874",
   "jp": "「殺（ころ）……」",
-  "en": "“Kill hi...”",
+  "en": "“Kill...”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "117:03ca90",
   "jp": "「おい、何どさくさに紛れて、\n　人を縊ろうとしてんだよ。俺は、伯爵に\n　魔法の薬でも出してくれって言ってんだよ」",
-  "en": "“Hey, don’t go stranglin’ people in the\nconfusion! I’m sayin’ I want the Count\nto whip us up some magic potion.”",
+  "en": "“Hey! You think I wouldn’t notice\nyou tryin’ to strangle me!? I’m askin’\nthe Count for a magic potion here!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3598,7 +3598,7 @@
  {
   "id": "117:03e37c",
   "jp": "「あり……が……。\n　って何コレ……\n　明らかに人が飲むもんじゃないでしょう」",
-  "en": "“Tha... nks... Wait, what is this stuff...? This is so\nnot somethin’ people are supposed to drink.”",
+  "en": "“Tha... nks... Wait, what is this stuff...? This is\nclearly not somethin’ people are supposed to drink.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3626,7 +3626,7 @@
  {
   "id": "117:03e8a0",
   "jp": "「逝くって。うぉぉい？！\n　結果判ってんじゃないですか！」",
-  "en": "“The next world? Whoa, hey?! You already know\nhow it’s gonna turn out!”",
+  "en": "“The next world? Whoa, hey!? You already know\nhow it’s gonna turn out!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -3829,7 +3829,7 @@
  {
   "id": "117:041e34",
   "jp": "「やっと来たか……、じゃねぇ。\n　ヘラクレスで俺を打ち抜こうと\n　しやがったろ？」",
-  "en": "“‘So you are here at last,’ my foot.\nYou were trying to shoot me clean\nthrough with Heracles, weren’t you?”",
+  "en": "“‘So you are here at last,’ my ass.\nYou were trying to shoot me clean\nthrough with Heracles, weren’t you?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -3955,7 +3955,7 @@
  {
   "id": "117:043e20",
   "jp": "「ちっ。ムダな手間をかけさせやがって」",
-  "en": "“Tch. To put me to such needless trouble.”",
+  "en": "“Tch. All that needless trouble, damn him.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -3969,7 +3969,7 @@
  {
   "id": "117:044110",
   "jp": "「はじめまして、だよな。\n　俺の名前は宝生。ヨロシク！」",
-  "en": "“We haven’t met before, right? The name’s Hosho.\nGood to know you!”",
+  "en": "“We haven’t met before, right? The name’s Hosho.\nGood to meet you!”",
   "box": "dialogue",
   "speaker": "妖魔狩人"
  },
@@ -3990,7 +3990,7 @@
  {
   "id": "117:044608",
   "jp": "「妖魔狩人とか、厳ついあだ名がついて\n　いるが、コイツらとは違う真っ当な人間だ」",
-  "en": "“They’ve hung a scary nickname like Yoma Hunter\non me, but unlike this bunch, I’m a decent,\nupstanding human being.”",
+  "en": "“They’ve saddled me with a scary nickname like\nYoma Hunter, but unlike this bunch, I’m a perfectly\nnormal human being.”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -4060,7 +4060,7 @@
  {
   "id": "117:0458b8",
   "jp": "「コッチは外へ出られなくて\n　難儀しているのに、二人してホイホイ\n　こっちに来ないで下さいよ」",
-  "en": "“We’re havin’ a hell of a time ’cause we can’t get\nout, so don’t you two go waltzin’ right on in here.”",
+  "en": "“Don’t you two go waltzin’ right on\nin here when we’re havin’ a hell of\na time ’cause we can’t get out!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -4081,7 +4081,7 @@
  {
   "id": "117:045fd4",
   "jp": "「ファウスト！\n　ファウストにあったんっスか？」",
-  "en": "“Faust! You met Faust, sir?”",
+  "en": "“Faust! You actually met Faust?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -4193,7 +4193,7 @@
  {
   "id": "117:0477e0",
   "jp": "「さて、ではこの辺りでご飯にしようと\n　思うんだけど、いいかな？」",
-  "en": "“Well then, I’m thinking we have a meal around\nhere. That all right with you?”",
+  "en": "“Well then, I’m thinking we grab a bite around\nhere. That all right with you?”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -4312,7 +4312,7 @@
  {
   "id": "117:049000",
   "jp": "妖魔狩人は色んな意味で一般人には\nなれないようである……",
-  "en": "It seemed that, in all sorts of ways, no ordinary\nperson could ever become the Yoma Hunter...",
+  "en": "I guess the Yoma Hunter could never be an ordinary\nguy, for more reasons than one...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4333,7 +4333,7 @@
  {
   "id": "117:049bb8",
   "jp": "「ハッハァ！\n　戦い甲斐があるじゃないかっ！」",
-  "en": "“Ha-haa! Now this is worth fighting for!”",
+  "en": "“Ha-haa! Now this is a fight worth having!”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -4492,7 +4492,7 @@
  {
   "id": "117:04c198",
   "jp": "ジリジリと妖魔と睨みあう……",
-  "en": "Inch by inch, we and the yoma\nstared each other down...",
+  "en": "The tension mounted as we and the yoma stared\neach other down...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4590,7 +4590,7 @@
  {
   "id": "117:04d014",
   "jp": "そして同時に駆ける！圧倒的なスピード……\n長年コンビを組んでいる二人にしかできない、\nぴたりと息の合った戦い。",
-  "en": "Then they broke into a run as one! Overwhelming\nspeed... A perfectly synchronized way of fighting,\npossible only for two longtime partners.",
+  "en": "Then they took off together! They were so fast...\nOnly years of fighting side by side could have put\nthem so perfectly in sync.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4604,7 +4604,7 @@
  {
   "id": "117:04d2d4",
   "jp": "二人が如何にも楽しそうに戦うのに対し、\nマドカは静かだ。",
-  "en": "While those two seemed to be having the time of\ntheir lives, Madoka fought in silence.",
+  "en": "While those two seemed to be having the time of\ntheir lives, Madoka was eerily quiet.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4639,7 +4639,7 @@
  {
   "id": "117:04d6ec",
   "jp": "その拳が当たるすれすれでひらりと……\n消える。妖魔の腕は、空を切り、そして……",
-  "en": "and just as its fist was about to graze him, he\nlightly... vanished. The yoma’s arm cut through\nempty air, and then...",
+  "en": "and a hair’s breadth from the yoma’s fist, he\nslipped away... vanished. The yoma’s arm cut\nthrough empty air, and then...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4667,14 +4667,14 @@
  {
   "id": "117:04d9f4",
   "jp": "至近距離で絶えた妖魔の\n返り血をペロリと舐め、\n陰惨に笑う……。",
-  "en": "He licked away the blood of the yoma that had died\nright before him, and gave a gruesome smile...",
+  "en": "He flicked his tongue out to lick up the\nblood that had spattered him as the\nyoma died, and smiled gruesomely...",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "117:04dd98",
   "jp": "宝生の戦い方は圧倒的で、完璧だ。\n一部の隙もなく、芸術的ですらある。",
-  "en": "Hosho’s way of fighting was\noverwhelming, and perfect. There was not\na single opening in it. It was even artistic.",
+  "en": "Hosho was unstoppable. He never left\na single opening. Watching him fight\nwas like watching a work of art.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4702,7 +4702,7 @@
  {
   "id": "117:04e12c",
   "jp": "これが、妖魔狩人……。\n一部の狂いもない劇に妖魔はただただ\n命を散らす……",
-  "en": "So this was the Yoma Hunter... In a\nplay without the slightest slip, the\nyoma could only scatter their lives...",
+  "en": "So this was the Yoma Hunter... In a play without\nthe slightest slip, the yoma could only perish...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4716,7 +4716,7 @@
  {
   "id": "117:04e424",
   "jp": "「若いもんねぇ～、\n　まだまだ暴れたりないでしょ！」",
-  "en": "“You’re young, after aaall. You haven’t had nearly\nenough of a rampage yet!”",
+  "en": "“You’re young, after aaall. You haven’t cut loose\nnearly enough yet!”",
   "box": "dialogue",
   "speaker": "宝生"
  },
@@ -4730,14 +4730,14 @@
  {
   "id": "117:04e57c",
   "jp": "自分では人間だと言っていたが、\n十分人間離れをしている……\n向こうから鏡子の呆れた声が聞こえてきた。",
-  "en": "He’d said he was a human being, but he was a long\nway from human... From over yonder, I heard\nKyoko’s exasperated voice.",
+  "en": "He’d said he was a human being, but he was a long\nway from human... From over there, I heard\nKyoko’s exasperated voice.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "117:04e944",
   "jp": "対してミチルとカケルの戦いは稚拙で\n危なっかしい。……ように見えるが、\nその実二人は余裕の表情。",
-  "en": "Michiru and Kakeru, on the other hand, fought\nclumsily and dangerously. ...Or so it looked, but in\ntruth, both faces were perfectly at ease.",
+  "en": "Michiru and Kakeru, on the other hand, looked so\nclumsy I was afraid they’d get hurt... Then I saw\ntheir faces. They were both perfectly at ease.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4849,7 +4849,7 @@
  {
   "id": "117:04fbf8",
   "jp": "「カケルに何すんだッ！！！！」",
-  "en": "“What are you doing to Kakeru!!!!”",
+  "en": "“What do you think you’re doing to Kakeru!!!!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -5467,7 +5467,7 @@
  {
   "id": "117:05cbf4",
   "jp": "「ファウスト……、\n　せめて伯爵がいてくだされば\n　いいのだけど……」",
-  "en": "“Faust... If only the Count were here, at least...”",
+  "en": "“If only Faust... or at least the Count were here...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },

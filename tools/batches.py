@@ -160,9 +160,9 @@ def pixels(text, scale=1.0):
 def typeset(text):
     """Curly quotes and the font's dash from plain ASCII typing."""
     text = re.sub(r" *---? *", "\u2014", text)
-    text = re.sub(r"(^|[\s(\u2014\u2018]|\d\.\d\]|#n)\"", "\\1\u201c", text).replace('"', "\u201d")
-    text = re.sub(r"(^|[\s(\u2014\u201c]|\u201c\.\.\.|#n)'(?!(?:em|til|cause|round|bout|tis|twas|kay|s|n)\b)", "\\1\u2018", text,
-                  flags=re.I)
+    text = re.sub(r"(^|[\s(\u2014\u2018]|\d\.\d\]|#n)\"(?=\S)", "\\1\u201c", text).replace('"', "\u201d")
+    clipped = "em|til|cause|round|bout|tis|twas|kay|s|n|course|scuse|specially"
+    text = re.sub(rf"(^|[\s(\u2014\u201c]|\u201c\.\.\.|#n)'(?!(?:{clipped})\b)", "\\1\u2018", text, flags=re.I)
     return text.replace("'", "\u2019")
 
 

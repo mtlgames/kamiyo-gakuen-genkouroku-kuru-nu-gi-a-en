@@ -43,7 +43,7 @@
  {
   "id": "108:004c5c",
   "jp": "何かが起こる前兆＿＿。\n誰しもにそう予感させる\n危険が、神代町を支配していた。",
-  "en": "It was an omen that something was about to\nhappen—A danger that anyone could sense held\nKamiyo Town in its grip.",
+  "en": "It was an omen that something was about to\nhappen... A danger that anyone could sense held\nKamiyo Town in its grip.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -57,7 +57,7 @@
  {
   "id": "108:004ef0",
   "jp": "（何か、とてつもない事が起きる前兆……\n　みたいだ。こりゃあ、思っていた以上に\n　ヤバそうだ……）",
-  "en": "(It’s like an omen... Something tremendous is about\nto happen. This looks even worse than I thought...)",
+  "en": "(Feels like an omen that something huge is about to\nhappen... This looks even worse than I thought...)",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -120,7 +120,7 @@
  {
   "id": "108:005c70",
   "jp": "「突然に力が備わったのよ。\n　……それも私たちとは違った力」",
-  "en": "“He came into power all of a sudden, you see.\n...And it’s a different power from ours.”",
+  "en": "“He suddenly gained a power, you see. ...And it’s a\ndifferent power from ours.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -197,7 +197,7 @@
  {
   "id": "108:006da8",
   "jp": "「冗談！　生き残れたらラッキーよね」",
-  "en": "“You must be joking! We’ll be\nlucky to get out of this alive.”",
+  "en": "“You must be joking! I’d be lucky to survive that!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -218,7 +218,7 @@
  {
   "id": "108:007138",
   "jp": "「その現場の痕跡を辿ると常に瘴気が\n　残っている。しかも、起こるのは\n　もともと”力”の強い場所ばかり」",
-  "en": "“Whenever we trace the scene, there’s miasma left\nbehind. And it only happens in places where the\n‘power’ was always strong.”",
+  "en": "“Whenever we follow the traces from a scene,\nmiasma’s always left behind. And it only happens in\nplaces where ‘power’ is already strong.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -421,7 +421,7 @@
  {
   "id": "108:00a748",
   "jp": "何だ、この光は？禍々しい気配は？\nそれに立ち向かう”力”……\nこの見知った力は……？",
-  "en": "What was this light? This sinister presence?\nAnd the “power” standing against it...\nWasn’t that a power they knew...?",
+  "en": "What was this light? This sinister\npresence? The “power” standing against\nit... Why did it feel so familiar...?",
   "box": "dialogue",
   "speaker": ""
  },
@@ -498,7 +498,7 @@
  {
   "id": "108:00b3a4",
   "jp": "例えどんなに不吉であろうと。\nどんな予感があろうとも。\n行かなくてはならない。",
-  "en": "No matter how ill-omened it was. No matter what\nthey foresaw. They had to go.",
+  "en": "No matter how ill-omened it was. No matter what\nforeboding they felt. They had to go.",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -546,7 +546,7 @@
  {
   "id": "108:00bd1c",
   "jp": "「一体、中で何があった？」",
-  "en": "“What the hell happened in there?”",
+  "en": "“Just what happened in there?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -623,7 +623,7 @@
  {
   "id": "108:00d0dc",
   "jp": "「あぁ、なんて惨い事を」",
-  "en": "“Yeah. What a cruel thing to do.”",
+  "en": "“God... What have they done to him?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -665,7 +665,7 @@
  {
   "id": "108:00da28",
   "jp": "「俺は、俺は一体、何のためにトウキョウ\n　まできたんだ！　クソッ、こんな事態を\n　防ぐために来たんじゃないか！」",
-  "en": "“What the hell did I come all the way to Tokyo for!?\nDamn it, I came here to stop somethin’ like this\nfrom happenin’!”",
+  "en": "“I... What the hell did I come all the way to Tokyo\nfor!? Damn it, I came here to stop somethin’ like\nthis from happenin’!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -693,7 +693,7 @@
  {
   "id": "108:00deb4",
   "jp": "「でも……あたしのせいで……\n　あたしがもっと早くに気付いてたら……」",
-  "en": "“But... it’s because of me... If\nonly I’d realized it sooner...”",
+  "en": "“But... it’s all my fault... If\nonly I’d realized sooner...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -749,7 +749,7 @@
  {
   "id": "108:00e9b0",
   "jp": "「大体お前達は\n　こいつを仲間とし行動していたんだろう」",
-  "en": "“Anyway, you two were treating him as one of your\nown, weren’t you?”",
+  "en": "“Besides, you two were already working with him as\nan ally, weren’t you?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -791,7 +791,7 @@
  {
   "id": "108:00f1b4",
   "jp": "「でも……でも、悔しいわ」",
-  "en": "“But still... still, it hurts.”",
+  "en": "“But... but I still can’t stand it!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -924,7 +924,7 @@
  {
   "id": "108:010d90",
   "jp": "「隠れたわ。月が完全に隠れてしまった」",
-  "en": "“It’s hidden. The moon is completely hidden.”",
+  "en": "“It’s gone. The moon is completely blotted out.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -987,14 +987,14 @@
  {
   "id": "108:012194",
   "jp": "適当な場所に身を隠した……。",
-  "en": "They hid themselves in a suitable spot...",
+  "en": "They hid in the first spot they could find...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "108:0122fc",
   "jp": "「ち、鈍った体にはちっとキツイな」",
-  "en": "“Tch. That was a bit much\nfor a body as rusty as mine.”",
+  "en": "“Tch. I’m rusty. That took a lot out of me.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1162,7 +1162,7 @@
  {
   "id": "108:014420",
   "jp": "「今腕に見えているものは妖魔だ」",
-  "en": "“What you’re seeing there, on his arm, is a yoma.”",
+  "en": "“What looks like his arm right now is a yoma.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1253,14 +1253,14 @@
  {
   "id": "108:0156b0",
   "jp": "「そして、その失くした右手の代わりに、\n　そのマレブランケが移植されている。今に\n　腕だけじゃなく魂まで持っていかれるぞ」",
-  "en": "“And in place of his lost hand, he’s been grafted\nwith that Malebranche. Soon it’ll take not just his\narm, but his soul.”",
+  "en": "“The Malebranche have been grafted onto him in\nplace of his missing right hand. Soon they’ll take\nhis arm, and his soul with it.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "108:015820",
   "jp": "「悪趣味な事しやがるぜ……」",
-  "en": "“Whoever did this is one sick bastard...”",
+  "en": "“That sick bastard...”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1385,7 +1385,7 @@
  {
   "id": "108:017284",
   "jp": "「初めからいるの～」",
-  "en": "“We’re here from the start!”",
+  "en": "“We’ve been here from the start!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1427,21 +1427,21 @@
  {
   "id": "108:017b84",
   "jp": "「おい、双子！　何しに来やがった？」",
-  "en": "“Hey, twins! What did you come here for?”",
+  "en": "“Hey, twins! What the hell are you doing here?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
  {
   "id": "108:017d00",
   "jp": "「ソレ、アタシ達なら何とかできる」",
-  "en": "“That thing there. We can do something about it.”",
+  "en": "“That thing there? We can handle it!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "108:017e78",
   "jp": "「できるの！」",
-  "en": "“About it!”",
+  "en": "“Handle it!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -1815,21 +1815,21 @@
  {
   "id": "108:01df68",
   "jp": "「……こんなもんか」",
-  "en": "“...Guess it’ll do.”",
+  "en": "“...So that’s all?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "108:01e018",
   "jp": "「……もんか」",
-  "en": "“...It’ll do.”",
+  "en": "“...That’s all?”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "108:01e230",
   "jp": "（可哀相なものを見る目で見てきやがる……）",
-  "en": "(They’re looking at me like I’m something pitiful...)",
+  "en": "(The nerve of those two, looking at me with pity...)",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2004,7 +2004,7 @@
  {
   "id": "108:020d30",
   "jp": "「凄いぞ！　凄い恨みだぞ」",
-  "en": "“Wowee! This is one wowee of a grudge!”",
+  "en": "“Whoa! That’s one huge grudge!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2032,7 +2032,7 @@
  {
   "id": "108:0210c8",
   "jp": "「抑えられない」",
-  "en": "“Can’t hold it down!”",
+  "en": "“Can’t hold it back!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2053,7 +2053,7 @@
  {
   "id": "108:02176c",
   "jp": "「謝らないよ。これ、想定外。\n　こんなに面倒くさい事になるって、\n　聞いてないもん！」",
-  "en": "“Not saying sorry. This is out of our plan. Nobody\ntold us it’d be such a pain!”",
+  "en": "“Not saying sorry. This wasn’t in the plan. It’s way\ntoo much trouble, and nobody told us!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2074,28 +2074,28 @@
  {
   "id": "108:021d1c",
   "jp": "「話が違うじゃねぇかっ」",
-  "en": "“That ain’t what you promised!”",
+  "en": "“This ain’t what I signed up for!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "108:022048",
   "jp": "「それはこっちの台詞。泣き言を言うな。\n　もっと辛いのはコイツ」",
-  "en": "“That’s our line. Quit your whining.\nThis one’s got it way worse.”",
+  "en": "“That’s our line. Quit your whining.\nThis guy’s got it way worse.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "108:022150",
   "jp": "「力が大きすぎて、これ、\n　コイツの内面を喰らい尽くそうとしてる。\n　コイツは戦っている、内部で強大な力と」",
-  "en": "“The power’s too big. It’s trying to eat this one up\nfrom the inside. He’s fighting, inside, against a\nsuper strong power.”",
+  "en": "“The power’s too big. It’s trying to eat him up from\nthe inside. He’s fighting an immense force in there.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
  {
   "id": "108:0222b4",
   "jp": "「アタシたちは、コイツをサポートする」",
-  "en": "“We’ll back this one up.”",
+  "en": "“We’ll back him up.”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2143,7 +2143,7 @@
  {
   "id": "108:0233c0",
   "jp": "#Name[2]の意識は再び深淵へと堕ちていた。\n右手が激しく脈打ち、焼け付く様に熱を帯び\nている。その度に激痛が体を走った。",
-  "en": "#Name[2]’s mind had fallen into the abyss once\nmore. The right hand throbbed and burned, and\nevery pulse sent agony through the body.",
+  "en": "#Name[2]’s mind had fallen into the abyss once\nmore. His right hand throbbed and burned, and\nevery pulse sent agony through his body.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2213,7 +2213,7 @@
  {
   "id": "108:023c3c",
   "jp": "誰かの声が、君を導く。\n倒さなくてはならない。",
-  "en": "Someone’s voice was guiding\nyou. It had to be defeated.",
+  "en": "Someone’s voice was guiding you. You had to\ndefeat the thing before you.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2234,7 +2234,7 @@
  {
   "id": "108:023e80",
   "jp": "血よりも赤い赤。\nそれは君を威嚇し、猛々しく咆哮する。",
-  "en": "A red redder than blood. It roared ferociously,\ndaring you to come near.",
+  "en": "A red redder than blood. Menacing\nyou, it let out a ferocious roar.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2255,7 +2255,7 @@
  {
   "id": "108:02462c",
   "jp": "　#Name[2]はマレブランケ\n「真っ赤になって怒る者」ルビカンテの\n　力を掌握した。",
-  "en": " #Name[2] had mastered the power\nof Rubicante, ‘the One Who Rages Red’\nof the Malebranche.",
+  "en": " #Name[2] mastered the power\nof Rubicante, ‘the One Who Rages Red’\nof the Malebranche.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2436,7 +2436,7 @@
  {
   "id": "108:026950",
   "jp": "「すげぇ大きな力を手に入れた！」",
-  "en": "“You got yourself one wowee of a big power!”",
+  "en": "“You got yourself one heck of a huge power!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2471,14 +2471,14 @@
  {
   "id": "108:026c48",
   "jp": "朧気ながら#Name[2]は、\n会話の内容を覚えている。意識を失っている\n間も耳は会話を聞いていたらしい。",
-  "en": "Dimly, #Name[2] could recall what had been said.\nEven while unconscious, it seemed, those ears had\ngone on listening.",
+  "en": "Dimly, #Name[2] remembered what\nthey’d said. He must have heard them\ntalking even while he was unconscious.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "108:026d44",
   "jp": "九藤に切られた右手は、\n黒く、毒々しい色をしているが、\nどうにか、以前と同じように動くようだ。",
-  "en": "The right hand, the one Kudo had cut off, was a\nvenomous black, but somehow it seemed to move\njust as it used to.",
+  "en": "Where Kudo had cut off his right hand, he now had\na venomous black one. Somehow, it seemed to\nmove just as his old hand had.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2609,7 +2609,7 @@
  {
   "id": "108:0285f8",
   "jp": "「すまなかった」",
-  "en": "“I’m sorry, man.”",
+  "en": "“I’m sorry.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2707,14 +2707,14 @@
  {
   "id": "108:029dac",
   "jp": "「あたしのも……」",
-  "en": "“Neither does mine...”",
+  "en": "“Mine neither...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
  {
   "id": "108:029f14",
   "jp": "「……こんな所業が出来るのは他にいない……\n　ファウストだ」",
-  "en": "“...Only one man could pull\noff a stunt like this... Faust.”",
+  "en": "“...Only one man could pull\noff a feat like this... Faust.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2798,14 +2798,14 @@
  {
   "id": "108:02b0d4",
   "jp": "「しょうがないわね、\n　他にアテなんてありませんものね」",
-  "en": "“Oh, well, what can you do? It’s not as if we have\nanywhere else to be.”",
+  "en": "“Oh, I suppose it can’t be helped. We don’t have\nany other leads, do we?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
  {
   "id": "108:02b1d4",
   "jp": "「ね」",
-  "en": "“To be.”",
+  "en": "“Do we?”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2875,7 +2875,7 @@
  {
   "id": "108:02c5c8",
   "jp": "メニュ－画面で方向キーの右を入力すると、\nメンバーの左端にアイコンが表示されます。",
-  "en": "On the menu screen, press the right\ndirectional button, and an icon will\nappear at the left edge of the members.",
+  "en": "On the menu screen, press the right\ndirectional button, and an icon will\nappear to the left of the party members.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2889,7 +2889,7 @@
  {
   "id": "108:02c818",
   "jp": "その後、使用するキャラクターにカーソルを\n合わせ、○ボタンで決定して下さい。黄色で\n選択されたメンバーと位置を変更します。",
-  "en": "Next, move the cursor to the character to use and\npress the ○ button. The two will trade places, the\nfirst one shown in yellow.",
+  "en": "Next, move the cursor to the character you want to\nuse and press the ○ button to swap them with the\nmember highlighted in yellow.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3043,7 +3043,7 @@
  {
   "id": "108:030410",
   "jp": "「活きのいい死体を１つお願いします」",
-  "en": "“One nice fresh corpse, please.”",
+  "en": "“One corpse, please. A nice lively one!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -3085,7 +3085,7 @@
  {
   "id": "108:030cc0",
   "jp": "「返せ！バカ！」とミチルとカケルの罵声\n　が聞こえる。",
-  "en": "“Give it back! Stupid!” came the\njeers of Michiru and Kakeru.",
+  "en": "“Give it back! Stupid!” came the angry shouts of\nMichiru and Kakeru.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3307,7 +3307,7 @@
  {
   "id": "108:034420",
   "jp": "「通称「ムコウ島君」。\n　死んで彼岸にいるから、\n　この名前が付いたんだろうね」",
-  "en": "“They call me ‘Mukojima-kun.’\n‘Muko’ as in ‘over yonder,’ I guess,\nsince I’m dead and on the far shore.”",
+  "en": "“They call me ‘Mukojima-kun.’ ‘Muko’ means ‘the\nother side.’ Guess I got the name ’cause I’m dead\nand that’s where I am.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },

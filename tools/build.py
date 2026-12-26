@@ -37,7 +37,8 @@ def read_script():
 
 def files(edit=True, docs=None):
     """{disc path: new bytes} for everything the build writes. docs: text entries (default: script/)."""
-    import textio  # it imports this module
+    import gfx  # these import this module
+    import textio
     executable = disc.read(ORIGINAL, EXECUTABLE)
     archives = {name: uni2.unpack(disc.read(ORIGINAL, f"/UNION/{name}.UNI")) for name in ARCHIVES}
     new = {}
@@ -45,6 +46,10 @@ def files(edit=True, docs=None):
         text = {"ELF": executable, **{f"{name}/{ident}": data for name in textio.ARCHIVES
                                       for ident, data in archives[name]}}
         new = textio.insert(text, docs or read_script(), english_engine=True)
+        images = {f"{name}_{ident:05d}": data for name in ("ETC", "BACK") for ident, data in archives[name]}
+        for name, data in gfx.redraw_all(images.get).items():
+            archive, ident = name.split("_")
+            new[f"{archive}/{int(ident)}"] = data
     out = {EXECUTABLE: new.get("ELF", executable)}
     for name, items in archives.items():
         out[f"/UNION/{name}.UNI"] = uni2.pack([(ident, new.get(f"{name}/{ident}", data)) for ident, data in items])
@@ -54,7 +59,11 @@ def files(edit=True, docs=None):
 def build(out, edit=True, docs=None):
     check_rom.check()
     out.parent.mkdir(parents=True, exist_ok=True)
-    moved = disc.patch(ORIGINAL, out, files(edit, docs))
+    new = files(edit, docs)
+    if edit:
+        import movies  # imports this module
+        new |= movies.movies()  # kept in build/movies; the first time takes minutes
+    moved = disc.patch(ORIGINAL, out, new)
     for path, lba in moved.items():
         print(f"moved {path} to sector {lba}")
     return out

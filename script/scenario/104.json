@@ -100,7 +100,7 @@
  {
   "id": "104:006cc8",
   "jp": "「昼間食べたからなぁ」",
-  "en": "“We did eat there at lunch, though.”",
+  "en": "“We already ate there this afternoon, though.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -212,14 +212,14 @@
  {
   "id": "104:008f14",
   "jp": "神代町を代表する味、中華料理店 吃吃は、\n全国のラーメン通やグルメ雑誌で\n掲載されるなどの有名店で、",
-  "en": "Kitsukitsu, the Chinese restaurant whose flavor\nstood for all of Kamiyo Town, was famous with\nramen buffs and food magazines nationwide.",
+  "en": "Kamiyo Town’s signature Chinese restaurant,\nKitsukitsu, was well known among ramen buffs and\nfeatured in food magazines nationwide.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "104:00900c",
   "jp": "部活帰りの学生や\nサラリーマンでいつも列が出来ている。",
-  "en": "There was always a line of students on their way\nhome from clubs and businessmen.",
+  "en": "There was always a line of office workers and\nstudents heading home after club practice.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -247,14 +247,14 @@
  {
   "id": "104:0094dc",
   "jp": "神代町を代表する味、中華料理店　吃吃は、\n全国のラーメン通やグルメ雑誌で掲載される\n程の有名店で、",
-  "en": "Kitsukitsu, the Chinese restaurant whose flavor\nstood for all of Kamiyo Town, was famous with\nramen buffs and food magazines nationwide.",
+  "en": "Kamiyo Town’s signature Chinese restaurant,\nKitsukitsu, was well known among ramen buffs and\nfeatured in food magazines nationwide.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
  {
   "id": "104:0095d8",
   "jp": "部活帰りの学生や\nサラリーマンでいつも列が出来ている。",
-  "en": "There was always a line of students on their way\nhome from clubs and businessmen.",
+  "en": "There was always a line of office workers and\nstudents heading home after club practice.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -468,7 +468,7 @@
  {
   "id": "104:00c64c",
   "jp": "「このクソガキ！　俺のラーメン食って\n　おきながら金を払わねぇとは」",
-  "en": "“You damn brat! You eat my\nramen and then don’t pay up!?”",
+  "en": "“You damn brats! You eat my\nramen and then don’t pay up!?”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -643,7 +643,7 @@
  {
   "id": "104:00ed38",
   "jp": "一連の流れを見ていた店主が、\n情けない顔でコチラを見ている。",
-  "en": "The owner, who had watched the whole thing, was\nlooking at us with a pitiful expression.",
+  "en": "The owner, who had watched the whole thing, was\ngiving us a pitying look.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -685,14 +685,14 @@
  {
   "id": "104:00f62c",
   "jp": "「逃走！　逃走！」",
-  "en": "“Away! Away!”",
+  "en": "“Retreat! Retreat!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "104:00f72c",
   "jp": "双子は猛烈な勢いで目の前を逃げて行く。\nその後を店主がこれまた凄い勢いで\n追いかけていった。",
-  "en": "The twins tore away right past our eyes. The owner\nwent charging after them, every bit as fast.",
+  "en": "The twins tore right past us. The owner went\ncharging after them, every bit as fast.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -747,7 +747,7 @@
  {
   "id": "104:010630",
   "jp": "「いらっしゃいませー」",
-  "en": "“Welcomeee!”",
+  "en": "“Welcooome!”",
   "box": "dialogue",
   "speaker": "店員"
  },
@@ -932,7 +932,7 @@
  {
   "id": "104:012730",
   "jp": "「ねぇ、何か用かしら？」",
-  "en": "“Say, was there something you wanted?”",
+  "en": "“Hey there, was there something you wanted?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1114,7 +1114,7 @@
  {
   "id": "104:014abc",
   "jp": "「ちがッ」",
-  "en": "“N-No!”",
+  "en": "“No, that’s—”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1149,7 +1149,7 @@
  {
   "id": "104:0152fc",
   "jp": "「嘘よ……ぐすん。\n　だって……こんなにも……\n　ひっく……私の心はズタズタよ……」",
-  "en": "“You liar... Sniffle. Just look... how badly... Hic...\nMy heart’s been torn to shreds...”",
+  "en": "“You liar... sniff... Because... my heart is... hic...\ntorn completely to shreds...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1233,7 +1233,7 @@
  {
   "id": "104:016164",
   "jp": "電話は妹の誄からのようだ。",
-  "en": "It seemed to be a call from my little sister Rui.",
+  "en": "It seemed to be a call from his little sister, Rui.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1351,7 +1351,7 @@
  {
   "id": "104:017420",
   "jp": "僕と航は噂の検証に\n駅前の「真夜中に鳴る電話ボックス」に\n来ている。",
-  "en": "To verify the rumor, Wataru and I had\ncome to “The Phone Booth That Rings\nat Midnight” in front of the station.",
+  "en": "To verify the rumor, Wataru and I had come to\n“The Phone Booth That Rings in the Dead of Night”\nin front of the station.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1421,7 +1421,7 @@
  {
   "id": "104:0184a8",
   "jp": "「ええ！？\n　お前こういうの嫌だったのかよ！？\n　もっと早くに言えって！」",
-  "en": "“Whaaat!? You mean you hated this kinda thing!?\nDude, you should’ve told me sooner!”",
+  "en": "“Whaaat!? You mean you hate this kinda thing!?\nDude, you should’ve told me sooner!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1603,7 +1603,7 @@
  {
   "id": "104:019d6c",
   "jp": "僕はしょうがなく受け取ると、\n自分の耳へとあてた。受話器を挟んで、\n航も聞き耳を立てている。",
-  "en": "Left with no choice, I took it and put\nit to my ear. Wataru pressed his own\near to the other side of the receiver.",
+  "en": "Left with no choice, I took it and put it\nto my ear. With the receiver between\nus, Wataru leaned in to listen too.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1757,7 +1757,7 @@
  {
   "id": "104:01ae94",
   "jp": "目は赤く、口からは鋭い牙と\nだらしなく垂れ下がった長い舌が\n覗いている。",
-  "en": "Their eyes were red. From their\nmouths showed sharp fangs and long\ntongues that lolled down obscenely.",
+  "en": "Their eyes were red, and sharp fangs and long,\nslack tongues poked out from their mouths.",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1848,7 +1848,7 @@
  {
   "id": "104:01c03c",
   "jp": "「チッ、避ケタナ～。ナマイキ～」",
-  "en": "“TCH, IT DODGED... CHEEKYYY...”",
+  "en": "“TCH, YOU DODGED... CHEEKYYY...”",
   "box": "dialogue",
   "speaker": "妖魔Ｃ"
  },
@@ -1939,14 +1939,14 @@
  {
   "id": "104:01d3cc",
   "jp": "「おっと。ついでだ、お前も付き合え！」",
-  "en": "“Oh, right. While we’re at\nit, you’re comin’ along too!”",
+  "en": "“Oh, right. While we’re at it, you’re joinin’ in too!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "104:01dcd8",
   "jp": "「ふうー、やれやれだ」",
-  "en": "“Phew. Good grief.”",
+  "en": "“Phew... What a pain.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1960,14 +1960,14 @@
  {
   "id": "104:01dfb0",
   "jp": "「あ！　本当だ。おい、ケガないか？」",
-  "en": "“Hey! You’re right. You, are you hurt?”",
+  "en": "“Oh! You’re right. Hey, are you hurt?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "104:01e370",
   "jp": "「ふふっ。大丈夫そうね」",
-  "en": "“Tee hee. You seem to be all right.”",
+  "en": "“Hehe. You seem to be all right.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1981,7 +1981,7 @@
  {
   "id": "104:01e6f0",
   "jp": "「何やってんだよ、バーカ」",
-  "en": "“What the hell are you doin’, dummy?”",
+  "en": "“What the hell are you doin’, idiot?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2072,7 +2072,7 @@
  {
   "id": "104:01f618",
   "jp": "「あ～、ストップ！\n　こっちの内部事情をバラすなよ」",
-  "en": "“Whoa, stop right there! Don’t\ngo spillin’ our inside business.”",
+  "en": "“Whoa, stop right there! Don’t\ngo blabbin’ about our business!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2107,7 +2107,7 @@
  {
   "id": "104:01fb50",
   "jp": "「今、この街は危険な状態にあるんだ。\n　特に夜は妖魔の活動が活発になる」",
-  "en": "“This town’s in a dangerous state right now. The\nyoma get real active, ‘specially at night.”",
+  "en": "“This town’s in a dangerous state right now. The\nyoma get real active, ’specially at night.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2226,14 +2226,14 @@
  {
   "id": "104:020db0",
   "jp": "「まぁ、もう遅いし、明日學園で話すか」",
-  "en": "“Well, it’s late. Let’s talk\nat the academy tomorrow.”",
+  "en": "“Well, it’s late. Let’s talk at school tomorrow.”",
   "box": "dialogue",
   "speaker": "航"
  },
  {
   "id": "104:020e6c",
   "jp": "「じゃあ明日學園でな。気をつけて帰れよ」",
-  "en": "“So, see you at the academy\ntomorrow. Get home safe, okay?”",
+  "en": "“See you at school tomorrow,\nthen. Get home safe, okay?”",
   "box": "dialogue",
   "speaker": "航"
  },

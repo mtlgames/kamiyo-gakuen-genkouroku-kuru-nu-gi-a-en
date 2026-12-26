@@ -23,7 +23,7 @@
  {
   "id": "125:004e5c",
   "jp": "右手が反応している……",
-  "en": "My right hand was reacting...",
+  "en": "Your right hand was reacting...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -42,7 +42,7 @@
  {
   "id": "125:0076c8",
   "jp": "今の#Name[2]では制御できずに、\n乗っ取られてしまう。\n今は諦めるしかないだろう",
-  "en": "As he was now, #Name[2] couldn’t control it, and\nwould only be taken over. There was nothing for it\nbut to give up for the time being.",
+  "en": "As you are now, #Name[2], you cannot control it. It\nwould take you over. For now, you have no choice\nbut to turn back.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -56,21 +56,21 @@
  {
   "id": "125:0083fc",
   "jp": "闇だ……\nしかし、君は\n【これ】を覚えているはずだ。",
-  "en": "Darkness... And yet, you should remember [this].",
+  "en": "Darkness... And yet, you should remember ‘this’.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0084cc",
   "jp": "君は【マレブランケ】を覚えているはずだ。\nその一人が、ルビカンテに続き、\n今、君の前に現れる……。",
-  "en": "You should remember the [Malebranche]. One of\ntheir number, following after Rubicante, now\nappears before you...",
+  "en": "You should remember the ‘Malebranche’. One of\ntheir number, following after Rubicante, now\nappears before you...",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "125:0085c8",
   "jp": "君を蹂躙しようとする意識。\n右手が脈打つ！",
-  "en": "A will that seeks to overrun\nyou. Your right hand throbs!",
+  "en": "A will that seeks to trample you underfoot. Your\nright hand throbs!",
   "box": "dialogue",
   "speaker": ""
  },
@@ -224,7 +224,7 @@
  {
   "id": "125:00b4c8",
   "jp": "（#Name[2]に代わり、#Name[2]を掌握しよう\n　我が名はカニャッツォ）",
-  "en": "(In #Name[2]’s stead, I shall be master of #Name[2].\nMy name is Cagnazzo.)",
+  "en": "(Instead of #Name[2] mastering us, I shall master\n#Name[2]. My name is Cagnazzo.)",
   "box": "dialogue",
   "speaker": ""
  },
@@ -294,7 +294,7 @@
  {
   "id": "125:00d00c",
   "jp": "（我を蹂躙し、汝の糧とせよ。\n　我が名はスカルミリオーネ）",
-  "en": "(Overrun me, and make of me your sustenance. My\nname is Scarmiglione.)",
+  "en": "(Trample me underfoot, and make of me your\nsustenance. My name is Scarmiglione.)",
   "box": "dialogue",
   "speaker": ""
  },
@@ -329,7 +329,7 @@
  {
   "id": "125:00df8c",
   "jp": "【あの】マレブランケと同一ならば\n残すマレブランケはあと一体……",
-  "en": "If these are one and the same as [those]\nMalebranche, then only one of them remains...",
+  "en": "If these are one and the same as ‘those’\nMalebranche, then only one of them remains...",
   "box": "dialogue",
   "speaker": ""
  },

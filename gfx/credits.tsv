@@ -1,0 +1,129 @@
+block	y_short	y_long	x	jp	en	jp2	en2
+cast	527.5	524.5	58	キャスト	Cast	-	-
+cast	575	571.8	58	ヒーロー／月の使者	Hero / Moon's Emissary	佐伯 直人	Naoto Saeki
+cast	598.5	595.2	58	ヒロイン／日の使者	Heroine / Sun's Emissary	板東 愛	Ai Bando
+cast2	622	618.7	58	日本 円	Madoka Hinomoto	鳥海 浩輔	Kosuke Toriumi
+cast2	646	642.6	58	御堂 篤	Atsushi Mido	鈴木 達央	Tatsuhisa Suzuki
+cast2	670	666.5	58	三島 鏡子	Kyoko Mishima	高橋 あみか	Amika Takahashi
+cast2	693.5	690.0	58	夜空 満月	Michiru Yozora	うえだ 星子	Seiko Ueda
+cast2	717	713.4	58	ファウスト	Faust	樋口 宏澄	Hirozumi Higuchi
+cast2	741	737.3	58	伯爵	Count	白熊 寛嗣	Hirotsugu Shirokuma
+cast2	764.5	760.7	58	宝生 骸	Gai Hosho	土門 仁	Jin Domon
+cast2	788	784.2	58	夜空三日月／坂本允彦	Kakeru Yozora / Sakamoto	三宅 淳一	Junichi Miyake
+cast3	835.5	831.5	58	九藤／ノイン	Kudo / Neun	藤井 啓輔	Keisuke Fujii
+cast3	859.5	855.4	58	不破 良	Ryo Fuwa	笹田 貴之	Takayuki Sasada
+cast3	883.5	879.4	58	聖 恭介	Kyosuke Hijiri	里見 圭一郎	Keiichiro Satomi
+cast4	930.5	926.2	58	誄	Rui	羽月 理恵	Rie Hazuki
+cast4	954	949.6	58	望月 航	Wataru Mochizuki	千葉 優輝	Yuki Chiba
+cast4	978	973.6	58	高島 真冬	Mafuyu Takashima	日暮 哲也	Tetsuya Higurashi
+cast4	1025.5	1020.9	58	ムコウ島君	Mukojima-kun	飯田 奈保美	Naomi Iida
+cast3b	1072.5	1067.8	58	松子	Matsuko	川淵 由香里	Yukari Kawabuchi
+cast3b	1096	1091.2	58	梅子	Umeko	藍川 千尋	Chihiro Aikawa
+cast3b	1120.5	1115.6	58	吃吃店主	Kitsukitsu Owner	綱川 博之	Hiroyuki Tsunakawa
+cast4b	1167.5	1162.5	58	杉浦 勇紀	Yuki Sugiura	杉浦 勇紀	Yuki Sugiura
+cast4b	1194	1188.9	58	miqui	miqui	miqui	miqui
+theme	1278	1776.3	58	主題歌	Theme Song	-	-
+theme	1297.5	1795.8	58	「蒼穹航路 -Sky Cruisers-」	"Sokyu Koro -Sky Cruisers-"	-	-
+theme	1318	1816.2	58	作詞：miqui 作曲：杉浦 勇紀	Lyrics: miqui   Music: Yuki Sugiura	-	-
+theme	1338.5	1836.7	58	編曲：Heinrich Von Ofterdingen	Arrangement: Heinrich Von Ofterdingen	-	-
+theme	1358	1856.1	58	（ハインリヒ フォン オフタァディンゲン）	-	-	-
+songs	1398.5	1896.5	58	エンディング曲（現代編）	Ending Song (Modern Era)	-	-
+songs	1418	1915.9	58	「刻のサヴァラン」	"Toki no Savarin"	-	-
+songs	1439	1936.8	58	作詞：miqui 作曲：杉浦 勇紀	Lyrics: miqui   Music: Yuki Sugiura	-	-
+songs	1459	1956.8	58	編曲：Heinrich Von Ofterdingen	Arrangement: Heinrich Von Ofterdingen	-	-
+songs	1479	1976.7	58	（ハインリヒ フォン オフタァディンゲン）	-	-	-
+songs	1519.5	2017.1	58	エンディング曲（大正編）	Ending Song (Taisho Era)	-	-
+songs	1539	2036.5	58	「トワイライト・ショウ」	"Twilight Show"	-	-
+songs	1560	2057.5	58	作詞：miqui 作曲：杉浦 勇紀	Lyrics: miqui   Music: Yuki Sugiura	-	-
+songs	1580	2077.4	58	編曲：Heinrich Von Ofterdingen	Arrangement: Heinrich Von Ofterdingen	-	-
+songs	1600	2097.3	58	（ハインリヒ フォン オフタァディンゲン）	-	-	-
+music	1640	2137.2	58	ゲームミュージック	Game Music	-	-
+music	1660.5	2157.7	58	作曲：杉浦勇紀	Music: Yuki Sugiura	-	-
+music	1680.5	2177.6	58	編曲：Heinrich Von Ofterdingen	Arrangement: Heinrich Von Ofterdingen	-	-
+music	1700.5	2197.5	58	（ハインリヒ フォン オフタァディンゲン）	-	-	-
+producer	1796	2773.0	62	プロデューサー	Producer	-	-
+producer	1816.5	2793.5	69	東風輪 敬久	Takahisa Kochiwa	-	-
+chara	1857	2833.8	58	キャラクターデザイン	Character Design	-	-
+chara	1877	2853.8	69	岩崎 美奈子	Minako Iwasaki	-	-
+director	1917.5	2894.2	57	ディレクター	Director	-	-
+director	1937.5	2914.1	69	大宮 園子	Sonoko Omiya	-	-
+director	1978	2954.5	60	アシスタントディレクター	Assistant Director	-	-
+director	1998	2974.4	67	野藤 香里	Kaori Noto	-	-
+yoma	2038.5	3014.8	57	妖魔デザイン	Yoma Design	-	-
+yoma	2058	3034.2	68	黒木 梨紗	Risa Kuroki	-	-
+yoma	2098	3074.1	59	シナリオ	Scenario	-	-
+yoma	2119.5	3095.5	68	樹所 恵	Megumi Kidokoro	-	-
+yoma	2158.5	3134.4	59	メインプログラム	Main Program	-	-
+yoma	2179	3154.8	68	伊藤 正人	Masato Ito	-	-
+system	2219.5	3195.2	59	システムプログラム＆エフェクト	System Program & Effects	-	-
+system	2240	3215.7	68	松延 祐介	Yusuke Matsunobu	-	-
+system	2280	3255.5	60	インターフェイスデザイン	Interface Design	-	-
+system	2300	3275.5	67	上田 智加	Chika Ueda	-	-
+system	2340.5	3315.8	59	グラフィックデザイン	Graphic Design	-	-
+system	2360.5	3335.8	67	野口 美菜子	Minako Noguchi	-	-
+system	2380.5	3355.7	68	つなこ	Tsunako	-	-
+system	2401	3376.2	67	白井 美咲	Misaki Shirai	-	-
+system	2421	3396.1	68	加藤 杏奈	Anna Kato	-	-
+system	2441	3416.0	68	中村 駿介	Shunsuke Nakamura	-	-
+back	2481.5	3456.4	57	背景デザイン	Background Design	-	-
+back	2502	3476.8	67	堀井 大介	Daisuke Horii	-	-
+map	2542	3516.7	58	マップ背景	Map Backgrounds	-	-
+map	2562	3536.7	69	有限会社 草薙	Kusanagi Ltd.	-	-
+coop	2602.5	3577.0	59	グラフィック協力	Graphics Cooperation	-	-
+coop	2622.5	3597.0	71	アイディーシー株式会社	IDC Inc.	-	-
+coop	2663	3637.3	57	ムービーディレクション	Movie Direction	-	-
+coop	2683	3657.3	68	株式会社六面堂	Rokumendo Inc.	-	-
+coop	2703	3677.2	67	細川 真紀	Maki Hosokawa	-	-
+coop	2723	3697.2	67	鈴木 航	Wataru Suzuki	-	-
+coop	2744	3718.1	67	小峰 健太郎	Kentaro Komine	-	-
+script	2784	3758.0	60	スクリプト	Script	-	-
+script	2804	3777.9	69	岩城 洋平	Yohei Iwaki	-	-
+script	2824	3797.8	68	栃尾 優仁	Yuji Tochio	-	-
+sales	2864.5	3838.2	59	セールスプロモーション	Sales Promotion	-	-
+sales	2884.5	3858.2	68	柳川 恵	Megumi Yanagawa	-	-
+sales	2905	3878.6	67	山口 陽介	Yosuke Yamaguchi	-	-
+sales	2944.5	3918.0	58	広報	Public Relations	-	-
+sales	2965.5	3938.9	68	真下 好	Konomi Mashimo	-	-
+sales	2985.5	3958.8	67	山下 真一	Shinichi Yamashita	-	-
+package	3025.5	3998.7	58	パッケージデザイン	Package Design	-	-
+package	3045.5	4018.7	67	鶴島 由記	Yuki Tsurushima	-	-
+package	3086.5	4059.5	57	デザイン進行	Design Coordination	-	-
+package	3106.5	4079.5	67	藤井 麗子	Reiko Fujii	-	-
+package	3146.5	4119.3	57	ウェブデザイン	Web Design	-	-
+package	3166.5	4139.3	67	森川 壮太郎	Sotaro Morikawa	-	-
+package	3187	4159.7	67	小池 貴郁	Takafumi Koike	-	-
+package	3227	4199.6	57	サポート	Support	-	-
+package	3247	4219.5	67	小畑 敦彦	Atsuhiko Obata	-	-
+package	3267.5	4240.0	68	鈴木 みつえ	Mitsue Suzuki	-	-
+package	3287.5	4259.9	68	岸田 理絵	Rie Kishida	-	-
+package	3307.5	4279.8	67	三上 景子	Keiko Mikami	-	-
+package	3327.5	4299.8	67	小野 あすか	Asuka Ono	-	-
+studio	3368	4340.2	57	録音スタジオ	Recording Studio	-	-
+studio	3388	4360.1	68	有限会社 キャロットハウス	Carrot House Ltd.	-	-
+studio	3428.5	4400.5	57	キャスティング	Casting	-	-
+studio	3449	4420.9	67	堀口 収子	Shuko Horiguchi	-	-
+studio	3469	4440.8	67	飯田 瑞穂	Mizuho Iida	-	-
+studio	3509	4480.7	57	録音担当	Recording Engineers	-	-
+studio	3529	4500.7	67	藤 司	Tsukasa Fuji	-	-
+studio	3549.5	4521.1	67	田中 義則	Yoshinori Tanaka	-	-
+studio	3569	4540.5	69	大川 勇	Isamu Okawa	-	-
+agency	3610	4581.4	57	キャスティング協力（五十音順）	Casting Cooperation	-	-
+agency	3629.5	4600.8	68	株式会社 青二プロダクション	Aoni Production Co., Ltd.	-	-
+agency	3650	4621.3	68	株式会社 アーツビジョン	Arts Vision Inc.	-	-
+agency	3670	4641.2	68	株式会社 アイムエンタープライズ	I'm Enterprise Co., Ltd.	-	-
+agency	3690.5	4661.7	68	株式会社 アクセント	Accent Inc.	-	-
+agency	3710.5	4681.6	68	有限会社 オフィスもり	Office Mori Ltd.	-	-
+agency	3730.5	4701.5	69	有限会社 オフィス薫	Office Kaoru Ltd.	-	-
+agency	3751	4722.0	69	有限会社 キャロットハウス	Carrot House Ltd.	-	-
+agency	3771	4741.9	69	有限会社 プロ・フィット	Pro-Fit Ltd.	-	-
+agency	3791	4761.8	68	有限会社 プロダクションＡ組	Production A-gumi Ltd.	-	-
+agency	3811	4781.8	68	株式会社 ぷろだくしょんバオバブ	Production Baobab Co., Ltd.	-	-
+agency	3831.5	4802.2	68	有限会社 メディアフォース	Media Force Ltd.	-	-
+super	3934	5173.1	67	監修	Supervision	-	-
+super	3957.5	5196.5	80	アスミック・エース エンタテインメント株式会社	Asmik Ace Entertainment, Inc.	-	-
+super	4005	5243.9	67	エグゼクティブプロデューサー	Executive Producers	-	-
+super	4029	5267.8	77	桑名 真吾	Shingo Kuwana	-	-
+super	4052.5	5291.2	77	佐藤 嘉晃	Yoshiaki Sato	-	-
+super	4076	5314.7	77	福谷 大	Dai Fukutani	-	-
+super	4124	5362.5	67	製作／販売	Produced and Published by	-	-
+super	4147.5	5385.9	80	アイディアファクトリー株式会社	Idea Factory Co., Ltd.	-	-

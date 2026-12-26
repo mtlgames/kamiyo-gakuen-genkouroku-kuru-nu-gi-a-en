@@ -218,7 +218,7 @@
  {
   "id": "119:007928",
   "jp": "「…………」",
-  "en": "“......”",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -321,7 +321,7 @@
  {
   "id": "119:009140",
   "jp": "「頑張ろう」",
-  "en": "“Let’s do our best.”",
+  "en": "“Let’s give it all we got.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -447,7 +447,7 @@
  {
   "id": "119:00ce70",
   "jp": "（…………？　あれは…………）",
-  "en": "(......? Is that...?)",
+  "en": "(...? Is that...?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -461,7 +461,7 @@
  {
   "id": "119:00cf64",
   "jp": "（…………どうしよう？）",
-  "en": "(......What should I do?)",
+  "en": "(...What should I do?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -502,7 +502,7 @@
  {
   "id": "119:00d858",
   "jp": "「マサク・マルヴィルを知らぬ者など\n　いないでしょう」",
-  "en": "“...Masak Mavdil, can hardly\nbe unknown to a single soul.”",
+  "en": "“...Masak Mavdil. Surely there is not a soul who has\nnot heard of it.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -530,7 +530,7 @@
  {
   "id": "119:00dc54",
   "jp": "見渡すと九藤と自分達以外の全ての時が\n止まっている……",
-  "en": "All around, time had stopped for everyone but Kudo\nand themselves...",
+  "en": "Looking around, they saw that time had stopped for\neveryone but Kudo and their own group...",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -558,14 +558,14 @@
  {
   "id": "119:00e18c",
   "jp": "「会いたかったぜ九藤！　いやノイン。\n　お前には大っきな借りがあるからな」",
-  "en": "“I’ve been dyin’ to see you, Kudo! No, Neun. I owe\nyou big time, after all.”",
+  "en": "“I’ve been dyin’ to see you, Kudo! No, Neun. I’ve\ngot a huge score to settle with you, after all.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "119:00e2a0",
   "jp": "「？　おかしな事を言う」",
-  "en": "“? What a strange thing to say.”",
+  "en": "“Hm? What a strange thing to say.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -600,7 +600,7 @@
  {
   "id": "119:00e868",
   "jp": "お前だけは許さない！",
-  "en": "You, I’ll never forgive!",
+  "en": "You’re the one I’ll never forgive!",
   "box": "choice"
  },
  {
@@ -689,7 +689,7 @@
  {
   "id": "119:00fa6c",
   "jp": "「そう。\n　しかしその概念は貴方達が言葉を獲得し\n　名づけるから得られる関係なのです」",
-  "en": "“Just so. But such notions are relations you\nobtained only because you acquired language and\ngave them names.”",
+  "en": "“Quite so. But those relationships exist\nfor you only because you acquired\nlanguage and gave them names.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -766,7 +766,7 @@
  {
   "id": "119:010b0c",
   "jp": "「さあ、始めましょうか……\n　深遠なる歌劇……\n　オペラ・セミセリアのコーダを！」",
-  "en": "“Come, let us begin... this most profound of\noperas... the coda of our opera semiseria!”",
+  "en": "“Come, let us begin... the coda of that most\nprofound of operas... our opera semiseria!”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -927,7 +927,7 @@
  {
   "id": "119:012d44",
   "jp": "？\n混乱してきた……",
-  "en": "? This was getting confusing...",
+  "en": "Wait... This was getting confusing...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -948,7 +948,7 @@
  {
   "id": "119:013200",
   "jp": "「さあ、\n　愛しい妹さんに会うにはあと少しです」",
-  "en": "“Now, it will be only a little longer until you meet\nyour beloved sister.”",
+  "en": "“Now, it will be only a little longer until you see\nyour beloved sister again.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1046,7 +1046,7 @@
  {
   "id": "119:0145ec",
   "jp": "その、あまりの緊張感のなさに\nアツシが代表して突っ込みを入れる……。",
-  "en": "It was so utterly lacking in tension that Atsushi, on\nbehalf of everyone, had to say something...",
+  "en": "At her utter lack of urgency, Atsushi spoke up on\neveryone’s behalf...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1088,7 +1088,7 @@
  {
   "id": "119:01502c",
   "jp": "「もしそれでも万が一出来なかったら……\n　自分で餌を取れない子は……\n　永くは生きられないでしょう」",
-  "en": "“And if by some chance they still\nshould fail... A child who cannot catch\nits own food... will not live long.”",
+  "en": "“And if by some chance they still should\nfail... A fledgling that cannot catch its\nown food... will not live long.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1171,7 +1171,7 @@
  {
   "id": "119:0162a8",
   "jp": "「………………君たちは未来の……？\n　電話に出ていたのは君達？」",
-  "en": "“......Are you all from the future...? Was it you who\nanswered the telephone?”",
+  "en": "“...Are you all from the future...? Was it you who\nanswered the telephone?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1234,7 +1234,7 @@
  {
   "id": "119:0173d0",
   "jp": "「…………カミヨリとは『神依り』。\n　つまり神を依り憑かせ、黄泉の穢れを\n　祓う事を言います」",
-  "en": "“......’Kamiyori’ means ‘the coming of a god.’ That\nis to say, having a god possess someone, to cleanse\nthe defilement of Yomi.”",
+  "en": "“...‘Kamiyori’ means ‘the coming of a god.’ That is\nto say, having a god possess someone, to cleanse\nthe defilement of Yomi.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "119:017d88",
   "jp": "「……恭介君とは頭の出来が違う……」",
-  "en": "“...My head is made differently from yours,\nKyosuke-kun...”",
+  "en": "“...My mind is simply of a higher caliber than yours,\nKyosuke-kun...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1360,7 +1360,7 @@
  {
   "id": "119:0192e8",
   "jp": "「…………！」",
-  "en": "“......!”",
+  "en": "“...!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1451,7 +1451,7 @@
  {
   "id": "119:01ab48",
   "jp": "「そうか、わかった。……\n　だとしたら、厄介だな……」",
-  "en": "“I see. Got it... In that case,\nthis is gonna be trouble...”",
+  "en": "“I see. Got it... In that case,\nthis is going to be trouble...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1465,7 +1465,7 @@
  {
   "id": "119:01ae9c",
   "jp": "「（コクリ）」",
-  "en": "“(*nod*)”",
+  "en": "“(Nods.)”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1479,7 +1479,7 @@
  {
   "id": "119:01b0cc",
   "jp": "「よっしゃ、そういうことなら俺達が\n　九藤をやるぜ、アイツには借りがある」",
-  "en": "“All right! In that case, we’ll\ntake Kudo. I owe that guy one.”",
+  "en": "“All right! In that case, we’ll take Kudo. We’ve got\na score to settle with that guy.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1528,7 +1528,7 @@
  {
   "id": "119:01b894",
   "jp": "「最初からお前の事を\n　気に入らなかったんだ」",
-  "en": "“I haven’t liked you from the start.”",
+  "en": "“I couldn’t stand you from the get-go.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1542,7 +1542,7 @@
  {
   "id": "119:01bc58",
   "jp": "「こんなときに味方同士で険悪になって\n　どうするのよ……」",
-  "en": "“What good will it do for allies to be at each other’s\nthroats at a time like this...?”",
+  "en": "“Honestly, you two... We’re on the same side! Do\nyou have to pick a fight now of all times?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1631,14 +1631,14 @@
  {
   "id": "119:01d138",
   "jp": "「……お願い、します。\n　あの人は可哀相な……人なの」",
-  "en": "“...I leave him... to you. He\nis such a... a pitiable man.”",
+  "en": "“...Please... look after him. He\nhas suffered... so very much.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
  {
   "id": "119:01d210",
   "jp": "（コクリ）",
-  "en": "(*nod*)",
+  "en": "(Nods.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1659,7 +1659,7 @@
  {
   "id": "119:01d970",
   "jp": "（コクリ）",
-  "en": "(*nod*)",
+  "en": "(Nods.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1701,7 +1701,7 @@
  {
   "id": "119:01e498",
   "jp": "その時、二人の手が光を帯び始める。\n誰もが何かを感じ口を噤む。",
-  "en": "Just then, their two hands began to glow. Everyone\nsensed something, and fell silent.",
+  "en": "Just then, their hands began to glow. Everyone\nsensed something, and fell silent.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1736,7 +1736,7 @@
  {
   "id": "119:01ec44",
   "jp": "「な、なんだ。何かが入り込んでくる」",
-  "en": "“Wh-What is this? Something’s coming inside me.”",
+  "en": "“Wh-What is this? Something’s\nforcing its way into me.”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1771,14 +1771,14 @@
  {
   "id": "119:01f248",
   "jp": "「…………ひょっとして、\n　あの時と同様では……\n　ないやもしれません」",
-  "en": "“......Perhaps this is not the same\nas that time... Or perhaps it is.”",
+  "en": "“...Perhaps this may... not\nbe the same as that time.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "119:01f440",
   "jp": "「ないやも……ってお前どっちだよ」",
-  "en": "“‘Perhaps it is’... Dude, which is it?”",
+  "en": "“‘May not be’...? Hey, which is it?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1806,14 +1806,14 @@
  {
   "id": "119:01f85c",
   "jp": "「僕」の意識を侵食し、\n「私」の意識を侵食し、\nそれは意思を持ち言葉を紡ぐ。",
-  "en": "“His” mind was eaten into, “her” mind was eaten\ninto, and what had entered them took on a will and\nbegan to weave words.",
+  "en": "“I” was eaten away in him, “I” was eaten away in\nher, and what had entered them took on a will of its\nown and wove words.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "119:01f9a0",
   "jp": "「お前は……？」",
-  "en": "“And you are...?”",
+  "en": "“You...?”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
@@ -1848,7 +1848,7 @@
  {
   "id": "119:01fc44",
   "jp": "一柱目の神は日の神となり、\n二柱目の神は月の神となりました。",
-  "en": "The first became the god of the Sun, and the second\nbecame the god of the Moon.",
+  "en": "The first became the deity of the Sun, and the\nsecond the deity of the Moon.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -1904,7 +1904,7 @@
  {
   "id": "119:020348",
   "jp": "それから、百年に一度だけ、この町は\n女神と男神が会うため、\n生の世界と冥府が近づくようになりました。",
-  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw near this town,\nso that goddess and god may meet.",
+  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw close in this\ntown so that goddess and god may meet.",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -1988,7 +1988,7 @@
  {
   "id": "119:02118c",
   "jp": "「一日一夜の隔たりで、こうして姉弟、\n　顔を遇わせるのも数百年振り……」",
-  "en": "“Kept apart by one day and one night, it is\nhundreds of years since we, sister and brother, last\nmet face to face like this...”",
+  "en": "“Kept apart by a day and a night, we, sister and\nbrother, have not met face to face like this in\nhundreds of years...”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -2127,7 +2127,7 @@
  {
   "id": "119:02299c",
   "jp": "もうすぐだ……\nもうすぐ、誄の仇も、\n航の仇も取ることが出来る！",
-  "en": "Soon... Soon they could avenge\nRui, and avenge Wataru, too!",
+  "en": "Soon... Soon he could avenge\nRui, and avenge Wataru, too!",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2260,7 +2260,7 @@
  {
   "id": "119:024488",
   "jp": "そこには今までのものとは\n比べ物にならないほどの\n瘴気が満ちている……！",
-  "en": "The place was filled with a miasma beyond\ncomparison with anything they had met so far...!",
+  "en": "The place was filled with a miasma beyond\ncomparison with anything they had faced so far...!",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2379,7 +2379,7 @@
  {
   "id": "119:026b70",
   "jp": "「うへぇ、\n　なんかアイツ人の形してないぜ」",
-  "en": "“Yuck. That thing ain’t even\nshaped like a person anymore.”",
+  "en": "“Ugh, that guy ain’t even\nshaped like a human anymore.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2393,7 +2393,7 @@
  {
   "id": "119:026fe4",
   "jp": "「あぁ、一思いにケリをつけるのが、\n　優しさなんだろうな」",
-  "en": "“Yeah. I guess the kind thing\nto do is finish it in one blow.”",
+  "en": "“Yeah. I guess the kind thing\nto do is end it swiftly.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2491,7 +2491,7 @@
  {
   "id": "119:028e18",
   "jp": "「な、なんだよ、そんなに怒るなら\n　譲らなきゃよかっただろ！」",
-  "en": "“Wh-What’s with you? If it makes you that mad,\nyou shouldn’t have let ’em have it!”",
+  "en": "“Wh-What’s with you? If you’re that mad about it,\nyou shouldn’t have let ’em take Kudo!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2505,7 +2505,7 @@
  {
   "id": "119:029248",
   "jp": "「こっちの方が楽しそう？\n　お前も根っからの戦闘好きに\n　なっちまったなぁ」",
-  "en": "“This one looked like more fun? Man, you’ve turned\ninto a born fighter yourself.”",
+  "en": "“This one looked like more fun? Man, you’ve really\ngotten to love a good fight yourself, huh?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2574,7 +2574,7 @@
  {
   "id": "119:02afd0",
   "jp": "「ヘッ。なんちゅう気配だ、こりゃあ」",
-  "en": "“Heh. That’s one hell of a presence, this.”",
+  "en": "“Heh. What the hell kinda presence is this?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2616,14 +2616,14 @@
  {
   "id": "119:02b61c",
   "jp": "「ええ、この演目に来ないはずはありません。\n　赤姫、……いや、女武道かな。荒事師、\n　若衆方。こちらの役者は揃った」",
-  "en": "“Yes. He would never miss this play. The princess in\nred... no, the lady warrior. The rough hero, the fair\nyouth. Our cast is complete.”",
+  "en": "“Yes. He would never miss this play. The princess in\nred... no, the lady warrior. The aragoto strongman,\nthe fair youth. Our cast is complete.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
  {
   "id": "119:02b8f4",
   "jp": "「……幕は落ち、柝（き）は鳴ったのです。\n　後は国崩しを待つばかり哉（かな）」",
-  "en": "“...The curtain has dropped, and the clappers have\nsounded. Now we have but to await the villain who\nwould topple the realm.”",
+  "en": "“...The curtain has fallen away, and the clappers\nhave sounded. Now we have but to await the villain\nwho would topple the realm.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2637,7 +2637,7 @@
  {
   "id": "119:02bb6c",
   "jp": "「……。オイ、誰が荒事師だ？」",
-  "en": "“... Oi, who’re ya callin’ a rough hero?”",
+  "en": "“...Oi, who’re ya callin’ an aragoto strongman?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2672,7 +2672,7 @@
  {
   "id": "119:02c2ec",
   "jp": "「些か待ち草臥れた」",
-  "en": "“I grew a little weary of waiting.”",
+  "en": "“I’ve grown a little weary of waiting.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2693,7 +2693,7 @@
  {
   "id": "119:02c470",
   "jp": "「感動の再会、とはならないようだ……\n　その物騒な獲物を一旦仕舞ってくれないか。\n　余りに無粋ってもんじゃあないか」",
-  "en": "“Not much of a touching reunion, it seems... Won’t\nyou put those nasty weapons away for now? It’s\nawfully boorish, don’t you think?”",
+  "en": "“So much for a touching reunion... Put those nasty\nweapons away for a bit, will you? Hell of a way to\nspoil the mood, don’t you think?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2721,7 +2721,7 @@
  {
   "id": "119:02cf38",
   "jp": "「そうそう、素直な子は好きだぜ。\n　なんてな」",
-  "en": "“There, that’s it. I like an honest girl. Just kidding.”",
+  "en": "“That’s it. I like a girl who does\nas she’s told. Just kidding.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2763,7 +2763,7 @@
  {
   "id": "119:02e014",
   "jp": "「ああ、そうだね。でも、\n　表層だけの理解による同情はいらないよ！」",
-  "en": "“Ah, yes, of course. But I don’t need sympathy from\nsomeone who only understands the surface of it!”",
+  "en": "“Oh, sure. But you’ve barely scratched the surface,\nand you think I want your pity!?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2777,21 +2777,21 @@
  {
   "id": "119:02e3b0",
   "jp": "「#Name[4]、君と離れてから俺は\n　ご存知の通りの”地獄”に向かった」",
-  "en": "“#Name[4], after you and I were parted, I went off\nto ‘Hell,’ just as you know.”",
+  "en": "“#Name[4], after you and I were parted, I went off\nto ‘Hell,’ as you well know.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "119:02e574",
   "jp": "「地獄とは言葉にできる程、\n　生易しいものではなかったよ」",
-  "en": "“Hell was nothing so mild that\nit could be put into words.”",
+  "en": "“Hell? If I could put it into\nwords, I’d have gotten off easy.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "119:02e72c",
   "jp": "「死んだ方がマシ。普通に生きていて、\n　そう思える状況はそうそうは訪れないよ、\n　クク、俺はいい経験をしたってことかな？」",
-  "en": "“Better off dead. In an ordinary life, you hardly\never get to feel that way. Heh heh, does that make\nit a valuable experience for me?”",
+  "en": "“Better off dead. Most people go their whole lives\nwithout ever feeling that way. Heh heh... Guess I\nwas lucky to get the experience, huh?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2812,7 +2812,7 @@
  {
   "id": "119:02ecdc",
   "jp": "「前！　”アレ”を経て自我を保っている\n　というのなら、それは余程人間離れして\n　いるんだねェ！！」",
-  "en": "“Before! Anyone who could go through\n‘that’ and still keep hold of himself\nwould have to be hardly human at all!!”",
+  "en": "“Before!? If you can go through ‘that’ and still be\nyourself, you’re barely human to begin with!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2840,7 +2840,7 @@
  {
   "id": "119:02f4f8",
   "jp": "「そうでなきゃあんな世界は耐えられ\n　ないよ。常人ならとっくに神経を\n　引きちぎっているだろうねェ」",
-  "en": "“I could never have endured a world like that\notherwise. An ordinary man’s nerves would have\nbeen ripped to shreds long ago.”",
+  "en": "“How the hell else was I supposed to stand a world\nlike that? A normal guy’s nerves would’ve been torn\nto shreds ages ago!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2938,7 +2938,7 @@
  {
   "id": "119:0305bc",
   "jp": "「ま、真逆！」",
-  "en": "“Y-You don’t mean!”",
+  "en": "“Y-You don’t mean—!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3043,7 +3043,7 @@
  {
   "id": "119:03150c",
   "jp": "「フフ、アイツらは\n　それは、それは大喜びだったよ」",
-  "en": "“Heh heh. They were simply, simply overjoyed.”",
+  "en": "“Heh heh. Oh, they were\nhappy. So very, very happy.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3127,7 +3127,7 @@
  {
   "id": "119:032520",
   "jp": "そして、ノインがいまだ姿を見せないことに、\n今更、気付いた。",
-  "en": "And only now did she realize that Neun had yet to\nshow his true form.",
+  "en": "Only then did she realize that Neun himself was still\nnowhere to be seen.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3162,7 +3162,7 @@
  {
   "id": "119:032cf4",
   "jp": "「……ヒッ」",
-  "en": "“...Eek!”",
+  "en": "“...Ah—!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3204,7 +3204,7 @@
  {
   "id": "119:03357c",
   "jp": "「死を恐れ、生にのた打ち回る脆弱なる\n　魂よ、全ての償いを持って、今、\n　天に召されよう」",
-  "en": "“Frail soul, who fears death and writhes\nin life. Bring all your atonement, and\nnow be called up to Heaven.”",
+  "en": "“Frail soul, who fears death and writhes in life: in\nfull atonement, be called up to Heaven now.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3232,7 +3232,7 @@
  {
   "id": "119:0338fc",
   "jp": "――自分が助かった代償。",
-  "en": "—The price of her own life.",
+  "en": "—The price of her own survival.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3288,7 +3288,7 @@
  {
   "id": "119:033ee0",
   "jp": "それは――\n自分を助けるために。\n自分をこの地獄へ向かわせないために。",
-  "en": "And that was—To save her. To keep her from being\nsent to this hell.",
+  "en": "He had done it—to save her. To spare her this hell.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3323,7 +3323,7 @@
  {
   "id": "119:03426c",
   "jp": "そう、今度は、それでも、\n自分達はその運命に乗ってしまった。\nならば――",
-  "en": "Yes. Even so, they had this time let themselves be\ncarried along by that fate. In that case—",
+  "en": "Yes. Even so, this time they had let themselves be\ncarried along by that fate. In that case—",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3393,7 +3393,7 @@
  {
   "id": "119:034e48",
   "jp": "「そう、だから取り込んでいる\n　”アレ”そのものを倒せば……」",
-  "en": "“Yes. So if we take down the very ‘thing’ that is\nabsorbing him...”",
+  "en": "“Yes. So if we destroy the very ‘thing’ that is\nabsorbing him...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3547,14 +3547,14 @@
  {
   "id": "119:037848",
   "jp": "「そうだよなッ！　\n　やっぱり納得できないよな！\n　だってあの先にいるのは……」",
-  "en": "“Damn right! You can’t swallow this either, can ya!\nI mean, what’s waitin’ up ahead there is...”",
+  "en": "“Damn right! You can’t swallow this either, can ya!?\nI mean, the one waitin’ for ’em over there is...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
  {
   "id": "119:037a98",
   "jp": "「そんな表情するなら最初から……」",
-  "en": "“If you’re gonna make a face like that, ya shoulda\njust, from the start...”",
+  "en": "“If you’re gonna make a face like that, then right\nfrom the start ya shoulda...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3582,7 +3582,7 @@
  {
   "id": "119:038140",
   "jp": "「やっぱりこんなの認めねぇ……\n　待ってろ、今から引き返して……」",
-  "en": "“I knew it, I can’t stand for this... Just you wait,\nwe’re turnin’ back right now, and...”",
+  "en": "“I knew it, I can’t stand for this... Wait right here,\nI’m headin’ back right now and...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3686,14 +3686,14 @@
  {
   "id": "119:039580",
   "jp": "「我らが姉弟の血を受け継ぐ人よ、\n　御の達もまた想いの因果律の中にある」",
-  "en": "“O humans, who carry on the blood of\nus, sister and brother. You, too, dwell\nwithin the causality of the heart.”",
+  "en": "“O humans who inherit our blood, the blood of\nsister and brother, you too are bound by the heart’s\nlaw of cause and effect.”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
  {
   "id": "119:039694",
   "jp": "「光を受け継ぐ子等よ、他者を愛しめ。\n　全てはそこから始まり、\n　さしてはあらゆる事象を生む－－」",
-  "en": "“O children who inherit the light, cherish one\nanother. All things begin from there, and in time it\nshall give birth to every event...”",
+  "en": "“O children who inherit the light, cherish one\nanother. From that love all things spring, and from\nit flow all events—”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -3784,7 +3784,7 @@
  {
   "id": "119:03a07c",
   "jp": "「この本に全ての原因が記されている……\n　ただの伝説だと思っていたこの話が……」",
-  "en": "“The cause of it all is written in this book... This\nstory, that I thought was only a legend...”",
+  "en": "“The cause of it all is written in this book... This\nstory I thought was only a legend...”",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -3833,14 +3833,14 @@
  {
   "id": "119:03a9c4",
   "jp": "「お、おい！　何か凄いものが\n　出てきたみたいだけどよ」",
-  "en": "“H-Hey! Looks like somethin’\namazin’ just showed up.”",
+  "en": "“H-Hey! Looks like somethin’\ncrazy just showed up.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "119:03ab78",
   "jp": "「ここは、曖昧などこでもない世界。\n　時間軸も世界の因果律さえも超えた世界」",
-  "en": "“This is a vague world that is nowhere at all. A\nworld beyond the axis of time, and beyond even the\ncausality of the world.”",
+  "en": "“This is an indistinct world, nowhere at all. A world\nbeyond the axis of time, beyond even the world’s\nlaw of cause and effect.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -3861,7 +3861,7 @@
  {
   "id": "119:03ae94",
   "jp": "「人の運命とは一滴の雫のような物。\n　しかし、多くの人の体に伝う\n　一滴一滴に運命が宿り、大河となる」",
-  "en": "“A person’s fate is like a single drop. But in each of\nthe drops that run down so many bodies dwells fate,\nand they become a great river.”",
+  "en": "“A person’s fate is like a single drop. Yet fate\ndwells in each drop flowing through so many\nbodies, and together they become a great river.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -3924,14 +3924,14 @@
  {
   "id": "119:03bf14",
   "jp": "「さあ、あるべき時へ帰るのです、\n　時間は戻り始めている。\n　貴方達は取り残されてはいけない」",
-  "en": "“Now, return to the time where you\nbelong. Time has begun to turn\nback. You must not be left behind.”",
+  "en": "“Now, return to the time where you belong. Time\nhas begun to return to its proper course. You must\nnot be left behind.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "119:03c0f4",
   "jp": "「…………」",
-  "en": "“......”",
+  "en": "“...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3966,7 +3966,7 @@
  {
   "id": "119:03c804",
   "jp": "「嗚呼、貴方はあの頃と少しも\n　お変わりなく……」",
-  "en": "“Ahh, you have not changed in\nthe least since those days...”",
+  "en": "“Ah, you have not changed in\nthe least since those days...”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3987,7 +3987,7 @@
  {
   "id": "119:03cb58",
   "jp": "「……貴方に……も……\n　一……逢……て良かった……」",
-  "en": "“...To s... you... once m... e... I am so glad...”",
+  "en": "“...I am so glad... I could...\nsee you... once... mo...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  }

@@ -1,0 +1,40 @@
+files	status	text	screen or reason
+ETC_00105	redrawn	ステータス 装備 アイテム 相性値 使う 整頓 捨てる 貴重品	field menu
+ETC_00107	redrawn	喜 怒 哀 楽	feelings wheel
+ETC_00109	redrawn	封	status icon: a padlock
+ETC_00112	redrawn	アイテム 装備 所持 購入金額 売却金額	shop column heads
+ETC_00115	redrawn	名前入力 姓 名 決定 削除 初期 戻る	name entry buttons (the sheet's 名前入力 heading is never drawn: the screen's heading is in ETC_00205 and 00208)
+ETC_00117	redrawn	セーブ ロード オプション タイトルへ 戻る	system bar in the story
+ETC_00120	redrawn	オート 強制スキップ 既読スキップ 音声再生	marks on the message window and the backlog
+ETC_00150	redrawn	はい いいえ セーブする場所を選んでください	memory card and options screens (TIM2; missing from the phase-1 survey)
+ETC_00205	redrawn	主人公の名前を入力してください	name entry, hero
+ETC_00208	redrawn	主人公の名前を入力してください	name entry, heroine
+BACK_00101-00102	redrawn	喜 怒 哀 楽 and labels	tutorial: feelings wheel
+BACK_00103-00106	redrawn	field menu with character names	tutorial: field menu
+BACK_00300-00321	redrawn	22 special attack names	attack cards
+ETC_00201	redrawn	ramen shop signs	the shop's picture in the shop screen
+BACK_00007-00010	redrawn	school name plaque; 00010 also 入学式	school gate
+BACK_00025	redrawn	school name plaque	school gate, burning
+BACK_00036-00038	redrawn	神代女子高等学校	girls' school, Taisho
+BACK_00051-00053	redrawn	自動電話, 神森	phone booth, its glass, and the shop board across the street
+BACK_00229	redrawn	自動電話	event picture at the phone booth
+BACK_00057-00059	redrawn	きつきつ, ラーメン and the shop's boards	ramen shop
+BACK_00203	redrawn	ラーメン and the lunch board	event picture in the ramen shop
+BACK_00064-00065	redrawn	甘味処 丸善, 氷	sweets parlor
+BACK_00066-00067	redrawn	越三	Koshimitsu store
+BACK_00084	redrawn	2階80席 (mirrored)	burger shop window from inside
+/PSS/OP.PSS	redrawn	主題歌 蒼穹航路 and the singer	opening: song card (the logo stays, D5)
+/PSS/ED_G_S.PSS	redrawn	credits and epilogue lines	ending, present, short
+/PSS/ED_G_L.PSS	redrawn	credits and epilogue lines	ending, present, long
+/PSS/ED_T_S.PSS	redrawn	credits and epilogue cards	ending, Taisho, short
+/PSS/ED_T_L.PSS	redrawn	credits and epilogue cards	ending, Taisho, long
+ETC_00301	kept	神代學園幻光録 クル・ヌ・ギ・ア	title logo: the game has no official English title (D5)
+ETC_00116	kept	logo thumbnail	the same logo on the save screen (D5)
+ETC_00101	kept	攻撃 スキル 防御 ...	never drawn: the battle screen uses ETC_00100, 00103 and 00104, which are in English already
+SUB_00050	kept	好感度確認 終了する	never drawn: leftover test screen for affection values
+SUB_00055	kept	character name tags	never drawn: leftover test screen for affection values
+ETC_00001	kept	thumbnails	never drawn: another game's pictures
+SYSTEM_*	kept	title menu, albums, name entry	never drawn: leftovers of Will o' Wisp
+MEMORY_*	kept	memory card screen	never drawn: leftovers of Will o' Wisp; this game's sheet is ETC_00150
+CHARA_01181-01182	kept	ダミー	developer placeholders
+/LOGO/*	kept	logos and other games' movies	company logos; OP, ED_AKI and _OP belong to other games
