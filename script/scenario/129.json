@@ -23,7 +23,7 @@
  {
   "id": "129:004a80",
   "jp": "「……僕達は赤池と影縫坂ですね。\n　気をつけて行きましょう。\n　ここで死んだら元も子もない……」",
-  "en": "“...Ours are Akaike and Shadowstitch\nSlope. Let us go carefully. If we die\nhere, it will all have been for nothing...”",
+  "en": "“...Ours are Akaike Pond and Shadowstitch Slope.\nLet us go carefully. If we die here, it will all have\nbeen for nothing...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -247,7 +247,7 @@
  {
   "id": "129:00bd44",
   "jp": "「……口惜しやぁ、巫女を前にして\n　仕留められぬこの口惜しさよ」",
-  "en": "“...Oh, the bitterness of it! To have\nthe miko right before me and fail to\nfinish her off... Oh, how it galls me!”",
+  "en": "“...Oh, the bitterness of it! To have the miko right\nbefore me and still fail to strike the killing blow...\nOh, how it galls me!”",
   "box": "dialogue",
   "speaker": "脱衣婆"
  },
@@ -455,7 +455,7 @@
  {
   "id": "129:00f1a4",
   "jp": "「本当………………どうして、\n　どうしてそんな目で僕を見るの」",
-  "en": "“Really...? ...Why, why do you\nlook at me with eyes like that?”",
+  "en": "“Really...? Why... why are\nyou looking at me like that?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -574,7 +574,7 @@
  {
   "id": "129:010dc0",
   "jp": "「………………そうすれば、\n　僕は初めて自由になれる、気がするんだ」",
-  "en": "“...If you do, I feel that I could\nbe free, for the first time.”",
+  "en": "“...Then I think I could be\nfree... for the very first time.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },

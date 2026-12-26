@@ -78,7 +78,7 @@
  {
   "id": "116:00565c",
   "jp": "（慕う方のいるこの町を……\n　私の生きてきた町を、世界を！）",
-  "en": "(This town, where one I hold dear lives... The town\nwhere I have lived my life, and the world!)",
+  "en": "(This town, home to the one I hold dear... The town\nwhere I have lived my life, and the world!)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -958,14 +958,14 @@
  {
   "id": "116:0136e0",
   "jp": "「アア、そうだね……\n　君が無事でよかった、よ……」",
-  "en": "“Yes, well... I’m just glad... that you’re safe...”",
+  "en": "“Ah... yes... I’m so glad you’re safe...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
  {
   "id": "116:0137b8",
   "jp": "「ノイン！　ノイン、手を……！」",
-  "en": "“Neun! Neun, your hand...!”",
+  "en": "“Neun! Neun, give me your hand...!”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1210,7 +1210,7 @@
  {
   "id": "116:0163a0",
   "jp": "（神代高等学校を、赤池を、文明通りを……\n　この神代町を……日本の何処を探しても、\n　世界の何処を探しても……）",
-  "en": "(Not at Kamiyo Girls’ School, nor Akaike, nor\nCivilization Street... Not in all Kamiyo Town, not in\nall Japan, not in all the world...)",
+  "en": "(Not at Kamiyo High School, nor at Akaike, nor on\nCivilization Street... Not in all Kamiyo Town, not in\nall Japan, not in all the world...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -1434,14 +1434,14 @@
  {
   "id": "116:018510",
   "jp": "「貴女が来る場所はここではない……\n　そういう事です」",
-  "en": "“This is not a place for you to\ncome... That is all it means.”",
+  "en": "“You do not belong here... That is all I mean.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "116:018610",
   "jp": "「私と貴女はもともと交わらない\n　縁（えにし）……分かりますね。\n　もうそれぞれの定めを歩き始める……」",
-  "en": "“Yours and mine are threads that were never meant\nto cross... You understand. Now we each set out\nupon our own fate...”",
+  "en": "“Yours and mine are threads that were never meant\nto cross... You understand. Now we must each walk\nthe path ordained for us...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1623,7 +1623,7 @@
  {
   "id": "116:01a6c0",
   "jp": "「#Name[4]、\n　いつまでも塞ぎ込んでんじゃねェよ」",
-  "en": "“#Name[4], quit your mopin’ already.”",
+  "en": "“#Name[4], ya can’t go on mopin’ forever.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1679,7 +1679,7 @@
  {
   "id": "116:01ade8",
   "jp": "ヒジリが頷くと、二人は涙を流す……。\n今だけは、と呟きながら。",
-  "en": "Hijiri nodded, and the two of them wept... Just for\nnow, they murmured. Only just for now.",
+  "en": "Hijiri nodded, and the two of them wept... Just for\nnow, they murmured.",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

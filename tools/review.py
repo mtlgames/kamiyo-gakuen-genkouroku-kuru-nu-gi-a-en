@@ -135,7 +135,9 @@ def verdicts():
     entries, ruled = batches.index(), rulings()
     out = STORY / "verdicts"
     out.mkdir(parents=True, exist_ok=True)
-    polish = POLISH.read_text(encoding="utf-8") if POLISH.exists() else ""
+    # qa_gate keeps when it first saw each wording: a new review in the same words would look older than the chapter
+    (out / ".mtimes").unlink(missing_ok=True)
+    polish =POLISH.read_text(encoding="utf-8") if POLISH.exists() else ""
     for name, report, now in story_reports():
         stem = name.removesuffix(".txt")
         if not (report and now):

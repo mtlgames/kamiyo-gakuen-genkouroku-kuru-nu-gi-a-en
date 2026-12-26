@@ -366,7 +366,7 @@
  {
   "id": "113:009a28",
   "jp": "「フフ、こう見えても結構頑丈ですのよ」",
-  "en": "“Hee hee. I may not look it,\nbut I’m really rather sturdy.”",
+  "en": "“Haha. I may not look it,\nbut I’m really rather sturdy.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -380,7 +380,7 @@
  {
   "id": "113:009c9c",
   "jp": "「エエ、本当に。有難い事ですわ」",
-  "en": "“Yes, quite a crowd indeed. And\nhow grateful we are for it.”",
+  "en": "“Yes, quite a crowd indeed. How very fortunate.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -422,7 +422,7 @@
  {
   "id": "113:00a2fc",
   "jp": "「……では、御機嫌よう、お二人さん。\n　フフッ」",
-  "en": "“...Well, then, good day to you both. Hee hee!”",
+  "en": "“...Well, then, good evening to you both. Haha.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -520,7 +520,7 @@
  {
   "id": "113:00b7b0",
   "jp": "初めて見る歌い手の二人は人形の様に綺麗\nで……何故か、#Name[4]はファウストの事を\n思い出していた……。",
-  "en": "The two singers, whom she was seeing for the first\ntime, were as lovely as dolls... and for some reason\n#Name[4] thought of Faust...",
+  "en": "It was her first time seeing the pair on stage. They\nwere as lovely as dolls... and for some reason\n#Name[4] thought of Faust...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1099,7 +1099,7 @@
  {
   "id": "113:01242c",
   "jp": "「嘘付くなよ、\n　俺に報告してきたじゃあねェか」",
-  "en": "“Don’t gimme that. You’re the one who came and\nreported it to me.”",
+  "en": "“Don’t gimme that. You’re the one who came\nrunnin’ to tell me!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1162,7 +1162,7 @@
  {
   "id": "113:012f70",
   "jp": "「……き、恭介、君」",
-  "en": "“...K-Kyosuke... kun.”",
+  "en": "“...K-Kyosuke-kun...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1302,7 +1302,7 @@
  {
   "id": "113:014934",
   "jp": "「……顔色が悪い、\n　何処かの茂みで休むんだ……」",
-  "en": "“...You look pale. Go and rest\nin the bushes somewhere...”",
+  "en": "“...You look pale. Find some cover in the bushes\nand rest a while...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1377,7 +1377,7 @@
  {
   "id": "113:015b1c",
   "jp": "「………………………………気をつけて」",
-  "en": "“...Do be careful.”",
+  "en": "“... ... ...Do be careful.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1655,7 +1655,7 @@
  {
   "id": "113:01a5a0",
   "jp": "「フフ、こう見えても結構頑丈ですのよ」",
-  "en": "“Hee hee. I may not look it,\nbut I’m really rather sturdy.”",
+  "en": "“Haha. I may not look it,\nbut I’m really rather sturdy.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1669,7 +1669,7 @@
  {
   "id": "113:01a814",
   "jp": "「エエ、本当に。有難い事ですわ」",
-  "en": "“Yes, quite a crowd indeed. And\nhow grateful we are for it.”",
+  "en": "“Yes, quite a crowd indeed. How very fortunate.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1711,7 +1711,7 @@
  {
   "id": "113:01ae74",
   "jp": "「……では、御機嫌よう、お二人さん。\n　フフッ」",
-  "en": "“...Well, then, good day to you both. Hee hee!”",
+  "en": "“...Well, then, good evening to you both. Haha.”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1809,7 +1809,7 @@
  {
   "id": "113:01c420",
   "jp": "初めて見る歌い手の二人は\n人形の様に綺麗で……何故か、#Name[4]は\nファウストの事を思い出していた……。",
-  "en": "The two singers, whom she was seeing for the first\ntime, were as lovely as dolls... and for some reason\n#Name[4] thought of Faust...",
+  "en": "It was her first time seeing the pair on stage. They\nwere as lovely as dolls... and for some reason\n#Name[4] thought of Faust...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1989,7 +1989,7 @@
  {
   "id": "113:01eba4",
   "jp": "「君にもわかるか。プンプンしてるぜ、\n　妖魔の気配がな！」",
-  "en": "“So you can tell, too. The air fairly reeks of it, the\npresence of yoma!”",
+  "en": "“So you can tell, too! The\nwhole place reeks of yoma!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2225,7 +2225,7 @@
  {
   "id": "113:022118",
   "jp": "「いいか、お前がどぉおおおしても、\n　甘味を食べたいって言うから、\n　奢られに来たんだからな」",
-  "en": "“Now look here. I only came to get\ntreated ’cause you kept sayin’ you\njust haaad to have sweets, got it?”",
+  "en": "“Now listen. I’m only lettin’ ya treat me ’cause you\nsaid you just haaad to have sweets, got it?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3324,7 +3324,7 @@
  {
   "id": "113:02fc3c",
   "jp": "「対を持たぬ”巫女”は、今までの\n　カミヨリの儀で悉くその命を絶った」",
-  "en": "“And in the rites of Kamiyori up to now, every\n‘miko’ without her other half has lost her life.”",
+  "en": "“In every Kamiyori so far, every ‘miko’ without her\nother half has laid down her life.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3492,7 +3492,7 @@
  {
   "id": "113:031a88",
   "jp": "「オイオイ、嘘だろ」",
-  "en": "“Oi, oi, you’re kiddin’ me.”",
+  "en": "“Hey, hey, you’re kiddin’ me.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3821,7 +3821,7 @@
  {
   "id": "113:037968",
   "jp": "「本当に、綺麗ですね」",
-  "en": "“It is truly beautiful, is it not?”",
+  "en": "“Truly beautiful...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },

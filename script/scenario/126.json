@@ -406,7 +406,7 @@
  {
   "id": "126:00c8d8",
   "jp": "「その通りだ。しかしそれはある意味で\n　当たり前とも言える。成長しない単なる\n　肉塊、それがあれなのだから」",
-  "en": "“Precisely so. Yet in a sense, that is only to be\nexpected. A mere lump of flesh that will never\ngrow: that is what that thing is.”",
+  "en": "“Precisely so. Yet in a sense, it is only to be\nexpected. That thing is a mere lump of flesh,\nincapable of growth.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -573,7 +573,7 @@
  {
   "id": "126:00f224",
   "jp": "ミチルの声に思わず進むのを躊躇う。\nそれくらいミチルの声は冷たかった……",
-  "en": "At the sound of Michiru’s voice, I hesitated to go\nany closer. That was how cold it was...",
+  "en": "At the sound of Michiru’s voice, I hesitated to go\nany closer. Her voice was that cold...",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1223,14 +1223,14 @@
  {
   "id": "126:018d40",
   "jp": "「そして、漆黒の薔薇は、\n　８人目のメンバーを意味します」",
-  "en": "“And the jet-black rose signifies its eighth member.”",
+  "en": "“And the jet-black rose\nsignifies the eighth member.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
  {
   "id": "126:018f5c",
   "jp": "「８人目のメンバー？」",
-  "en": "“Its eighth member?”",
+  "en": "“The eighth member?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },

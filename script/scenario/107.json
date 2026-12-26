@@ -141,7 +141,7 @@
  {
   "id": "107:005a78",
   "jp": "用事がそれだけなら、と告げると\nサカモト君はすごい勢いで首を振る……\n顔の肉が左右にぶるんぶるんと揺れた。",
-  "en": "When I asked if that was all he wanted,\nSakamoto-kun shook his head like mad... His\nchubby cheeks wobbled from side to side.",
+  "en": "When I began, “If that’s all you wanted...”,\nSakamoto-kun shook his head like mad... His\nchubby cheeks wobbled from side to side.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -358,7 +358,7 @@
  {
   "id": "107:00a9f4",
   "jp": "「あいよー、いらっしゃい」",
-  "en": "“Yeah, what’ll it be? Welcome!”",
+  "en": "“Hey, welcome! What’ll it be?”",
   "box": "dialogue",
   "speaker": "店主"
  },
@@ -735,7 +735,7 @@
  {
   "id": "107:010238",
   "jp": "いつかの食い逃げ犯だ……",
-  "en": "The dine-and-dashers from the other day...",
+  "en": "Those dine-and-dashers from before...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -847,14 +847,14 @@
  {
   "id": "107:011b3c",
   "jp": "「できるもんならやってみろ！」",
-  "en": "“Try it if you can!”",
+  "en": "“If you think you can, try it!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
  {
   "id": "107:011cb0",
   "jp": "「やってみろ！！」",
-  "en": "“If you can!!”",
+  "en": "“Try it!!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1486,7 +1486,7 @@
  {
   "id": "107:01a72c",
   "jp": "「ええ。今日貴方にお越し頂いたのは、\n　その事件についての情報を、僕らに教えて\n　頂きたくて」",
-  "en": "“Yes. We asked you here today in the hope that you\nwould share what you know about the case with us.”",
+  "en": "“Yes. I asked you here today in the hope that you\nwould share what you know about the case with us.”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1857,7 +1857,7 @@
  {
   "id": "107:01f178",
   "jp": "九藤はいつかのように手を振り去っていった。",
-  "en": "Kudo walked off with a wave,\njust as he had the other day.",
+  "en": "Kudo walked off with a\nwave, just as he had before.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2328,7 +2328,7 @@
  {
   "id": "107:0255ac",
   "jp": "「悪ぃ悪ぃ、\n　勝手が違うから手間取っちまったぜ！」",
-  "en": "“Sorry, sorry! It’s not what I’m\nused to, so it took me a while!”",
+  "en": "“My bad, my bad! Took me a\nwhile to figure that thing out!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2468,7 +2468,7 @@
  {
   "id": "107:027768",
   "jp": "半壊状態の校舎の前で誰かが踊っている……",
-  "en": "Someone was dancing in front of the\nhalf-demolished school building...",
+  "en": "Someone was dancing in front of the half-wrecked\nschool building...",
   "box": "dialogue",
   "speaker": ""
  },

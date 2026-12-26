@@ -132,7 +132,7 @@
  {
   "id": "110:005c4c",
   "jp": "「身持ちが軽い女性より、余程いい。\n　日本語ではなんといいましたか……\n　テイソウ？」",
-  "en": "“Far better than being a woman of easy virtue.\nWhat is it you call it in Japanese...? Chastity?”",
+  "en": "“Far better than being a woman of easy virtue.\nWhat was the Japanese word for it...? Chastity?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -228,7 +228,7 @@
  {
   "id": "110:006e68",
   "jp": "（そういうと……\n　今度こそノインは雑踏に消えていった）",
-  "en": "(And with that... Neun disappeared into the crowd,\nthis time for good.)",
+  "en": "(And with that... this time Neun really did\ndisappear into the crowd.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -605,7 +605,7 @@
  {
   "id": "110:00c5bc",
   "jp": "「来てくれてありがとう」",
-  "en": "“Thank you for coming.”",
+  "en": "“Thanks for coming!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -991,7 +991,7 @@
  {
   "id": "110:011268",
   "jp": "（子犬の様な目は止して欲しい）",
-  "en": "(I do wish he would stop looking\nat me like a lost puppy.)",
+  "en": "(I do wish he would stop looking\nat me with those puppy eyes.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

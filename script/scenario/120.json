@@ -386,7 +386,7 @@
  {
   "id": "120:009760",
   "jp": "「俺は#Name[2]の友人で、日本円。\n　で、こっちは」",
-  "en": "“I’m a friend of #Name[2]’s,\nMadoka Hinomoto. And this is...”",
+  "en": "“I’m Madoka Hinomoto, a friend\nof #Name[2]’s. And this is...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -595,7 +595,7 @@
  {
   "id": "120:00c878",
   "jp": "「そっちも相変わらず、だ」",
-  "en": "“Same as ever there, too.”",
+  "en": "“She’s the same as ever, too.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -826,7 +826,7 @@
  {
   "id": "120:00e760",
   "jp": "「#Name[4]、泣いているのかい？\n　もう僕が戻ってきたら、\n　君にそんな顔はさせない……」",
-  "en": "“#Name[4], are you crying? Now that I’m back, I\nwon’t let you wear such a sad face anymore...”",
+  "en": "“#Name[4], are you crying? Now that I’m back, I’ll\nnever give you cause to look so sad again...”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

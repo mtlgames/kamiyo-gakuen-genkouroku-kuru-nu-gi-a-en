@@ -9,7 +9,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kuru_nu_gi_a_en.iso --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Debug:    `python -X utf8 tools/debug/regen.py` (every scene from a cold boot); one scene: `emu.py <iso> --script tools/debug/warp.lua --var "SCENE='shop'"` (`docs/re/debug.md`)
 - Marker:   `python -X utf8 tools/marker.py` -> build/marker.iso (every string shows its id; `--fill 2` stress, `--torture` glyphs); look at screens in bulk: `python -X utf8 tools/debug/explore.py PLAN.json` (`docs/re/debug.md`)
-- Text:     `python -X utf8 tools/batches.py lint` (after every script edit); graphics and movies: `docs/graphics.tsv`, `tools/gfx.py`, `tools/signs.py`, `tools/movies.py`; phase 6's check: `tools/phase6_check.py` (an edited line needs a new review: `tools/review.py --help`)
+- Text:     `python -X utf8 tools/batches.py lint` (after every script edit); graphics and movies: `docs/graphics.tsv`, `tools/gfx.py`, `tools/signs.py`, `tools/movies.py`; phase 6's check: `tools/phase6_check.py` (an edited line needs a new review: `tools/review.py --help`); phase 7's: `tools/phase7_check.py` (builds, then `tools/romcheck.py` on the image)
 - Widths:   `python -X utf8 tools/textboxes.py` (every string against its measured box in `docs/boxes.tsv`; `--overflow` lists them)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
 - Release:  `python -X utf8 tools/release.py` (written in phase 9; patch + verify; never publish without the user)

@@ -2,7 +2,11 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (not started). Phase 6 passed on 2026-12-26.
+- **Phase:** 8. QA in the emulator (not started). Phase 7 passed on 2026-12-27.
+- **Phase 7:** `tools/phase7_check.py` runs the phase 6 check, the width gate, the build and `tools/romcheck.py` (the
+  built image differs from the dump only where the translation writes, and holds every line and redraw), and wants
+  `docs/polish.md` ticked. All 80 polish notes are closed: 48 fixed, 32 of the last review round waived there as local
+  wording. The English build passes `emu.py --smoke`.
 - **Done:** phase 0 setup; phase 1 recon (`docs/re/`); phase 3 identity build (2026-12-26): `tools/build.py` runs every
   archive through `uni2.pack` and `tools/disc.py` (ISO9660 and UDF; grown files move into the padding area), and with
   `--identity` gives the dump's SHA-1; the game reads ISO9660 (`docs/re/disc.md`). Edits go in `build.files()`.
@@ -33,10 +37,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `review.py story` (only what changed runs, about 5 minutes), `review.py findings --minor`, then `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"` and `review.py verdicts`. Findings not followed go
   in `docs/rulings.tsv`.
-- **Next:** phase 7: the build puts everything in already (`tools/build.py`). Make the one-command check cover the built
-  image (writes only where allowed) and tick off what it finds. `docs/polish.md` holds the Minor findings of the last
-  story and line reviews: fix or waive all of them in one go, then review the edited chapters once more as above. Text limits to
-  keep when editing:
+- **Next:** phase 8: build, then tour every scene of the English build with the debug tool, contact sheets and
+  dialogue crops, read-only visual-QA verdicts through the codex review agent (`scripts/vqa.py`), stress saves,
+  `textcover.py`, and a zoomed shot of every `docs/graphics.tsv` row. Text limits to keep when editing:
   - `#n` breaks lines in tables and executable strings, `\n` in dialogue. `#Name[n]` is at most 100 pixels.
   - Battle messages: the widest member or enemy name plus the message must fit 415 pixels, so keep both short.
   - 力 魔 防 運 have room for about three letters (STR, MAG, DEF, LUK: the battle messages already use these).

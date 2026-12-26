@@ -363,7 +363,7 @@
  {
   "id": "109:008680",
   "jp": "「でも……この高度文明社会でそんな\n　迷信じみたこと……」",
-  "en": "“But... in this highly civilized society, such\nsuperstitious...”",
+  "en": "“But... such superstition in\nso highly civilized an age...”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -643,7 +643,7 @@
  {
   "id": "109:00b3e4",
   "jp": "「私たち日直なの。だから、どちらかとしか\n　帰ることができないのだけど」",
-  "en": "“We are on day duty, you see. And so you can only\ngo home with one of us.”",
+  "en": "“It is our turn to be on duty today, you see. And so\nyou can only go home with one of us.”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -657,7 +657,7 @@
  {
   "id": "109:00b6c0",
   "jp": "「そんな……\n　私は日直だから言ってるわけじゃ\n　ないわ……」",
-  "en": "“Oh, no... It is not as though I am saying this\nbecause I am on day duty...”",
+  "en": "“Oh, no... I did not offer simply\nbecause I am on duty today...”",
   "box": "dialogue",
   "speaker": "梅子"
  },
@@ -702,7 +702,7 @@
  {
   "id": "109:00bf3c",
   "jp": "「……恨むわッ」",
-  "en": "“...No hard feelings, indeed!”",
+  "en": "“...I take it back. Very hard feelings!”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -1889,7 +1889,7 @@
  {
   "id": "109:01b930",
   "jp": "（陰陽寮……日本に古来より伝わる、\n　呪いや迷信を後進的なものとして忌む\n　政府が閉鎖させた機関……）",
-  "en": "(The Onmyo Bureau... It had existed in Japan since\nancient times, until a government that loathed\ncurses and superstition as backward shut it down...)",
+  "en": "(The Onmyo Bureau... It dated back to ancient\nJapan. The government shut it down, dismissing\ncurses and superstitions as backward...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

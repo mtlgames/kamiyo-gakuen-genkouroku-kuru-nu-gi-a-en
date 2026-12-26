@@ -685,7 +685,7 @@
  {
   "id": "104:00f62c",
   "jp": "「逃走！　逃走！」",
-  "en": "“Retreat! Retreat!”",
+  "en": "“Run! Run!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -988,7 +988,7 @@
  {
   "id": "104:013340",
   "jp": "「気にしないで、すぐに別れるから」",
-  "en": "“Don’t mind him. I’ll be\ndumping him any minute now.”",
+  "en": "“Oh, don’t mind him. We’re\nsplitting up in a minute.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1645,7 +1645,7 @@
  {
   "id": "104:01a1ac",
   "jp": "「おい、これ繋がってないか！？」",
-  "en": "“Hey, isn’t this connected to somebody!?”",
+  "en": "“Hey, there’s actually somebody on the line!?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1701,7 +1701,7 @@
  {
   "id": "104:01a834",
   "jp": "僕と航が、急いでその場を後にしようとした\n瞬間、衝撃的な光景を目の当たりにした。",
-  "en": "Just as Wataru and I turned to hurry away, a\nshocking sight met our eyes.",
+  "en": "Just as Wataru and I turned to hurry away, what we\nsaw stopped us cold.",
   "box": "dialogue",
   "speaker": "航"
  },

@@ -484,7 +484,7 @@
  {
   "id": "108:00b188",
   "jp": "「鏡子、トウキョウ塔へ急ぐぞ！」",
-  "en": "“Kyoko, we’re heading for Tokyo Tower, fast!”",
+  "en": "“Kyoko, hurry! To Tokyo Tower!”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1078,7 +1078,7 @@
  {
   "id": "108:013514",
   "jp": "「あ？　\n　誰がお前に大事な剣（モノ）を貸すって。\n　嫌に決まってんだろ？」",
-  "en": "“Huh? Who said I’d lend my precious sword to the\nlikes of you? Hell no, obviously!”",
+  "en": "“Huh? That sword’s my pride and joy! You think I’d\nlend it to you? Hell no!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1099,7 +1099,7 @@
  {
   "id": "108:013adc",
   "jp": "「なんですって？\n　アツシのくせに生意気ね～」",
-  "en": "“What was that? Getting awfully cheeky for an\nAtsushi, aren’t we?”",
+  "en": "“What was that? That’s an awful lot of lip coming\nfrom you, Atsushi!”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -1350,7 +1350,7 @@
  {
   "id": "108:01698c",
   "jp": "こちらの表情に満足気な二人は\nマドカ達を指差して「にっしし」と\n笑っている。",
-  "en": "Pleased with the looks on their faces, the two\npointed at Madoka and the others and snickered.",
+  "en": "The pair pointed at Madoka and the others and\nsnickered, delighted by the looks on their faces.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2408,7 +2408,7 @@
  {
   "id": "108:0264c8",
   "jp": "（いきなり騒々しい）",
-  "en": "(All this racket, right out of the blue.)",
+  "en": "(What’s with all the noise?)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -2436,7 +2436,7 @@
  {
   "id": "108:026950",
   "jp": "「すげぇ大きな力を手に入れた！」",
-  "en": "“You got yourself one heck of a huge power!”",
+  "en": "“Whoa! You got yourself some serious power!”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -2763,7 +2763,7 @@
  {
   "id": "108:02a784",
   "jp": "「はい、わかりました。\n　十分気をつけます……」",
-  "en": "“Yes, understood. We’ll take every care...”",
+  "en": "“Yes, understood. We’ll be extra careful...”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -3155,7 +3155,7 @@
  {
   "id": "108:031ff0",
   "jp": "あれは……？\n噂のムコウ島君！？",
-  "en": "Was that...? The Mukojima-kun from the rumors!?",
+  "en": "Was that... the Mukojima-kun\nI’d heard so much about!?",
   "box": "dialogue",
   "speaker": ""
  },

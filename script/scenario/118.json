@@ -533,7 +533,7 @@
  {
   "id": "118:00afe4",
   "jp": "「……今の妖魔は未来から来たと」",
-  "en": "“...The yoma just now said\nthat it came from the future.”",
+  "en": "“...So the yoma we just fought\ncame from the future...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1453,7 +1453,7 @@
  {
   "id": "118:019260",
   "jp": "「オーケー、分かったよ。\n　お前と俺は最早相容れないって訳だ」",
-  "en": "“Okay, I get it. So it’s you against me now.”",
+  "en": "“Okay, I get it. So you and I\ncan never be together again.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1977,14 +1977,14 @@
  {
   "id": "118:0218fc",
   "jp": "大正時代のマサク・マヴディルに頼み\n障害を取り除いてもらう事で\nポイントセブンの最終地点に辿り着いた。",
-  "en": "By asking the Masak Mavdil of the Taisho era to\nclear away the obstacles, they had reached the last\nof the Seven Points.",
+  "en": "Masak Mavdil in the Taisho era had\ncleared the way as they’d asked. Now\nthey’d reached the last of the Seven Points.",
   "box": "dialogue",
   "speaker": "アツシ"
  },
  {
   "id": "118:0219f8",
   "jp": "しかし妖魔も何かを察しているのか\n瘴気は濃くなる一方だ。いつ妖魔が\n襲い掛かってくるかわからない……",
-  "en": "But perhaps the yoma sensed something too, for the\nmiasma only grew thicker. There was no telling\nwhen they might attack...",
+  "en": "Maybe the yoma sensed something, too. The\nmiasma kept getting thicker. There was no telling\nwhen they might attack...",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2019,7 +2019,7 @@
  {
   "id": "118:022590",
   "jp": "「かかってこ～い！」",
-  "en": "“Come ooon and get us!”",
+  "en": "“Come ooon!”",
   "box": "dialogue",
   "speaker": "カケル"
  },

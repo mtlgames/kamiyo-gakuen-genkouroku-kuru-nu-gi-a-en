@@ -351,7 +351,7 @@
  {
   "id": "105:008e84",
   "jp": "「人が少ないところがいいよな」",
-  "en": "“Someplace without many\npeople around would be good.”",
+  "en": "“Somewhere not too crowded, right?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1066,7 +1066,7 @@
  {
   "id": "105:01498c",
   "jp": "既に疑われているようだ。航の視線が痛い。",
-  "en": "It seemed he already had his\ndoubts. Wataru’s stare was painful.",
+  "en": "It seemed he already had his doubts. I could feel\nWataru’s glare burning into me.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1674,7 +1674,7 @@
  {
   "id": "105:01d164",
   "jp": "坂道を足元から伸びる影を引きずりながらに\n登る。この光景から”影縫坂”という\n名称になった。",
-  "en": "As you climbed the slope, you dragged your shadow\nbehind you, stretching all the way from your feet.\nThat was how Shadowstitch Slope got its name.",
+  "en": "As you climbed the slope, your long shadow trailed\nbehind you, attached to your heels. That was how\nShadowstitch Slope got its name.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -1777,7 +1777,7 @@
  {
   "id": "105:01e160",
   "jp": "（誄の舌はまだまだ子供の舌らしく、\n　誄が夕飯を作る時は大抵選択肢は一つだ）",
-  "en": "(Rui’s taste buds are still a little kid’s, so when she\nmakes dinner, there’s usually only one option.)",
+  "en": "(Rui’s still a kid when it comes to food, so when she\ncooks, there’s usually only one choice.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1819,7 +1819,7 @@
  {
   "id": "105:01e864",
   "jp": "（誄の舌はまだまだ子供の舌らしく、\n　誄が夕飯を作るときは大抵こうなる）",
-  "en": "(Rui’s taste buds are still a little kid’s, so when she\nmakes dinner, it usually turns out this way.)",
+  "en": "(Rui’s still a kid when it comes to food, so this is\nusually how it goes when she cooks.)",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1896,7 +1896,7 @@
  {
   "id": "105:01f640",
   "jp": "「やっぱり、怖いもん……」",
-  "en": "“I’m still scared, after all...”",
+  "en": "“I guess I’m still scared...”",
   "box": "dialogue",
   "speaker": "誄"
  },

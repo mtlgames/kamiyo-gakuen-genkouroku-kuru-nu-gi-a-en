@@ -1444,7 +1444,7 @@
  {
   "id": "119:01a8dc",
   "jp": "「……まじ……？　兎に角、\n　僕は分かるんだ。昔からそういうのを\n　感じる事が、できるんだ……」",
-  "en": "“...’For real’...? In any case, I simply know. I have\nalways been able... to sense such things...”",
+  "en": "“...What is this ‘for real’...? In any\ncase, I simply know. I have always\nbeen able... to sense such things...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2372,7 +2372,7 @@
  {
   "id": "119:0269a4",
   "jp": "「貴方の言葉はどうしてだか安心するの」",
-  "en": "“I wonder why it is that your words put me at ease.”",
+  "en": "“I don’t know why, but just hearing you say that\nmakes me feel better.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2637,7 +2637,7 @@
  {
   "id": "119:02bb6c",
   "jp": "「……。オイ、誰が荒事師だ？」",
-  "en": "“...Oi, who’re ya callin’ an aragoto actor?”",
+  "en": "“...Hey, who’re ya callin’ a\nswaggering aragoto actor?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3169,7 +3169,7 @@
  {
   "id": "119:032f04",
   "jp": "「……おいおい、冗談きついぜェ」",
-  "en": "“...Oi, oi, that’s one hell of a bad joke.”",
+  "en": "“...Aw, c’mon. That’s one hell of a sick joke.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3749,7 +3749,7 @@
  {
   "id": "119:039d80",
   "jp": "『神代町忌憚誌』だ……",
-  "en": "It was the “Forbidden Annals of Kamiyo”...",
+  "en": "It was the ‘Forbidden Annals of Kamiyo’...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -3987,7 +3987,7 @@
  {
   "id": "119:03cb58",
   "jp": "「……貴方に……も……\n　一……逢……て良かった……」",
-  "en": "“...I am so glad... I could...\nsee you... once... mo...”",
+  "en": "“...To see you... once... more... I am so glad...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  }

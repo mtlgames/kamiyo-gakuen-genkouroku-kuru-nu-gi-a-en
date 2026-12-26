@@ -1224,7 +1224,7 @@
  {
   "id": "112:01561c",
   "jp": "「何方（どなた）？\n　そんなのコッチが聞きてえや」",
-  "en": "“‘Who might I be’? That’s what I wanna ask you!”",
+  "en": "“‘Who might you be?’ That’s\nwhat I wanna ask you!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1287,7 +1287,7 @@
  {
   "id": "112:0164c8",
   "jp": "「ノイン？　はぁーん、\n　とするとあんたがあの娘か」",
-  "en": "“Neun? Ohhh. So that’d make\nyou the girl he was on about.”",
+  "en": "“Neun? Ohhh. So you’re that girl, are ya?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1399,7 +1399,7 @@
  {
   "id": "112:017ba4",
   "jp": "「よりによってお前に見つかるたぁな」",
-  "en": "“Of all people, it had to be you that found me.”",
+  "en": "“Tch. Of all the mugs who could’ve\nfound me, it had to be you.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1490,7 +1490,7 @@
  {
   "id": "112:018bcc",
   "jp": "「それだけで俺は、屋敷を離れられないんだ」",
-  "en": "“Just for that, I can’t leave the mansion.”",
+  "en": "“That’s all it’d take to keep\nme from leavin’ the mansion.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

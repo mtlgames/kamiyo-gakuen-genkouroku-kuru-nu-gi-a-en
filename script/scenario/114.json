@@ -435,7 +435,7 @@
  {
   "id": "114:00999c",
   "jp": "どの店も雨戸を堅く降ろしている……。\n……妖魔はいないようだ。",
-  "en": "Every shop had its storm shutters pulled down\ntight... ...There seemed to be no yoma here.",
+  "en": "Every shop had its storm shutters pulled down tight.\n...There seemed to be no yoma here.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -470,7 +470,7 @@
  {
   "id": "114:009fe4",
   "jp": "ここでいつも遊んでいた子供達は\n皆家で息を潜めているのだろう……。\n……妖魔はいないようだ。",
-  "en": "The children who were always playing here must all\nbe at home, holding their breath... ...There seemed\nto be no yoma here.",
+  "en": "The children who were always playing here must all\nbe at home, holding their breath. ...There seemed\nto be no yoma here.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -887,7 +887,7 @@
  {
   "id": "114:00ec60",
   "jp": "「ああ。……\n　決行は明日（みょうにち）０時。\n　また此処に集合して欲しい」",
-  "en": "“I know... We do it tomorrow, at the stroke of\nmidnight. I want you all to gather here again.”",
+  "en": "“I know... We begin at the stroke of midnight\ntonight. I want you all to gather here again.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1306,7 +1306,7 @@
  {
   "id": "114:015bc0",
   "jp": "「必ず無事に、帰ろうな」",
-  "en": "“We’ll come home safe. Whatever happens.”",
+  "en": "“Let’s come home safe, no matter what. All right?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1563,7 +1563,7 @@
  {
   "id": "114:018bec",
   "jp": "闇が更なる闇によって蹂躙されうることが\nあると、人の子は知る……。",
-  "en": "That darkness may itself be ravaged, by a darkness\ndeeper still: this the child of man came to know...",
+  "en": "That darkness itself might be ravaged by a darkness\ndeeper still: this the child of man came to know...",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -2179,7 +2179,7 @@
  {
   "id": "114:01e568",
   "jp": "「人の身で役割を果たす事はできないと、\n　私は貴方に話をしたのを覚えていますか」",
-  "en": "“That the role cannot be fulfilled as a human. Do\nyou remember my telling you this?”",
+  "en": "“That so long as we remain human, we cannot fulfill\nour duty. Do you remember my telling you this?”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -2493,7 +2493,7 @@
  {
   "id": "114:022094",
   "jp": "「これはあくまで巫女・巫覡一対が\n　揃っていない場合、そして更に封印を\n　行うための方法になる」",
-  "en": "“This method is meant only for when\nwe must perform the sealing without\nboth the miko and the fugeki.”",
+  "en": "“We use this method only when the miko and the\nfugeki cannot be brought together and the sealing\nmust still be done.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

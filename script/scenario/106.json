@@ -176,7 +176,7 @@
  {
   "id": "106:006884",
   "jp": "「俺、他にも声かける人がいるから……\n　放課後、赤池公園で待っている。\n　そこで話すよ」",
-  "en": "“There’s somebody else I’ve gotta talk\nto too, so... I’ll be waiting in Akaike\nPark after school. I’ll tell you there.”",
+  "en": "“There’s somebody else I’ve gotta\ntalk to, so... I’ll be waiting in Akaike\nPark after school. I’ll tell you there.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1130,7 +1130,7 @@
  {
   "id": "106:011788",
   "jp": "「そうか……。\n　とにかく二人で手分けして探そう」",
-  "en": "“Oh... Look, let’s split up and look for her.”",
+  "en": "“Oh... Anyway, let’s split up and look for her.”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1697,7 +1697,7 @@
  {
   "id": "106:01941c",
   "jp": "「な、何を不吉なこと言ってるんだよ。\n　そんな訳ねぇよ」",
-  "en": "“W-What kind of awful thing is\nthat to say?! No way that’s it!”",
+  "en": "“W-What kind of awful thing is\nthat to say!? No way that’s it!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2131,7 +2131,7 @@
  {
   "id": "106:01e5b8",
   "jp": "「妖魔が狙うのは”力”の強い女の子だけ……\n　つまり……」",
-  "en": "“Yoma only go after girls with\nstrong ‘power’... In other words...”",
+  "en": "“Yoma only go after girls with a\nlot of ‘power’... In other words...”",
   "box": "dialogue",
   "speaker": "鏡子"
  },

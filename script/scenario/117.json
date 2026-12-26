@@ -141,7 +141,7 @@
  {
   "id": "117:005fcc",
   "jp": "「なによ、アツシの頭でも理解できたの」",
-  "en": "“Oh my, even that head of yours\ncould understand it, Atsushi?”",
+  "en": "“Oh my, even you could wrap\nyour head around that, Atsushi?”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -743,7 +743,7 @@
  {
   "id": "117:00eef4",
   "jp": "「戦闘は君たちで適当に済ませ給え」",
-  "en": "“Kindly see to the fighting among yourselves.”",
+  "en": "“Kindly handle the fighting\nyourselves, as you see fit.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -1546,7 +1546,7 @@
  {
   "id": "117:01f73c",
   "jp": "「みんなコイツらのせいだ……」",
-  "en": "“It’s all these two’s fault...”",
+  "en": "“And it’s all their damn fault...”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "117:022000",
   "jp": "「コイツら、すっかり『アル』が\n　取れなくなってるじゃん」",
-  "en": "“Man, these two can’t shake\noff the ‘yes, yes’ anymore.”",
+  "en": "“Man, now these two can’t say a thing without\ntackin’ on ‘yes, yes.’”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1906,7 +1906,7 @@
  {
   "id": "117:025854",
   "jp": "「それはナイアルね…」",
-  "en": "“No level for us. Big no, yes, yes...”",
+  "en": "“Level up? No such luck, yes, yes...”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2214,7 +2214,7 @@
  {
   "id": "117:02a700",
   "jp": "後に不安が残る中華料理店吃吃を後にした。",
-  "en": "With some misgivings, we left the Chinese\nrestaurant Kitsukitsu behind.",
+  "en": "We left the Chinese restaurant Kitsukitsu behind.\nOur worries came with us.",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2368,7 +2368,7 @@
  {
   "id": "117:02d010",
   "jp": "「それは、まずいだろ！」",
-  "en": "“Yeah, but that’s a bad idea!”",
+  "en": "“Yeah, but that’s a recipe for disaster!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2795,7 +2795,7 @@
  {
   "id": "117:0331e4",
   "jp": "そう言うとサカモト君は瞳をうるませた。\n何だろう？　確かに美味しそうだ。",
-  "en": "With that, Sakamoto-kun’s eyes grew moist. What\nwas this? He certainly did look delicious.",
+  "en": "With that, Sakamoto-kun’s eyes grew moist. What\nwas it about him? He really did look tasty.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -3598,7 +3598,7 @@
  {
   "id": "117:03e37c",
   "jp": "「あり……が……。\n　って何コレ……\n　明らかに人が飲むもんじゃないでしょう」",
-  "en": "“Tha... nks... Wait, what is this stuff...? This is\nclearly not somethin’ people are supposed to drink.”",
+  "en": "“Thank... you... Wait, what is this stuff...? No way\nanybody’s supposed to drink this.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -4284,7 +4284,7 @@
  {
   "id": "117:048d54",
   "jp": "『ネクタードロップ』を大量に手に入れた！",
-  "en": "Obtained a whole heap of ‘Nectar Drops!’",
+  "en": "Obtained a whole heap of ‘Nectar Drops’!",
   "box": "dialogue",
   "speaker": ""
  },

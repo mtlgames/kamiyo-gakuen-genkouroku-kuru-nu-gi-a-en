@@ -694,7 +694,7 @@
  {
   "id": "103:00bc54",
   "jp": "「なぁ、誄ちゃんの入学祝いを兼ねて\n　飯でも行かね？」",
-  "en": "“Hey, why don’t we go grab some food? It can be\nour party for Rui-chan getting in.”",
+  "en": "“Hey, why don’t we grab a bite to celebrate\nRui-chan getting in?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -866,7 +866,7 @@
  {
   "id": "103:00d948",
   "jp": "クリームの甘さの中にも、\n大粒のダークチェリーが甘酸っぱくて、\n飽きのこない美味しさだ！",
-  "en": "Amid the sweetness of the cream, the big dark\ncherries were sweet and tart. I could never get tired\nof a taste this good!",
+  "en": "The big dark cherries were just tart enough to\nbalance the sweet cream. I could never get tired of\na taste this good!",
   "box": "dialogue",
   "speaker": ""
  },
@@ -929,7 +929,7 @@
  {
   "id": "103:00e26c",
   "jp": "店員さんのマニュアル通りの対応に\n少しがっかりした。",
-  "en": "I was a little let down by such by-the-book service.",
+  "en": "I was a little disappointed. The server was just\nsticking to the script.",
   "box": "dialogue",
   "speaker": "#Name[2]"
  },
@@ -1006,7 +1006,7 @@
  {
   "id": "103:00f06c",
   "jp": "「やだ、航先輩！　お父さんみたい」",
-  "en": "“Oh, stop it, Wataru-senpai! You sound like\nsomebody’s dad!”",
+  "en": "“Oh, stop it, Wataru-senpai!\nYou sound just like my dad!”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -1209,7 +1209,7 @@
  {
   "id": "103:0120d4",
   "jp": "「この内の”校庭の學園長像が夜光る”は\n　俺達が解明したんだぞ！　なぁ」",
-  "en": "“And we’re the ones who solved ‘the\nheadmaster’s statue in the yard glows\nat night,’ I’ll have you know! Right?”",
+  "en": "“And the one about the headmaster’s\nstatue glowing at night? We’re the\nguys who cracked that one! Right?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -2039,7 +2039,7 @@
  {
   "id": "103:01e788",
   "jp": "二柱は慌て、門を塞ぎました。\nしかしその穢れたる冥府には、女神もいる。\n女神は男神に会いたいと泣きに泣きました。",
-  "en": "In haste the two sealed the gate. Yet the goddess,\ntoo, was in that defiled Netherworld. She wept and\nwept, longing to see the god.",
+  "en": "In haste the two sealed the gate. Yet the goddess,\ntoo, was in that defiled Netherworld. She wept and\nwept, longing to see her husband.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2597,7 +2597,7 @@
  {
   "id": "103:027108",
   "jp": "航に無理やり引っ張られて店を出る……",
-  "en": "Wataru dragged me out of the shop by force...",
+  "en": "Wataru grabbed me and\ndragged me out of the shop...",
   "box": "dialogue",
   "speaker": ""
  },
