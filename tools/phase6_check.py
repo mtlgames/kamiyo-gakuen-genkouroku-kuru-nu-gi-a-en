@@ -20,8 +20,9 @@ PARTS = (["tools/batches.py", "lint"],
 
 
 def run(args):
-    done = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, capture_output=True, encoding="utf-8",
-                          errors="replace")
+    # stdin=DEVNULL: a harness may start this without a valid stdin handle, which breaks Popen here and in the children.
+    done = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdin=subprocess.DEVNULL,
+                          capture_output=True, encoding="utf-8", errors="replace")
     return args, done.returncode, (done.stdout + done.stderr).strip()
 
 

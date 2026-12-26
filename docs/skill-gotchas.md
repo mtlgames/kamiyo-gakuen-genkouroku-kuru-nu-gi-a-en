@@ -18,3 +18,4 @@ One line each: the reference file it belongs in, then the fact.
 - `graphics.md` (movies): text erased over a fading scene leaves tinted patches if the clean plate is pasted as it is; fit the plate's level to the pixels around the text first. Look at frames inside the fades, not only at the full cards.
 - `graphics.md` (§Parallel redraws): a list that says "redrawn" proves nothing; one recipe file was never wired into the build. Test the list against the recipes the build uses (`tests/test_graphics.py`).
 - `translation.md` (story pass): the reviewer finds new Important points each round; scope later rounds to the chapters that had some, and stop when a round's points are local wording.
+- `pipeline.md` (Checks, Windows): a harness may start a check without a valid stdin handle; `subprocess.run(capture_output=True)` then dies with WinError 6. Give the first `subprocess` call of every phase check `stdin=subprocess.DEVNULL` (its children then get a valid handle).

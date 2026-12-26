@@ -15,8 +15,9 @@ NO_TESTS = 5  # pytest's exit code when "-m" left nothing to run
 
 
 def run(args):
-    done = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdout=subprocess.PIPE,
-                          stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
+    # stdin=DEVNULL: a harness may start this without a valid stdin handle, which breaks Popen here and in the children.
+    done = subprocess.run([sys.executable, "-X", "utf8", *args], cwd=ROOT, stdin=subprocess.DEVNULL,
+                          stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding="utf-8", errors="replace")
     ok = done.returncode == 0 or (done.returncode == NO_TESTS and "pytest" in args)
     last = done.stdout.strip().splitlines()[-1:] or [""]
     print(f"{'ok  ' if ok else 'FAIL'} {args[-1] if 'pytest' in args else ' '.join(args)}: {last[0]}"
