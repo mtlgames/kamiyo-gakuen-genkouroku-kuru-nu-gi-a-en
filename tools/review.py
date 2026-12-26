@@ -6,7 +6,8 @@
                                                            with a copy of the text reviewed (NAME.reviewed.txt)
     python -X utf8 tools/review.py findings [NAME ...]     open Critical and Important findings (--minor: Minor ones too)
     python -X utf8 tools/review.py verdicts                a story verdict for each report of the text as it is now; the Minor
-                                                           findings of passed chapters go to docs/polish.md
+                                                           findings of passed chapters and of the line reviews go to
+                                                           docs/polish.md
     python -X utf8 tools/review.py check                   exit 1 unless the English as it is now was reviewed: every chapter
                                                            in the wording the reviewer saw, every other line too, and no
                                                            Critical or Important finding is open
@@ -49,18 +50,26 @@ def seen_text(report):
 
 
 def run(kind, source, report, again):
+    """(a complete review of this text exists, message). A review that fails leaves no report behind, neither the last
+    run's nor half of its own: `check` would take it for a review of the text of now."""
     from skill import SKILL     # only here: the check and its tests run without the skill
     text, copy = source.read_text(encoding="utf-8"), seen_text(report)
     if finished(report) and copy.is_file() and copy.read_text(encoding="utf-8") == text and not again:
-        return f"{report.name}: kept"
+        return True, f"{report.name}: kept"
     report.parent.mkdir(parents=True, exist_ok=True)
     copy.unlink(missing_ok=True)
+    report.unlink(missing_ok=True)
     done = subprocess.run([sys.executable, "-X", "utf8", f"{SKILL}/scripts/review_agent.py", AGENT, "--out", str(report)],
                           input=prompt(kind, text), cwd=ROOT, capture_output=True, encoding="utf-8", errors="replace")
-    if not finished(report):
-        return f"{report.name}: FAILED {done.stderr.strip()[-200:]}"
+    if done.returncode or not finished(report):
+        report.unlink(missing_ok=True)
+        return False, f"{report.name}: FAILED (exit {done.returncode}) {done.stderr.strip()[-200:]}"
     copy.write_text(text, encoding="utf-8", newline="\n")
-    return f"{report.name}: " + report.read_text(encoding="utf-8").split("### Assessment")[1].strip().splitlines()[0][:150]
+    return True, f"{report.name}: " + assessment(report).splitlines()[0][:150]
+
+
+def assessment(report):
+    return report.read_text(encoding="utf-8").split("### Assessment")[1].strip()
 
 
 # --- findings ---------------------------------------------------------------------------------------------------
@@ -134,14 +143,19 @@ def verdicts():
             (out / f"{stem}.tsv").unlink(missing_ok=True)
             continue
         bad = open_findings(report, None, entries, ruled)
-        note = "; ".join(i for _, i, _ in bad) or report.read_text(encoding="utf-8").split("### Assessment")[1].split("\n\n")[0]
+        note = "; ".join(i for _, i, _ in bad) or assessment(report).split("\n\n")[0]
         verdict = "issue" if bad else "ok"
         (out / f"{stem}.tsv").write_text(f"{stem}\t{verdict}\t{AGENT}: {' '.join(note.split())}\n", encoding="utf-8")
         print(f"{stem}: {verdict}")
-        new = [f"- [ ] {line}\n" for _, _, line in open_findings(report, None, entries, ruled, ("Minor",)) if line not in polish]
-        if not bad and new:
-            with open(POLISH, "a", encoding="utf-8", newline="\n") as f:
-                f.writelines(new)
+        if not bad:
+            polish += "".join(f"- [ ] {line}\n" for _, _, line in open_findings(report, None, entries, ruled, ("Minor",))
+                              if line not in polish)
+    # the line reviews' notes too, unless a note about the same line is there already
+    for report, digests in line_reports():
+        for _, ident, line in open_findings(report, digests, entries, ruled, ("Minor",)):
+            if f"] {ident} " not in polish:
+                polish += f"- [ ] {line}\n"
+    POLISH.write_text(polish, encoding="utf-8", newline="\n")
     return 0
 
 
@@ -175,16 +189,19 @@ def main():
         work = [(LINES / f"{n}.txt", LINES / f"{n}.md") for n in a.names]
         for n, (source, report) in zip(a.names, work):
             if n.startswith("b") and (a.again or not finished(report)):
+                report.unlink(missing_ok=True)      # it judged the pairs file that is replaced now
                 subprocess.run([sys.executable, "-X", "utf8", "tools/batches.py", "pairs", n, "--out", str(source)],
                                cwd=ROOT, check=True, capture_output=True)
     else:
         chapters = STORY / "chapters"
         sources = [chapters / f"{n}.txt" for n in a.names] or sorted(chapters.glob("*.txt"))
         work = [(s, STORY / f"reports/{s.stem}.md") for s in sources]
+    passed = True
     with ThreadPoolExecutor(a.jobs) as pool:
-        for line in pool.map(lambda w: run(a.kind, *w, a.again), work):
+        for ok, line in pool.map(lambda w: run(a.kind, *w, a.again), work):
             print(line, flush=True)
-    return 0 if all(finished(report) for _s, report in work) else 1
+            passed = passed and ok
+    return 0 if passed else 1
 
 
 if __name__ == "__main__":

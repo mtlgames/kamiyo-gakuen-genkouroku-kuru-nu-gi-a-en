@@ -179,13 +179,16 @@ def draw_over(yuv, layer, strength=1.0):
 
 
 def credit_layer(rows, height):
-    """rows: (table row, x, y)."""
+    """rows: (table row, x, y), y as in the original; a row moves down when the one above needs its place."""
     layer = Layer(height)
     def width(text):
         return gfx.lettering(text, gfx.SERIF, 18).width / gfx.SCALE
     names = [width(row["en2"]) for row, _, _ in rows if row["en2"] != "-"]
     second = min(SECOND, WIDTH - 10 - rows[0][1] - max(names, default=0))      # nearer when the card stands far right
+    last = -HEIGHT      # the line above
     for row, x, y in rows:
+        if y < last + 19:       # the role above took a second line: rows are never set closer than 19.5
+            y = last + 32
         two = row["en2"] != "-"
         room = round(second) - 12 if two else None
         role = [row["en"]] if row["en"] != "-" else []
@@ -196,6 +199,7 @@ def credit_layer(rows, height):
             layer.put(part, x, y + n * 22, width=room)
         if two:
             layer.put(row["en2"], x + second, y)
+        last = y + 22 * max(0, len(role) - 1)
     return layer.finish()
 
 

@@ -27,13 +27,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Phase 6 after its outside review (2026-12-26): every English line has been reviewed in the wording it has now, the
   1,061 menu, table and name lines that had been left out included; all 22 chapters are `ok` (reports and the texts
   they judged in `work/qa/story/reports/`, not in git). Redraws and credits use open fonts only (D12).
+  Second outside review (2026-12-27): the two cast roles that overlapped in the Taisho endings now stand below each
+  other (tested on every whole card and both rolls), and a failed reviewer run leaves no report that could pass for one.
 - **After any script edit:** `batches.py lint`, `batches.py chapters`, `batches.py rest`, `review.py lines rNNN` and
   `review.py story` (only what changed runs, about 5 minutes), `review.py findings --minor`, then `qa_gate.py init
   work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"` and `review.py verdicts`. Findings not followed go
   in `docs/rulings.tsv`.
 - **Next:** phase 7: the build puts everything in already (`tools/build.py`). Make the one-command check cover the built
   image (writes only where allowed) and tick off what it finds. `docs/polish.md` holds the Minor findings of the last
-  review round: fix or waive all of them in one go, then review the edited chapters once more as above. Text limits to
+  story and line reviews: fix or waive all of them in one go, then review the edited chapters once more as above. Text limits to
   keep when editing:
   - `#n` breaks lines in tables and executable strings, `\n` in dialogue. `#Name[n]` is at most 100 pixels.
   - Battle messages: the widest member or enemy name plus the message must fit 415 pixels, so keep both short.

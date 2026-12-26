@@ -1,4 +1,5 @@
 """docs/graphics.tsv against the code that redraws: no row says "redrawn" without a recipe, and the other way round."""
+import functools
 import re
 import sys
 from pathlib import Path
@@ -64,6 +65,59 @@ def test_cast_credit_keeps_full_names():
     alpha = movies.credit_layer([(row, 58, 60)], 200).sheet[..., 3]
     assert (alpha[50:70, 58:200] > 0.5).any() and (alpha[74:92, 58:200] > 0.5).any()     # two lines
     assert not (alpha[72:96, 262:] > 0.5).any()      # the actor's name stays beside the first
+
+
+def credit_screens():
+    """[(name, rows as credit_layer takes them, height)] of every whole card and both rolls."""
+    texts = movies.table("credits.tsv")
+    out = [(f"{c['movie']} {c['first']} x={c['x']}",
+            [(texts[int(i)], int(c["x"]), int(y)) for i, y in zip(c["rows"].split(","), c["ys"].split(","), strict=True)],
+            movies.HEIGHT) for c in movies.table("cards.tsv")]
+    for name, (column, *_) in movies.ROLLS.items():
+        rows = [(row, int(row["x"]), float(row[column])) for row in texts]
+        out.append((name, rows, int(rows[-1][2]) + movies.HEIGHT))
+    return out
+
+
+def test_credit_lines_never_touch(monkeypatch):
+    """Every line of a whole card or roll, drawn alone, shares no lettered pixel with another and stays on the sheet."""
+    put, drawn = movies.Layer.put, []
+
+    @functools.cache        # the cards and rolls share most lines
+    def letters(text, x, width):
+        alone = movies.Layer(80)
+        put(alone, text, x, 40, width=width)
+        return gfx.np.asarray(alone.img).min(axis=2) > 128      # the light letters: their dark outlines may meet
+
+    def record(self, text, x, y, width=None):
+        top, ink = round(y) - 40, letters(text, x, width)
+        ys = gfx.np.where(ink.any(axis=1))[0]
+        drawn.append((text, top + ys[0], top + ys[-1], top, ink))
+    monkeypatch.setattr(movies.Layer, "put", record)
+    monkeypatch.setattr(movies.Layer, "finish", lambda self: self)      # not needed, and slow for a whole roll
+    for name, rows, height in credit_screens():
+        drawn.clear()
+        movies.credit_layer(rows, height)
+        assert len(drawn) >= sum((r["en"] != "-") + (r["en2"] != "-") for r, _, _ in rows)
+        for n, (text, y0, y1, top, ink) in enumerate(drawn):
+            assert 0 <= y0 and y1 < height - 8, f"{name}: {text} leaves the picture"
+            for other, *_, top2, ink2 in drawn[:n]:
+                if abs(top - top2) < 80:
+                    a, b = max(top, top2), min(top, top2) + 80
+                    assert not (ink[a - top:b - top] & ink2[a - top2:b - top2]).any(), f"{name}: {other} / {text}"
+
+
+def test_wrapped_roles_keep_the_actor_on_their_first_line():
+    """The first card of both Taisho endings: two roles of two lines each, below each other."""
+    cards = [(name, rows) for name, rows, _ in credit_screens() if name.startswith("ED_T") and rows[0][0]["en"] == "Cast"]
+    assert len([rows for _, rows in cards if len(rows) == 3]) == 2
+    for name, rows in cards:
+        if len(rows) == 3:
+            ink = movies.credit_layer(rows, movies.HEIGHT).sheet[..., 3] > 0.5
+            roles, actors = ink[:, 337:478].any(axis=1), ink[:, 490:].any(axis=1)
+            assert all(roles[y - 5:y + 6].any() for y in (245, 267, 299, 321)), name
+            assert actors[240:251].any() and actors[294:305].any(), name
+            assert not actors[262:286].any() and not actors[316:].any(), name
 
 
 def test_redrawn_rows_match_the_recipes():

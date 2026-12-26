@@ -615,7 +615,9 @@ def pairs(names, out, lang2=None):
 
 
 def finished(report):
-    return report.is_file() and "### Assessment" in report.read_text(encoding="utf-8", errors="replace")
+    """The report is complete: its last part, the assessment, says something."""
+    return report.is_file() and bool(re.search(r"^### Assessment\s+\S", report.read_text(encoding="utf-8", errors="replace"),
+                                               re.M))
 
 
 def reviewed_lines():
