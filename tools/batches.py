@@ -391,7 +391,7 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    scaled = textboxes.group(entry) in ("place", "weapon", "stat_label")  # may be drawn smaller
+    scaled = textboxes.group(entry) in ("place", "weapon", "stat_label", "status_type")  # may be drawn smaller
     want, have = (Counter(t.lower() for t in TOKEN.findall(side) if not free(t)  # [color 0f] == [color 0F]
                           and not (scaled and t.startswith("#Scale"))) for side in (jp, en))
     if want != have:

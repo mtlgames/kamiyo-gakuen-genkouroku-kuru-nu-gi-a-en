@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - QA tour:  `python -X utf8 tools/tour.py states|screens|pictures|text|graphics|fit|cover` (plan `tools/debug/tour.json`, sheets `work/qa/tour/`; finished runs of the same image are skipped); phase 8's check: `tools/phase8_check.py`
 - Widths:   `python -X utf8 tools/textboxes.py` (every string against its measured box in `docs/boxes.tsv`; `--overflow` lists them)
 - Setup:    `python -X utf8 tools/doctor_check.py` (repo wiring, guard, and a smoke boot of the original dump)
-- Release:  `python -X utf8 tools/release.py` (written in phase 9; patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (gates, `release/*.xdelta` + zip; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 

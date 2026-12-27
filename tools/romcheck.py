@@ -194,8 +194,9 @@ def boxed(data):
     return out, {number(off): label for off, label in exports.items()}
 
 
-def check_script_file(key, old, new, by_id, unique):
-    """The built STCM2 file has the dump's code and says what script/ says, box for box and string for string."""
+def check_script_file(key, old, new, by_id, unique, long_text):
+    """The built STCM2 file has the dump's code and says what script/ says, box for box and string for string.
+    long_text(n): what #T[n] shows."""
     num = int(key.split("/")[1])
     try:
         if boxed(old) != boxed(new):
@@ -220,7 +221,11 @@ def check_script_file(key, old, new, by_id, unique):
     for (off, op, raw), (_, _, got) in zip(old_strings, new_strings):
         box = textio.BOX_OF[op]
         entry = unique.get((box, textio.decode(raw))) if box in textio.UNIQUE else by_id.get(f"{num:03d}:{off:06x}")
-        if got != want(entry, raw):
+        expect = want(entry, raw)
+        if box == "place" and len(expect) >= textio.PLACE_FIELD:  # too long for the point's record: a code
+            code = LONG.fullmatch(got)
+            got = long_text(int(code[1])) if code else None
+        if got != expect:
             bad.append(f"{num:03d}:{off:06x}: the image does not hold the English")
     return bad
 
@@ -494,7 +499,7 @@ def check_text(old, new, docs, symbols):
     bad = []
     for key, data in old.items():
         if key.startswith("SCRIPT/") and textio.is_stcm2(data):
-            bad += check_script_file(key, data, new[key], by_id, unique)
+            bad += check_script_file(key, data, new[key], by_id, unique, long_text)
             if not any(b.startswith(f"{key}:") for b in bad):
                 bad += japanese_in_script(key, new[key], kept)
     for key in textio.TABLES:

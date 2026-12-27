@@ -39,7 +39,8 @@ patch and hangs on black. `asm/engine.asm` gives `initMedia` a static 64-byte al
 | dialogue line | 95 bytes (was 45), 560 pixels, 3 lines (`STCM2_maintxt_print` 0x2199f0) |
 | speaker | 23 bytes |
 | choice | 54 bytes, 560 pixels |
-| place | 43 bytes |
+| place | 43 bytes; a map point's record holds 20 (`MapBaseSet`), so `textio` writes a longer name as `#T[n]` and `DisplayLength` follows it |
+| location card name | centred by `MapPointSelectWinMake` (0x1a1d30): offset 75 px less half the drawn width, `#Scale[0.x]` included; the original picked it from the byte length |
 | player name | 10 bytes and 100 pixels (`AD_TextInputProc` 0x1cd850, buffer 0x130e8e2) |
 | map menu entries | 31 bytes: `char[5][32]` at 0x226ef0, indexed |
 | 力 魔 防 運 labels | 19 bytes with `#Scale[0.85]`: copied into 20-byte buffers |

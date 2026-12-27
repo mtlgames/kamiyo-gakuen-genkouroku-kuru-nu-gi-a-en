@@ -3,8 +3,11 @@
 Unofficial English fan translation of **Kamiyo Gakuen Genkouroku: Kuru Nu Gi A** (神代學園幻光録 クル・ヌ・ギ・ア; PlayStation 2,
 Idea Factory, 2008): the source text and tools that build the patch.
 
-**Work in progress: there is no patch to download yet.** This repository holds no game data you can play; you need your
+**Release candidate: no patch has been published yet.** This repository holds no game data you can play; you need your
 own dump of the Japanese game.
+
+Base image: 1,715,372,032 bytes, CRC32 `020B0E72`, MD5 `5826c3bb29913abbf276741b28fd5bab`,
+SHA-1 `b8fd56cb5c5c3c0ec090e4e274a3f815d4f229d2` (SLPM-55065).
 
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a savestate
 helps most.
@@ -13,9 +16,16 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Translated and reviewed; testing in the game comes next |
-| Menus and system messages | Translated; testing in the game comes next |
-| Graphics with text, credits | Redrawn; testing in the game comes next |
+| Dialogue and story | Translated, reviewed and checked in the emulator |
+| Menus and system messages | Translated and checked in the emulator |
+| Graphics with text, credits | Redrawn and checked in the emulator |
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Title screen](docs/screenshots/01_title.png) | ![Dialogue](docs/screenshots/02_dialogue.png) |
+| ![Ramen shop](docs/screenshots/03_shop.png) | ![Battle](docs/screenshots/04_battle.png) |
 
 ## What's here
 

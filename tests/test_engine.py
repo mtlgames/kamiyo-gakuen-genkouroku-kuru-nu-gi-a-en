@@ -139,3 +139,18 @@ def test_a_long_string_moves_with_its_references_and_a_long_description_gets_a_c
     assert b"#T[0]\0" in out["SCRIPT/54"][:120] and engine.encode(desc["en"]) in out["ELF"]
     with pytest.raises(ValueError):
         textio.insert(files, docs)
+
+
+@needs_rom
+def test_a_map_point_name_longer_than_its_record_becomes_a_code():
+    """MapBaseSet keeps 20 bytes of a name: longer ones showed cut ("Civiliza") on the town map."""
+    files = textio.game_files()
+    docs = textio.extract(files, textio.read_classes(ROOT / "tools/exe_strings.tsv"))
+    name = next(e for e in docs["names.json"] if e["box"] == "place")
+    name["en"] = "#Scale[0.85]Civilization Street"
+    out = textio.insert(files, docs, english_engine=True)
+    scripts = [data for key, data in out.items() if key.startswith("SCRIPT/") and textio.is_stcm2(data)]
+    places = [s for data in scripts for _off, op, s in textio.stcm2_strings(data) if textio.BOX_OF[op] == "place"]
+    assert any(s.startswith(b"#T[") for s in places)
+    assert all(len(s) < textio.PLACE_FIELD for s in places)
+    assert engine.encode(name["en"]) in out["ELF"]

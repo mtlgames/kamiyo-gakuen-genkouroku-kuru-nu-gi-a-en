@@ -53,6 +53,20 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x162520 :: jal DisplayLength
 .org 0x1621c8 :: jal DisplayLength      ; AD_InformationWinMake
 .org 0x1a1cb0 :: jal DisplayLength      ; MapPointSelectWinMake
+; The same function then picks the name's left offset from its Japanese length (2..10 cells by table, else 0), which put
+; most English names off the card's centre. The box is centred 75 px right of offset 0: offset = 75 - drawn width / 2.
+.org 0x1a1d30
+        jal     DisplayLength
+        addiu   a0, sp, 0x40
+        multu   t3, t4                  ; width in half pixels * the string's scale in percent
+        mflo    v0
+        addiu   v1, zero, 30000
+        subu    v1, v1, v0
+        addiu   v0, zero, 400
+        div     zero, v1, v0
+        mflo    s1
+        b       0x1a1df0
+        nop
 .org 0x1a3458 :: jal DisplayLength      ; MapMenuProc (place name plate)
 .org 0x1a41e8 :: jal DisplayLength      ; MapMoveProc
 .org 0x1a49b8 :: jal DisplayLength      ; MapSelectProc
@@ -84,6 +98,9 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 ; --- AD_BackLogWinProc: the backlog has 540 pixels from its text's start to its frame, the story window 560. Its text
 ; gets the window factor 0.9375 (was 1.0), so a full line ends inside the frame.
 .org 0x1341a8 :: lui v0, 0x3f70
+
+; --- RES_SelectTxtSet: the backlog's record of a feeling is 300 wide ("Choose an emotion"; was 180, 4 characters)
+.org 0x1a7370 :: addiu a0, zero, 300
 
 ; --- Name columns of the lists: a window drops every letter that starts past its width - 15. The shop's lists have 230;
 ; the others get the same, and the team attacks 240 (the cost or count is a window of its own further right).
@@ -387,8 +404,9 @@ MeasureSingle:                          ; s0 = the character; leaves its unscale
         mul.s   f0, f0, f1
 
 DisplayLength:                          ; a0 = string; v0 = its widest line in 12.5 px cells, rounded up; t3 = in half pixels
-        move    v0, zero                ; widest line, half pixels
+        move    v0, zero                ; widest line, half pixels (unscaled)
         move    v1, zero                ; this line
+        addiu   t4, zero, 100           ; the percent of its #Scale[0.x] code
         lui     t1, hi(CharWidth)
         addiu   t1, t1, lo(CharWidth)
 @@next:
@@ -416,13 +434,56 @@ DisplayLength:                          ; a0 = string; v0 = its widest line in 1
 @@code:
         lbu     t0, 0(a0)
         addiu   t2, zero, 0x6e          ; '#n'
-        bne     t0, t2, @@bracket
+        bne     t0, t2, @@letter
         nop
         addiu   a0, a0, 1
         slt     t2, v0, v1
         movn    v0, v1, t2
         b       @@next
         move    v1, zero
+@@letter:                               ; #T[n]: the long text n takes the string's place (a map point's name)
+        addiu   t2, zero, 0x54          ; 'T'
+        bne     t0, t2, @@scale
+        nop
+        addiu   a0, a0, 2
+        move    t2, zero
+@@digit:
+        lbu     t0, 0(a0)
+        addiu   a0, a0, 1
+        addiu   t0, t0, -0x30           ; '0'
+        sltiu   at, t0, 10
+        beqz    at, @@long              ; ']'
+        nop
+        sll     at, t2, 3
+        sll     t2, t2, 1
+        addu    t2, t2, at
+        b       @@digit
+        addu    t2, t2, t0
+@@long:
+        sll     t2, t2, 2
+        lui     at, hi(LongText)
+        addu    at, at, t2
+        b       @@next
+        lw      a0, lo(LongText)(at)
+@@scale:                                ; a0 at "Scale[0.75]" or "Scale[0.9]"
+        addiu   t2, zero, 0x53          ; 'S'
+        bne     t0, t2, @@bracket
+        nop
+        lbu     t0, 6(a0)
+        addiu   t2, zero, 0x30          ; '0'
+        bne     t0, t2, @@bracket
+        nop
+        lbu     t0, 8(a0)
+        addiu   t0, t0, -0x30
+        sll     t4, t0, 3
+        sll     t0, t0, 1
+        addu    t4, t4, t0
+        lbu     t0, 9(a0)
+        addiu   t0, t0, -0x30
+        sltiu   at, t0, 10
+        beqz    at, @@bracket
+        nop
+        addu    t4, t4, t0
 @@bracket:
         lbu     t0, 0(a0)
         beqz    t0, @@end

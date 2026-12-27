@@ -370,7 +370,34 @@ def upstairs(img):
     write(img, corners, "2F: 80 SEATS", np.repeat([white.astype(float)], img.height, axis=0), gfx.BARLOW, mirrored=True)
 
 
+# The town map's location cards: ETC_00113 (today), 00114 (Taisho) and 00119 (ruined) hold 128x88 cells, each a
+# smaller copy of a background. Cell (row, column): the background, the size it was shrunk to and where the cell starts
+# in that (found by matching the pictures).
+CARD_CELLS = {
+    "ETC_00113": {(0, 1): ("BACK_00007", 128, 97, 0, 0), (1, 1): ("ETC_00201", 128, 88, 0, 0)},
+    "ETC_00114": {(0, 1): ("BACK_00036", 128, 97, 0, 0), (0, 3): ("BACK_00051", 128, 97, 0, 0),
+                  (1, 0): ("BACK_00064", 128, 97, 0, 0), (1, 2): ("BACK_00066", 128, 97, 0, 0)},
+    "ETC_00119": {(0, 1): ("BACK_00025", 128, 97, 0, 0), (1, 1): ("BACK_00059", 134, 102, 3, 1)},
+}
+
+
+def map_cards(cells):
+    """Each cell takes over what the redraw of its background changed."""
+    def draw(img):
+        for (row, col), (source, w, h, x, y) in cells.items():
+            before = gfx.picture(gfx.original(source))
+            after = before.copy()
+            RECIPES[source](after)
+            old, new = (np.asarray(p.resize((w, h), Image.LANCZOS).crop((x, y, x + 128, y + 88))).astype(np.int16)
+                        for p in (before, after))
+            changed = (np.abs(new - old)[..., :3].max(axis=2) > 12).astype(np.uint8)
+            mask = Image.fromarray(cv2.dilate(changed, np.ones((3, 3), np.uint8)) * 255, "L")
+            img.paste(Image.fromarray(new.astype(np.uint8), "RGBA"), (128 * col, 88 * row), mask)
+    return draw
+
+
 RECIPES = {
+    **{name: map_cards(cells) for name, cells in CARD_CELLS.items()},
     "BACK_00007": school_gate, "BACK_00008": school_gate, "BACK_00009": school_gate, "BACK_00025": school_gate,
     "BACK_00010": entrance_ceremony,
     "BACK_00036": girls_school, "BACK_00037": girls_school, "BACK_00038": girls_school,

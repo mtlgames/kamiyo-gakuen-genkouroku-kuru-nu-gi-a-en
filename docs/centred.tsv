@@ -1,4 +1,5 @@
 # shot under work/qa/run (tools/tour.py screens)	x,y,w,h: one text line inside its frame	px left and right may differ	what
+en_card_today_5/s000326.png	74,194,152,30	10	map location card: the name under the picture
 en_options_reset/s000348.png	206,170,232,21	15	Reset all settings, line 1
 en_options_reset/s000348.png	206,193,232,21	15	Reset all settings, line 2
 en_text_to_title/s000360.png	206,172,232,24	15	Return to the title screen, line 1

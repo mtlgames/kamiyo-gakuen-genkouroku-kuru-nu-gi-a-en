@@ -21,6 +21,7 @@ BOX_OF = {0xd2: "dialogue", 0xd4: "speaker", 0x1e6: "place", 0x1d8: "default_nam
           0xe7: "choice", 0xd8: "title", 0x3f: "title"}
 NOT_SHOWN = (0x34,)  # sets a named script variable ("switch", once a Japanese name in the debug file 102)
 UNIQUE = ("speaker", "place", "default_name")
+PLACE_FIELD = 20  # bytes of a map point's record that hold its name (MapBaseSet 0x1a6de0)
 
 # Fixed-record tables: u32 record count, u32 header size (8), then records of `stride` bytes. Each text field is
 # (offset in the record, width, name): a NUL-terminated string padded with 0xFF.
@@ -321,7 +322,13 @@ def insert(files, docs, english_engine=False):
                 continue
             e = unique.get((box, decode(s))) if box in UNIQUE else by_id.get(f"{num:03d}:{off:06x}")
             if e:
-                edits[off] = [encoded(e)]
+                text = encoded(e)
+                # MapBaseSet keeps PLACE_FIELD bytes of a map point's name (no NUL needed by the original's short ones)
+                if box == "place" and len(text) >= PLACE_FIELD and english_engine:
+                    if text not in long_texts:
+                        long_texts.append(text)
+                    text = b"#T[%d]" % long_texts.index(text)
+                edits[off] = [text]
         out[key] = stcm2.build(data, edits)
 
     for key in TABLES:

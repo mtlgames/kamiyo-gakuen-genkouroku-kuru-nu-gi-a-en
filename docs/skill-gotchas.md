@@ -40,6 +40,11 @@ One line each: the reference file it belongs in, then the fact.
   nothing overflows. Compute both margins of each centred line in its own frame and add leading spaces.
 - `emulator-qa.md` (Debug tool): `scene_states.py` has no retry. Now and then PCSX2 closes before a savestate is written
   out (a `NAME.p2s.<hex>` file is left), which fails the whole pass: run the missed scenes once more.
+- `emulator-qa.md` (Text coverage): a viewer that writes strings into the window skips the game's own copies. Map point
+  names passed every width and tour gate and were cut to 20 bytes in play; see each kind of text printed once by the
+  game's own path.
+- `pipeline.md` (Checks): code that centres a string from its byte length (a table per length) is right for Japanese and
+  wrong for English: look for `strlen` results used in a position, and view every such window with a short and a long name.
 - `pipeline.md` (Width gate): test two player-entered names at their maximum in every window that prints a full name, not the default party names.
 - `pipeline.md` (Checks): an image checker that allows ranges and asks "is it different" passes reverted files; compare every resource with a fresh build (movies with a recorded output hash), and add one negative test per resource kind.
 - `graphics.md` (§Survey): a sign that appears in one picture usually appears again, darker, in another (event pictures behind the characters): after the survey, look at every picture brightened for each sign already found. A dim shop board and crest passed four reviews.

@@ -74,6 +74,10 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   Two scraps of lettering were painted out for good and leave a plain patch: the sign seen from behind through the phone
   booth's pane (its front says TELEPHONE), and a torn end of the burnt ramen shop's curtain;
 - dialogue and lists left-aligned with free space on the right (the game never centres them);
+- the town map's location cards (`screens/card_*` and their tiles in `graphics/*`) are 128x88 thumbnails of the
+  backgrounds: the school's gate plaque, its vertical sign and a distant shop's small boards are a few pixels high and
+  unreadable in the original too. Flag only Japanese strokes or a sign that differs in kind from the full picture;
+- the field menu's Status, Equip, Items and Affinity: measured within 4 px of the centres of the original's labels;
 - `screens/album_sheet_*` shows a new player's album, all locked; its pictures are opened in `screens/album_open_*`, where
   they fill the screen without any text (the grid may still show the last one behind it). The small "album" laid over the
   big ALBUM heading is the original's own art, as on the other headings (NAME, MENU);

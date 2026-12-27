@@ -1160,7 +1160,7 @@
  {
   "id": "exe:32d3a0",
   "jp": "#Scale[0.8]　　　入りますか？#n　　はい　　　　いいえ",
-  "en": "#Scale[0.8]　　　Go inside?#n　　Yes　　　　No",
+  "en": "#Scale[0.8]　　　 Go inside?#n　　Yes　　　　No",
   "box": "exe_MapCheckProc",
   "max": 55
  },
@@ -3064,7 +3064,7 @@
  {
   "id": "exe:330e80",
   "jp": "#Scale[0.85]属性　　　弱点 / 　　耐性",
-  "en": "#Scale[0.85]Element　  Weak /　　Resists",
+  "en": "#Scale[0.72]Element#Scale[0.85]　　Weak /　　Resists",
   "box": "exe_StaTypeWinMake",
   "max": 39
  },
