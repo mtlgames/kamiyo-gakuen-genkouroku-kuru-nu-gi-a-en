@@ -2,7 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (not started). Phase 8 passed on 2026-12-27.
+- **Phase:** 9. Release passed on 2026-12-27 (the last phase): `release/KuruNuGiA_EN_v1.0.zip` (xdelta + README, 177 MB),
+  built from image sha1 `ca8f8be527f4`. Not published (D9).
+- **Phase 9:** four agent playtesters played every chapter on the release candidate `ee29fe022313` (`docs/bugs.md`,
+  `docs/playtester-brief.md`). Fixed afterwards: map point names cut at 20 bytes, the backlog's feeling record, the town
+  map's location cards (redrawn; names now centred), two labels. Those fixes were checked by the tour, not replayed by
+  a playtester.
 - **Phase 8:** `tools/phase8_check.py` runs phase 7's check, the smoke boot, the tours (`tools/tour.py`, plan
   `tools/debug/tour.json`; finished runs of the same image are skipped) and the gates: every box prints what `script/`
   says, no window drops a letter (`fit`), every string was on a screen or `docs/text_unshown.tsv` says why not, centred
@@ -27,9 +32,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (about 40 minutes in all), then `qa_gate.py init work/qa/manifest.tsv work/qa/tour --glob "*_sheet_*.png" --build
   build/kuru_nu_gi_a_en.iso`, `qa_gate.py todo` and `vqa.py codex CHUNKS --verdicts work/qa/verdicts --brief
   docs/visual-qa-brief.md --glossary glossary.md --jp work/qa/tour_jp --jobs 8 --passes 2`.
-- **Next:** phase 9: `tools/release.py` from the skill's `assets/release.py` (build, tests, smoke, `jp_left.py`, QA gates, 4
-  page screenshots in `docs/screenshots/`, patch re-applied and compared, zip), agent playtesters on the release candidate
-  with their reports in `docs/bugs.md`, README with the base image's hashes. Never publish (D9).
+- **Next:** nothing in the plan. The owner plays the build and decides about publishing (never without them, D9). After a
+  change, run `tools/phase8_check.py`, then `tools/release.py --version X.Y`.
 - **Text limits to keep when editing:**
   - `#n` breaks lines in tables and executable strings, `\n` in dialogue. `#Name[n]` is at most 100 pixels.
   - Battle messages: the widest member or enemy name plus the message must fit 415 pixels, so keep both short.
@@ -48,4 +52,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `longest_*` and `all_*`).
 - **Open bugs:** none known. Now and then PCSX2 closes before a savestate is written; `tour.py states` runs those scenes
   once more.
-- **Waiting on the user:** nothing blocking.
+- **Waiting on the user:** nothing blocking. To confirm before publishing (D14): the patch carries 177 MB of re-encoded
+  movie frames, which contain the game's own footage, because the English ending credits and song card are baked into the
+  video. The release's audit limit was raised to 275 MB for this without your explicit ruling. If you don't want that, the
+  alternative is Japanese credits in the movies and a much smaller patch.

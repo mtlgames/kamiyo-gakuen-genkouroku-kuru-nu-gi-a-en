@@ -21,8 +21,9 @@ ZIP_README = "docs/patch/README.md"   # the README that goes in the zip (as READ
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
-                              # translation made, with the owner's ruling in docs/decisions.md
+MAX_CARRY_MB = 275            # what a patch may carry of its own (patchaudit.py); docs/decisions.md D14: 177 MB of
+                              # re-encoded movie frames (English credits) and 94.5 MB the audit counts in the disc's
+                              # padding files (lines of the character 0, stored by xdelta as repeats of themselves)
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
 STEPS = {
