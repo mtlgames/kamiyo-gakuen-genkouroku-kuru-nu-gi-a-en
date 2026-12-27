@@ -13,7 +13,7 @@ refused, don't retry: keep going and return the report.
 
 ## The loop (Bash, from the repo root)
 ```
-P=C:/Users/nathan/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/scripts/play.py
+P="$(python tools/skill.py)/scripts/play.py"
 python -X utf8 $P SESSION --rom build/rc.iso --state work/rcstates/NAME.p2s --wait 120    # once per session dir
 python -X utf8 $P SESSION circle                                                          # next page
 python -X utf8 $P SESSION circle circle circle circle circle circle --gap 100 --every 106  # several pages, sheets

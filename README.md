@@ -3,8 +3,8 @@
 Unofficial English fan translation of **Kamiyo Gakuen Genkouroku: Kuru Nu Gi A** (神代學園幻光録 クル・ヌ・ギ・ア; PlayStation 2,
 Idea Factory, 2008): the source text and tools that build the patch.
 
-**Release candidate: no patch has been published yet.** This repository holds no game data you can play; you need your
-own dump of the Japanese game.
+**Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
+no game data you can play; you need your own dump of the Japanese game.
 
 Base image: 1,715,372,032 bytes, CRC32 `020B0E72`, MD5 `5826c3bb29913abbf276741b28fd5bab`,
 SHA-1 `b8fd56cb5c5c3c0ec090e4e274a3f815d4f229d2` (SLPM-55065).
