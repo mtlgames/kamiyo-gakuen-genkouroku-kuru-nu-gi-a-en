@@ -59,6 +59,14 @@ def test_shop_heading_splits_where_the_sell_list_cuts_it():
     assert not ink[172:174].any() and not ink[208:].any()
 
 
+def test_status_tab_shows_nothing_of_equip():
+    """The game cuts the Status tab out up to column 99: the first strokes of Equip once showed as two dots in it."""
+    img = gfx.Image.new("RGBA", (512, 256))
+    gfx.field_menu(img)
+    ink = (gfx.np.asarray(img)[0:16, :, 3] > 0).any(axis=0)
+    assert ink[26:74].any() and ink[101:142].any() and not ink[90:101].any()
+
+
 def test_cast_credit_keeps_full_names():
     row = movies.table("credits.tsv")[10]
     assert row["en"] == "Kakeru Yozora / Nobuhiko Sakamoto"

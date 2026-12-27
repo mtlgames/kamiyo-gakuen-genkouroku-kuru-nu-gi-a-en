@@ -61,7 +61,41 @@ bufPtr          equ -0x703c     ; next byte of the run being drawn
 .org 0x1a3780 :: jal DisplayLength
 .org 0x1a9d18 :: jal DisplayLength      ; AD_AdvSelectStart
 .org 0x1a9d2c :: jal DisplayLength
-.org 0x20fa74 :: jal DisplayLength      ; mcsDrawFrameTitleWindow
+
+; --- mcsDrawFrameTitleWindow: a save file's title in the middle of its cell, x = 167 - half its width at scale 0.95.
+; The game counted 9 px a half character from 162, and gave its fixed texts a place for full-width letters.
+.org 0x20fa74 :: jal DisplayLength
+.org 0x20fa7c :: srl a1, t3, 2          ; t3 = half pixels at scale 1: x 0.234 is half the drawn width
+.org 0x20fa84 :: srl v1, t3, 6
+.org 0x20fa88 :: addiu v0, zero, 167
+.org 0x20fa8c :: subu v1, a1, v1
+.org 0x20faf0 :: addiu a3, zero, 123    ; New File
+.org 0x20fb20 :: addiu a3, zero, 117    ; NO DATA
+.org 0x20fb54 :: addiu a3, zero, 117
+.org 0x20fb88 :: addiu a3, zero, 97     ; Damaged File
+
+; --- AD_CheckWinMake(text, width, height): each caller gives the frame's width. 34 pixels more than the English line
+; (17 on each side); docs/boxes.tsv has the same numbers, minus the 34, as prompt_reset, _title, _names and _story.
+.org 0x13efa8 :: addiu a1, zero, 282    ; AD_OptMainProc: reset the settings? (was 214)
+.org 0x1fafa8 :: addiu a1, zero, 307    ; Mode_NameInputProc: return to the title screen? (was 258)
+.org 0x1fb1b0 :: addiu a1, zero, 324    ;   finish entering the names? (was 309)
+.org 0x2085e0 :: addiu a1, zero, 279    ; AD_AdvSubProc: return to the title screen? (was 228)
+
+; --- AD_BackLogWinProc: the backlog has 540 pixels from its text's start to its frame, the story window 560. Its text
+; gets the window factor 0.9375 (was 1.0), so a full line ends inside the frame.
+.org 0x1341a8 :: lui v0, 0x3f70
+
+; --- Name columns of the lists: a window drops every letter that starts past its width - 15. The shop's lists have 230;
+; the others get the same, and the team attacks 240 (the cost or count is a window of its own further right).
+.org 0x1999c4 :: addiu a3, zero, 230    ; VItemStaWinMake: stasub_viwin (was 210)
+.org 0x19a790 :: addiu a3, zero, 230    ; ItemStaWinMake: stasub_iwin
+.org 0x199f88 :: addiu a3, zero, 230    ; ItemStaWinMove: the same window as it slides in
+.org 0x19afb0 :: addiu a3, zero, 230    ; ItemShopSellWinMake
+.org 0x19c950 :: addiu a3, zero, 230    ; ItemShopWinMake
+.org 0x19d120 :: addiu a3, zero, 230    ; ItemWinMake: btlsub_iwin
+.org 0x1b2be0 :: addiu a3, zero, 230    ; SkillWinMake: btlsub_swin
+.org 0x1c3488 :: addiu a3, zero, 230    ; StaEquipWinMake: sta_equip_win
+.org 0x194c10 :: addiu a3, zero, 240    ; UniWinMake: uniwin (was 220)
 
 ; --- Every sprintf(buf, "%s %s", surname, given): given name first (Western order). Where the window has less room
 ; than two names of the longest the name entry screen takes, the Fit hooks also shrink a name that is too wide
@@ -352,7 +386,7 @@ MeasureSingle:                          ; s0 = the character; leaves its unscale
         j       0x16d890
         mul.s   f0, f0, f1
 
-DisplayLength:                          ; a0 = string; v0 = its widest line in 12.5 px cells, rounded up
+DisplayLength:                          ; a0 = string; v0 = its widest line in 12.5 px cells, rounded up; t3 = in half pixels
         move    v0, zero                ; widest line, half pixels
         move    v1, zero                ; this line
         lui     t1, hi(CharWidth)
@@ -400,6 +434,7 @@ DisplayLength:                          ; a0 = string; v0 = its widest line in 1
 @@end:
         slt     t2, v0, v1
         movn    v0, v1, t2
+        move    t3, v0
         addiu   v0, v0, 24
         addiu   t2, zero, 25
         divu    zero, v0, t2

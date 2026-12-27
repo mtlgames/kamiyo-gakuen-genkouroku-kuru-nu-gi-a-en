@@ -316,7 +316,7 @@
  {
   "id": "111:00a570",
   "jp": "「ここに用はありません。行きましょう」",
-  "en": "“There is nothing for us here. Let us go.”",
+  "en": "“I have no business here. Let us go.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -559,7 +559,7 @@
  {
   "id": "111:00cc88",
   "jp": "「御見せしますは素晴らしき手品、今宵限りの\n　トワヰラヰト・シヨウ」",
-  "en": "“Wondrous magic is what we show, for tonight only,\nthe Twilight Show!”",
+  "en": "“Come see our magic, a wondrous sight! The\nTwilight Show, for just one night!”",
   "box": "dialogue",
   "speaker": "松子"
  },
@@ -650,7 +650,7 @@
  {
   "id": "111:00dc94",
   "jp": "「#Name[4]。何かこの辺りで変なことがないか\n　聞いてみよう」",
-  "en": "“#Name[4], let’s see what we can hear about\nanything odd happening around here.”",
+  "en": "“#Name[4], let’s ask if anything strange has been\ngoing on around here.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -767,7 +767,7 @@
  {
   "id": "111:00f26c",
   "jp": "「アタシ、普段は噂話なんてはしたないこと\n　致しませんですけど」",
-  "en": "“Now, I’m not one to stoop to vulgar gossip as a\nrule, you understand.”",
+  "en": "“Now, as a rule I wouldn’t dream of gossiping. It\nisn’t ladylike, you know.”",
   "box": "dialogue",
   "speaker": "主婦Ｂ"
  },
@@ -1173,7 +1173,7 @@
  {
   "id": "111:01510c",
   "jp": "「トウキョウ塔で起こる怪異は、\n　お前が原因だったんだな！！」",
-  "en": "“So you were the cause of the strange things\nhappening at Tokyo Tower!!”",
+  "en": "“So you were behind all those strange\nhappenings at Tokyo Tower!!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1334,7 +1334,7 @@
  {
   "id": "111:018858",
   "jp": "「スマン、スマン。違うんだよ、二人とも。\n　誤解しないでくれ」",
-  "en": "“Sorry, sorry. It isn’t like that, you two. Please don’t\nmisunderstand.”",
+  "en": "“Sorry, sorry. It isn’t like that, you two.\nPlease don’t misunderstand.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

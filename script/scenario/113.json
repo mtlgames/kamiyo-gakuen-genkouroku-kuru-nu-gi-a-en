@@ -303,7 +303,7 @@
  {
   "id": "113:009028",
   "jp": "連日ヒットチャートを賑わす\n「トワイライト・ショウ」を聴こうと皆、",
-  "en": "Day after day “Twilight Show” stirred\nup the hit charts, and in their eagerness\nto hear it, people everywhere",
+  "en": "With “Twilight Show” riding high on the hit charts\nday after day, people everywhere, eager to hear it,",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1127,7 +1127,7 @@
  {
   "id": "113:012954",
   "jp": "「ヒュウー、其処だ、ノイン」",
-  "en": "“Whew! That’s it, Neun, go on!”",
+  "en": "“Whoo! That’s it, Neun, go on!”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1232,7 +1232,7 @@
  {
   "id": "113:013e00",
   "jp": "「妖魔、人間。\n　その境無く全てが手を取り合うべきなのです」",
-  "en": "“Yoma and human. With no border between them,\nall should join hands together.”",
+  "en": "“Yoma and human alike. Let us put aside all\ndistinctions and join hands.”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1398,7 +1398,7 @@
  {
   "id": "113:0168cc",
   "jp": "「妖魔、人間。その境無く\n　全てが手を取り合うべきなのです」",
-  "en": "“Yoma and human. With no border between them,\nall should join hands together.”",
+  "en": "“Yoma and human alike. Let us put aside all\ndistinctions and join hands.”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1412,7 +1412,7 @@
  {
   "id": "113:016ca4",
   "jp": "「何故断るのです？　何故その全てを、\n　愛で満たそうとしないのです？」",
-  "en": "“Why do you refuse? Why will you not let all of it be\nfilled with love?”",
+  "en": "“Why do you refuse? Why will\nyou not fill all things with love?”",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -1592,7 +1592,7 @@
  {
   "id": "113:019ba0",
   "jp": "連日ヒットチャートを賑わす\n「トワイライト・ショウ」を聴こうと皆、",
-  "en": "Day after day “Twilight Show” stirred\nup the hit charts, and in their eagerness\nto hear it, people everywhere",
+  "en": "With “Twilight Show” riding high on the hit charts\nday after day, people everywhere, eager to hear it,",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2003,7 +2003,7 @@
  {
   "id": "113:01efb4",
   "jp": "「守られるだけのお姫様になりたいって？」",
-  "en": "“You’d like to be a princess\nwho only ever gets protected?”",
+  "en": "“So you’d like to be the princess and leave all the\nprotecting to me?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2190,7 +2190,7 @@
  {
   "id": "113:021cd0",
   "jp": "「あんな、キャアキャア言うもんかね」",
-  "en": "“What’s in that to go squealin’ over, I ask ya.”",
+  "en": "“What’s all the squealin’ about, I ask ya?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2267,7 +2267,7 @@
  {
   "id": "113:022750",
   "jp": "ヒジリは何が気に食わなかったのか\n怒った表情で甘味を掻きこむ。",
-  "en": "Something in that evidently displeased Hijiri. With\nan angry face he shoveled down his sweets.",
+  "en": "Something about that had evidently displeased\nHijiri. He scowled and shoveled down his sweets.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2344,7 +2344,7 @@
  {
   "id": "113:0236b8",
   "jp": "「ったく、都合のいい奴だ」",
-  "en": "“Honestly, you sure have a\nconvenient way of seeing things.”",
+  "en": "“Honestly, you do pick your moments.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2358,7 +2358,7 @@
  {
   "id": "113:02399c",
   "jp": "「やれやれだな」",
-  "en": "“Dear, oh dear.”",
+  "en": "“Oh, give me strength.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2678,7 +2678,7 @@
  {
   "id": "113:02752c",
   "jp": "と思ったら直ぐに目をそらす……。",
-  "en": "No sooner had she thought so\nthan he promptly looked away...",
+  "en": "No sooner had the thought crossed\nher mind than he looked away...",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2706,7 +2706,7 @@
  {
   "id": "113:027838",
   "jp": "「#Name[4]に怪我が無くて何より、です」",
-  "en": "“I’m glad you’re unhurt, #Name[4]... very glad.”",
+  "en": "“You’re unhurt, #Name[4]. That’s what matters... I\nmean, I am most relieved.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2908,7 +2908,7 @@
  {
   "id": "113:02a4cc",
   "jp": "「ここまで妖魔が増えていると云う事は\n　”神依り”の時期が迫っているのだと思う」",
-  "en": "“That the yoma have multiplied this far means, I\nthink, that the time of ‘Kamiyori’ is drawing near.”",
+  "en": "“With so many yoma appearing, I think the time of\n‘Kamiyori’ must be drawing near.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3081,7 +3081,7 @@
  {
   "id": "113:02c440",
   "jp": "「……待って下さい、ノインさんも\n　ファウスト様もずっと”巫女”の事しか\n　云っていませんね」",
-  "en": "“...One moment, please. Neun-san, both\nyou and Faust-sama have only ever\nspoken of ‘the miko’, haven’t you.”",
+  "en": "“...One moment, please. Neun-san, both\nyou and Faust-sama have only ever\nspoken of ‘the miko’, haven’t you?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -3191,7 +3191,7 @@
  {
   "id": "113:02dbb8",
   "jp": "「ああ。さすがだな。\n　その通り、ファウストは不老不死……\n　人を超えた存在なんだ」",
-  "en": "“Yes. Well done. It’s just as you say. Faust neither\nages nor dies... He is a being beyond the human.”",
+  "en": "“Yes. Well done. It’s just as you say. Faust neither\nages nor dies... He is more than human.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3212,7 +3212,7 @@
  {
   "id": "113:02e1bc",
   "jp": "「リョウ。その通り。\n　ファウストは不老不死……\n　人を超えた存在なんだ」",
-  "en": "“Ryo. Just so. Faust neither ages nor dies... He is a\nbeing beyond the human.”",
+  "en": "“Ryo. Just so. Faust neither ages nor dies... He is\nmore than human.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3226,7 +3226,7 @@
  {
   "id": "113:02e7dc",
   "jp": "「……エエ、確かに、何処か人間を\n　超えているような雰囲気があります」",
-  "en": "“...Yes, there certainly is something about him that\nseems to go beyond the human.”",
+  "en": "“...Yes, there certainly is something about him that\nseems more than human.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -3436,7 +3436,7 @@
  {
   "id": "113:03103c",
   "jp": "「分ったわ、兎に角巫女を探す」",
-  "en": "“I understand. We look for the miko, at any rate.”",
+  "en": "“I understand. First of all, we must find the miko.”",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -3527,7 +3527,7 @@
  {
   "id": "113:032128",
   "jp": "「世界を、守る……」",
-  "en": "“Protect the world, huh...”",
+  "en": "“Protect... the world...”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3562,7 +3562,7 @@
  {
   "id": "113:033538",
   "jp": "「君がそうして皆を引っ張って行っていると\n　思う。お世辞じゃないぜ」",
-  "en": "“I think that’s how you pull everyone along with\nyou. And I’m not just flattering you.”",
+  "en": "“I think that’s what makes everyone want to follow\nyou. And I’m not just flattering you.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3590,7 +3590,7 @@
  {
   "id": "113:034474",
   "jp": "「オイオイ、そんな楽観視は出来ない状況だと\n　思うがな。マア、ふさぎこむよりはいいか」",
-  "en": "“Oi, oi, I don’t reckon we’re in any spot to be so\noptimistic. Well, I guess it beats mopin’.”",
+  "en": "“Hey, hey, I don’t reckon we’re in any spot to be so\noptimistic. Well, I guess it beats mopin’.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -3632,7 +3632,7 @@
  {
   "id": "113:03586c",
   "jp": "「マア、どっちにしても俺はやることはネェ。\n　あんたらの指示に従うだけだ」",
-  "en": "“Well, either way, I’ve got nothin’ else to do. I just\nfollow your orders.”",
+  "en": "“Well, either way, there ain’t much for me to do. I\njust gotta follow your orders.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },

@@ -1,0 +1,25 @@
+# shot under work/qa/run (tools/tour.py screens)	x,y,w,h: one text line inside its frame	px left and right may differ	what
+en_options_reset/s000348.png	206,170,232,21	15	Reset all settings, line 1
+en_options_reset/s000348.png	206,193,232,21	15	Reset all settings, line 2
+en_text_to_title/s000360.png	206,172,232,24	15	Return to the title screen, line 1
+en_text_to_title/s000360.png	206,198,232,24	15	Return to the title screen, line 2
+en_new_game/s004588.png	180,170,280,26	15	Finish entering the names, line 1
+en_new_game/s004588.png	180,198,280,26	15	Finish entering the names, line 2
+en_prompt_257/c0001.png	216,170,208,22	15	Rewind to this scene, line 1
+en_prompt_257/c0001.png	216,194,208,22	15	Rewind to this scene, line 2
+en_prompt_355/c0001.png	166,172,308,24	15	Stop the scene replay
+en_prompt_355/c0002.png	166,172,308,24	15	Stop the comments
+en_prompt_355/c0003.png	166,172,308,24	15	Stop playback
+en_prompt_286/c0001.png	201,170,238,22	15	Quick save complete
+en_prompt_260/c0001.png	214,170,212,22	15	Load the quick save, line 1
+en_prompt_260/c0001.png	214,194,212,22	15	Load the quick save, line 2
+en_prompt_240/c0001.png	224,170,192,22	15	There is no quick save, line 1
+en_prompt_240/c0001.png	224,194,192,22	15	There is no quick save, line 2
+en_prompt_355/c0001.png	172,248,120,28	6	Yes button
+en_prompt_355/c0001.png	356,248,116,28	6	No button
+en_stonehenge/s005348.png	172,190,296,20	16	Learn this skill, line 1
+en_stonehenge/s005348.png	172,214,296,20	16	Learn this skill, line 2
+en_load_slots/s006424.png	220,128,352,30	6	save title
+en_load_slots/s006424.png	220,240,352,30	6	New File
+en_load_slots/s008572.png	220,240,352,30	6	NO DATA
+en_save_damaged/s000060.png	220,240,352,30	6	Damaged File

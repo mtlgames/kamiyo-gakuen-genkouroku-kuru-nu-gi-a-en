@@ -596,7 +596,7 @@
  {
   "id": "117:00cce0",
   "jp": "「ね～、凄い？」",
-  "en": "“Sooo, amazing?”",
+  "en": "“Sooo, aren’t we amazing?”",
   "box": "dialogue",
   "speaker": "ミチル"
  },
@@ -1703,7 +1703,7 @@
  {
   "id": "117:022000",
   "jp": "「コイツら、すっかり『アル』が\n　取れなくなってるじゃん」",
-  "en": "“Man, now these two can’t say a thing without\ntackin’ on ‘yes, yes.’”",
+  "en": "“Man, it’s ‘yes, yes’ this and ‘no,\nno’ that with these two now!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1801,7 +1801,7 @@
  {
   "id": "117:023aec",
   "jp": "「末代まで祟るアル」",
-  "en": "“We curse you to last generation, yes, yes.”",
+  "en": "“We curse you and all your descendants, yes, yes.”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2018,7 +2018,7 @@
  {
   "id": "117:027304",
   "jp": "「妖魔退治するアルよ」",
-  "en": "“Wipe out like yoma, yes, yes!”",
+  "en": "“We wipe out yoma, yes, yes!”",
   "box": "dialogue",
   "speaker": "カケル"
  },
@@ -2116,7 +2116,7 @@
  {
   "id": "117:028efc",
   "jp": "「いや、どーみても妖魔だろ」",
-  "en": "“No, he’s a yoma any way you look at him.”",
+  "en": "“Looks like one? He’s a yoma\nany way you look at him.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -2949,14 +2949,14 @@
  {
   "id": "117:035408",
   "jp": "「今、我々は因果律から解放され、\n　本来あった時間の矢、時間の流れとも\n　称されるものから、」",
-  "en": "“We are now freed from the law of causality. From\nwhat was once here, what is called the arrow of\ntime, or the flow of time,”",
+  "en": "“We are now free of the law of causality.\nAs for the arrow of time that once was\nhere, also known as the flow of time,”",
   "box": "dialogue",
   "speaker": "男"
  },
  {
   "id": "117:035558",
   "jp": "「完全に離脱してしまった状態にある」",
-  "en": "“we have departed completely.\nThat is our present state.”",
+  "en": "“we have broken away from it entirely.”",
   "box": "dialogue",
   "speaker": "男"
  },
@@ -3194,7 +3194,7 @@
  {
   "id": "117:038634",
   "jp": "「じゃあな、生きてまた会おう！」",
-  "en": "“Farewell, then. Let us meet again, alive!”",
+  "en": "“Farewell, then. Let us both live to meet again!”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -3710,7 +3710,7 @@
  {
   "id": "117:0400e0",
   "jp": "「向こっ側とコッチじゃ空間が繋がって\n　いねぇ。　んなもん無理だろうが！」",
-  "en": "“Space ain’t connected between the other side and\nhere. There’s no way anybody could do that!”",
+  "en": "“This side and the other side ain’t even connected!\nHow the hell’s anybody gonna get in!?”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -4632,7 +4632,7 @@
  {
   "id": "117:04d5f0",
   "jp": "今、マドカの命を得んと\n猛スピードで向かってくる妖魔を見据え、\n口元を歪めるとぎりぎりまで引き付け、",
-  "en": "Eyes fixed on the yoma now charging at\nfull speed to take his life, he twisted his\nlips and lured it in to the last instant,",
+  "en": "Eyes fixed on the yoma charging at full speed to\ntake his life, he curled his lips into a grin and let it\ncome closer and closer,",
   "box": "dialogue",
   "speaker": ""
  },
@@ -4723,14 +4723,14 @@
  {
   "id": "117:04e51c",
   "jp": "まだ圧倒的な数を前にこの余裕……！",
-  "en": "To be this relaxed when we were still so vastly\noutnumbered...!",
+  "en": "To be this relaxed when we were\nstill so vastly outnumbered...!",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "117:04e57c",
   "jp": "自分では人間だと言っていたが、\n十分人間離れをしている……\n向こうから鏡子の呆れた声が聞こえてきた。",
-  "en": "He’d said he was a human being, but he was a long\nway from human... From over there, I heard\nKyoko’s exasperated voice.",
+  "en": "He’d said he was human, but the way he fought was\ndownright superhuman... From over there, I heard\nKyoko’s exasperated voice.",
   "box": "dialogue",
   "speaker": ""
  },
@@ -5488,7 +5488,7 @@
  {
   "id": "117:05d0c0",
   "jp": "「言われなくても分かってるわよ」",
-  "en": "“I can tell that without you saying so.”",
+  "en": "“I can hear it too, you know.”",
   "box": "dialogue",
   "speaker": "鏡子"
  },

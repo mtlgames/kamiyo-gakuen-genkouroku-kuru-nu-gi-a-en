@@ -421,7 +421,7 @@
  {
   "id": "107:00b260",
   "jp": "サカモト君は美味しそうに肉まんを\n頬張っている。",
-  "en": "Sakamoto-kun was happily\nstuffing his cheeks with meat bun.",
+  "en": "Sakamoto-kun was happily munching away on a\nmeat bun, his cheeks bulging.",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -679,7 +679,7 @@
  {
   "id": "107:00f80c",
   "jp": "横でサカモト君はフーっフーっと鼻息荒く、\n動かない体を懸命に動かそうとしている。\nそして、その後ろには……。",
-  "en": "Beside me, Sakamoto-kun was snorting hard,\nstruggling to move a body that wouldn’t budge. And\nbehind him was...",
+  "en": "Beside me, Sakamoto-kun was snorting\nwith effort, but try as he might, he\ncouldn’t budge. And behind him was...",
   "box": "dialogue",
   "speaker": "サカモト君"
  },
@@ -784,7 +784,7 @@
  {
   "id": "107:010dc0",
   "jp": "「お前、生意気！」",
-  "en": "“Hey, you’re pretty cheeky!”",
+  "en": "“You! Pretty cheeky!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -903,7 +903,7 @@
  {
   "id": "107:012ce8",
   "jp": "「オマエ名前は？」",
-  "en": "“What’s your name?”",
+  "en": "“Your name?”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1556,14 +1556,14 @@
  {
   "id": "107:01b610",
   "jp": "「嘘をついていると思っているのかい？\n　まぁ、話は最後まで聞きなよ」",
-  "en": "“Do you think I’m lying? Now,\nnow, hear me out to the end.”",
+  "en": "“Do you think I’m lying? Now, now, hear me out.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
  {
   "id": "107:01b76c",
   "jp": "「どうしたんだい？　嘘じゃあないよ。\n　まぁ、最後まで聞いてから判断してくれ」",
-  "en": "“What’s the matter? It’s no lie, you know. Well, hear\nme out to the end, and then judge for yourself.”",
+  "en": "“What’s the matter? It’s no lie, you know. Just hear\nme out, then judge for yourself.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1654,7 +1654,7 @@
  {
   "id": "107:01ca64",
   "jp": "「それは……。\n　行方不明事件とどう繋がるのでしょうか？」",
-  "en": "“But... how does that connect to the\ndisappearances?”",
+  "en": "“But... how does that connect\nto the disappearances?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -1773,7 +1773,7 @@
  {
   "id": "107:01e180",
   "jp": "「あぁ、何かしら起こるかもしれない。\n　何しろ封じる術が無いんだから」",
-  "en": "“That’s right, something or other may well happen.\nAfter all, there’s no longer any means of sealing it.”",
+  "en": "“That’s right. Something may well happen. After all,\nthere’s no longer any way to seal it.”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -2111,7 +2111,7 @@
  {
   "id": "107:02323c",
   "jp": "「ありがとよ」",
-  "en": "“Thanks, now.”",
+  "en": "“Thanks, pal!”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },
@@ -2286,7 +2286,7 @@
  {
   "id": "107:024d00",
   "jp": "その問いに、九藤は曖昧な表情を見せた。\nあまり触れられたくないのだろうか……",
-  "en": "At that question, an ambiguous look came over\nKudo’s face. Maybe he didn’t want to talk about it...",
+  "en": "Kudo gave me a look I couldn’t quite read. Maybe\nhe didn’t want to talk about it...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2384,7 +2384,7 @@
  {
   "id": "107:025ef0",
   "jp": "その時、\n鏡子の間の抜けた声が聞こえてきた……",
-  "en": "Just then, Kyoko’s voice reached\nus, sounding perfectly silly...",
+  "en": "Just then, we heard Kyoko\nmaking the goofiest sound...",
   "box": "dialogue",
   "speaker": ""
  },

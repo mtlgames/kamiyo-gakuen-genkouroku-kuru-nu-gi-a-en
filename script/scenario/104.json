@@ -678,7 +678,7 @@
  {
   "id": "104:00f584",
   "jp": "「逃げろ！」",
-  "en": "“Run away!”",
+  "en": "“Run!”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -1107,7 +1107,7 @@
  {
   "id": "104:0148ac",
   "jp": "「最近の行方不明事件と\n　カンケーあんのかな……？」",
-  "en": "“You think this has something to do with all those\ndisappearances...?”",
+  "en": "“You think this has something to do\nwith all those disappearances...?”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1135,7 +1135,7 @@
  {
   "id": "104:014f04",
   "jp": "「マジで？　引くわあ……\n　女の子に優しくってのは基本中の基本だろ」",
-  "en": "“For real? Dude, that’s messed up... Being nice to\ngirls is, like, the most basic of basics.”",
+  "en": "“For real? Dude, that’s messed up... Being nice to\ngirls is, like, rule number one!”",
   "box": "dialogue",
   "speaker": "航"
  },
@@ -1652,7 +1652,7 @@
  {
   "id": "104:01a240",
   "jp": "「コチ……は、#Name[4]……\n　……貴方……？……」",
-  "en": "“Th... is... #Name[4]... ...you...? ...”",
+  "en": "“This... is #Name[4]... ...you...? ...”",
   "box": "dialogue",
   "speaker": "？？？"
  },
@@ -2037,7 +2037,7 @@
  {
   "id": "104:01f05c",
   "jp": "「それに、私たちの世界にとっては\n　次元が異なっていて、」",
-  "en": "“What’s more, theirs is a different\ndimension from our world,”",
+  "en": "“Besides, their world’s in a\ndifferent dimension from ours,”",
   "box": "dialogue",
   "speaker": "鏡子"
  },
@@ -2079,7 +2079,7 @@
  {
   "id": "104:01f7d0",
   "jp": "「さっきは悪かったな、\n　行きがかり上付き合ってもらったが」",
-  "en": "“Sorry about before. The way things went, you got\ndragged into it.”",
+  "en": "“Sorry I dragged you into that fight. Kinda had to,\nthe way things went.”",
   "box": "dialogue",
   "speaker": "アツシ"
  },

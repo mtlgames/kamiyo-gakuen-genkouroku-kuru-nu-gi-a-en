@@ -810,14 +810,14 @@
  {
   "id": "126:012458",
   "jp": "トウキョウ塔の最上階には、\n今までの妖魔とは比べ物にならない程の\n瘴気を漂わせる異形の者がいた。",
-  "en": "On the top floor of Tokyo Tower stood a grotesque\nbeing, wreathed in a miasma beyond compare with\nthat of any yoma before it.",
+  "en": "On the top floor of Tokyo Tower stood a grotesque\nbeing. No yoma we’d ever faced had given off such\ndense miasma.",
   "box": "dialogue",
   "speaker": ""
  },
  {
   "id": "126:012550",
   "jp": "見る者全てに死を連想させる。",
-  "en": "To all who looked upon it, it\nbrought thoughts of death.",
+  "en": "All who looked upon it thought of death.",
   "box": "dialogue",
   "speaker": ""
  },

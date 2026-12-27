@@ -114,7 +114,7 @@
  {
   "id": "exe:32a660",
   "jp": "#Scale[0.8] 設定を初期化します#n  よろしいですか？",
-  "en": "#Scale[0.8] Reset all settings to default?#n  Are you sure?",
+  "en": "#Scale[0.8] Reset all settings to default?#n　　　 Are you sure?",
   "box": "exe_AD_OptMainProc",
   "max": 55
  },
@@ -149,7 +149,7 @@
  {
   "id": "exe:32a6f0",
   "jp": "小　　　　　　　大",
-  "en": "Low　High",
+  "en": " -　　　　　　　 +",
   "box": "exe_AD_OptSoundTxtSet",
   "max": 23
  },
@@ -198,7 +198,7 @@
  {
   "id": "exe:32a7b0",
   "jp": "　速度　　　遅　　　　　　　　　速#n",
-  "en": "　Speed　Slow　Fast#n",
+  "en": "　Speed　　  -　　　　　　　　　  +#n",
   "box": "exe_AD_OptSkipTxtSet",
   "max": 39
  },
@@ -506,14 +506,14 @@
  {
   "id": "exe:32b178",
   "jp": " はい",
-  "en": " Yes",
+  "en": "  Yes",
   "box": "exe_AD_CheckWinMake",
   "max": 7
  },
  {
   "id": "exe:32b188",
   "jp": "いいえ",
-  "en": "No",
+  "en": "   No",
   "box": "exe_AD_CheckWinMake",
   "max": 7
  },
@@ -787,21 +787,21 @@
  {
   "id": "exe:32c1a0",
   "jp": "逃走しますか？",
-  "en": "Try to escape?",
+  "en": "  Try to escape?",
   "box": "exe_BtlEscapeWinMake",
   "max": 15
  },
  {
   "id": "exe:32c1b0",
   "jp": "はい",
-  "en": "Yes",
+  "en": " Yes",
   "box": "exe_BtlEscapeWinMake",
   "max": 7
  },
  {
   "id": "exe:32c1b8",
   "jp": "いいえ",
-  "en": "No",
+  "en": "   No",
   "box": "exe_BtlEscapeWinMake",
   "max": 7
  },
@@ -1138,7 +1138,7 @@
  {
   "id": "exe:32d250",
   "jp": "#Scale[0.8]サークル#n　　　＆ワッフル",
-  "en": "#Scale[0.8]Circle#n　　& Waffle",
+  "en": "#Scale[0.8]Circle & Waffle",
   "box": "exe_MapPointSelectWinMake",
   "max": 39
  },
@@ -1153,7 +1153,7 @@
  {
   "id": "exe:32d290",
   "jp": "#Scale[0.8]　ストーン#n　　　ヘンジ",
-  "en": "#Scale[0.8]　Stone-#n　　　henge",
+  "en": "#Scale[0.8]Stonehenge",
   "box": "exe_MapPointSelectWinMake",
   "max": 39
  },
@@ -1776,7 +1776,7 @@
  {
   "id": "exe:32f330",
   "jp": "自分の若い頃と重ね、懐かしく見#nている。深淵メンバーとあわせ#n若さゆえに希望と過信に溢れそれ#nゆえ危なっかしいと感じている。#n",
-  "en": "You bring back fond memories of#nhis youth. He worries that you and#nthe Abyss members are young, full#nof hope and far too sure of#nyourselves.#n",
+  "en": "You bring back fond memories of#nhis youth. He worries that you and#nthe Abyss members are young, full#nof hope and far too sure#nof yourselves.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -1825,7 +1825,7 @@
  {
   "id": "exe:32f6d0",
   "jp": "妖魔に追われていた印象が強いた#nめか日本古来の貞淑な淑女で、守#nらなければならないか弱い存在だ#nと思っているようだ。#n",
-  "en": "Perhaps because he first saw you#nchased by yoma, he takes you for#na chaste lady of old Japan,#ndelicate and in need of#nprotection.#n",
+  "en": "Perhaps because he first saw you#nchased by yoma, he takes you for#na chaste lady of old Japan,#ndelicate and in need#nof protection.#n",
   "box": "exe_data",
   "max": 119
  },
@@ -1944,14 +1944,14 @@
  {
   "id": "exe:32fea0",
   "jp": "同じ神代學園高等学校２年生。#n好奇心が大盛で、噂話が大好き。#n最近噂の検証にハマっている。#nかなりのトラブルメーカー。",
-  "en": "Also a second-year at Kamiyo#nAcademy. Brimming with curiosity#nand mad about rumors, he is#nhooked on verifying them. A born#ntroublemaker.",
+  "en": "Also a second-year at Kamiyo#nAcademy. Brimming with curiosity#nand mad about rumors, he is#nhooked on verifying them.#nA born troublemaker.",
   "box": "exe_data",
   "max": 119
  },
  {
   "id": "exe:32ff20",
   "jp": "喧嘩も今までしてきたがだからこ#nそお互いにかけがえのない存在で#nあり永遠の友情で結ばれている。#nお義兄さんと呼ぶ日を夢見る。#n",
-  "en": "You have fought, but that is why#nyou are so dear to each other,#nbound by eternal friendship. He#ndreams of calling you his#nbrother-in-law.#n",
+  "en": "You have fought, but that is why#nyou are so dear to each other,#nbound by eternal friendship.#nHe dreams of calling you#nhis brother-in-law.#n",
   "box": "exe_data",
   "max": 127
  },
@@ -3036,14 +3036,14 @@
  {
   "id": "exe:330ae0",
   "jp": "#Scale[0.8]アイテムを捨てますか？#n　　はい　　　　いいえ",
-  "en": "#Scale[0.8]Throw this item away?#n　　Yes　　　　No",
+  "en": "#Scale[0.8]  Throw this item away?#n　　Yes　　　　No",
   "box": "exe_StaYesnoWinMake",
   "max": 63
  },
  {
   "id": "exe:330b20",
   "jp": "#Scale[0.8]アイテムを整頓しますか？#n　　はい　　　　いいえ",
-  "en": "#Scale[0.8]Sort your items?#n　　Yes　　　　No",
+  "en": "#Scale[0.8]　　Sort your items?#n　　Yes　　　　No",
   "box": "exe_StaYesnoWinMake",
   "max": 63
  },
@@ -3064,7 +3064,7 @@
  {
   "id": "exe:330e80",
   "jp": "#Scale[0.85]属性　　　弱点 / 　　耐性",
-  "en": "#Scale[0.85]Element　Weak /　Resists",
+  "en": "#Scale[0.85]Element　  Weak /　　Resists",
   "box": "exe_StaTypeWinMake",
   "max": 39
  },
@@ -3078,14 +3078,14 @@
  {
   "id": "exe:3310e0",
   "jp": "#Scale[0.8]スキルを取得します#n よろしいですか？#nはい　　　　　いいえ",
-  "en": "#Scale[0.8]Learn this skill?#n Are you sure?#nYes　　　　　No",
+  "en": "#Scale[0.8]   Learn this skill?#n     Are you sure?#nYes　　　　　No",
   "box": "exe_StoneMainProc",
   "max": 71
  },
  {
   "id": "exe:331130",
   "jp": "#Scale[0.8]%s を#n取得しました。",
-  "en": "#Scale[0.8]%s#nlearned.",
+  "en": "#Scale[0.8]You learned#n%s.",
   "box": "exe_StoneMainProc",
   "max": 39
  },
@@ -3127,14 +3127,14 @@
  {
   "id": "exe:332e60",
   "jp": "タイトルへ戻ります#n よろしいですか？",
-  "en": "Return to the title screen?#n Are you sure?",
+  "en": "Return to the title screen?#n　　 Are you sure?",
   "box": "exe_Mode_NameInputProc",
   "max": 39
  },
  {
   "id": "exe:332e90",
   "jp": " 名前入力を完了します#n　 よろしいですか？",
-  "en": " Finish entering the names?#n Are you sure?",
+  "en": " Finish entering the names?#n　　　Are you sure?",
   "box": "exe_Mode_NameInputProc",
   "max": 47
  },
@@ -3281,7 +3281,7 @@
  {
   "id": "exe:333cf0",
   "jp": "#Scale[0.8] この場面へ巻き戻します#n　　よろしいですか？",
-  "en": "#Scale[0.8] Rewind to this scene?#n　　Are you sure?",
+  "en": "#Scale[0.8]　Rewind to this scene?#n　　  Are you sure?",
   "box": "exe_AD_AdvSubProc",
   "max": 63
  },
@@ -3295,49 +3295,49 @@
  {
   "id": "exe:333d50",
   "jp": "シーン再生を終了しますか？",
-  "en": "Stop the scene replay?",
+  "en": "　  Stop the scene replay?",
   "box": "exe_AD_AdvSubProc",
   "max": 31
  },
  {
   "id": "exe:333d70",
   "jp": " コメントを終了しますか？",
-  "en": " Stop the comments?",
+  "en": "　　 Stop the comments?",
   "box": "exe_AD_AdvSubProc",
   "max": 31
  },
  {
   "id": "exe:333d90",
   "jp": "　 再生を終了しますか？",
-  "en": "　 Stop playback?",
+  "en": "　　 　Stop playback?",
   "box": "exe_AD_AdvSubProc",
   "max": 23
  },
  {
   "id": "exe:333db0",
   "jp": "#Scale[0.9]タイトルへ戻ります#n よろしいですか？",
-  "en": "#Scale[0.9]Return to the title screen?#n Are you sure?",
+  "en": "#Scale[0.9]Return to the title screen?#n　　  Are you sure?",
   "box": "exe_AD_AdvSubProc",
   "max": 55
  },
  {
   "id": "exe:333df0",
   "jp": "#Scale[0.8]　 クイックセーブしました",
-  "en": "#Scale[0.8]　 Quick save complete.",
+  "en": "#Scale[0.8]　   Quick save complete.",
   "box": "exe_AD_AdvSubProc",
   "max": 39
  },
  {
   "id": "exe:333e20",
   "jp": "#Scale[0.8] クイックロードをします#n 　 よろしいですか？",
-  "en": "#Scale[0.8] Load the quick save?#n 　 Are you sure?",
+  "en": "#Scale[0.8]　 Load the quick save?#n　　   Are you sure?",
   "box": "exe_AD_AdvSubProc",
   "max": 63
  },
  {
   "id": "exe:333e60",
   "jp": "#Scale[0.8] クイックロードできる#n  データがありません",
-  "en": "#Scale[0.8] There is no quick save#n  to load.",
+  "en": "#Scale[0.8] There is no quick save#n　　　  to load.",
   "box": "exe_AD_AdvSubProc",
   "max": 55
  },

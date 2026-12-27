@@ -436,7 +436,7 @@
  {
   "id": "115:00d58c",
   "jp": "「策は成り、そして巫女は死ぬる。\n　闇が帳を降ろし全ては私たちが\n　手に入れる！　ぷるうとう様！」",
-  "en": "“The snare is sprung, and so the miko\ndies. Darkness lets fall its curtain,\nand all shall be ours! Pluto-sama!”",
+  "en": "“My stratagem has succeeded, and so the\nmiko dies. Darkness lets fall its curtain,\nand all shall be ours! Pluto-sama!”",
   "box": "dialogue",
   "speaker": "女郎蜘蛛"
  },
@@ -604,7 +604,7 @@
  {
   "id": "115:00f9c8",
   "jp": "「#Name[4]、巫女は、君なんだ」",
-  "en": "“#Name[4], the miko... is you.”",
+  "en": "“#Name[4]... you’re the miko.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },

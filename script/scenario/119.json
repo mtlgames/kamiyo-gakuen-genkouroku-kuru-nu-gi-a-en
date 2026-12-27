@@ -509,7 +509,7 @@
  {
   "id": "119:00d950",
   "jp": "これはあの時？\nあの日、あの時の……\nトウキョウ塔！",
-  "en": "Was this that time? That day,\nthat moment... at Tokyo Tower!",
+  "en": "Was he back...? That day, that\nvery moment... at Tokyo Tower!",
   "box": "dialogue",
   "speaker": ""
  },
@@ -558,7 +558,7 @@
  {
   "id": "119:00e18c",
   "jp": "「会いたかったぜ九藤！　いやノイン。\n　お前には大っきな借りがあるからな」",
-  "en": "“I’ve been dyin’ to see you, Kudo! No, Neun. I’ve\ngot a huge score to settle with you, after all.”",
+  "en": "“I’ve been dyin’ to see you, Kudo! No, Neun. I’ve\ngot one hell of a score to settle with you!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1109,7 +1109,7 @@
  {
   "id": "119:015394",
   "jp": "「ただ、小よりも、情よりも。\n　大を取ってしまうだけです」",
-  "en": "“It is only that, over the small, and over sentiment, I\nchoose the greater good.”",
+  "en": "“I merely put the greater good before the lesser, and\nbefore sentiment.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1269,7 +1269,7 @@
  {
   "id": "119:017d88",
   "jp": "「……恭介君とは頭の出来が違う……」",
-  "en": "“...My mind is simply of a higher caliber than yours,\nKyosuke-kun...”",
+  "en": "“...My mind is simply of a higher\ncaliber than yours, Kyosuke-kun...”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1694,7 +1694,7 @@
  {
   "id": "119:01e178",
   "jp": "「……てめ」",
-  "en": "“...Why, you...”",
+  "en": "“...You little—”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1771,7 +1771,7 @@
  {
   "id": "119:01f248",
   "jp": "「…………ひょっとして、\n　あの時と同様では……\n　ないやもしれません」",
-  "en": "“...Then again... mayhap this time is different.”",
+  "en": "“...Perhaps it is just as it\nwas then... Or mayhap not.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1932,7 +1932,7 @@
  {
   "id": "119:0206b0",
   "jp": "時は１００年を越えて満ち、\n重なり、\n封印は為される――！！",
-  "en": "Across a hundred years the time was fulfilled, the\nages overlapped, and the sealing would be done—!!",
+  "en": "Across a hundred years, the appointed hour had\ncome, the ages overlapped, and the seal was cast—!!",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -1953,7 +1953,7 @@
  {
   "id": "119:020b14",
   "jp": "唯、神依りを目撃した事のある\nヒジリとリョウだけは\n冷静に二人を観察している。",
-  "en": "Only Hijiri and Ryo, who had witnessed Kamiyori\nbefore, observed the two with calm.",
+  "en": "Only Hijiri and Ryo, who had witnessed Kamiyori\nbefore, remained calm as they watched the two.",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -1988,7 +1988,7 @@
  {
   "id": "119:02118c",
   "jp": "「一日一夜の隔たりで、こうして姉弟、\n　顔を遇わせるのも数百年振り……」",
-  "en": "“Kept apart by a day and a night, we, sister and\nbrother, have not met face to face like this in\nhundreds of years...”",
+  "en": "“We, sister and brother, are kept apart\nby day and night. It has been centuries\nsince we last met face to face...”",
   "box": "dialogue",
   "speaker": "月の使者"
  },
@@ -2616,7 +2616,7 @@
  {
   "id": "119:02b61c",
   "jp": "「ええ、この演目に来ないはずはありません。\n　赤姫、……いや、女武道かな。荒事師、\n　若衆方。こちらの役者は揃った」",
-  "en": "“Yes. He would never miss this play. The princess in\nred... no, the lady warrior. The swaggering aragoto\nactor, the fair youth. All are here.”",
+  "en": "“Yes. He would never miss this play. The princess\nin red... no, the lady warrior. The aragoto actor,\nthe fair youth. Our cast is complete.”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -2637,7 +2637,7 @@
  {
   "id": "119:02bb6c",
   "jp": "「……。オイ、誰が荒事師だ？」",
-  "en": "“...Hey, who’re ya callin’ a\nswaggering aragoto actor?”",
+  "en": "“...Hey, who’re ya callin’ a\nswaggerin’ aragoto actor?”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -2700,7 +2700,7 @@
  {
   "id": "119:02c86c",
   "jp": "「今更媚を売ろうが、無駄だぜ」",
-  "en": "“It’s no use playing up to me now.”",
+  "en": "“Bit late to start suckin’ up to me now.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -2735,7 +2735,7 @@
  {
   "id": "119:02d690",
   "jp": "「……あの穴の先……\n　行って帰ってこれるような単純な\n　ものではないように感じたのですが？」",
-  "en": "“...What lies beyond that hole... It did\nnot strike me as anything so simple that\none could go there and come back.”",
+  "en": "“...What lies beyond that hole... I\nhardly thought one could simply go\nthere and come back. Am I mistaken?”",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -3050,7 +3050,7 @@
  {
   "id": "119:0316c0",
   "jp": "「だってそうだよねぇ！\n　自分を”殺した”憎い人間が\n　目の前に転がり込んできた」",
-  "en": "“Well, of course they were! The hated\nhuman who had ‘killed’ them came\ntumbling in, right before their eyes.”",
+  "en": "“Well, of course they were! The human they hated,\nthe one who’d ‘killed’ them, came tumbling in right\nbefore their eyes!”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -3714,7 +3714,7 @@
  {
   "id": "119:03995c",
   "jp": "「我々、姉弟もまた\n　一日一夜の隔たりの仲なれど、」",
-  "en": "“Though we, sister and brother, are also kept apart\nby one day and one night...”",
+  "en": "“Though we too, sister and brother, are kept apart\nby day and night,”",
   "box": "dialogue",
   "speaker": "日の使者"
  },
@@ -3882,7 +3882,7 @@
  {
   "id": "119:03b490",
   "jp": "「つまり。\n　巫女と巫覡、片方しか出なかった理由に\n　ついてだ」",
-  "en": "“In other words, why only one of the two, the miko\nor the fugeki, appeared in any given age.”",
+  "en": "“In other words, why only one of the two appeared,\nthe miko or the fugeki.”",
   "box": "dialogue",
   "speaker": "伯爵"
  },
@@ -3987,7 +3987,7 @@
  {
   "id": "119:03cb58",
   "jp": "「……貴方に……も……\n　一……逢……て良かった……」",
-  "en": "“...To see you... once... more... I am so glad...”",
+  "en": "“...To ha... seen y... once m... I’m so glad...”",
   "box": "dialogue",
   "speaker": "ファウスト"
  }

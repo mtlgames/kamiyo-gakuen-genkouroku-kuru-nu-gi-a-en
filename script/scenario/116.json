@@ -85,7 +85,7 @@
  {
   "id": "116:00573c",
   "jp": "（そうは決めたものの、トウキョウ塔……\n　今迄見たどの建造物よりも巨大で……\n　怖い）",
-  "en": "(So I have resolved, and yet Tokyo\nTower... It towers above any building\nI have ever seen... It frightens me.)",
+  "en": "(My mind is made up, and yet... Tokyo\nTower is far larger than any building I\nhave ever seen... It frightens me.)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },
@@ -370,7 +370,7 @@
  {
   "id": "116:00aa94",
   "jp": "「ノイン、貴方は神に選ばれた験を持たぬ者。\n　私の仲介を通し、貴方に”神依り”を\n　行います」",
-  "en": "“Neun, you do not bear the Sign of one chosen by\nthe gods. With myself as mediator, I shall perform\n‘Kamiyori’ upon you.”",
+  "en": "“Neun, you do not bear the Sign of one chosen by\nthe gods. I shall serve as mediator and perform\n‘Kamiyori’ upon you.”",
   "box": "dialogue",
   "speaker": "ファウスト"
  },
@@ -1490,7 +1490,7 @@
  {
   "id": "116:01910c",
   "jp": "怖いと訴えるとリョウはあの日とは\n違う様で、にいっと笑った。",
-  "en": "When she protested that he was frightening her,\nRyo, not at all as he had been that day, gave a\ngreat wide grin.",
+  "en": "When she protested that he was\nfrightening her, Ryo grinned from ear\nto ear, quite unlike the day they met.",
   "box": "dialogue",
   "speaker": "リョウ"
  },
@@ -1637,7 +1637,7 @@
  {
   "id": "116:01a83c",
   "jp": "「ノインはそんな事の為に”巫覡”に\n　なったわけじゃあないだろうよ」",
-  "en": "“This ain’t what Neun went and got himself made\n‘fugeki’ for, y’know.”",
+  "en": "“That ain’t why Neun became the ‘fugeki’, y’know.”",
   "box": "dialogue",
   "speaker": "ヒジリ"
  },
@@ -1735,7 +1735,7 @@
  {
   "id": "116:01b4f0",
   "jp": "#Name[4]は泣きそうな顔で、\nそれでも或る種の決意を秘めて、\n受話器を取る。",
-  "en": "Though close to tears, #Name[4] reached for the\nreceiver with a quiet resolve.",
+  "en": "Though close to tears, #Name[4] picked up the\nreceiver with a quiet resolve.",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

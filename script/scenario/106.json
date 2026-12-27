@@ -673,7 +673,7 @@
  {
   "id": "106:00c500",
   "jp": "異形の者たちは、辺りに激しい怒号を\n響かせると悲鳴をあげている、誄に向かって\n牙を剥いてきた。",
-  "en": "The grotesque figures’ furious roars\nrang out all around. Then they bared\ntheir fangs at the screaming Rui.",
+  "en": "The grotesque figures’ furious roars\nrang out all around. They bared\ntheir fangs at Rui as she screamed.",
   "box": "dialogue",
   "speaker": "妖魔"
  },
@@ -868,7 +868,7 @@
  {
   "id": "106:00e698",
   "jp": "「ねぇ、ひょっとして、さっきの化け物。\n　俺の取材している……、少女の行方不明に\n　関係があるんじゃないかな？」",
-  "en": "“Say, those monsters just now... You\ndon’t suppose they’re connected to the\nmissing girls I’m covering, do you?”",
+  "en": "“Say, those monsters just now... You don’t suppose\nthey’re connected to that missing girls case I’m\ncovering, do you?”",
   "box": "dialogue",
   "speaker": "九藤"
  },
@@ -1970,7 +1970,7 @@
  {
   "id": "106:01c094",
   "jp": "アツシは#Name[2]を見ると、\n苦笑いをしながらそう言った。",
-  "en": "Atsushi looked at #Name[2]\nand said this with a wry smile.",
+  "en": "Atsushi gave #Name[2] a wry smile as he spoke.",
   "box": "dialogue",
   "speaker": "アツシ"
  },

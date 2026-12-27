@@ -151,7 +151,7 @@ def entrance_ceremony(img):
 
 def girls_school(img):
     ink = clear(img, [(287, 137), (305, 137), (306, 350), (287, 350)], far=45)
-    write(img, [(287, 136), (306, 136), (306, 352), (287, 352)], "KAMIYO GIRLS' HIGH SCHOOL", ink, weight=700, turned=True,
+    write(img, [(287, 136), (306, 136), (306, 352), (287, 352)], "KAMIYO GIRLS' SCHOOL", ink, weight=700, turned=True,
           fill=0.92)
 
 
@@ -170,6 +170,23 @@ def wipe_pane(img, corners, keep=40):
     img.paste(Image.fromarray(a, "RGBA"))
 
 
+def white_dye(rgb):
+    """The crest on the blue shop curtain: as good as grey, by day and by night (at 0.62 the cloth at dusk counts too)."""
+    return rgb[..., 0] > 0.70 * rgb[..., 2]
+
+
+def tea_curtain(img, x, y, rx=13.5, ry=23, lean=0, far=8, dye=white_dye):
+    """The tea shop's crest: the sign in the ring around x, y; rx, ry: the inside of the ring; lean: how far right its top is."""
+    turn = np.linspace(0, 2 * np.pi, 24, endpoint=False)
+    ring = [(min(x + rx * np.cos(t) - lean * np.sin(t), 511), y + ry * np.sin(t)) for t in turn]
+    ink = clear(img, ring, far=far, only=dye, by=1, even=True)
+    # as wide as the ring lets it be; the part beyond the picture's edge is lost, as the crest's is
+    wide = Image.new("RGBA", (img.width + 32, img.height))
+    wide.paste(img)
+    write(wide, [(x - 12, y - 12), (x + 12, y - 12), (x + 12, y + 12), (x - 12, y + 12)], "TEA", ink, MARKER, fill=1)
+    img.paste(wide.crop((0, 0, *img.size)))
+
+
 def telephone(corners, street=False):
     def recipe(img):
         ink = clear(img, corners, far=60, plain=True, even=True)
@@ -178,10 +195,21 @@ def telephone(corners, street=False):
             wipe_pane(img, [(238, 263), (265, 263), (265, 299), (238, 299)])
             board = [(459, 106), (511, 102), (511, 122), (459, 127)]
             write(img, board, "KAMIMORI", clear(img, board, far=18, darker=True, even=True), weight=800, fill=0.92)
+            for x in (451.5, 509.5):
+                tea_curtain(img, x, 187)
     return recipe
 
 
 BOOTH = [(159, 69), (214, 55), (214, 78), (159, 90)]
+
+
+def embrace(img):
+    """Night at the phone booth, with the shops behind the man's shoulder: the board (おみやげ屋) and the tea shop's crest."""
+    telephone([(145, 74), (191, 62), (191, 82), (145, 92)])(img)
+    board = [(444, 106), (487, 100), (487, 113), (444, 119)]
+    ink = clear(img, [(435, 107), (443, 107), (487, 98), (487, 113), (444, 119), (435, 119)], far=7, darker=True, even=True)
+    write(img, board, "SOUVENIRS", ink, weight=800, fill=0.94)
+    tea_curtain(img, 444.8, 175.4, 11, 19.6, lean=3, far=-1, dye=lambda rgb: rgb[..., 0] > 0.55 * rgb[..., 2])
 
 
 def ramen_shop(sx=1.0, sy=1.0, dx=0.0, dy=0.0):
@@ -226,7 +254,20 @@ def open_plate(img, at):
     write(img, plate, "OPEN", clear(img, plate, far=50), MARKER, turned=True)
 
 
+def redder(rgb):
+    """Faint red strokes: redder than most of their board, whatever light falls on it."""
+    warm = rgb[..., 0] - rgb[..., 2]
+    return warm > np.median(warm) + 9
+
+
+def yellower(rgb):
+    """Yellow strokes in a red glare."""
+    tint = rgb[..., 1] - rgb[..., 2]
+    return tint > np.median(tint) + 9
+
+
 def take_out(img, at):
+    clear(img, at((0, 146), (46, 147), (46, 160), (0, 160)), far=9, only=redder, by=1)     # the half in the shade
     ink = clear(img, at((0, 146), (47, 147), (47, 190), (0, 190)), far=35, only=red, even=True)
     write(img, at((1, 150), (47, 150), (47, 190), (1, 190)), "TAKE-\nOUT", ink, MARKER)
 
@@ -235,10 +276,11 @@ def burnt_ramen_shop(img):
     """Torn and half hidden in smoke: what is left of each sign."""
     def at(*corners):
         return list(corners)
-    write(img, [(3, 14), (96, 22), (96, 54), (3, 46)], "RAMEN", clear(img, [(0, 10), (97, 10), (97, 58), (0, 58)], far=45, blur=91),
-          MARKER)
+    ink = clear(img, [(0, 10), (97, 10), (97, 58), (0, 58)], far=45, blur=91)
+    clear(img, [(0, 1), (97, 1), (97, 58), (0, 52)], far=9, blur=91, only=yellower)
+    write(img, [(3, 14), (96, 22), (96, 54), (3, 46)], "RAMEN", ink, MARKER)
     clear(img, [(134, 18), (152, 18), (152, 66), (134, 66)], far=30, only=pale)
-    ink = clear(img, [(298, 28), (372, 28), (372, 93), (298, 93)], far=45, blur=91, by=3, only=pale)
+    ink = clear(img, [(298, 28), (372, 28), (372, 93), (298, 93)], far=45, blur=91, by=3, only=pale, even=True)
     write(img, [(298, 40), (374, 34), (374, 86), (298, 92)], "TSU", ink, MARKER)
 
     def torn():
@@ -268,7 +310,10 @@ def noodle_fight(img):
     lunch = [(50, 49), (134, 49), (134, 80), (50, 79)]
     write(img, [(54, 50), (134, 50), (134, 79), (54, 79)], "LUNCH\nSPECIAL", clear(img, lunch, far=35, only=red), MARKER)
     flag = [(431, 49), (447, 49), (447, 101), (431, 101)]
-    write(img, [(430, 50), (448, 50), (448, 101), (430, 101)], "RAMEN", clear(img, flag, far=60), MARKER, turned=True)
+    ink = clear(img, flag, far=60)
+    clear(img, [(434, 95), (448, 95), (448, 109), (434, 109)], far=25, by=1,     # the last stroke, down to the hair
+          only=lambda rgb: (rgb[..., 0] > 190) & (rgb[..., 2] > 125))
+    write(img, [(430, 50), (448, 50), (448, 101), (430, 101)], "RAMEN", ink, MARKER, turned=True)
     clear(img, [(56, 92), (133, 92), (133, 107), (112, 101), (90, 97), (56, 97)], far=45)
     # the curtain: strokes left and right of the owner, but not the puffs of steam, whose outlines are black
     shape = (img.height, img.width)
@@ -330,7 +375,7 @@ RECIPES = {
     "BACK_00010": entrance_ceremony,
     "BACK_00036": girls_school, "BACK_00037": girls_school, "BACK_00038": girls_school,
     **{name: telephone(BOOTH, street=True) for name in ("BACK_00051", "BACK_00052", "BACK_00053")},
-    "BACK_00229": telephone([(145, 74), (191, 62), (191, 82), (145, 92)]),
+    "BACK_00229": embrace,
     "BACK_00057": ramen_shop(), "BACK_00058": ramen_shop(), "BACK_00059": burnt_ramen_shop,
     "ETC_00201": ramen_shop(1.0, 8 / 7, 1.7, 0), "BACK_00203": noodle_fight,
     "BACK_00064": sweet_shop, "BACK_00065": sweet_shop,

@@ -429,7 +429,7 @@
  {
   "id": "SCRIPT/51:018:desc",
   "jp": "金属性下級魔法。#n対象に小さな雷が落ちる。",
-  "en": "Lesser Metal magic. Drops a small#nthunderbolt.",
+  "en": "Lesser Metal magic.#nDrops a small thunderbolt.",
   "box": "SCRIPT51_desc",
   "max": 79
  },

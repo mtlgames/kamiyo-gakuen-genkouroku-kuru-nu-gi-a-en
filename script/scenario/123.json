@@ -37,7 +37,7 @@
  {
   "id": "123:004f08",
   "jp": "スポーツでいい結果を残せるなど\nいわくつきの場所だ……",
-  "en": "or do well in sports, among other such tales...",
+  "en": "or do well in sports. There were\nall sorts of stories like that...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -317,7 +317,7 @@
  {
   "id": "123:009c98",
   "jp": "迷信を嫌う政府によって出入りを\n禁止されている。しかしこの場所に来ると\n子供が安産だったり、",
-  "en": "and the government, in its distaste for superstition,\nhad forbidden all entry. Even so, it was said that\nthose who came here would have an easy childbirth,",
+  "en": "and the government, in its distaste for superstition,\nhad forbidden all entry. Even so, it was said that\nvisitors would have an easy delivery,",
   "box": "dialogue",
   "speaker": ""
  },
@@ -492,7 +492,7 @@
  {
   "id": "123:00d4a4",
   "jp": "キーボードを叩く音、\nその先にムコウ島君がいる……",
-  "en": "The clatter of a keyboard, and beyond it,\nMukojima-kun...",
+  "en": "The clatter of a keyboard,\nand beyond it, Mukojima-kun...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -978,7 +978,7 @@
  {
   "id": "123:013fdc",
   "jp": "「強ち否定できないかも、それ」",
-  "en": "“I can’t exactly deny it, actually.”",
+  "en": "“Guess I can’t quite deny that.”",
   "box": "dialogue",
   "speaker": "ムコウ島君"
  },

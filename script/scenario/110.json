@@ -132,7 +132,7 @@
  {
   "id": "110:005c4c",
   "jp": "「身持ちが軽い女性より、余程いい。\n　日本語ではなんといいましたか……\n　テイソウ？」",
-  "en": "“Far better than being a woman of easy virtue. What\nwas the Japanese word for it...? Chastity?”",
+  "en": "“Far better than being a woman of easy virtue. What\nwas the Japanese word for chastity again...? Teiso?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -645,7 +645,7 @@
  {
   "id": "110:00cd2c",
   "jp": "「そんな……そこをなんとか頼むよ」",
-  "en": "“Oh, come now... Please, won’t you reconsider?”",
+  "en": "“Oh, come now... Can’t you let me off the\nformalities? Please?”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -907,7 +907,7 @@
  {
   "id": "110:010540",
   "jp": "「もちろん費用などは、\n　政府から捻出されている」",
-  "en": "“The expenses, of course, are\ndisbursed by the government.”",
+  "en": "“The expenses, of course, are\ndefrayed by the government.”",
   "box": "dialogue",
   "speaker": "ノイン"
  },
@@ -1363,7 +1363,7 @@
  {
   "id": "110:016080",
   "jp": "まるで世界の全ての美という美が\n集まったかのような……",
-  "en": "It was as if every beauty in all the world had been\ngathered into one...",
+  "en": "It was as if all the beauty in the world had been\ngathered into one...",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2047,7 +2047,7 @@
  {
   "id": "110:01e468",
   "jp": "（ノイン、複雑な表情だわ……）",
-  "en": "(What a complicated look on Neun’s face...)",
+  "en": "(Neun looks so torn...)",
   "box": "dialogue",
   "speaker": "#Name[4]"
  },

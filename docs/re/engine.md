@@ -75,8 +75,8 @@ The windows as logged (x y w h, text x, scale):
 | mainwin | -4 312 648 120, tx 44 | dialogue |
 | speaker | 23 273, tx 20 | speaker; the frame follows the text |
 | select# | -26 y 692 41, tx 26 | choices |
-| save# | 46 y 588 154, tx 40 | backlog |
-| check, win# | 166 141 309 78 / 155 227 150 34 | yes/no question (the frame follows the text) |
+| save# | 46 y 588 154, tx 40 | backlog; window factor 0.9375 (ours, 0x1341a8): 540 px to its frame, not the story's 560 |
+| check, win# | 166 141 309 78 / 155 227 150 34 | yes/no question: each caller of AD_CheckWinMake (0x1606d0) gives the frame's width, the text has 34 less |
 | op_main, op_info | 38 30 296 192 / 20 376 600 48 | options, help line |
 | op_game, op_skip, op_sound | 93 71 454 263 (.949) / 160 42 460 321 (.899) / 79 81 406 186 | option pages |
 | mapmenu_win, map_pointname, map_selectname | 80 140 140 170 / 5 17 250 37 / 72 175 180 70 | map |
@@ -103,8 +103,17 @@ text there is a debug-warp artefact, not a bug.
 
 ## Texts nobody saw on screen
 
-`AD_CgOpt*` (19 strings of the engine's old album), `STCM2_cglib_movie_set`, 時間切れ (0x32d678), `AD_GameInit`,
-`Mode_ResultInit`, `ItemStaAction`: no scene or script reaches them. They are translated anyway, in the narrowest box
-of their kind. `McWriteIconSysFile` 0x334000 is the save's name in the console's browser: it needs full-width
+- `Mode_ResultInit` 好感度 (0x332f30) names mode 7. Only `AD_AdvSubProc` 0x208864 starts that mode, in story sub-state 4,
+  which needs `AD_BackLogModeProc` to return 4; it returns 0, 1 or 3 only.
+- `STCM2_cglib_movie_set` (0x336780) is script opcode 0x5d, which no script uses.
+- The boss names at 0x32bf30-0x32bfc0 are compared with the enemy's name, never drawn.
+- `AD_CgOpt*` (0x3339a0-0x333bc0) are the settings of an older album, `AD_CgLibMain` 0x1fcf20. The album on the title menu
+  is `CgMainProc`; a Lua hook on `AD_CgLibMainProc` never fired in it. Only three places start the old one, none reachable:
+  `Mode_EndProc` 0x1f97cc wants 0x342fbc = 2, which only `AD_CgLib*` passes to `AD_AdvPartStartProc`; `adv_mainmenu` 0x204adc
+  wants its state (0x342d56) 8, which nothing sets; `AD_AdvSubProc` 0x209ff8 is sub-state 16, set only by sub-state 17, which
+  nothing sets.
+- The emotion texts (0x32d598-0x32d5c8), 時間切れ (0x32d678) and → (0x32d690) are lines of the backlog.
+
+They are translated anyway, in the narrowest box of their kind. `McWriteIconSysFile` 0x334000 is the save's name in the console's browser: it needs full-width
 Shift-JIS. Not extracted: `SCRIPT/55` and `SUB` 58, 72, 102, 103 (placeholder tables, `textio.UNUSED_TABLES`).
 Script opcodes that no script uses: 0xd9, 0xea, 0x5d, 0x1dc-0x1de, 0x1f1, 0x1f2.

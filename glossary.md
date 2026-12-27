@@ -84,7 +84,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 |---|---|---|---|---|
 | 神代學園 / 神代学園 | Kamiyo Academy | | | |
 | 神代町 | Kamiyo Town / Kamiyo / this town | | | |
-| 神代女学校 / 神代女学院 | Kamiyo Girls' School | | the JP varies; the English does not | |
+| 神代女学校 / 神代女学院 / 神代女子高等学校 | Kamiyo Girls' School | | the JP varies; the English does not (the third is the plaque in the pictures) | |
 | トウキョウ塔 | Tokyo Tower | | also stands in the Taisho chapters, on purpose | |
 | トウキョウ | Tokyo | | | |
 | 科学通り | Science Street | | present day | |

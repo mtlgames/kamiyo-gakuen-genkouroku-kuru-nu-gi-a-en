@@ -16,8 +16,8 @@ ETC_00201	redrawn	ramen shop signs	the shop's picture in the shop screen
 BACK_00007-00010	redrawn	school name plaque; 00010 also 入学式	school gate
 BACK_00025	redrawn	school name plaque	school gate, burning
 BACK_00036-00038	redrawn	神代女子高等学校	girls' school, Taisho
-BACK_00051-00053	redrawn	自動電話, 神森	phone booth, its glass, and the shop board across the street
-BACK_00229	redrawn	自動電話	event picture at the phone booth
+BACK_00051-00053	redrawn	自動電話, 神森, 茶	phone booth, its glass, and across the street the shop board and the crest on the curtain (TEA)
+BACK_00229	redrawn	自動電話, おみやげ屋, 茶	event picture at the phone booth; behind the man a dim shop board (SOUVENIRS) and the crest on the curtain (TEA)
 BACK_00057-00059	redrawn	きつきつ, ラーメン and the shop's boards	ramen shop
 BACK_00203	redrawn	ラーメン and the lunch board	event picture in the ramen shop
 BACK_00064-00065	redrawn	甘味処 丸善, 氷	sweets parlor

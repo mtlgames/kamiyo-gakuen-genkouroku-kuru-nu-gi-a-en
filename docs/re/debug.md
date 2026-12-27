@@ -63,8 +63,28 @@ text is reached by walking to a point.
 - Without `SCENE`, warp.lua goes on from `--state-in`: `EXTRA` steps, `HUNT` (find a random fight), `RICH=1` (three
   members, all items, money, skills), `POINT_TYPE=4` (Stonehenge at the shop's point), `BONUS=2` (level-up window).
 
-Buttons in the story: circle = next, cross = hide the window, triangle = menu, L1 = backlog, L2 = forced skip, square =
-auto. In battle the hexagons go right = skill, right right = item, left = team attack, right down = escape.
+- **The QA tour** (`tools/tour.py`, phase 8; its header lists the commands). `tools/debug/tour.json` is the plan: an entry
+  starts from a savestate (`state`), a script label (`scene`), power-on (`boot`) or a script file's boxes (`view`), then
+  plays `extra` steps (`circle*200` press then wait, `-60` wait, `!` shot, `{3 ...}` repeat) and may put every string of a
+  text group in one window in turn (`cycle`). `tour.py fit` compares each printed string with its window: a window
+  silently drops letters that start past its width minus the text's x, so a wide `docs/boxes.tsv` limit hides a cut name.
+- `tools/debug/viewer.lua` (with warp.lua): every text box and choice of a script file in order (`FROM`, `COUNT`), by
+  moving the interpreter from box to box: `SCENE='103:sure1'`. It counts what the scene queued before the take-over in
+  the game's own queue (0x342fc0, step 0x2c9c, current entry at 0x417614, kind byte +0x1c3: 0x0d box, 0x10 choice).
+  A branch may leave its box open and jump to an end-of-box op it shares with others: the viewer borrows the next one.
+- `tools/debug/album.lua` (with warp.lua, from the `album` state): all 42 pictures of the album unlocked. An entry of
+  tour.json loads such an extra script with `also`.
+- `tools/debug/lose.lua` (with warp.lua and `WEAK=1`): the hero's stats are 0 too, so the fight is lost whoever turns up.
+- `tools/debug/pictures.lua` (with warp.lua): the picture of `BACK.UNI` numbered `PIC=307`, one a run, through the story's
+  background command (op 0x13): it points the background table's rows (0x803bc0, 18 bytes) at them.
+- More warp.lua variables: `CYCLE`, `CYCLE_HOLD`, `FRAME` (a question's frame), `PLAYER` (the four names), `WEAK=1` (lose the
+  first fight), `ICONS={0x73,0x77}` (status icons by the hero, from a battle state). `tour.py graphics` enlarges the text of each
+  redrawn picture beside the original's: signs are found by comparing the two shots, the rest is `graphics_shots.tsv`.
+  Name entry is op 0x1d6 (parameter 0 hero, 1 heroine), both at the start of file 103. Its "Return to the title screen?"
+  opens from the Back button: start (to OK), left, circle.
+
+Buttons in the story: circle = next, cross = hide the window, triangle = menu, L1 = backlog, select = "Skip All", square =
+"Skip Read Text" (both switch on and off; seen in `text_marks`). In battle the hexagons go right = skill, right right = item, left = team attack, right down = escape.
 
 ## Addresses
 

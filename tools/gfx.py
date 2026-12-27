@@ -212,7 +212,8 @@ BLUE_LABEL = dict(face=CINZEL, weight=800, size=12, fill=(150, 240, 255), edge=(
 def field_menu(img):
     """ETC_00105: the tabs of the field menu and of the item menu."""
     erase(img, (0, 0, 290, 32))
-    for text, box in (("Status", (2, 0, 96, 16)), ("Equip", (99, 0, 42, 16)), ("Items", (144, 0, 73, 16)),
+    # the game cuts Status out up to column 99, so Equip starts after it
+    for text, box in (("Status", (2, 0, 96, 16)), ("Equip", (101, 0, 40, 16)), ("Items", (144, 0, 73, 16)),
                       ("Affinity", (220, 0, 63, 16)), ("Use", (2, 16, 38, 16)), ("Sort", (44, 16, 41, 16)),
                       ("Discard", (89, 16, 54, 16)), ("Key Items", (150, 16, 55, 16))):
         put(img, text, box, size=17)

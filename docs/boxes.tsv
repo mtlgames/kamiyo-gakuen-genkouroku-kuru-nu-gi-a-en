@@ -5,14 +5,18 @@
 dialogue	px	560	work/qa/shots/boxes/dialogue.png	lines=3 bytes=95 over=1 (debug menu 101) mainwin; the arrow sits below line 3 at 560
 speaker	px	400	work/qa/shots/boxes/dialogue.png	bytes=23 speaker; the frame grows with the name
 choice	px	560	work/qa/shots/boxes/choice.png	bytes=54 select0-3
-backlog	px	540	work/qa/shots/boxes/backlog.png	save0-n; emotion wheel and time-out lines, same window as the dialogue log
+backlog	px	576	work/qa/shots/boxes/backlog.png	scale=0.9375 save0-n, 540 px on screen; emotion wheel and time-out lines; every story line shows here too (tests/test_textboxes.py)
 place	px	170	work/qa/shots/boxes/place.png	bytes=43 over=4 (サークル＆ワッフル and ストーンヘンジ, which the code redraws from place_split) map_selectname (180 wide); map_pointname has 225
-place_split	px	205	work/qa/shots/boxes/place.png	scale=0.8 lines=2 bytes=25 map_selectname at 0.8: the two long names on two lines
-title	px	340	work/qa/shots/boxes/title.png	scale=0.95 bytes=48 _MCS_FRAME_WINDOW: a save file's chapter title, centred by its byte count, drawn at 0.94 up to the frame at x=576
+place_split	px	205	work/qa/shots/boxes/place.png	scale=0.8 lines=2 bytes=43 map_selectname at 0.8: the two long names; a second line would cross the panel's lower edge (MapPointSelectWinMake copies them to a 64-byte buffer)
+title	px	340	work/qa/shots/boxes/title.png	scale=0.95 bytes=48 _MCS_FRAME_WINDOW: a save file's chapter title, centred by its width (asm/engine.asm, 0x20fa74), drawn at 0.94 up to the frame at x=576
 card_date	px	28	work/qa/shots/boxes/title.png	scale=0.7 _MCS_HEADER_WINDOW at 0.70: 22 pixels between the numbers of the date
 card_message	px	600	work/qa/shots/boxes/card_message.png	lines=4 over=6 (error messages the original lets run off the screen) _MCS_MESSAGE_WINDOW at 0.76
 default_name	px	100	work/qa/shots/boxes/name_entry.png	bytes=10 name0, name1
-prompt	px	420	work/qa/shots/boxes/prompt.png	lines=2 check; the window grows with the text
+prompt	px	257	work/qa/shots/boxes/prompt.png	lines=2 over=6 check: AD_CheckWinMake's callers give the frame's width, the text has 34 less; this is the narrowest frame of the prompts without a row of their own (240 at 0.8)
+prompt_reset	px	310	work/qa/shots/boxes/prompt.png	scale=0.8 lines=2 frame 282 (asm/engine.asm)
+prompt_title	px	273	work/qa/shots/boxes/prompt.png	lines=2 frame 307 (asm/engine.asm)
+prompt_names	px	290	work/qa/shots/boxes/prompt.png	lines=2 frame 324 (asm/engine.asm)
+prompt_story	px	273	work/qa/shots/boxes/prompt.png	scale=0.9 lines=2 frame 279 (asm/engine.asm)
 prompt_yesno	px	95	work/qa/shots/boxes/prompt.png	win0, win1
 option_menu	px	220	work/qa/shots/boxes/option_menu.png	op_main; also the unused album options
 option_info	px	560	work/qa/shots/boxes/option_menu.png	bytes=63 over=0 op_info; %s is an option_wide label
@@ -35,12 +39,12 @@ SCRIPT51_desc	px	365	work/qa/shots/boxes/battle_skill.png	scale=0.8 lines=2 over
 SCRIPT52_name	px	235	work/qa/shots/boxes/items.png	scale=0.9 stasub_iwin, btlsub_iwin, result_iwin at 0.9 (count at the right)
 SCRIPT52_desc	px	365	work/qa/shots/boxes/items.png	scale=0.8 lines=2 over=13 item_infowin, btlsub_win_i at 0.8
 SCRIPT53_name	px	225	work/qa/shots/boxes/battle_log.png	bytes=31 btl_log: enemy names, half the line
-SCRIPT54_name	px	250	work/qa/shots/boxes/shop_buy.png	scale=0.9 stasub_iwin, sta_equip_win at 0.9, sta_acce_win
+SCRIPT54_name	px	238	work/qa/shots/boxes/shop_buy.png	scale=0.9 over=2 stasub_iwin, sta_equip_win at 0.9, sta_acce_win
 SCRIPT54_desc	px	365	work/qa/shots/boxes/shop_buy.png	scale=0.8 lines=2 item_infowin, btlsub_win_i at 0.8
 SCRIPT56_name	px	250	work/qa/shots/boxes/battle_union.png	scale=0.9 uniwin at 0.9 (cost at the right)
 SCRIPT56_desc	px	365	work/qa/shots/boxes/battle_union.png	scale=0.8 lines=2 over=21 btlsub_win_i at 0.8
-item_none	px	330	work/qa/shots/boxes/item_none.png	scale=0.8 stasub_iwin, stasub_viwin at 0.8: the empty lists
-key_item_name	px	250	work/qa/shots/boxes/key_items.png	scale=0.9 bytes=38 stasub_viwin at 0.9
+item_none	px	268	work/qa/shots/boxes/item_none.png	scale=0.8 over=1 stasub_iwin, stasub_viwin at 0.8: the empty lists
+key_item_name	px	238	work/qa/shots/boxes/key_items.png	scale=0.9 bytes=38 stasub_viwin at 0.9
 key_item_desc	px	365	work/qa/shots/boxes/key_items.png	scale=0.8 lines=2 bytes=72 over=7 vitem_infowin at 0.8
 shop_menu	px	125	work/qa/shots/boxes/shop_menu.png	scale=0.9 lines=3 shop_topwin at 0.9
 shop_kind	px	190	work/qa/shots/boxes/shop_menu.png	scale=0.9 lines=2 shop_top2win at 0.9

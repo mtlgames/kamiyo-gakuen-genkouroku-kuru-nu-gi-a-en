@@ -1001,7 +1001,7 @@
  {
   "id": "108:0123b8",
   "jp": "「しかし、どうやって\n　”上”と連絡を取るか……」",
-  "en": "“But how are we supposed to contact the\n‘higher-ups’...?”",
+  "en": "“But how are we supposed to\ncontact the ‘higher-ups’...?”",
   "box": "dialogue",
   "speaker": "マドカ"
  },
@@ -1329,7 +1329,7 @@
  {
   "id": "108:0163e8",
   "jp": "「円（コイツ）もビビッてたぜ？」",
-  "en": "“This guy got spooked too, y’know.”",
+  "en": "“Madoka got spooked too, y’know!”",
   "box": "dialogue",
   "speaker": "アツシ"
  },
@@ -2241,7 +2241,7 @@
  {
   "id": "108:023f24",
   "jp": "（……名……ハ……\n　ル　ビ　カ　ン　テ！！）",
-  "en": "(...MY... NAME... IS... RUBICANTE!!)",
+  "en": "(...MY... NAME... IS... RU... BI... CAN... TE!!)",
   "box": "dialogue",
   "speaker": ""
  },
@@ -2623,7 +2623,7 @@
  {
   "id": "108:028bec",
   "jp": "「おい、いつまでもココで\n　のんびりしている時間はなさそうだ」",
-  "en": "“Hey. Doesn’t look like we’ve got\ntime to sit around here forever.”",
+  "en": "“Hey. Looks like we can’t stay here much longer.”",
   "box": "dialogue",
   "speaker": "マドカ"
  },

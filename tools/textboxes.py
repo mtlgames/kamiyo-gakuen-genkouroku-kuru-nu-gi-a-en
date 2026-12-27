@@ -30,7 +30,8 @@ COLUMNS = re.compile(r"\u3000+|#Pos\[[^\]]*\]")  # layout inside one string: col
 # Executable strings by address: (first, last, group). The first match wins, before the function table below.
 BY_ADDRESS = (
     (0x226ef0, 0x226f70, "map_menu"), (0x227640, 0x227720, "stat_label"), (0x227960, 0x227960, "SCRIPT54_name"),
-    (0x32a5c0, 0x32a5f0, "option_info"), (0x32a660, 0x32a660, "prompt"),
+    (0x32a5c0, 0x32a5f0, "option_info"), (0x32a660, 0x32a660, "prompt_reset"),
+    (0x332e60, 0x332e60, "prompt_title"), (0x332e90, 0x332e90, "prompt_names"), (0x333db0, 0x333db0, "prompt_story"),
     (0x32a6e8, 0x32a6e8, "option_label"), (0x32a728, 0x32a728, "option_label"), (0x32a750, 0x32a750, "option_label"),
     (0x32a6f0, 0x32a6f0, "option_slider"), (0x32a7b0, 0x32a7b0, "option_slider"),
     (0x32a7d8, 0x32a7f8, "option_label"), (0x32a818, 0x32a820, "option_info"), (0x32a870, 0x32a870, "option_label"),
@@ -64,7 +65,7 @@ BY_FUNCTION = {
     "BtlSelectProc": "battle_log", "BtlStatusCheck": "battle_log", "ItemActionProc": "battle_log",
     "SkillActionProc": "battle_log", "UniActionProc": "battle_log",
     "BtlDataInit": "SCRIPT53_name", "BtlSetBg": "SCRIPT53_name", "BtlResultExMake": "bonus",
-    "AD_AdvSelectWinMake": "choice", "AD_AdvSubProc": "prompt", "Mode_NameInputProc": "prompt",
+    "AD_AdvSelectWinMake": "choice", "AD_AdvSubProc": "prompt",
     "AD_CheckWinMake": "prompt_yesno",
     # Never seen on screen: a default value, a flag name, the save's name in the console's browser.
     "AD_GameInit": "unseen", "Mode_ResultInit": "unseen", "McWriteIconSysFile": "unseen",

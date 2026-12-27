@@ -1265,7 +1265,7 @@
  {
   "id": "103:012aa8",
   "jp": "「あ、いけない。中学校の時の友達と、\n　入学式が済んだら写真撮ろうって、\n　約束してるんだった」",
-  "en": "“Oh, no! I promised my friends from middle school\nwe’d take pictures together once the entrance\nceremony was over.”",
+  "en": "“Oh, no! I promised a friend from middle school\nwe’d take pictures together once the entrance\nceremony was over.”",
   "box": "dialogue",
   "speaker": "誄"
  },
@@ -2053,7 +2053,7 @@
  {
   "id": "103:01e99c",
   "jp": "それから、百年に一度だけ、この町は\n女神と男神が会うため、生の世界と冥府が\n近づくようになりました。",
-  "en": "Ever since, once every hundred years, the world of\nthe living and the Netherworld draw close in this\ntown, so that goddess and god may meet.",
+  "en": "Ever since, once every hundred years, the living\nworld and the Netherworld have drawn close in this\ntown, so that goddess and god may meet.",
   "box": "dialogue",
   "speaker": ""
  },

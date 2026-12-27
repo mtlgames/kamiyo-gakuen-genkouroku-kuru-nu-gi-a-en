@@ -26,6 +26,22 @@ One line each: the reference file it belongs in, then the fact.
 - `pipeline.md` (Checks, Windows): a harness may start a check without a valid stdin handle; `subprocess.run(capture_output=True)` then dies with WinError 6. Give the first `subprocess` call of every phase check `stdin=subprocess.DEVNULL` (its children then get a valid handle).
 - `translation.md` (Review): `review_agent.py` deletes the old report only after it has found the agent, so a missing agent leaves last run's report in place. A runner must delete the report itself before the launch and count a review only on exit 0 with a complete report (`tests/test_review.py`).
 - `pipeline.md` (Width gate): measure as the renderer advances, rounding each glyph at the draw scale; summing fractional widths passed 223 rows that ran past their box.
+- `pipeline.md` (Width gate): a limit read off a screenshot can be too wide: four list windows silently dropped the last
+  letters of names that "fitted" (`docs/boxes.tsv` said 225 to 250 pixels, the windows had 195 to 205). Log each printed
+  string with its window's own size and compare the two (`tools/tour.py fit`).
+- `pipeline.md` (Width gate): the same string can show in a second, narrower window. The backlog had 20 pixels less than
+  the story window, and 935 lines ran out of its frame; gate dialogue against the backlog as well.
+- `emulator-qa.md` (Text coverage): an entry whose route fails quietly still gives clean sheets. Look at what the first
+  sheet of each planned screen shows, and prove "no screen can show this" from the code before waiving a string.
+- `emulator-qa.md` (Text coverage): a string viewer and its checker that share one parser agree on what they both skip.
+  Branches that leave a text box open and share one end-of-box op hid 71 boxes and menus from the tour, and its own
+  "every box shown" test passed. Compare the viewer's list with the extractor's ids (`tests/test_tour.py`).
+- `emulator-qa.md` (Visual QA): a question box made for full-width text looks off-centre with shorter English although
+  nothing overflows. Compute both margins of each centred line in its own frame and add leading spaces.
+- `emulator-qa.md` (Debug tool): `scene_states.py` has no retry. Now and then PCSX2 closes before a savestate is written
+  out (a `NAME.p2s.<hex>` file is left), which fails the whole pass: run the missed scenes once more.
 - `pipeline.md` (Width gate): test two player-entered names at their maximum in every window that prints a full name, not the default party names.
 - `pipeline.md` (Checks): an image checker that allows ranges and asks "is it different" passes reverted files; compare every resource with a fresh build (movies with a recorded output hash), and add one negative test per resource kind.
+- `graphics.md` (§Survey): a sign that appears in one picture usually appears again, darker, in another (event pictures behind the characters): after the survey, look at every picture brightened for each sign already found. A dim shop board and crest passed four reviews.
+- `emulator-qa.md` (Debug tool): a tour route that fights a random enemy ends differently after every rebuild; pin the outcome (`tools/debug/lose.lua`) and stop the route before control returns to the debug menu.
 - `graphics.md` (§Edit and re-import): English that wraps where the Japanese did not needs the rows below it moved; test whole cards for letters that share pixels, not one row alone (`tests/test_graphics.py`).

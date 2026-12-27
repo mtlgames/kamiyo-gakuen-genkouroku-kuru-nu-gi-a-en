@@ -37,7 +37,7 @@
  {
   "id": "127:005960",
   "jp": "「！？　#Name[1]、この人たちは……」",
-  "en": "“!? #Name[1], these people are...”",
+  "en": "“!? #Name[1], who are these people...?”",
   "box": "dialogue",
   "speaker": "タカシマ氏"
  },
@@ -280,7 +280,7 @@
  {
   "id": "127:0082fc",
   "jp": "「ありがとよ」",
-  "en": "“Thanks, now.”",
+  "en": "“Thanks, pal.”",
   "box": "dialogue",
   "speaker": "吃吃店主"
  },

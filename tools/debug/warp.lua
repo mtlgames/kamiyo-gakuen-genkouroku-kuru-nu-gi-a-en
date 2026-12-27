@@ -11,10 +11,16 @@
 --   RICH=1, POINT_TYPE=n, BONUS=n fill the party, change the map point, open the level-up window (see below).
 --   VIEW="path" string viewer: each dialogue line shown is replaced by the next "id<TAB>cp932 text" line of the
 --     file, logged as "SHOWN id frame" (tools/stcm2.py FILE --strings writes it).
---   GOD=1 keeps the hero's HP and stats at 999.
+--   GOD=1 keeps the hero's HP and stats at 999. WEAK=1 leaves the hero 1 HP in the first fight (game over).
+--   ICONS={0x73,0x77} puts these status icons by the hero, from a battle state.
+--   PLAYER='Last,First,Last2,First2' the players' names: hero, then heroine; 10 letters each at most.
 --   TEXTLOG=1 writes textlog.tsv: every distinct text the game prints with its window (tools/textlog.py reads it):
 --     frame, window, x, y, w, h, text x, text y, scale, text in hex.
 --   PRINT="path" ("window<TAB>cp932 text" lines): these windows show that text instead of their own.
+--   CYCLE="path" ("id<TAB>window<TAB>hex text" lines, absolute path; needs TEXTLOG=1): after the route, each text takes
+--     its turn in that window, for shots c0001.png, ...; "CYCLED id prints n" in log.txt, n = 0: the window was not up.
+--     CYCLE_HOLD=frames each (36; text that types itself out needs more). FRAME=width of the Yes/No question's frame.
+--   A step "0 !" (tools/tour.py writes it) shoots sNNNNNN.png there; AUTOSTOP=1 ends the run after the last one.
 --   SPRITELOG=1 writes sprites.tsv: every distinct sprite: frame, texture slot, its box in the texture, box on screen.
 --   TRACE="0x1a21e0,0x1aa240" logs the first call of each address (TRACE_FROM=N: only from frame N).
 
@@ -86,12 +92,25 @@ local MAINTXT = 0x2199f0 -- STCM2_maintxt_print: the string pointer is at *0x13c
 local TXT_PARAM = 0x13c04d0
 local SCRATCH = 0x000a0000 -- below the program; free at runtime (docs/re/debug.md)
 
+local clock, shot_at = 0, {} -- the frame the queued steps end at; frames a "0 !" step asks to shoot
 local function steps(str)
+  clock = math.max(clock, L.frame)
   for part in str:gmatch("[^;]+") do
     local n, b = part:match("^%s*(%d+)%s+(%S+)%s*$")
-    if n then L.press(b, tonumber(n)) end
+    if b == "!" then
+      shot_at[#shot_at + 1] = clock
+    elseif n then
+      L.press(b, tonumber(n))
+      clock = clock + tonumber(n)
+    end
   end
 end
+L.on_frame(function(n)
+  if n == shot_at[1] then
+    L.shot(string.format("s%06d", table.remove(shot_at, 1)))
+    if #shot_at == 0 and AUTOSTOP and not CYCLE then L.stop() end
+  end
+end)
 
 local function route_file(path)
   local out = {}
@@ -184,6 +203,34 @@ if TEXTLOG or PRINT then
       if name then forced[name] = text end
     end
   end
+  if FRAME then -- AD_CheckWinMake(text, width, height): the question's frame takes the width FRAME
+    L.on_exec(0x1606d0, function() pcsx2.set_reg("a1", FRAME) end)
+  end
+  -- CYCLE: after the route, each line's text takes its turn in its window, HOLD frames each
+  local cycle, cycled, hits, turn, HOLD = {}, 0, 0, nil, CYCLE_HOLD or 36
+  if CYCLE then
+    for line in assert(io.open(CYCLE, "rb")):lines() do
+      local id, name, hex = line:match("^([^\t]+)\t([^\t]+)\t(%x+)")
+      cycle[#cycle + 1] = { id, name, (hex:gsub("%x%x", function(h) return string.char(tonumber(h, 16)) end)) }
+    end
+    L.on_frame(function(n)
+      if not L.route_done() or n < clock + 2 then return end
+      if turn and n - turn == HOLD - 2 then
+        L.shot(string.format("c%04d", cycled))
+        L.log("CYCLED " .. cycle[cycled][1] .. " prints " .. hits)
+      elseif not turn or n - turn == HOLD then
+        cycled, turn, hits, forced = cycled + 1, n, 0, {}
+        if cycled > #cycle then
+          L.stop()
+          return
+        end
+        for i = 0, 62 do -- AD windows (docs/re/engine.md): bit 1 of +0x336 = print the text again
+          local w = 0x12f2ce0 + i * 0x40c
+          if cstring(w + 1, 20) == cycle[cycled][2] then pcsx2.write8(w + 0x336, pcsx2.read8(w + 0x336) | 2) end
+        end
+      end
+    end)
+  end
   local out, seen = assert(io.open(OUT .. "textlog.tsv", "wb")), {}
   -- The scale each window draws at (the call's times the window's own): textboxes.py needs it to round like the game.
   local scales, drawn, current = assert(io.open(OUT .. "drawscale.tsv", "wb")), {}, "?"
@@ -198,6 +245,14 @@ if TEXTLOG or PRINT then
     local name_at, text_at = pcsx2.get_reg("a0") & 0x1ffffff, pcsx2.get_reg("a1") & 0x1ffffff
     local name = cstring(name_at, 32)
     current = name
+    local item = cycle[cycled]
+    if item and item[2] == name then
+      -- the window's own leading codes stay (scale, colour), unless the string brings its own scale
+      local codes = cstring(text_at, 900)
+      codes = codes:sub(1, #codes - #codes:gsub("^#%a+%b[]", ""):gsub("^#%a+%b[]", ""):gsub("^#%a+%b[]", ""))
+      if item[3]:find("#Scale", 1, true) then codes = codes:gsub("#Scale%b[]", "") end
+      forced[name], hits = codes .. item[3], hits + 1
+    end
     if forced[name] then
       for k = 1, #forced[name] do pcsx2.write8(SCRATCH + 0x1000 + k - 1, forced[name]:byte(k)) end
       pcsx2.write8(SCRATCH + 0x1000 + #forced[name], 0)
@@ -316,6 +371,21 @@ if BONUS then
   end)
 end
 
+-- WEAK=1: the hero walks into the first fight with 1 HP, to lose it.
+if WEAK then
+  local fighting = false
+  L.on_exec(0x179860, function() fighting = true end)
+  L.on_frame(function() if warped and not fighting then pcsx2.write16(0x1308140 + 0x0e, 1) end end)
+end
+
+-- ICONS={0x73,0x77}, from a battle state: BtlStatusIconDraw 0x17ef50 shows these icons (ETC_00109) by the hero: flags at
+-- +0x72..+0x77 of the fight's 0xbc-byte records at 0x1303530. +0x72 (down) hides the others, +0x77 is the padlock.
+if ICONS then
+  L.on_frame(function()
+    for _, off in ipairs(ICONS) do pcsx2.write8(0x1303530 + off, 1) end
+  end)
+end
+
 -- RICH=1: party of three, every item and key item, money and eight skills each, so that every menu has rows.
 -- POINT_TYPE=n: the map's current point opens the shop of that type (docs/re/debug.md), for scenes that name one.
 local PARTY, STRIDE = 0x1308140, 0x14c
@@ -330,6 +400,20 @@ if RICH or (RICH_SCENES and RICH_SCENES[SCENE]) then
       for k = 0, 7 do pcsx2.write8(PARTY + m * STRIDE + 0x109 + k, (SKILL_FROM or 0) + k) end
       for _, off in ipairs({ 0x0e, 0x10, 0x28, 0x2a }) do pcsx2.write16(PARTY + m * STRIDE + off, 500) end
       pcsx2.write32(PARTY + m * STRIDE + 0x30, 9999) -- karma points
+    end
+  end)
+end
+if PLAYER then -- Mode_NameSaveProc 0x1fbb50 copies the four names from 0x1c3f4f0, 34 bytes each; the menus read the
+  -- cast table's rows of the hero and the heroine
+  local names, cast = {}, { 0x1303b20, 0x1303b40, 0x1303e06, 0x1303e26 }
+  for name in PLAYER:gmatch("[^,]+") do names[#names + 1] = name:sub(1, 10) end
+  L.on_frame(function()
+    if not warped then return end
+    for i, name in ipairs(names) do
+      for k = 1, #name + 1 do
+        pcsx2.write8(0x1c3f4f0 + (i - 1) * 34 + k - 1, name:byte(k) or 0)
+        pcsx2.write8(cast[i] + k - 1, name:byte(k) or 0)
+      end
     end
   end)
 end
